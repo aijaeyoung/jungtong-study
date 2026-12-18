@@ -1,0 +1,516 @@
+{
+ "id": "L25",
+ "book": "통합과학2",
+ "unit": "Ⅱ. 환경과 에너지",
+ "chapter": "2. 에너지 전환과 활용",
+ "no": "09",
+ "title": "태양 에너지의 생성과 전환",
+ "pages": "비상 통합과학2 84~87쪽",
+ "code": "[10통과2-02-04]",
+ "goals": [
+  "태양에서 수소 핵융합 반응으로 질량의 일부가 에너지로 바뀌는 것을 설명할 수 있다.",
+  "태양 에너지의 일부가 지구에서 에너지 흐름을 일으키고, 다양한 에너지로 전환되는 과정을 추론할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 태양 에너지의 생성 — 수소 핵융합 반응",
+   "html": "<ul>\n    <li>우리가 살아가는 데 필요한 에너지의 원천은 <b>태양 에너지</b>이다.</li>\n    <li>태양 에너지는 약 <span class=\"blank\">1500만 K</span>의 초고온 상태인 태양의 <span class=\"blank\">중심부</span>에서 생성된다.</li>\n    <li><b>수소 핵융합 반응</b>: 수소 원자핵이 단계별로 충돌하여 <span class=\"blank\">헬륨</span> 원자핵이 만들어지는 반응. 이 과정에서 태양 에너지가 발생한다.</li>\n  </ul>\n  <div class=\"fig photo\"><img src=\"content/photos/L25_sun.jpg\" alt=\"\"><p class=\"cap\">태양</p></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 290\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL25_1k\" markerwidth=\"7\" markerheight=\"7\" refx=\"2.4\" refy=\"3.5\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#1c1f26\"></path></marker><marker id=\"arL25_1r\" markerwidth=\"6.5\" markerheight=\"6.5\" refx=\"2.3\" refy=\"3.25\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L6.5,3.25 L0,6.5 z\" fill=\"#d93a3a\"></path></marker><radialgradient id=\"gL25_1p\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#ffb3a8\"></stop><stop offset=\"0.45\" stop-color=\"#e2483f\"></stop><stop offset=\"1\" stop-color=\"#b82a2a\"></stop></radialgradient><radialgradient id=\"gL25_1n\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#f4f6fa\"></stop><stop offset=\"0.5\" stop-color=\"#b3bac8\"></stop><stop offset=\"1\" stop-color=\"#7f8798\"></stop></radialgradient><radialgradient id=\"gL25_1b\" cx=\"50%\" cy=\"50%\" r=\"55%\"><stop offset=\"0\" stop-color=\"#fff7cf\"></stop><stop offset=\"0.6\" stop-color=\"#f9d55e\"></stop><stop offset=\"1\" stop-color=\"#f2b63a\"></stop></radialgradient><radialgradient id=\"gL25_1h\" cx=\"50%\" cy=\"50%\" r=\"50%\"><stop offset=\"0\" stop-color=\"#f9d55e\" stop-opacity=\"0.55\"></stop><stop offset=\"1\" stop-color=\"#f9d55e\" stop-opacity=\"0\"></stop></radialgradient><radialgradient id=\"gL25_1bg\" cx=\"55%\" cy=\"50%\" r=\"70%\"><stop offset=\"0\" stop-color=\"#fffaf0\"></stop><stop offset=\"1\" stop-color=\"#fdefd8\"></stop></radialgradient></defs>\n<rect x=\"8\" y=\"8\" width=\"624\" height=\"250\" rx=\"14\" fill=\"url(#gL25_1bg)\"></rect>\n<rect x=\"30\" y=\"34\" width=\"52\" height=\"212\" rx=\"12\" fill=\"#fff\" fill-opacity=\"0.75\"></rect>\n<text x=\"56\" y=\"27\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수소 원자핵</text>\n<line x1=\"68.9\" y1=\"53.9\" x2=\"140.3\" y2=\"64.6\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"68.9\" y1=\"84.1\" x2=\"140.3\" y2=\"73.4\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"68.9\" y1=\"195.9\" x2=\"140.3\" y2=\"206.6\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"68.9\" y1=\"226.1\" x2=\"140.3\" y2=\"215.4\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"69.0\" y1=\"119.3\" x2=\"267.1\" y2=\"107.9\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"69.0\" y1=\"160.7\" x2=\"267.1\" y2=\"172.1\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"196.0\" y1=\"76.4\" x2=\"268.3\" y2=\"97.0\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"196.0\" y1=\"203.6\" x2=\"268.3\" y2=\"183.0\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"329.0\" y1=\"113.6\" x2=\"387.4\" y2=\"128.9\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"329.0\" y1=\"166.4\" x2=\"387.4\" y2=\"151.1\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"463.6\" y1=\"118.3\" x2=\"519.4\" y2=\"82.1\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"470.0\" y1=\"140.0\" x2=\"508.0\" y2=\"140.0\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<line x1=\"463.6\" y1=\"161.7\" x2=\"519.4\" y2=\"197.9\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL25_1k)\"></line>\n<circle cx=\"56\" cy=\"52\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"56\" cy=\"86\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"56\" cy=\"120\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"56\" cy=\"160\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"56\" cy=\"194\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"56\" cy=\"228\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"170\" cy=\"69\" r=\"31.9\" fill=\"url(#gL25_1h)\"></circle><polygon points=\"191.6,73.4 182.2,75.1 186.5,83.6 177.5,80.4 177.0,89.9 170.8,82.6 165.6,90.6 163.9,81.2 155.4,85.5 158.6,76.5 149.1,76.0 156.4,69.8 148.4,64.6 157.8,62.9 153.5,54.4 162.5,57.6 163.0,48.1 169.2,55.4 174.4,47.4 176.1,56.8 184.6,52.5 181.4,61.5 190.9,62.0 183.6,68.2\" fill=\"url(#gL25_1b)\" stroke-linejoin=\"round\" stroke=\"#e0a21f\" stroke-width=\"0.8\"></polygon>\n<circle cx=\"175\" cy=\"72\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"165\" cy=\"66\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<path d=\"M189.0,52.0 Q193.7,52.4 194.5,47.7 Q195.3,43.0 200.0,43.4 Q204.8,43.7 205.5,39.1 Q206.3,34.4 211.1,34.8 L215.8,31.1\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL25_1r)\"></path>\n<circle cx=\"170\" cy=\"211\" r=\"31.9\" fill=\"url(#gL25_1h)\"></circle><polygon points=\"191.6,215.4 182.2,217.1 186.5,225.6 177.5,222.4 177.0,231.9 170.8,224.6 165.6,232.6 163.9,223.2 155.4,227.5 158.6,218.5 149.1,218.0 156.4,211.8 148.4,206.6 157.8,204.9 153.5,196.4 162.5,199.6 163.0,190.1 169.2,197.4 174.4,189.4 176.1,198.8 184.6,194.5 181.4,203.5 190.9,204.0 183.6,210.2\" fill=\"url(#gL25_1b)\" stroke-linejoin=\"round\" stroke=\"#e0a21f\" stroke-width=\"0.8\"></polygon>\n<circle cx=\"175\" cy=\"214\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"165\" cy=\"208\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<path d=\"M189.0,228.0 Q189.8,232.7 194.5,232.3 Q199.2,231.9 200.0,236.6 Q200.8,241.3 205.5,240.9 Q210.3,240.6 211.1,245.2 L215.8,248.9\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL25_1r)\"></path>\n<circle cx=\"300\" cy=\"106\" r=\"36.2\" fill=\"url(#gL25_1h)\"></circle><polygon points=\"324.5,111.0 313.9,112.9 318.7,122.6 308.6,118.9 307.9,129.7 301.0,121.5 295.0,130.5 293.1,119.9 283.4,124.7 287.1,114.6 276.3,113.9 284.5,107.0 275.5,101.0 286.1,99.1 281.3,89.4 291.4,93.1 292.1,82.3 299.0,90.5 305.0,81.5 306.9,92.1 316.6,87.3 312.9,97.4 323.7,98.1 315.5,105.0\" fill=\"url(#gL25_1b)\" stroke-linejoin=\"round\" stroke=\"#e0a21f\" stroke-width=\"0.8\"></polygon>\n<circle cx=\"300\" cy=\"113\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"293\" cy=\"102\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"307\" cy=\"102\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<path d=\"M321.0,87.0 Q325.7,87.4 326.5,82.7 Q327.3,78.0 332.0,78.4 Q336.8,78.7 337.5,74.1 Q338.3,69.4 343.1,69.8 L347.8,66.1\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL25_1r)\"></path>\n<circle cx=\"300\" cy=\"174\" r=\"36.2\" fill=\"url(#gL25_1h)\"></circle><polygon points=\"324.5,179.0 313.9,180.9 318.7,190.6 308.6,186.9 307.9,197.7 301.0,189.5 295.0,198.5 293.1,187.9 283.4,192.7 287.1,182.6 276.3,181.9 284.5,175.0 275.5,169.0 286.1,167.1 281.3,157.4 291.4,161.1 292.1,150.3 299.0,158.5 305.0,149.5 306.9,160.1 316.6,155.3 312.9,165.4 323.7,166.1 315.5,173.0\" fill=\"url(#gL25_1b)\" stroke-linejoin=\"round\" stroke=\"#e0a21f\" stroke-width=\"0.8\"></polygon>\n<circle cx=\"300\" cy=\"181\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"293\" cy=\"170\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"307\" cy=\"170\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<path d=\"M321.0,193.0 Q321.8,197.7 326.5,197.3 Q331.2,196.9 332.0,201.6 Q332.8,206.3 337.5,205.9 Q342.3,205.6 343.1,210.2 L347.8,213.9\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL25_1r)\"></path>\n<circle cx=\"430\" cy=\"140\" r=\"52.2\" fill=\"url(#gL25_1h)\"></circle><polygon points=\"465.3,147.2 450.0,149.9 457.0,163.8 442.3,158.6 441.4,174.1 431.4,162.3 422.8,175.3 420.1,160.0 406.2,167.0 411.4,152.3 395.9,151.4 407.7,141.4 394.7,132.8 410.0,130.1 403.0,116.2 417.7,121.4 418.6,105.9 428.6,117.7 437.2,104.7 439.9,120.0 453.8,113.0 448.6,127.7 464.1,128.6 452.3,138.6\" fill=\"url(#gL25_1b)\" stroke-linejoin=\"round\" stroke=\"#e0a21f\" stroke-width=\"0.8\"></polygon>\n<circle cx=\"421\" cy=\"137\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"414\" cy=\"126\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"428\" cy=\"126\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"439\" cy=\"157\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"432\" cy=\"146\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"446\" cy=\"146\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<path d=\"M442.0,102.0 Q446.1,99.7 444.2,95.3 Q442.2,91.0 446.3,88.7 Q450.5,86.3 448.5,82.0 Q446.5,77.7 450.7,75.4 L452.5,69.7\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL25_1r)\"></path>\n<circle cx=\"532\" cy=\"74\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"532\" cy=\"206\" r=\"10\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"525\" cy=\"133\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"539\" cy=\"134\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"526\" cy=\"147\" r=\"9.5\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"539\" cy=\"147\" r=\"9.5\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<text x=\"550\" y=\"78\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">수소 원자핵</text>\n<text x=\"556\" y=\"144\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">헬륨 원자핵</text>\n<text x=\"550\" y=\"210\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">수소 원자핵</text>\n<text x=\"620\" y=\"248\" font-size=\"11.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#b3541a\">태양의 중심부(약 1500만 K)</text>\n<circle cx=\"196\" cy=\"277\" r=\"7\" fill=\"url(#gL25_1p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<text x=\"208\" y=\"281\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">양성자</text>\n<circle cx=\"282\" cy=\"277\" r=\"7\" fill=\"url(#gL25_1n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<text x=\"294\" y=\"281\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">중성자</text>\n<path d=\"M360.0,277.0 Q363.5,280.2 367.0,277.0 Q370.5,273.8 374.0,277.0 Q377.5,280.2 381.0,277.0 Q384.5,273.8 388.0,277.0 L394.0,277.0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL25_1r)\"></path>\n<text x=\"404\" y=\"281\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">에너지 방출</text>\n</svg>\n    <p class=\"cap\">수소 핵융합 반응</p>\n  </div>\n  <table>\n    <thead><tr><th>그림에서 읽을 것</th><th>내용</th></tr></thead>\n    <tbody>\n      <tr><td>반응 전</td><td>수소 원자핵 6개</td></tr>\n      <tr><td>반응 후</td><td>헬륨 원자핵 1개 + 수소 원자핵 2개</td></tr>\n      <tr><td>헬륨 원자핵의 구성</td><td>양성자 2개 + 중성자 2개</td></tr>\n      <tr><td>에너지 방출</td><td>충돌하는 단계마다 에너지가 방출된다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">\"수소 핵융합 반응으로 생성되는 원자핵은 헬륨이다.\"(○) / \"태양 에너지는 태양의 표면에서 생성된다.\"(×, 중심부)</div>",
+   "blanks": [
+    "1500만 K",
+    "중심부",
+    "헬륨"
+   ]
+  },
+  {
+   "title": "2. 핵융합 반응에서 에너지가 발생하는 까닭 — 질량이 줄어든다",
+   "html": "<ul>\n    <li>헬륨 원자핵 1개의 질량은 반응에 참여한 양성자 2개와 중성자 2개의 질량을 모두 더한 것보다 <span class=\"blank\">작다</span>. → 핵융합 반응 과정에서 질량이 <span class=\"blank\">줄어든다</span>.</li>\n    <li>1905년 <span class=\"blank\">아인슈타인</span>은 질량과 에너지는 서로 변환될 수 있는 물리량임을 밝혀냈다.</li>\n    <li>태양에서 일어나는 수소 핵융합 반응 과정에서 <b>감소한 질량만큼</b> 태양 에너지가 생성된다.</li>\n  </ul>\n  <div class=\"formula\">(양성자 2개 + 중성자 2개의 질량 합) &gt; (헬륨 원자핵 1개의 질량)</div>\n  <div class=\"formula\">줄어든 질량 → 태양 에너지</div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 250\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL25_2a\" markerwidth=\"8\" markerheight=\"8\" refx=\"2.8\" refy=\"4.0\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L8,4.0 L0,8 z\" fill=\"#2f5fd0\"></path></marker><radialgradient id=\"gL25_2p\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#ffb3a8\"></stop><stop offset=\"0.45\" stop-color=\"#e2483f\"></stop><stop offset=\"1\" stop-color=\"#b82a2a\"></stop></radialgradient><radialgradient id=\"gL25_2n\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#f4f6fa\"></stop><stop offset=\"0.5\" stop-color=\"#b3bac8\"></stop><stop offset=\"1\" stop-color=\"#7f8798\"></stop></radialgradient><lineargradient id=\"gL25_2m\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f3f5f9\"></stop><stop offset=\"0.5\" stop-color=\"#c9cfdb\"></stop><stop offset=\"1\" stop-color=\"#9aa3b5\"></stop></lineargradient><lineargradient id=\"gL25_2pan\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef3fd\"></stop><stop offset=\"1\" stop-color=\"#b9c9ee\"></stop></lineargradient><radialgradient id=\"gL25_2s\" cx=\"50%\" cy=\"50%\" r=\"55%\"><stop offset=\"0\" stop-color=\"#fff7cf\"></stop><stop offset=\"0.6\" stop-color=\"#f9d55e\"></stop><stop offset=\"1\" stop-color=\"#f2b63a\"></stop></radialgradient><radialgradient id=\"gL25_2h\" cx=\"50%\" cy=\"50%\" r=\"50%\"><stop offset=\"0\" stop-color=\"#f9d55e\" stop-opacity=\"0.6\"></stop><stop offset=\"1\" stop-color=\"#f9d55e\" stop-opacity=\"0\"></stop></radialgradient></defs>\n<path d=\"M209,60 L221,60 L224,196 L206,196 Z\" fill=\"url(#gL25_2m)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n<path d=\"M170,208 C170,199 180,195 192,195 L238,195 C250,195 260,199 260,208 Z\" fill=\"url(#gL25_2m)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n<line x1=\"95\" y1=\"76\" x2=\"335\" y2=\"40\" stroke=\"#1c1f26\" stroke-width=\"6\" stroke-linecap=\"round\"></line>\n<line x1=\"95\" y1=\"76\" x2=\"335\" y2=\"40\" stroke=\"#aeb6c6\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line>\n<circle cx=\"215\" cy=\"58\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"215\" cy=\"58\" r=\"2.2\" fill=\"#1c1f26\"></circle>\n<line x1=\"95\" y1=\"76\" x2=\"45\" y2=\"148\" stroke=\"#6b7384\" stroke-width=\"1\"></line><line x1=\"95\" y1=\"76\" x2=\"145\" y2=\"148\" stroke=\"#6b7384\" stroke-width=\"1\"></line><circle cx=\"95\" cy=\"76\" r=\"3\" fill=\"#1c1f26\"></circle><path d=\"M41,148 L149,148 C141,165 119,169 95,169 C71,169 49,165 41,148 Z\" fill=\"url(#gL25_2pan)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<line x1=\"335\" y1=\"40\" x2=\"285\" y2=\"112\" stroke=\"#6b7384\" stroke-width=\"1\"></line><line x1=\"335\" y1=\"40\" x2=\"385\" y2=\"112\" stroke=\"#6b7384\" stroke-width=\"1\"></line><circle cx=\"335\" cy=\"40\" r=\"3\" fill=\"#1c1f26\"></circle><path d=\"M281,112 L389,112 C381,129 359,133 335,133 C311,133 289,129 281,112 Z\" fill=\"url(#gL25_2pan)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<circle cx=\"64\" cy=\"138\" r=\"10\" fill=\"url(#gL25_2p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"84.5\" cy=\"138\" r=\"10\" fill=\"url(#gL25_2p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"105.5\" cy=\"138\" r=\"10\" fill=\"url(#gL25_2n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"126\" cy=\"138\" r=\"10\" fill=\"url(#gL25_2n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"328\" cy=\"88\" r=\"10\" fill=\"url(#gL25_2p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<circle cx=\"342\" cy=\"89\" r=\"10\" fill=\"url(#gL25_2n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"329\" cy=\"102\" r=\"10\" fill=\"url(#gL25_2n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<circle cx=\"342\" cy=\"102\" r=\"10\" fill=\"url(#gL25_2p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<text x=\"95\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">양성자 2개 + 중성자 2개</text>\n<text x=\"95\" y=\"209\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">질량의 합이 더 크다</text>\n<text x=\"335\" y=\"156\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">헬륨 원자핵 1개</text>\n<text x=\"335\" y=\"173\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">질량이 더 작다</text>\n<circle cx=\"150\" cy=\"236\" r=\"7\" fill=\"url(#gL25_2p)\" stroke=\"#8f1f1f\" stroke-width=\"0.8\"></circle>\n<text x=\"162\" y=\"240\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">양성자</text>\n<circle cx=\"232\" cy=\"236\" r=\"7\" fill=\"url(#gL25_2n)\" stroke=\"#596173\" stroke-width=\"0.8\"></circle>\n<text x=\"244\" y=\"240\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">중성자</text>\n<rect x=\"452\" y=\"22\" width=\"152\" height=\"206\" rx=\"14\" class=\"f-tint\"></rect>\n<line x1=\"408\" y1=\"125\" x2=\"436\" y2=\"125\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2a)\"></line>\n<rect x=\"476.0\" y=\"39.0\" width=\"104\" height=\"26\" rx=\"13.0\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"528\" y=\"56.68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">줄어든 질량</text>\n<line x1=\"528\" y1=\"72\" x2=\"528\" y2=\"92\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2a)\"></line>\n<circle cx=\"528\" cy=\"146\" r=\"50\" fill=\"url(#gL25_2h)\"></circle>\n<polygon points=\"563.8,149.6 551.7,154.0 558.7,164.8 545.9,163.5 547.5,176.2 536.5,169.5 532.5,181.7 525.5,170.9 516.5,180.1 515.0,167.3 502.9,171.8 507.0,159.6 494.2,158.3 503.2,149.1 492.2,142.4 504.3,138.0 497.3,127.2 510.1,128.5 508.5,115.8 519.5,122.5 523.5,110.3 530.5,121.1 539.5,111.9 541.0,124.7 553.1,120.2 549.0,132.4 561.8,133.7 552.8,142.9\" fill=\"url(#gL25_2s)\" stroke-linejoin=\"round\" stroke=\"#e0a21f\" stroke-width=\"0.8\"></polygon>\n<text x=\"528\" y=\"212\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">태양 에너지</text>\n</svg>\n    <p class=\"cap\">핵융합과 질량 변화</p>\n  </div>\n  <table>\n    <thead><tr><th>단계</th><th>판단</th></tr></thead>\n    <tbody>\n      <tr><td>① 질량 비교</td><td>반응 전 질량의 합 &gt; 반응 후 질량</td></tr>\n      <tr><td>② 줄어든 질량</td><td>(반응 전 질량의 합) − (반응 후 질량)</td></tr>\n      <tr><td>③ 에너지</td><td>②의 줄어든 질량이 에너지로 변환되어 방출된다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"warn\">\"핵융합 반응 과정에서 질량이 증가한다.\"(×) / \"반응 전후 질량은 같다.\"(×). 질량은 줄어들고, 줄어든 질량이 에너지로 변환된다.</div>\n  <div class=\"warn\">교과서는 이 내용을 식 없이 글로만 다룬다. \"질량이 줄어든다 → 그만큼 에너지가 생긴다\"의 방향만 판단하면 된다.</div>",
+   "blanks": [
+    "작다",
+    "줄어든다",
+    "아인슈타인"
+   ]
+  },
+  {
+   "title": "3. 태양 에너지의 전환",
+   "html": "<ul>\n    <li>태양에서 생성된 에너지는 사방으로 퍼져 나가고, 이 중 <span class=\"blank\">일부</span>가 지구에 도달한다.</li>\n    <li>지구에 도달한 태양 에너지는 열에너지, 운동 에너지, 화학 에너지, 전기 에너지 등 다양한 에너지로 <span class=\"blank\">전환</span>된다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>전환 과정</th><th>전환된 에너지</th></tr></thead>\n    <tbody>\n      <tr><td>바람</td><td>태양 에너지가 열에너지의 형태로 대기에 흡수되어 바람을 일으킨다. 바람의 운동 에너지는 대기와 해수를 움직이게 한다.</td><td><span class=\"blank\">운동</span> 에너지</td></tr>\n      <tr><td>태양 전지</td><td>태양 전지를 이용한 태양광 발전으로 빛에너지가 전환된다. 전기 제품에서 빛에너지, 열에너지, 운동 에너지 등으로 활용된다.</td><td><span class=\"blank\">전기</span> 에너지</td></tr>\n      <tr><td>식물(광합성)</td><td>광합성으로 태양의 빛에너지가 전환되어 식물에 양분으로 저장된다.</td><td><span class=\"blank\">화학</span> 에너지</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L25_solar_cell.jpg\" alt=\"\"><figcaption>태양 전지</figcaption></figure>\n    <figure><img src=\"content/photos/L25_leaf.jpg\" alt=\"\"><figcaption>광합성을 하는 식물의 잎</figcaption></figure>\n  </div>\n  <div class=\"formula\">태양 에너지 → 식물(광합성): 화학 에너지 → 화석 연료: 화학 에너지 → 자동차: 운동 에너지</div>\n  <div class=\"point\">에너지 종류를 바꿔 놓은 선지를 고른다. 바람 = 운동 에너지, 태양 전지 = 전기 에너지, 광합성·화석 연료 = 화학 에너지.</div>",
+   "blanks": [
+    "일부",
+    "전환",
+    "운동",
+    "전기",
+    "화학"
+   ]
+  },
+  {
+   "title": "4. 태양 에너지의 흐름",
+   "html": "<ul>\n    <li>태양 에너지의 전환은 <span class=\"blank\">연속적인</span> 과정으로 이루어지며 에너지 흐름을 일으킨다.</li>\n    <li>지구에 도달한 태양 에너지는 <b>지구시스템</b>의 각 권역을 이동하면서 다양한 에너지 흐름을 일으킨다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>과정</th><th>에너지 전환</th></tr></thead>\n    <tbody>\n      <tr><td>물의 순환</td><td>바다 → 증발 → 구름 → 비, 눈 → 강의 상류, 댐 → 수력 발전소 → 바다</td><td>태양 에너지(열에너지 형태로 바다에 흡수) → <span class=\"blank\">위치</span> 에너지(강의 상류, 댐에 저장) → 운동 에너지(물이 흐름) → <span class=\"blank\">전기</span> 에너지(수력 발전)</td></tr>\n      <tr><td>탄소의 순환</td><td>대기 중 이산화 탄소 → 식물(광합성) → 생명체의 유해 → 화석 연료 → 자동차, 공장(연소) → 대기 중 이산화 탄소</td><td>빛에너지 → <span class=\"blank\">화학</span> 에너지(식물, 화석 연료) → 운동 에너지, 열에너지(연소)</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 660 344\" width=\"660\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL25_3o\" markerwidth=\"8\" markerheight=\"8\" refx=\"2.8\" refy=\"4.0\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L8,4.0 L0,8 z\" fill=\"#e0701f\"></path></marker><marker id=\"arL25_3b\" markerwidth=\"8\" markerheight=\"8\" refx=\"2.8\" refy=\"4.0\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L8,4.0 L0,8 z\" fill=\"#2f5fd0\"></path></marker><marker id=\"arL25_3g\" markerwidth=\"8\" markerheight=\"8\" refx=\"2.8\" refy=\"4.0\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L8,4.0 L0,8 z\" fill=\"#4a5263\"></path></marker><clippath id=\"cL25_3\"><rect x=\"4\" y=\"4\" width=\"652\" height=\"336\" rx=\"12\"></rect></clippath><lineargradient id=\"gL25_3sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dcebfb\"></stop><stop offset=\"1\" stop-color=\"#f6fbff\"></stop></lineargradient><lineargradient id=\"gL25_3sea\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#a9c8f0\"></stop><stop offset=\"1\" stop-color=\"#5f8fdc\"></stop></lineargradient><lineargradient id=\"gL25_3m1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe3c9\"></stop><stop offset=\"1\" stop-color=\"#7fc79b\"></stop></lineargradient><lineargradient id=\"gL25_3m2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9ed6b0\"></stop><stop offset=\"1\" stop-color=\"#57b07f\"></stop></lineargradient><lineargradient id=\"gL25_3gr\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8fd0a4\"></stop><stop offset=\"1\" stop-color=\"#6cbb8a\"></stop></lineargradient><lineargradient id=\"gL25_3so\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e6cfae\"></stop><stop offset=\"1\" stop-color=\"#c9a676\"></stop></lineargradient><radialgradient id=\"gL25_3sun\" cx=\"50%\" cy=\"50%\" r=\"50%\"><stop offset=\"0\" stop-color=\"#fff3b8\"></stop><stop offset=\"0.7\" stop-color=\"#f8cf55\"></stop><stop offset=\"1\" stop-color=\"#f0b23a\"></stop></radialgradient><radialgradient id=\"gL25_3sh\" cx=\"50%\" cy=\"50%\" r=\"50%\"><stop offset=\"0\" stop-color=\"#f8cf55\" stop-opacity=\"0.55\"></stop><stop offset=\"1\" stop-color=\"#f8cf55\" stop-opacity=\"0\"></stop></radialgradient><radialgradient id=\"gL25_3tr\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#7fd09c\"></stop><stop offset=\"1\" stop-color=\"#2d9c69\"></stop></radialgradient><lineargradient id=\"gL25_3bd\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f3f5f9\"></stop><stop offset=\"1\" stop-color=\"#b7bfcd\"></stop></lineargradient></defs>\n<g clip-path=\"url(#cL25_3)\">\n<rect x=\"0\" y=\"0\" width=\"660\" height=\"344\" fill=\"url(#gL25_3sky)\"></rect>\n<circle cx=\"330\" cy=\"46\" r=\"46\" fill=\"url(#gL25_3sh)\"></circle>\n<polygon points=\"360.8,49.1 353.0,53.0 357.3,60.7 348.5,61.3 349.6,70.0 341.3,67.2 338.9,75.7 332.3,69.9 326.9,76.8 323.0,69.0 315.3,73.3 314.7,64.5 306.0,65.6 308.8,57.3 300.3,54.9 306.1,48.3 299.2,42.9 307.0,39.0 302.7,31.3 311.5,30.7 310.4,22.0 318.7,24.8 321.1,16.3 327.7,22.1 333.1,15.2 337.0,23.0 344.7,18.7 345.3,27.5 354.0,26.4 351.2,34.7 359.7,37.1 353.9,43.7\" fill=\"#f8cf55\" stroke-linejoin=\"round\"></polygon>\n<circle cx=\"330\" cy=\"46\" r=\"23\" fill=\"url(#gL25_3sun)\" stroke=\"#e0a21f\" stroke-width=\"0.9\"></circle>\n<path d=\"M-5,200 C10,150 30,110 58,96 C78,86 92,100 104,112 C122,96 138,92 152,106 C176,130 196,168 232,214 L232,344 L-5,344 Z\" fill=\"url(#gL25_3m1)\"></path>\n<path d=\"M190,246 C240,240 300,244 350,242 C390,240 420,244 460,242 L460,344 L190,344 Z\" fill=\"url(#gL25_3sea)\"></path>\n<path d=\"M300,262 q8,-5 16,0 t16,0 t16,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.75\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n<path d=\"M270,282 q8,-5 16,0 t16,0 t16,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.75\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n<path d=\"M330,302 q8,-5 16,0 t16,0 t16,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.75\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n<path d=\"M-5,176 C30,160 60,150 96,156 C130,162 150,186 176,206 C204,226 236,238 262,250 C272,258 268,300 276,344 L-5,344 Z\" fill=\"url(#gL25_3m2)\"></path>\n<path d=\"M388,344 C392,300 392,262 404,246 C416,228 440,222 470,220 L665,216 L665,344 Z\" fill=\"url(#gL25_3so)\"></path>\n<path d=\"M398,256 C406,236 420,226 444,222 L470,220 L665,216 L665,228 L474,231 C440,233 420,240 398,256 Z\" fill=\"url(#gL25_3gr)\"></path>\n<path d=\"M70,150 C84,142 110,142 128,150 C140,156 142,166 134,172 C116,180 86,178 72,170 C62,164 62,156 70,150 Z\" fill=\"#a9c8f0\" stroke=\"#5f8fdc\" stroke-width=\"1\"></path>\n<path d=\"M146,178 C166,206 190,228 214,236 C232,242 246,246 262,250\" fill=\"none\" stroke=\"#a9c8f0\" stroke-width=\"8\" stroke-linecap=\"round\"></path>\n<path d=\"M124,146 C142,152 148,168 136,180\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"8\" stroke-linecap=\"round\"></path><path d=\"M124,146 C142,152 148,168 136,180\" fill=\"none\" stroke=\"#c9cfdb\" stroke-width=\"5.6\" stroke-linecap=\"round\"></path>\n<path d=\"M196,214 L226,214 L226,238 L196,232 Z\" fill=\"url(#gL25_3bd)\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M192,214 L211,203 L230,214 Z\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><rect x=\"202\" y=\"219\" width=\"6\" height=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"0.6\"></rect><rect x=\"214\" y=\"219\" width=\"6\" height=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"0.6\"></rect>\n<path d=\"M66,62 C52,62 46,50 54,42 C54,30 70,24 80,32 C88,20 110,20 116,34 C130,30 142,42 136,52 C142,60 134,66 126,64 Z\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n<text x=\"96\" y=\"51\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">구름</text>\n<line x1=\"68\" y1=\"74\" x2=\"65\" y2=\"83\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"82\" y1=\"80\" x2=\"79\" y2=\"89\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"96\" y1=\"74\" x2=\"93\" y2=\"83\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"110\" y1=\"80\" x2=\"107\" y2=\"89\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"124\" y1=\"74\" x2=\"121\" y2=\"83\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"75\" y1=\"92\" x2=\"72\" y2=\"101\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"89\" y1=\"98\" x2=\"86\" y2=\"107\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"103\" y1=\"92\" x2=\"100\" y2=\"101\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<line x1=\"117\" y1=\"98\" x2=\"114\" y2=\"107\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n<text x=\"140\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">비</text>\n<rect x=\"434.1\" y=\"208.7\" width=\"3.8\" height=\"13.299999999999999\" fill=\"#9a6a3a\"></rect><path d=\"M423.65,206.8 C417.0,195.4 426.5,185.9 434.1,187.8 C439.8,178.3 453.1,185.9 450.25,195.4 C456.9,203.0 447.4,210.6 436,208.7 C432.2,211.55 425.55,210.6 423.65,206.8 Z\" fill=\"url(#gL25_3tr)\" stroke=\"#1d7a50\" stroke-width=\"0.9\"></path>\n<rect x=\"484.2\" y=\"207.4\" width=\"3.6\" height=\"12.6\" fill=\"#9a6a3a\"></rect><path d=\"M474.3,205.6 C468.0,194.8 477.0,185.8 484.2,187.6 C489.6,178.6 502.2,185.8 499.5,194.8 C505.8,202.0 496.8,209.2 486,207.4 C482.4,210.1 476.1,209.2 474.3,205.6 Z\" fill=\"url(#gL25_3tr)\" stroke=\"#1d7a50\" stroke-width=\"0.9\"></path>\n<rect x=\"458.7\" y=\"206.9\" width=\"4.6\" height=\"16.099999999999998\" fill=\"#9a6a3a\"></rect><path d=\"M446.05,204.6 C438.0,190.8 449.5,179.3 458.7,181.6 C465.6,170.1 481.7,179.3 478.25,190.8 C486.3,200.0 474.8,209.2 461,206.9 C456.4,210.35 448.35,209.2 446.05,204.6 Z\" fill=\"url(#gL25_3tr)\" stroke=\"#1d7a50\" stroke-width=\"0.9\"></path>\n<rect x=\"596\" y=\"150\" width=\"9\" height=\"42\" fill=\"url(#gL25_3bd)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><rect x=\"614\" y=\"160\" width=\"9\" height=\"32\" fill=\"url(#gL25_3bd)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<path d=\"M572,216 L572,192 L588,182 L588,192 L604,182 L604,192 L620,182 L620,192 L636,192 L636,216 Z\" fill=\"url(#gL25_3bd)\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n<rect x=\"580\" y=\"200\" width=\"8\" height=\"8\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.7\"></rect><rect x=\"596\" y=\"200\" width=\"8\" height=\"8\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.7\"></rect><rect x=\"612\" y=\"200\" width=\"8\" height=\"8\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.7\"></rect>\n<path d=\"M598,146 C590,140 596,130 604,133 C604,124 618,124 618,133 C626,134 626,146 617,146 C612,150 602,150 598,146 Z\" fill=\"#c9cfdb\" fill-opacity=\"0.85\"></path><path d=\"M606,124 C601,119 606,112 612,114 C614,107 624,109 623,116 C629,118 627,126 621,126 C616,129 609,128 606,124 Z\" fill=\"#c9cfdb\" fill-opacity=\"0.6\"></path>\n<path d=\"M516,212 C516,207 519,205 523,204 C526,198 531,195 538,195 L548,195 C554,195 558,199 562,204 C566,205 568,207 568,211 L568,214 L516,214 Z\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linejoin=\"round\"></path><path d=\"M527,204 C529,200 533,198 538,198 L541,198 L541,204 Z M544,198 L548,198 C552,198 555,201 558,204 L544,204 Z\" fill=\"#dbe6fb\"></path><circle cx=\"528\" cy=\"215\" r=\"5\" fill=\"#1c1f26\"></circle><circle cx=\"528\" cy=\"215\" r=\"2\" fill=\"#c9cfdb\"></circle><circle cx=\"556\" cy=\"215\" r=\"5\" fill=\"#1c1f26\"></circle><circle cx=\"556\" cy=\"215\" r=\"2\" fill=\"#c9cfdb\"></circle>\n<path d=\"M460,312 C456,300 478,294 498,296 C518,292 552,294 564,302 C574,310 566,322 548,324 C522,328 486,328 470,322 C464,320 461,316 460,312 Z\" fill=\"#3a3f4b\"></path>\n<text x=\"513\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">화석 연료</text>\n<path d=\"M322,78 L322,232\" fill=\"none\" stroke=\"#e0701f\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3o)\"></path>\n<path d=\"M353,73 L444,176\" fill=\"none\" stroke=\"#e0701f\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3o)\"></path>\n<path d=\"M276,236 C278,150 240,62 148,50\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3b)\" stroke-dasharray=\"1 5\"></path>\n<path d=\"M100,108 L100,136\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3b)\"></path>\n<path d=\"M158,186 C172,202 182,210 190,214\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3b)\"></path>\n<path d=\"M232,236 C244,240 252,243 266,250\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3b)\"></path>\n<path d=\"M612,112 C612,104 606,97 596,92\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3g)\"></path>\n<path d=\"M512,92 C496,110 484,136 476,170\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3g)\"></path>\n<path d=\"M428,276 C428,296 436,308 452,310\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3g)\"></path>\n<path d=\"M500,290 L500,224\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL25_3g)\"></path>\n<text x=\"330\" y=\"50\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">태양</text>\n<rect x=\"292.0\" y=\"140.5\" width=\"60\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#e0701f\" stroke-width=\"1.1\"></rect><text x=\"322\" y=\"154.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b3541a\">열에너지</text>\n<rect x=\"368.0\" y=\"111.5\" width=\"60\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#e0701f\" stroke-width=\"1.1\"></rect><text x=\"398\" y=\"125.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b3541a\">빛에너지</text>\n<text x=\"262\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">증발</text>\n<text x=\"214\" y=\"26\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">물의 순환</text>\n<text x=\"450\" y=\"26\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">탄소의 순환</text>\n<text x=\"36\" y=\"146\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">강, 댐</text>\n<rect x=\"9.0\" y=\"186.5\" width=\"66\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"42\" y=\"200.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">위치 에너지</text>\n<rect x=\"85.0\" y=\"212.5\" width=\"66\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"118\" y=\"226.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">운동 에너지</text>\n<text x=\"196\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">수력 발전소</text>\n<rect x=\"163.0\" y=\"272.5\" width=\"66\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"196\" y=\"286.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">전기 에너지</text>\n<text x=\"330\" y=\"318\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">바다</text>\n<rect x=\"492.0\" y=\"65.5\" width=\"120\" height=\"21\" rx=\"10.5\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1.1\"></rect><text x=\"552\" y=\"80.32\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">대기 중 이산화 탄소</text>\n<text x=\"446\" y=\"244\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">식물(광합성)</text>\n<rect x=\"413.0\" y=\"253.5\" width=\"66\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"446\" y=\"267.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">화학 에너지</text>\n<text x=\"584\" y=\"244\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">자동차, 공장</text>\n<rect x=\"515.0\" y=\"253.5\" width=\"66\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"548\" y=\"267.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">운동 에너지</text>\n<rect x=\"587.0\" y=\"253.5\" width=\"56\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"615\" y=\"267.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">열에너지</text>\n<rect x=\"577.0\" y=\"302.5\" width=\"66\" height=\"19\" rx=\"9.5\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"610\" y=\"316.14\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">화학 에너지</text>\n</g></svg>\n    <p class=\"cap\">태양 에너지의 흐름</p>\n  </div>\n  <div class=\"point\">수력 발전·화석 연료·바람의 에너지도 근원을 거슬러 올라가면 태양 에너지이다.</div>\n  <div class=\"warn\">바다에 흡수될 때는 \"열에너지 형태\", 광합성에 쓰일 때는 \"빛에너지\". 두 경로를 섞지 않는다.</div>",
+   "blanks": [
+    "연속적인",
+    "위치",
+    "전기",
+    "화학"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "태양 에너지는 태양의 중심부에서 생성된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "수소 핵융합 반응은 헬륨 원자핵이 충돌하여 수소 원자핵이 만들어지는 반응이다.",
+   "answer": "×",
+   "explain": "수소 원자핵이 단계별로 충돌하여 헬륨 원자핵이 만들어지는 반응이다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "헬륨 원자핵 1개의 질량은 양성자 2개와 중성자 2개의 질량을 모두 더한 것보다 크다.",
+   "answer": "×",
+   "explain": "헬륨 원자핵 1개의 질량이 더 작다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "수소 핵융합 반응 과정에서 감소한 질량만큼 태양 에너지가 생성된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "태양에서 생성된 에너지는 모두 지구에 도달한다.",
+   "answer": "×",
+   "explain": "사방으로 퍼져 나가고 이 중 일부가 지구에 도달한다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "광합성 과정에서 태양의 빛에너지는 화학 에너지로 전환된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "태양의 중심부는 약 (　　　) K의 초고온 상태이다.",
+   "answer": "1500만",
+   "explain": "",
+   "accept": [
+    [
+     "1500만"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "질량과 에너지가 서로 변환될 수 있는 물리량임을 밝혀낸 과학자는 (　　　)이다.",
+   "answer": "아인슈타인",
+   "explain": "",
+   "accept": [
+    [
+     "아인슈타인"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "태양 전지를 이용한 태양광 발전에서는 빛에너지가 (　　　) 에너지로 전환된다.",
+   "answer": "전기",
+   "explain": "",
+   "accept": [
+    [
+     "전기"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "지상에 내린 비와 눈은 (　　　) 에너지 형태로 강의 상류, 댐 등에 저장된다.",
+   "answer": "위치",
+   "explain": "",
+   "accept": [
+    [
+     "위치"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "그림은 태양의 중심부에서 일어나는 어떤 반응을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 282 128\" width=\"282\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><marker id=\"arL25_2k\" markerwidth=\"5.5\" markerheight=\"5.5\" refx=\"2\" refy=\"2.8\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L5.5,2.8 L0,5.5 z\" fill=\"#1c1f26\"></path></marker><marker id=\"arL25_2r\" markerwidth=\"5\" markerheight=\"5\" refx=\"2\" refy=\"2.5\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L5,2.5 L0,5 z\" fill=\"#d93a3a\"></path></marker></defs>\n      <circle cx=\"14\" cy=\"12.6\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"14\" cy=\"29\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"14\" cy=\"45.5\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"14\" cy=\"65.2\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"14\" cy=\"81.7\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"14\" cy=\"98.1\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <line x1=\"21\" y1=\"13.5\" x2=\"59.4\" y2=\"18.5\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"21\" y1=\"28.1\" x2=\"59.4\" y2=\"23.2\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"21\" y1=\"97.2\" x2=\"59.4\" y2=\"92.2\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"21\" y1=\"82.6\" x2=\"59.4\" y2=\"87.5\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"21\" y1=\"44.8\" x2=\"118.1\" y2=\"35.8\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"21\" y1=\"65.9\" x2=\"118.1\" y2=\"74.9\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"88.3\" y1=\"23.2\" x2=\"118.5\" y2=\"30\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"88.3\" y1=\"87.5\" x2=\"118.5\" y2=\"80.7\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"147.3\" y1=\"38.1\" x2=\"174.6\" y2=\"47.9\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"147.3\" y1=\"72.6\" x2=\"174.6\" y2=\"62.8\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"208.7\" y1=\"48.8\" x2=\"256.5\" y2=\"25.9\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"210.2\" y1=\"55.4\" x2=\"250.4\" y2=\"55.4\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <line x1=\"208.7\" y1=\"61.9\" x2=\"256.5\" y2=\"84.8\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2k)\"></line>\n      <polygon points=\"91.3,20.8 85.8,23 89.5,27.7 83.6,26.9 84.5,32.8 79.8,29.1 77.5,34.6 75.3,29.1 70.7,32.8 71.5,26.9 65.6,27.7 69.3,23 63.8,20.8 69.3,18.6 65.6,13.9 71.5,14.8 70.6,8.9 75.3,12.5 77.5,7 79.8,12.5 84.5,8.9 83.6,14.8 89.5,13.9 85.8,18.6\" fill=\"#f2c14e\"></polygon>\n      <polygon points=\"91.3,89.9 85.8,92.1 89.5,96.8 83.6,95.9 84.5,101.8 79.8,98.2 77.5,103.7 75.3,98.2 70.7,101.8 71.5,95.9 65.6,96.8 69.3,92.1 63.8,89.9 69.3,87.7 65.6,83 71.5,83.8 70.6,77.9 75.3,81.6 77.5,76.1 79.8,81.6 84.5,77.9 83.6,83.8 89.5,83 85.8,87.7\" fill=\"#f2c14e\"></polygon>\n      <polygon points=\"150.1,34.1 144.6,36.3 148.3,41 142.4,40.1 143.2,46 138.5,42.3 136.3,47.9 134.1,42.3 129.4,46 130.2,40.1 124.3,41 128,36.3 122.5,34.1 128,31.9 124.3,27.2 130.2,28 129.4,22.1 134.1,25.8 136.3,20.3 138.5,25.8 143.2,22.1 142.4,28 148.3,27.2 144.6,31.9\" fill=\"#f2c14e\"></polygon>\n      <polygon points=\"150.1,76.6 144.6,78.8 148.3,83.5 142.4,82.7 143.2,88.6 138.5,84.9 136.3,90.4 134.1,84.9 129.4,88.6 130.2,82.7 124.3,83.5 128,78.8 122.5,76.6 128,74.4 124.3,69.7 130.2,70.6 129.4,64.7 134.1,68.4 136.3,62.8 138.5,68.4 143.2,64.7 142.4,70.6 148.3,69.7 144.6,74.4\" fill=\"#f2c14e\"></polygon>\n      <polygon points=\"212.3,55.4 205.4,58.1 210,64 202.6,62.9 203.7,70.3 197.8,65.7 195,72.6 192.3,65.7 186.4,70.3 187.5,62.9 180.1,64 184.7,58.1 177.8,55.4 184.7,52.6 180.1,46.7 187.5,47.8 186.4,40.4 192.3,45 195,38.1 197.8,45 203.7,40.4 202.6,47.8 210,46.7 205.4,52.6\" fill=\"#f2c14e\"></polygon>\n      <polyline points=\"88.9,11.3 91.6,11.6 90.4,7.4 94.4,9.2 93.3,5 97.3,6.9 96.1,2.6 98.2,1.8\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2r)\"></polyline>\n      <polyline points=\"147.6,24.6 150.3,24.9 149.2,20.6 153.2,22.5 152,18.3 156,20.1 154.9,15.9 156.9,15.1\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2r)\"></polyline>\n      <polyline points=\"203.6,39.2 206.3,38.5 203.6,35 208,35.3 205.3,31.7 209.7,32 207.1,28.5 208.7,27\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2r)\"></polyline>\n      <polyline points=\"88.9,99.4 89,102.1 93,100.3 91.9,104.5 95.9,102.7 94.7,106.9 98.7,105 99.8,106.9\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2r)\"></polyline>\n      <polyline points=\"147.6,86.1 147.8,88.9 151.8,87 150.6,91.2 154.6,89.4 153.5,93.6 157.5,91.8 158.6,93.6\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.1\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2r)\"></polyline>\n      <circle cx=\"80.4\" cy=\"22.8\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"74.7\" cy=\"18.8\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"80.4\" cy=\"91.9\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"74.7\" cy=\"87.9\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"136.3\" cy=\"37.2\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"133.3\" cy=\"32.4\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"139.3\" cy=\"32.4\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"136.3\" cy=\"79.8\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"133.3\" cy=\"74.9\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"139.3\" cy=\"74.9\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"189.1\" cy=\"54.3\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"186.1\" cy=\"49.5\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"192.1\" cy=\"49.5\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"201\" cy=\"62.6\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"198\" cy=\"57.8\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"204\" cy=\"57.8\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"266\" cy=\"21.4\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"266\" cy=\"89.3\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"268.9\" cy=\"52.5\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"263.1\" cy=\"52.5\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"268.9\" cy=\"58.2\" r=\"4.6\" fill=\"#d93a3a\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"263.1\" cy=\"58.2\" r=\"4.6\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n      <polyline points=\"96,118.1 98.9,120.6 101.7,115.6 104.6,120.6 107.4,115.6 110.3,120.6 113.1,115.6 116.2,116.7\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#arL25_2r)\"></polyline><text x=\"125\" y=\"122.1\" font-size=\"11\" text-anchor=\"start\" fill=\"#1c1f26\">에너지 방출</text>\n    </svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 반응으로 헬륨 원자핵이 만들어진다.</p><p>ㄴ. 반응이 일어나는 동안 질량은 줄어들지 않는다.</p><p>ㄷ. 이 반응은 약 1500만 K의 초고온 상태에서 일어난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 수소 원자핵이 단계별로 충돌하여 헬륨 원자핵이 만들어지는 수소 핵융합 반응이다.</p>\n    <p>ㄴ. (×) 헬륨 원자핵 1개의 질량은 양성자 2개와 중성자 2개의 질량 합보다 작다. 반응 과정에서 질량이 줄어든다.</p>\n    <p>ㄷ. (○) 태양의 중심부는 약 1500만 K의 초고온 상태이다.</p>",
+   "why": "화학 반응에서 배운 \"질량은 변하지 않는다\"를 핵융합 반응에도 그대로 적용한다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 태양에서 일어나는 수소 핵융합 반응과 관련된 질량을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>질량</th></tr></thead>\n      <tbody>\n        <tr><td>반응에 참여한 양성자 2개와 중성자 2개의 질량을 모두 더한 값</td><td>m<sub>1</sub></td></tr>\n        <tr><td>반응으로 만들어진 헬륨 원자핵 1개의 질량</td><td>m<sub>2</sub></td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. m<sub>1</sub>은 m<sub>2</sub>보다 크다.</p><p>ㄴ. 이 반응에서 (m<sub>1</sub> − m<sub>2</sub>)만큼의 질량이 에너지로 변환된다.</p><p>ㄷ. 질량과 에너지가 서로 변환될 수 있음을 밝혀낸 과학자는 아인슈타인이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 헬륨 원자핵 1개의 질량(m<sub>2</sub>)은 양성자 2개와 중성자 2개의 질량 합(m<sub>1</sub>)보다 작다.</p>\n    <p>ㄴ. (○) 감소한 질량 (m<sub>1</sub> − m<sub>2</sub>)만큼 태양 에너지가 생성된다.</p>\n    <p>ㄷ. (○) 1905년 아인슈타인이 밝혀냈다.</p>",
+   "why": "m<sub>1</sub>과 m<sub>2</sub>의 크기를 거꾸로 생각하여 ㄱ, ㄴ을 틀렸다고 판단한다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 지구에 도달한 태양 에너지가 전환되는 예 (가)~(다)를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>예</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>태양 에너지가 대기에 흡수되어 바람이 분다.</td></tr>\n        <tr><td>(나)</td><td>태양 전지를 이용하여 태양광 발전을 한다.</td></tr>\n        <tr><td>(다)</td><td>식물이 광합성을 하여 양분을 저장한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 태양 에너지는 화학 에너지의 형태로 대기에 흡수된다.</p><p>ㄴ. (나)에서 빛에너지가 전기 에너지로 전환된다.</p><p>ㄷ. (다)에서 태양의 빛에너지는 운동 에너지로 전환되어 식물에 저장된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 태양 에너지는 열에너지의 형태로 대기에 흡수되어 바람을 일으킨다.</p>\n    <p>ㄴ. (○) 태양광 발전에서는 빛에너지가 전기 에너지로 전환된다.</p>\n    <p>ㄷ. (×) 광합성에서 태양의 빛에너지는 화학 에너지로 전환된다.</p>",
+   "why": "바람이 운동 에너지를 가진다는 것만 기억하고, 대기에 흡수되는 형태(열에너지)를 확인하지 않는다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 지구에서 일어나는 태양 에너지의 흐름 중 일부를 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 태양 에너지가 바다에 흡수되어 물이 증발한다.</p>\n    <p>(나) 증발한 수증기가 구름이 되어 비, 눈이 내린다.</p>\n    <p>(다) 지상에 내린 비와 눈이 강의 상류, 댐 등에 저장된다.</p>\n    <p>(라) 물이 흐르며 수력 발전소에서 전기 에너지가 생산된다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 태양 에너지는 위치 에너지의 형태로 바다에 흡수된다.</p><p>ㄴ. (다)에서 댐에 저장된 물은 위치 에너지를 가진다.</p><p>ㄷ. (라)에서 물의 운동 에너지가 전기 에너지로 전환된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 태양 에너지는 열에너지의 형태로 바다에 흡수되어 물을 증발시킨다.</p>\n    <p>ㄴ. (○) 비와 눈은 위치 에너지 형태로 강의 상류, 댐 등에 저장된다.</p>\n    <p>ㄷ. (○) 물이 흐르며 생긴 운동 에너지가 수력 발전을 통해 전기 에너지로 전환된다.</p>",
+   "why": "높은 곳의 물(위치 에너지)과 흐르는 물(운동 에너지)을 구분하지 않는다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 태양 에너지가 자동차의 운동 에너지로 전환되기까지의 흐름을 나타낸 것이다.",
+   "body": "<div class=\"box\">태양 → 식물(광합성) → 생명체의 유해 → 화석 연료 → 자동차(연소) → 대기 중 이산화 탄소</div><p class=\"ask\">이에 대한 설명으로 옳지 <b>않은</b> 것은?</p>",
+   "choices": [
+    "식물은 광합성으로 태양의 빛에너지를 열에너지로 전환하여 저장한다.",
+    "대기 중에 이산화 탄소로 존재하는 탄소는 광합성으로 식물에 양분으로 저장된다.",
+    "식물을 포함한 생명체의 유해가 땅에 묻혀 화석 연료가 된다.",
+    "화석 연료의 화학 에너지는 자동차에서 연소하여 운동 에너지, 열에너지로 전환된다.",
+    "화석 연료가 연소할 때 탄소는 이산화 탄소로 바뀌어 대기 중으로 배출된다."
+   ],
+   "answer": 1,
+   "solution": "<p>① (×) 광합성에서 태양의 빛에너지는 화학 에너지로 전환된다.</p>\n    <p>②~⑤ (○) 탄소는 대기 중 이산화 탄소 → 식물 → 화석 연료 → 연소 → 대기 중 이산화 탄소로 순환한다. 화석 연료의 화학 에너지는 연소하여 운동 에너지, 열에너지로 전환된다.</p>",
+   "why": "태양에서 오는 에너지를 모두 열에너지로만 생각한다. 광합성에 쓰이는 것은 빛에너지이고, 저장되는 것은 화학 에너지이다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 태양에서 생성된 에너지가 퍼져 나가는 모습을 나타낸 것이다. A는 태양의 중심부, B는 태양의 표면이고, 화살표는 태양 에너지가 퍼져 나가는 방향이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 170\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><marker id=\"arL25_q6\" markerwidth=\"7\" markerheight=\"7\" refx=\"2\" refy=\"3.5\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#e0701f\"></path></marker></defs>\n      <circle cx=\"90\" cy=\"85\" r=\"50\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <circle cx=\"90\" cy=\"85\" r=\"17\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle>\n      <text x=\"90\" y=\"89.5\" font-size=\"12.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1c1f26\">A</text>\n      <text x=\"90\" y=\"56\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">태양</text>\n      <circle cx=\"54.6\" cy=\"120.4\" r=\"2.4\" fill=\"#1c1f26\"></circle>\n      <line x1=\"54.6\" y1=\"120.4\" x2=\"38\" y2=\"139\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n      <text x=\"31\" y=\"152\" font-size=\"12.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1c1f26\">B</text>\n      <g stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\" fill=\"none\">\n        <line x1=\"147\" y1=\"85\" x2=\"222\" y2=\"85\" marker-end=\"url(#arL25_q6)\"></line>\n        <line x1=\"130.3\" y1=\"44.7\" x2=\"144\" y2=\"31\" marker-end=\"url(#arL25_q6)\"></line>\n        <line x1=\"130.3\" y1=\"125.3\" x2=\"144\" y2=\"139\" marker-end=\"url(#arL25_q6)\"></line>\n        <line x1=\"90\" y1=\"28\" x2=\"90\" y2=\"12\" marker-end=\"url(#arL25_q6)\"></line>\n        <line x1=\"90\" y1=\"142\" x2=\"90\" y2=\"158\" marker-end=\"url(#arL25_q6)\"></line>\n        <line x1=\"49.7\" y1=\"44.7\" x2=\"36\" y2=\"31\" marker-end=\"url(#arL25_q6)\"></line>\n        <line x1=\"33\" y1=\"85\" x2=\"14\" y2=\"85\" marker-end=\"url(#arL25_q6)\"></line>\n      </g>\n      <text x=\"186\" y=\"77\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">태양 에너지</text>\n      <circle cx=\"248\" cy=\"85\" r=\"11\" fill=\"#2f5fd0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle>\n      <text x=\"248\" y=\"113\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">지구</text>\n    </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 태양 에너지는 A와 B 중 A에서 생성된다.</p><p>ㄴ. A에서는 헬륨 원자핵이 충돌하여 수소 원자핵이 만들어지는 반응이 일어난다.</p><p>ㄷ. 태양에서 생성된 에너지 중 일부만 지구에 도달한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 태양 에너지는 약 1500만 K의 초고온 상태인 태양의 중심부(A)에서 생성된다.</p>\n    <p>ㄴ. (×) 수소 원자핵이 단계별로 충돌하여 헬륨 원자핵이 만들어지는 수소 핵융합 반응이 일어난다.</p>\n    <p>ㄷ. (○) 태양에서 생성된 에너지는 사방으로 퍼져 나가고, 이 중 일부가 지구에 도달한다.</p>",
+   "why": "반응의 방향을 확인하지 않는다. 충돌하는 것은 수소 원자핵, 만들어지는 것은 헬륨 원자핵이다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 지구에 도달한 태양 에너지가 대기와 해수에 영향을 주는 과정을 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 태양 에너지가 대기에 흡수된다.</p>\n    <p>(나) 바람이 분다.</p>\n    <p>(다) 바람이 대기와 해수를 움직이게 한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 태양 에너지는 화학 에너지로 전환되어 대기에 저장된다.</p><p>ㄴ. (나)에서 바람은 운동 에너지를 가진다.</p><p>ㄷ. (다)에서 해수를 움직이게 하는 에너지는 태양 에너지가 전환된 것이 아니다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 태양 에너지는 열에너지의 형태로 대기에 흡수된다. 화학 에너지로 전환되어 저장되는 것은 식물의 광합성이다.</p>\n    <p>ㄴ. (○) 태양 에너지가 대기에 흡수되어 일어난 바람은 운동 에너지를 가진다.</p>\n    <p>ㄷ. (×) 바람의 운동 에너지가 대기와 해수를 움직이게 한다. 바람은 태양 에너지가 일으킨 것이므로 근원은 태양 에너지이다.</p>",
+   "why": "태양 에너지가 직접 닿는 곳만 태양 에너지의 영향을 받는다고 생각한다. 태양 에너지의 전환은 연속적인 과정이다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 지붕에 태양 전지를 설치한 집에서 태양 전지로 생산한 전기 에너지를 사용하는 전기 제품과, 각 전기 제품에서 주로 전환되는 에너지를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>전기 제품</th><th>주로 전환되는 에너지</th></tr></thead>\n      <tbody>\n        <tr><td>전등</td><td>( ㉠ )</td></tr>\n        <tr><td>전기난로</td><td>열에너지</td></tr>\n        <tr><td>선풍기</td><td>( ㉡ )</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 빛에너지이다.</p><p>ㄴ. ㉡은 운동 에너지이다.</p><p>ㄷ. 세 전기 제품에서 전환된 에너지의 근원은 모두 태양 에너지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 전등은 전기 에너지를 빛에너지로 전환한다.</p>\n    <p>ㄴ. (○) 선풍기는 전기 에너지를 날개의 운동 에너지로 전환한다.</p>\n    <p>ㄷ. (○) 세 전기 제품이 사용한 전기 에너지는 태양 전지에서 태양의 빛에너지가 전환된 것이다.</p>",
+   "why": "전기 제품에서 일어나는 전환만 보고, 그 전기 에너지가 어디에서 왔는지를 거슬러 올라가지 않는다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 지구에서 일어나는 태양 에너지의 흐름 (가)와 (나)를 나타낸 것이다. ㉠과 ㉡은 각각 태양 에너지가 바다와 식물에 전달되는 형태이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>흐름</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>태양 → ( ㉠ ) → 바다 → 구름 → 비, 눈 → 강의 상류, 댐 → 수력 발전소 → 바다</td></tr>\n        <tr><td>(나)</td><td>태양 → ( ㉡ ) → 식물 → 생명체의 유해 → 화석 연료 → 자동차, 공장 → 대기 중 이산화 탄소</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 열에너지, ㉡은 빛에너지이다.</p><p>ㄴ. (가)와 (나)에는 모두 운동 에너지로 전환되는 단계가 있다.</p><p>ㄷ. (가)의 댐에 저장된 물과 (나)의 화석 연료에는 에너지가 같은 형태로 저장되어 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 태양 에너지는 바다에 열에너지 형태로 흡수되어 물을 증발시킨다. 식물은 광합성으로 태양의 빛에너지를 화학 에너지로 전환한다.</p>\n    <p>ㄴ. (○) (가)에서는 물이 흐르며 운동 에너지가 생기고, (나)에서는 화석 연료의 화학 에너지가 자동차나 공장에서 운동 에너지, 열에너지로 전환된다.</p>\n    <p>ㄷ. (×) 댐에 저장된 물은 위치 에너지, 화석 연료는 화학 에너지를 가진다.</p>",
+   "why": "\"저장된다\"는 말이 같아서 저장된 에너지의 형태도 같다고 생각한다. 높은 곳의 물은 위치 에너지, 양분과 연료는 화학 에너지이다.",
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 태양의 중심부에서 헬륨 원자핵이 만들어지는 과정을 단계별로 나타낸 것이다. A와 B는 과정 중에 만들어지는 서로 다른 원자핵이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 수소 원자핵 2개가 충돌하여 A 1개가 만들어진다.</p>\n    <p>(나) A 1개와 수소 원자핵 1개가 충돌하여 B 1개가 만들어진다.</p>\n    <p>(다) B 2개가 충돌하여 헬륨 원자핵 1개가 만들어지고, 수소 원자핵 2개가 나온다.</p>\n  </div><p class=\"ask\">헬륨 원자핵 1개가 만들어지는 과정에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 2번 일어난다.</p><p>ㄴ. 수소 원자핵의 수는 과정 전보다 6개 줄어든다.</p><p>ㄷ. 과정 전과 후에 질량의 합은 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>헬륨 원자핵 1개가 만들어지려면 (다)가 1번 일어나야 하고, 이때 B가 2개 필요하다. B 2개를 만들려면 (나)가 2번 일어나야 하고, 이때 A 2개와 수소 원자핵 2개가 필요하다. A 2개를 만들려면 (가)가 2번 일어나야 하고, 이때 수소 원자핵 4개가 필요하다.</p>\n    <p>ㄱ. (○) A가 2개 필요하므로 (가)는 2번 일어난다.</p>\n    <p>ㄴ. (×) 충돌에 참여한 수소 원자핵은 4개 + 2개 = 6개이고, (다)에서 수소 원자핵 2개가 다시 나온다. 6개 − 2개 = 4개 줄어든다.</p>\n    <p>ㄷ. (×) 핵융합 반응 과정에서 질량이 줄어든다. 감소한 질량만큼 태양 에너지가 생성된다.</p>",
+   "why": "충돌에 참여한 수소 원자핵의 수(6개)만 세고, (다)에서 다시 나오는 2개를 빼지 않는다.",
+   "concept": 1
+  },
+  {
+   "n": 11,
+   "hard": true,
+   "stem": "그림은 가상의 공간에서 태양의 중심부와 같은 수소 핵융합 반응이 일어날 때 원자핵 ㉠과 ㉡의 수를 시간에 따라 나타낸 것이다. ㉠과 ㉡은 수소 원자핵과 헬륨 원자핵을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 178\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x25_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M46 20V150H284\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x25_11)\" marker-end=\"url(#x25_11)\"></path><path d=\"M46 40.0L257.6 141.2\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M46 150.0L257.6 124.7\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 3\"></path><path d=\"M230 128.0V150\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"230\" cy=\"128.0\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"40\" y=\"44.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20N</text><text x=\"119.6\" y=\"72\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"119.6\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"230\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">원자핵의 수</text><text x=\"284\" y=\"166\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><text x=\"40\" y=\"164\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text></svg></div><p>[수소 핵융합 반응] 수소 원자핵 6개가 충돌에 참여하면 헬륨 원자핵 1개가 만들어지고 수소 원자핵 2개가 나온다.</p><p>(단, 반응 중간에 만들어지는 다른 원자핵은 고려하지 않는다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 수소 원자핵이다.</p><p>ㄴ. t₁일 때 ㉡의 수는 5N이다.</p><p>ㄷ. 반응이 시작된 때부터 t₁까지 원자핵의 질량의 합은 일정하다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>㉠은 수소 원자핵, ㉡은 헬륨 원자핵이다.</p><p>ㄱ. (○) 수소 핵융합 반응이 일어나면 수소 원자핵은 줄어들고 헬륨 원자핵은 늘어난다. 수가 줄어드는 ㉠이 수소 원자핵이다.</p><p>ㄴ. (×) 헬륨 원자핵 1개가 만들어질 때 수소 원자핵은 6 − 2 = 4개 줄어든다. t₁일 때 헬륨 원자핵의 수를 x라고 하면 수소 원자핵의 수는 20N − 4x이다. 두 값이 같으므로 x = 4N이다.</p><p>ㄷ. (×) 핵융합 반응 과정에서 질량이 줄어들고, 줄어든 질량이 에너지로 변환된다.</p>",
+   "why": "처음에 있던 수소 원자핵 20N개를 4로 나누어 t₁일 때의 헬륨 원자핵을 5N개로 계산한다. t₁일 때에는 수소 원자핵이 4N개 남아 있다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "표는 수소 핵융합 반응과 관련된 입자 1개의 질량을 상댓값으로 나타낸 것이다. 헬륨 원자핵 1개는 양성자 2개와 중성자 2개로 이루어져 있다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>입자</th><th>양성자</th><th>중성자</th><th>헬륨 원자핵</th></tr></thead><tbody><tr><td>질량(상댓값)</td><td>1.0073</td><td>1.0087</td><td>4.0015</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 양성자 2개와 중성자 2개의 질량을 모두 더한 값은 4.0320이다.</p><p>ㄴ. 양성자 2개와 중성자 2개가 헬륨 원자핵 1개로 될 때 질량은 0.0305만큼 감소한다.</p><p>ㄷ. 태양의 중심부에서 만들어지는 헬륨 원자핵이 많을수록 생성되는 태양 에너지의 양이 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 2 × 1.0073 + 2 × 1.0087 = 2.0146 + 2.0174 = 4.0320이다.</p><p>ㄴ. (○) 4.0320 − 4.0015 = 0.0305이다. 이만큼의 질량이 에너지로 변환된다.</p><p>ㄷ. (○) 헬륨 원자핵이 만들어질 때마다 질량이 감소하고, 감소한 질량만큼 태양 에너지가 생성된다.</p>",
+   "why": "입자의 수가 같으면 질량도 같다고 생각한다. 양성자와 중성자의 수가 같아도 헬륨 원자핵으로 되면 질량이 작아진다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 A와 B의 질량을 가상의 양팔저울로 비교한 것이다. A와 B는 ‘양성자 2개와 중성자 2개’와 ‘헬륨 원자핵 1개’를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 160\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M150 44V140\" stroke=\"#1c1f26\" stroke-width=\"4\"></path><path d=\"M112 142H188\" stroke=\"#1c1f26\" stroke-width=\"5\" stroke-linecap=\"round\"></path><path d=\"M60.0 63.1L240.0 24.9\" stroke=\"#1c1f26\" stroke-width=\"3.5\" stroke-linecap=\"round\"></path><circle cx=\"150\" cy=\"44\" r=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"2\"></circle><path d=\"M60.0 63.1L30.0 105.1\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><path d=\"M60.0 63.1L90.0 105.1\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><path d=\"M24.0 105.1H96.0\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linecap=\"round\"></path><rect x=\"43.0\" y=\"76.1\" width=\"34\" height=\"27\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"60.0\" y=\"94.1\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><path d=\"M240.0 24.9L210.0 66.9\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><path d=\"M240.0 24.9L270.0 66.9\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><path d=\"M204.0 66.9H276.0\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linecap=\"round\"></path><rect x=\"223.0\" y=\"37.9\" width=\"34\" height=\"27\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"240.0\" y=\"55.9\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 헬륨 원자핵 1개이다.</p><p>ㄴ. A와 B에 있는 양성자의 수는 서로 같다.</p><p>ㄷ. 태양 에너지는 A와 B의 질량 차이에 해당하는 질량이 에너지로 변환되어 생성된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 양성자 2개와 중성자 2개, B는 헬륨 원자핵 1개이다.</p><p>ㄱ. (×) 저울이 A 쪽으로 기울었으므로 A의 질량이 더 크다. 양성자 2개와 중성자 2개의 질량의 합이 헬륨 원자핵 1개의 질량보다 크므로 A는 양성자 2개와 중성자 2개이다.</p><p>ㄴ. (○) 헬륨 원자핵은 양성자 2개와 중성자 2개로 이루어져 있으므로 양성자의 수는 2개로 같다.</p><p>ㄷ. (○) 수소 핵융합 반응 과정에서 감소한 질량만큼 태양 에너지가 생성된다.</p>",
+   "why": "입자가 하나로 뭉친 헬륨 원자핵의 질량이 더 크다고 생각한다. 헬륨 원자핵이 만들어질 때 질량이 줄어든다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 지구에 도달한 태양 에너지가 대기에 흡수된 뒤 전등을 켜는 데 쓰이기까지의 과정을 나타낸 것이다. ㉠~㉢은 각 단계에서 나타나는 에너지이고, ㉢은 전등에서 우리가 이용하는 에너지이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 122\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x25_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><text x=\"5\" y=\"16\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">태양 에너지</text><path d=\"M36 22V43\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_14)\"></path><rect x=\"5\" y=\"46\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"36\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">대기</text><text x=\"36\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">열에너지</text><rect x=\"87\" y=\"46\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"118\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">바람</text><text x=\"118\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><rect x=\"169\" y=\"46\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"200\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">풍력</text><text x=\"200\" y=\"82\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">발전기</text><text x=\"200\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><rect x=\"251\" y=\"46\" width=\"62\" height=\"44\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"282\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전등</text><text x=\"282\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text><path d=\"M68 68H85\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_14)\"></path><path d=\"M150 68H167\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_14)\"></path><path d=\"M232 68H249\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_14)\"></path></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 운동 에너지이다.</p><p>ㄴ. 태양 전지에서는 태양의 빛에너지가 ㉡으로 전환된다.</p><p>ㄷ. ㉢의 근원은 지구 내부 에너지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>㉠은 운동 에너지, ㉡은 전기 에너지, ㉢은 빛에너지이다.</p><p>ㄱ. (○) 바람은 운동 에너지를 가진다.</p><p>ㄴ. (○) ㉡은 전기 에너지이다. 태양 전지를 이용한 태양광 발전에서는 빛에너지가 전기 에너지로 전환된다.</p><p>ㄷ. (×) 태양 에너지가 대기에 흡수되어 바람을 일으키고, 이 바람으로 생산한 전기 에너지가 전등에서 빛에너지(㉢)로 전환된다. 따라서 ㉢의 근원은 태양 에너지이다.</p>",
+   "why": "태양 전지를 쓰지 않으면 태양 에너지와 관계없는 전기라고 생각한다. 바람도 태양 에너지가 대기에 흡수되어 일어난다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "다음은 태양 에너지의 생성에 대한 수업 시간의 대화이다.",
+   "body": "<div class=\"box\"><p>교사: 태양에서는 어떻게 에너지가 생성될까요?</p><p>학생 A: 태양의 표면에서 수소가 산소와 결합하여 타면서 에너지가 생성돼요.</p><p>학생 B: 초고온 상태인 곳에서 수소 원자핵이 단계별로 충돌하여 헬륨 원자핵이 만들어질 때 에너지가 생성돼요.</p><p>학생 C: 생성된 에너지는 사방으로 퍼져 나가지 않고 모두 지구에 도달해요.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 학생 A는 태양 에너지가 생성되는 위치를 옳게 말하였다.</p><p>ㄴ. 학생 B가 말한 반응은 수소 핵융합 반응이다.</p><p>ㄷ. 학생 A~C 중 옳게 말한 학생은 2명이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 태양 에너지는 약 1500만 K의 초고온 상태인 태양의 중심부에서 생성된다.</p><p>ㄴ. (○) 수소 원자핵이 단계별로 충돌하여 헬륨 원자핵이 만들어지는 반응은 수소 핵융합 반응이다.</p><p>ㄷ. (×) 옳게 말한 학생은 B뿐이다. 태양에서 생성된 에너지는 사방으로 퍼져 나가고, 이 중 일부가 지구에 도달한다.</p>",
+   "why": "태양이 밝게 빛나는 모습을 보고 수소가 불에 타는 연소 반응으로 생각한다. 태양에서는 원자핵이 충돌하여 다른 원자핵으로 바뀌는 핵융합 반응이 일어난다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "지구에서 일어나는 태양 에너지의 흐름에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "댐에 저장된 물이 아래로 흐를 때 위치 에너지가 운동 에너지로 전환된다.",
+    "바닷물은 증발할 때 열에너지를 방출하고 수증기가 된다.",
+    "화석 연료에는 태양 에너지가 전기 에너지의 형태로 저장되어 있다.",
+    "자동차에서 화석 연료가 연소하면 운동 에너지가 화학 에너지로 전환된다.",
+    "지구에 도달한 태양 에너지는 다른 형태의 에너지로 한 번만 전환된다."
+   ],
+   "answer": 1,
+   "solution": "<p>① (○) 강의 상류나 댐에 저장된 물은 위치 에너지를 가지며, 물이 흐르면서 운동 에너지로 전환된다.</p><p>② (×) 바닷물은 태양 에너지를 열에너지의 형태로 흡수하여 증발한다.</p><p>③ (×) 화석 연료에는 화학 에너지의 형태로 저장되어 있다.</p><p>④ (×) 화석 연료가 연소하면 화학 에너지가 운동 에너지, 열에너지로 전환된다.</p><p>⑤ (×) 태양 에너지의 전환은 연속적인 과정으로 이루어진다.</p>",
+   "why": "화석 연료가 발전에 쓰이는 것을 보고 전기 에너지가 저장되어 있다고 생각한다. 화석 연료에 저장된 것은 화학 에너지이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "그림은 탄소의 순환과 함께 일어나는 태양 에너지의 흐름을 나타낸 것이다. (가)와 (나)는 순환 과정의 일부이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 190\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x25_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"85\" y=\"8\" width=\"140\" height=\"32\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"155\" y=\"29\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">대기 중 이산화 탄소</text><rect x=\"226\" y=\"80\" width=\"76\" height=\"32\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"264\" y=\"101\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">식물</text><rect x=\"105\" y=\"148\" width=\"100\" height=\"32\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"155\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">화석 연료</text><rect x=\"8\" y=\"80\" width=\"86\" height=\"32\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"51\" y=\"101\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">자동차, 공장</text><path d=\"M226 24Q262 26 264 76\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_17)\"></path><path d=\"M264 112Q262 162 209 164\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_17)\"></path><path d=\"M105 164Q54 162 51 116\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_17)\"></path><path d=\"M51 80Q52 26 81 24\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_17)\"></path><text x=\"266\" y=\"34\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><text x=\"44\" y=\"34\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 빛에너지가 화학 에너지로 전환된다.</p><p>ㄴ. (나)에서 탄소는 유기물의 형태로 대기 중으로 이동한다.</p><p>ㄷ. 화석 연료에 저장된 에너지의 근원은 태양 에너지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) (가)는 광합성이다. 식물은 대기 중 이산화 탄소를 흡수하고 태양의 빛에너지를 화학 에너지로 전환하여 양분으로 저장한다.</p><p>ㄴ. (×) (나)는 화석 연료의 연소로 일어나며, 탄소는 이산화 탄소의 형태로 대기 중으로 이동한다.</p><p>ㄷ. (○) 화석 연료는 식물을 포함한 생명체의 유해가 땅에 묻혀 만들어진다. 따라서 화석 연료에 저장된 에너지의 근원은 광합성에 쓰인 태양 에너지이다.</p>",
+   "why": "화석 연료는 땅속에서 얻으므로 태양 에너지와 관계없다고 생각한다. 화석 연료는 광합성으로 저장된 에너지를 가진 생명체의 유해로부터 만들어진다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 A~C가 가진 에너지의 형태를 나타낸 것이다. A~C는 바람, 화석 연료, 댐에 저장된 물을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>에너지의 형태</td><td>위치 에너지</td><td>화학 에너지</td><td>운동 에너지</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 태양 에너지가 대기에 흡수되어 일어난다.</p><p>ㄴ. B가 만들어지는 과정에는 광합성으로 저장된 에너지가 관여한다.</p><p>ㄷ. A~C가 가진 에너지의 근원은 모두 태양 에너지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 댐에 저장된 물, B는 화석 연료, C는 바람이다.</p><p>ㄱ. (×) A는 댐에 저장된 물이다. 태양 에너지가 대기에 흡수되어 일어나는 것은 바람(C)이다.</p><p>ㄴ. (○) B는 화석 연료이다. 광합성으로 화학 에너지를 저장한 식물을 포함한 생명체의 유해가 땅에 묻혀 화석 연료가 된다.</p><p>ㄷ. (○) 댐의 물은 태양 에너지에 의한 물의 순환으로, 화석 연료는 광합성으로, 바람은 태양 에너지가 대기에 흡수되어 에너지를 가지게 되었다.</p>",
+   "why": "에너지의 형태가 서로 다르면 에너지의 근원도 다르다고 생각한다. 태양 에너지는 여러 형태의 에너지로 전환된다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "그림은 지구에 도달한 태양 에너지가 두 경로로 전환되는 과정을 나타낸 것이다. A~E는 각 단계에서 나타나는 에너지이며, 열에너지, 위치 에너지, 운동 에너지, 전기 에너지, 화학 에너지를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 206\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x25_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><text x=\"8\" y=\"16\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">[경로 1]</text><text x=\"8\" y=\"124\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">[경로 2]</text><rect x=\"4\" y=\"26\" width=\"62\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"35.0\" y=\"44\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">바다에</text><text x=\"35.0\" y=\"61\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">흡수</text><text x=\"35.0\" y=\"85\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><rect x=\"86\" y=\"26\" width=\"62\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"117.0\" y=\"44\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">댐에</text><text x=\"117.0\" y=\"61\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">저장된 물</text><text x=\"117.0\" y=\"85\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><rect x=\"168\" y=\"26\" width=\"62\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"199.0\" y=\"44\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">흐르는</text><text x=\"199.0\" y=\"61\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">물</text><text x=\"199.0\" y=\"85\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><rect x=\"250\" y=\"26\" width=\"66\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"283.0\" y=\"44\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수력</text><text x=\"283.0\" y=\"61\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">발전소</text><text x=\"283.0\" y=\"85\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><path d=\"M67 47H84\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_19)\"></path><path d=\"M149 47H166\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_19)\"></path><path d=\"M231 47H248\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_19)\"></path><rect x=\"4\" y=\"134\" width=\"70\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"39.0\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">식물의</text><text x=\"39.0\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">양분</text><text x=\"39.0\" y=\"193\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text><rect x=\"114\" y=\"134\" width=\"70\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"149.0\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">화석</text><text x=\"149.0\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">연료</text><text x=\"149.0\" y=\"193\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text><rect x=\"224\" y=\"134\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"270.0\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">자동차에서</text><text x=\"270.0\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">연소</text><text x=\"270.0\" y=\"193\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A, C</text><path d=\"M75 155H111\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_19)\"></path><path d=\"M185 155H221\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x25_19)\"></path></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 태양 전지에서는 빛에너지가 D로 전환된다.</p><p>ㄴ. 바람은 C를 가진다.</p><p>ㄷ. 전기난로에서는 주로 D가 A로 전환된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>태양 에너지는 열에너지(A)의 형태로 바다에 흡수된다. 댐에 저장된 물은 위치 에너지(B), 흐르는 물은 운동 에너지(C)를 가지며, 수력 발전소에서는 전기 에너지(D)가 생산된다. 식물의 양분과 화석 연료는 화학 에너지(E)를 가지며, 자동차에서 연소하면 운동 에너지(C)와 열에너지(A)로 전환된다.</p><p>ㄱ. (○) D는 수력 발전으로 생산되는 전기 에너지이다. 태양 전지에서는 빛에너지가 전기 에너지로 전환된다.</p><p>ㄴ. (○) C는 흐르는 물이 가지는 운동 에너지이다. 바람도 운동 에너지를 가진다.</p><p>ㄷ. (○) 전기난로에서는 주로 전기 에너지(D)가 열에너지(A)로 전환된다.</p>",
+   "why": "자동차에서 얻는 에너지가 운동 에너지뿐이라고 생각하여 A를 정하지 못한다. 화석 연료가 연소하면 운동 에너지와 함께 열에너지가 나온다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "다음은 태양 전지를 이용한 실험이다.",
+   "body": "<div class=\"box\"><p>(가) 태양 전지에 날개가 달린 작은 전동기를 전선으로 연결한다.</p><p>(나) 태양 전지에 햇빛을 비추었더니 전동기의 날개가 돌아갔다.</p><p>(다) 태양 전지를 검은 종이로 완전히 가렸더니 날개가 멈추었다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)의 전동기에서는 빛에너지가 전기 에너지로 전환된다.</p><p>ㄴ. (나)에서 날개의 운동 에너지의 근원은 태양 에너지이다.</p><p>ㄷ. (다)에서 태양 전지는 저장해 둔 화학 에너지를 전동기에 공급한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 빛에너지가 전기 에너지로 전환되는 곳은 태양 전지이다. 전동기에서는 전기 에너지가 운동 에너지로 전환된다.</p><p>ㄴ. (○) 태양의 빛에너지가 태양 전지에서 전기 에너지로, 전동기에서 다시 운동 에너지로 전환된다.</p><p>ㄷ. (×) 빛을 가리자 날개가 멈추었으므로 태양 전지는 전동기에 에너지를 공급하지 않는다. 태양 전지는 빛에너지를 받을 때 전기 에너지로 전환한다.</p>",
+   "why": "이름에 ‘전지’가 있어 태양 전지가 에너지를 저장해 둔다고 생각한다. 태양 전지는 빛에너지를 전기 에너지로 전환하는 장치이다.",
+   "concept": 2,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시(50분): 수소 핵융합 반응 그림 읽기 15분 → 질량이 줄어드는 까닭 15분 → 개념 확인 1~4, 7, 8번과 수능형 01, 02번 20분. 2차시(50분): 태양 에너지의 전환(바람·태양 전지·광합성) 15분 → 에너지 흐름 두 고리(물, 탄소) 20분 → 나머지 문제 15분.</li>\n    <li><b>설명 순서</b> ① \"에너지의 원천은 태양\" → ② 어디서(중심부, 약 1500만 K) → ③ 무엇이 무엇으로(수소 원자핵 → 헬륨 원자핵) → ④ 왜 에너지가 나오나(질량이 줄어든다, 아인슈타인) → ⑤ 지구에 일부 도달 → ⑥ 전환 3가지 → ⑦ 연속적인 흐름(물의 순환, 탄소의 순환).</li>\n    <li><b>판서</b> (1) 그림 Ⅱ-18을 단순화: 왼쪽 동그라미 6개 → 오른쪽 헬륨 원자핵 1개(양성자 2 + 중성자 2) + 동그라미 2개, 단계마다 물결 화살표. (2) 부등식 한 줄: (양성자 2개 + 중성자 2개 질량 합) &gt; (헬륨 원자핵 1개 질량). (3) 그림 Ⅱ-19의 두 고리를 화살표 흐름도로. 고리마다 에너지 이름을 색 분필로 적는다.</li>\n    <li><b>질문 1</b> Q. 수소 원자핵이 6개 들어가는데 왜 2개가 다시 나오나요? — A. 그림 Ⅱ-18에 그렇게 그려져 있다. 마지막 충돌에서 헬륨 원자핵 1개가 만들어지면서 수소 원자핵 2개가 떨어져 나온다. 시험에서는 \"수소 원자핵이 충돌하여 헬륨 원자핵이 만들어진다\"만 판단하면 된다.</li>\n    <li><b>질문 2</b> Q. 수소 원자핵은 양성자인데 헬륨 원자핵의 중성자는 어디서 나오나요? — A. 교과서는 이 과정을 설명하지 않는다. 그림에서 색이 다른 알갱이가 생기는 것만 확인하고 넘어간다. 통합과학 범위 밖이라고 답한다.</li>\n    <li><b>질문 3</b> Q. 질량이 줄면 질량 보존 법칙에 어긋나지 않나요? — A. 교과서 답은 \"질량과 에너지는 서로 변환될 수 있는 물리량\"이다. 사라진 것이 아니라 에너지로 변환된 것이다.</li>\n    <li><b>질문 4</b> Q. 줄어든 질량으로 에너지를 계산하는 식이 있나요? — A. 비상 교과서 본문에는 식이 없다. 교육과정도 정성적으로만 다루게 되어 있다. 계산 문제는 내지 않는다.</li>\n    <li><b>질문 5</b> Q. 수력 발전이 왜 태양 에너지인가요? — A. 물을 증발시켜 높은 곳으로 올린 것이 태양 에너지(열에너지 형태로 바다에 흡수)이기 때문이다.</li>\n    <li><b>2015 개정과 달라진 점</b> 선생님 필기가 없는 단원이다. 2022 개정 교육과정 해설은 \"질량이 줄어 에너지가 생기는 과정을 정성적으로만\" 다루게 되어 있다. 교과서에 '질량 결손'이라는 용어와 E = mc<sup>2</sup> 식은 나오지 않는다. 용어는 \"감소한 질량\", \"줄어든 질량\"으로 말한다. 지구에서의 에너지 흐름은 \"지구시스템의 각 권역을 이동\"이라는 표현으로 통합과학1의 지구시스템 단원과 이어진다.</li>\n    <li><b>수능 포인트</b> ① 반응 장소는 태양의 중심부, 온도는 약 1500만 K. ② 수소 원자핵 → 헬륨 원자핵(방향을 거꾸로 낸 선지). ③ 반응 후 질량이 작다. 줄어든 질량이 에너지로 변환된다. ④ 바람 = 열에너지 형태로 대기에 흡수 → 운동 에너지, 태양 전지 = 빛에너지 → 전기 에너지, 광합성 = 빛에너지 → 화학 에너지. ⑤ 댐의 물 = 위치 에너지, 흐르는 물 = 운동 에너지, 수력 발전 = 전기 에너지.</li>\n    <li><b>확인 필요</b> 그림 Ⅱ-18에는 알갱이 색에 대한 범례가 없다(붉은 알갱이·회색 알갱이). 본문의 \"양성자 2개와 중성자 2개\"에 맞추어 헬륨 원자핵 구성을 적었다. 중간 단계 원자핵의 이름은 교과서에 없어 쓰지 않았다.</li>\n    <li><b>확인 필요(06~10번)</b> 06~10번에는 새로 만든 수치가 없다. 10번의 (가)~(다)는 85쪽 그림 Ⅱ-18의 충돌 순서를 글로 옮긴 것이고, 중간 단계 원자핵은 교과서에 이름이 없어 기호 A, B로 썼다. 수소 원자핵 6개가 참여하고 2개가 나오는 것은 그림에서 센 것이다. 08번의 전등(빛에너지), 선풍기(운동 에너지)는 86쪽 본문의 \"전기 제품에서 빛에너지, 열에너지, 운동 에너지 등의 형태로 활용된다\"와 97쪽 그림 Ⅱ-25(전등, 전동기)를 이은 것이다. 06번 그림의 B(표면)에 대해서는 교과서에 설명이 없어 묻지 않았다.</li>\n  </ul>"
+}

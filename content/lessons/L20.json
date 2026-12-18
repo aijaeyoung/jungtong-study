@@ -1,0 +1,536 @@
+{
+ "id": "L20",
+ "book": "통합과학2",
+ "unit": "Ⅰ. 변화와 다양성",
+ "chapter": "2. 화학 변화",
+ "no": "04",
+ "title": "산과 염기",
+ "pages": "비상 통합과학2 38~45쪽",
+ "code": "[10통과2-01-04]",
+ "goals": [
+  "대표적인 산과 염기의 성질을 설명한다.",
+  "산과 염기를 혼합할 때 나타나는 중화 반응을 이해하고, 생활에서 중화 반응을 이용하는 사례를 설명한다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 산과 염기의 성질",
+   "html": "<ul>\n    <li><b>산성</b>: 산이 공통적으로 나타내는 성질 / <b>염기성</b>: 염기가 공통적으로 나타내는 성질</li>\n    <li>교과서 탐구의 산: 묽은 염산, 레몬즙, 식초 / 염기: 수산화 나트륨 수용액, 제빵 소다 수용액, 하수구 세정제</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>산</th><th>염기</th></tr></thead>\n    <tbody>\n    <tr><td>리트머스 종이</td><td>푸른색 리트머스 종이를 <span class=\"blank\">붉게</span> 변화시킨다.</td><td>붉은색 리트머스 종이를 <span class=\"blank\">푸르게</span> 변화시킨다.</td></tr>\n    <tr><td>금속(마그네슘, 철 등)</td><td>반응하여 <span class=\"blank\">수소</span> 기체를 발생시킨다.</td><td>대부분 반응하지 않는다.</td></tr>\n    <tr><td>그 밖의 반응</td><td>탄산 칼슘(달걀 껍데기)과 반응하여 <span class=\"blank\">이산화 탄소</span> 기체를 발생시킨다.</td><td><span class=\"blank\">단백질</span>(달걀 흰자)을 녹인다.</td></tr>\n    <tr><td>전기 전도성</td><td>수용액은 전류가 흐른다.</td><td>수용액은 전류가 흐른다.</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>지시약</b>: 용액의 액성(산성, 중성, 염기성)에 따라 색이 변하는 물질</li>\n  </ul>\n  <table>\n    <thead><tr><th>지시약</th><th>산성</th><th>중성</th><th>염기성</th></tr></thead>\n    <tbody>\n    <tr><td>페놀프탈레인 용액</td><td>무색</td><td>무색</td><td>붉은색</td></tr>\n    <tr><td>BTB 용액</td><td>노란색</td><td>초록색</td><td>파란색</td></tr>\n    <tr><td>메틸 오렌지 용액</td><td>붉은색</td><td>주황색</td><td>노란색</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L20_litmus.jpg\" alt=\"\"><figcaption>리트머스 종이</figcaption></figure>\n    <figure><img src=\"content/photos/L20_btb.jpg\" alt=\"\"><figcaption>BTB 용액</figcaption></figure>\n    <figure><img src=\"content/photos/L20_phenolphthalein.jpg\" alt=\"\"><figcaption>페놀프탈레인 용액(염기성)</figcaption></figure>\n  </div>\n  <div class=\"point\">전류가 흐르는 성질은 산과 염기의 공통점이다. 산과 염기를 구분하는 기준으로 쓸 수 없다.</div>\n  <div class=\"warn\">산 + 금속 → 수소 기체, 산 + 탄산 칼슘 → 이산화 탄소 기체. 두 기체를 바꿔 쓰는 실수가 많다.</div>",
+   "blanks": [
+    "붉게",
+    "푸르게",
+    "수소",
+    "이산화 탄소",
+    "단백질"
+   ]
+  },
+  {
+   "title": "2. 산성과 염기성이 나타나는 까닭",
+   "html": "<ul>\n    <li>산과 염기의 수용액에 전류가 흐르는 까닭: 산과 염기가 물에 녹아 <span class=\"blank\">이온화</span>하기 때문이다.</li>\n    <li><b>산</b>: 수용액에서 <span class=\"blank\">수소 이온(H<sup>+</sup>)</span>을 내놓는 물질. 산성은 수소 이온 때문에 나타난다.</li>\n    <li><b>염기</b>: 수용액에서 <span class=\"blank\">수산화 이온(OH<sup>−</sup>)</span>을 내놓는 물질. 염기성은 수산화 이온 때문에 나타난다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>산의 이온화</th><th>염기의 이온화</th></tr></thead>\n    <tbody>\n    <tr><td>염화 수소: HCl → H<sup>+</sup> + Cl<sup>−</sup></td><td>수산화 나트륨: NaOH → Na<sup>+</sup> + OH<sup>−</sup></td></tr>\n    <tr><td>아세트산: CH<sub>3</sub>COOH → H<sup>+</sup> + CH<sub>3</sub>COO<sup>−</sup></td><td>수산화 칼륨: KOH → K<sup>+</sup> + OH<sup>−</sup></td></tr>\n    <tr><td>질산: HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>−</sup></td><td>수산화 칼슘: Ca(OH)<sub>2</sub> → Ca<sup>2+</sup> + 2OH<sup>−</sup></td></tr>\n    <tr><td>황산: H<sub>2</sub>SO<sub>4</sub> → 2H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup></td><td>수산화 바륨: Ba(OH)<sub>2</sub> → Ba<sup>2+</sup> + 2OH<sup>−</sup></td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>염화 수소를 물에 녹인 수용액을 염산이라고 한다.</li>\n    <li>전하 검산: 황산 (+1)×2 + (−2) = 0, 수산화 칼슘 (+2) + (−1)×2 = 0</li>\n  </ul>\n  <table>\n    <thead><tr><th>이온 확인 실험</th><th>산성을 나타내는 이온</th><th>염기성을 나타내는 이온</th></tr></thead>\n    <tbody>\n    <tr><td>장치</td><td>질산 칼륨 수용액에 적신 푸른색 리트머스 종이 + 묽은 염산에 적신 실</td><td>질산 칼륨 수용액에 적신 붉은색 리트머스 종이 + 수산화 나트륨 수용액에 적신 실</td></tr>\n    <tr><td>전류를 흘려줄 때</td><td><span class=\"blank\">(−)극</span> 쪽으로 붉게 변한다.</td><td><span class=\"blank\">(+)극</span> 쪽으로 푸르게 변한다.</td></tr>\n    <tr><td>결론</td><td>산성은 양이온(H<sup>+</sup>) 때문에 나타난다.</td><td>염기성은 음이온(OH<sup>−</sup>) 때문에 나타난다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 610 184\" width=\"610\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL20_1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6f8fb\"></stop><stop offset=\"1\" stop-color=\"#e4e9f2\"></stop></lineargradient><lineargradient id=\"gL20_2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c5d6f8\"></stop><stop offset=\"1\" stop-color=\"#a9c1f2\"></stop></lineargradient><lineargradient id=\"gL20_3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f7cfcf\"></stop><stop offset=\"1\" stop-color=\"#f0b4b4\"></stop></lineargradient><lineargradient id=\"gL20_4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d5d9e2\"></stop><stop offset=\"1\" stop-color=\"#8c93a2\"></stop></lineargradient><marker id=\"arL20_11\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#d93a3a\"></path></marker><marker id=\"arL20_12\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#2f5fd0\"></path></marker></defs>\n<rect x=\"44\" y=\"62\" width=\"217\" height=\"54\" rx=\"7\" fill=\"url(#gL20_1)\" stroke=\"#9aa3b5\" stroke-width=\"1.1\"></rect><path d=\"M52 67 H253\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"></path><rect x=\"60\" y=\"74\" width=\"185\" height=\"30\" rx=\"1.5\" fill=\"url(#gL20_2)\" stroke=\"#6f93e0\" stroke-width=\"1\"></rect><path d=\"M152.5 74.6 H114.5 C101.5 80 101.5 98 114.5 103.4 H152.5 Z\" fill=\"#f3aaaa\"></path><path d=\"M152.5 74.6 H130.5 C117.5 80 117.5 98 130.5 103.4 H152.5 Z\" fill=\"#e06a6a\"></path><path d=\"M151.5 52 C154.5 66 150.5 80 153.5 92 C155.5 104 150.5 114 152.5 125\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"4.4\" stroke-linecap=\"round\"></path><path d=\"M151.5 52 C154.5 66 150.5 80 153.5 92 C155.5 104 150.5 114 152.5 125\" fill=\"none\" stroke=\"#f4f1e6\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><path d=\"M151.5 52 C154.5 66 150.5 80 153.5 92 C155.5 104 150.5 114 152.5 125\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.7\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"></path><path d=\"M40 89 C30 89 20 84 14 89\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M74 71 L38 83 V95 L74 107 Z\" fill=\"url(#gL20_4)\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M69 76 L41 85\" stroke=\"#fff\" stroke-opacity=\"0.6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path><circle cx=\"48\" cy=\"89\" r=\"2.6\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle><text x=\"16\" y=\"138\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">(−)극</text><path d=\"M265 89 C275 89 285 84 291 89\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M231 71 L267 83 V95 L231 107 Z\" fill=\"url(#gL20_4)\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M236 76 L264 85\" stroke=\"#fff\" stroke-opacity=\"0.6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path><circle cx=\"257\" cy=\"89\" r=\"2.6\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle><text x=\"289\" y=\"138\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">(+)극</text><text x=\"152.5\" y=\"19\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">묽은 염산에 적신 실</text><path d=\"M152.5 26 V49\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"152.5\" cy=\"50\" r=\"1.8\" fill=\"#9aa3b5\"></circle><path d=\"M142.5 49 H108.5\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL20_11)\"></path><text x=\"100.5\" y=\"53.5\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#d93a3a\">H<tspan dy=\"-4.5\" font-size=\"9\">+</tspan></text><text x=\"152.5\" y=\"158\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">푸른색 리트머스 종이</text><text x=\"152.5\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">(−)극 쪽으로 붉게 변한다</text>\n<path d=\"M305 12 V176\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"></path>\n<rect x=\"349\" y=\"62\" width=\"217\" height=\"54\" rx=\"7\" fill=\"url(#gL20_1)\" stroke=\"#9aa3b5\" stroke-width=\"1.1\"></rect><path d=\"M357 67 H558\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"></path><rect x=\"365\" y=\"74\" width=\"185\" height=\"30\" rx=\"1.5\" fill=\"url(#gL20_3)\" stroke=\"#d98a8a\" stroke-width=\"1\"></rect><path d=\"M457.5 74.6 H495.5 C508.5 80 508.5 98 495.5 103.4 H457.5 Z\" fill=\"#a4bcf2\"></path><path d=\"M457.5 74.6 H479.5 C492.5 80 492.5 98 479.5 103.4 H457.5 Z\" fill=\"#5f86e0\"></path><path d=\"M456.5 52 C459.5 66 455.5 80 458.5 92 C460.5 104 455.5 114 457.5 125\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"4.4\" stroke-linecap=\"round\"></path><path d=\"M456.5 52 C459.5 66 455.5 80 458.5 92 C460.5 104 455.5 114 457.5 125\" fill=\"none\" stroke=\"#f4f1e6\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><path d=\"M456.5 52 C459.5 66 455.5 80 458.5 92 C460.5 104 455.5 114 457.5 125\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.7\" stroke-dasharray=\"2 3\" stroke-linecap=\"round\"></path><path d=\"M345 89 C335 89 325 84 319 89\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M379 71 L343 83 V95 L379 107 Z\" fill=\"url(#gL20_4)\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M374 76 L346 85\" stroke=\"#fff\" stroke-opacity=\"0.6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path><circle cx=\"353\" cy=\"89\" r=\"2.6\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle><text x=\"321\" y=\"138\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">(−)극</text><path d=\"M570 89 C580 89 590 84 596 89\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M536 71 L572 83 V95 L536 107 Z\" fill=\"url(#gL20_4)\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M541 76 L569 85\" stroke=\"#fff\" stroke-opacity=\"0.6\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path><circle cx=\"562\" cy=\"89\" r=\"2.6\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle><text x=\"594\" y=\"138\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">(+)극</text><text x=\"457.5\" y=\"19\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수산화 나트륨 수용액에 적신 실</text><path d=\"M457.5 26 V49\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"457.5\" cy=\"50\" r=\"1.8\" fill=\"#9aa3b5\"></circle><path d=\"M467.5 49 H501.5\" stroke=\"#2f5fd0\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL20_12)\"></path><text x=\"509.5\" y=\"53.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#2f5fd0\">OH<tspan dy=\"-4.5\" font-size=\"9\">−</tspan></text><text x=\"457.5\" y=\"158\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">붉은색 리트머스 종이</text><text x=\"457.5\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">(+)극 쪽으로 푸르게 변한다</text>\n</svg>\n    <p class=\"cap\">산성과 염기성을 나타내는 이온 확인</p>\n  </div>\n  <div class=\"point\">색이 번지는 방향 = 이온이 끌려가는 극. H<sup>+</sup>은 양이온이므로 (−)극으로, OH<sup>−</sup>은 음이온이므로 (+)극으로 이동한다.</div>",
+   "blanks": [
+    "이온화",
+    "수소 이온(H+)",
+    "수산화 이온(OH−)",
+    "(−)극",
+    "(+)극"
+   ]
+  },
+  {
+   "title": "3. 중화 반응",
+   "html": "<ul>\n    <li><b>중화 반응</b>: 산과 염기가 반응하여 <span class=\"blank\">물</span>이 생성되는 반응</li>\n    <li>수소 이온과 수산화 이온은 <span class=\"blank\">1 : 1</span>의 개수비로 반응하여 물을 생성한다.</li>\n  </ul>\n  <div class=\"formula\">H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O</div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 214\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL20_5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef4fe\"></stop><stop offset=\"1\" stop-color=\"#d3e1fa\"></stop></lineargradient><radialgradient id=\"gL20_6\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fbd3d3\"></stop><stop offset=\"1\" stop-color=\"#ee8f8f\"></stop></radialgradient><radialgradient id=\"gL20_7\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#d3f0e3\"></stop><stop offset=\"1\" stop-color=\"#7fcfae\"></stop></radialgradient><radialgradient id=\"gL20_8\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"1\" stop-color=\"#8eaef0\"></stop></radialgradient><radialgradient id=\"gL20_9\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fdf0c8\"></stop><stop offset=\"1\" stop-color=\"#f4cf6d\"></stop></radialgradient><radialgradient id=\"gL20_10\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f4f5f8\"></stop><stop offset=\"1\" stop-color=\"#bfc5d1\"></stop></radialgradient><marker id=\"arL20_13\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#1c1f26\"></path></marker></defs>\n<path d=\"M41 84 L41 154 Q41 163 50 163 L162 163 Q171 163 171 154 L171 84 Z\" fill=\"url(#gL20_5)\"></path>\n<ellipse cx=\"106.0\" cy=\"84\" rx=\"65.0\" ry=\"3.6\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#7f9fe6\" stroke-width=\"0.9\"></ellipse>\n<rect x=\"46\" y=\"36\" width=\"4.5\" height=\"108\" rx=\"2.2\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n<path d=\"M157 142.0 H167\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M161 117.5 H167\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M157 93.0 H167\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M161 68.5 H167\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<ellipse cx=\"106.0\" cy=\"23\" rx=\"68.5\" ry=\"3.6\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<path d=\"M35 19 Q40 20 40 27 L40 154 Q40 164 50 164 L162 164 Q172 164 172 154 L172 27 Q172 21 175 20\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M235 84 L235 154 Q235 163 244 163 L356 163 Q365 163 365 154 L365 84 Z\" fill=\"url(#gL20_5)\"></path>\n<ellipse cx=\"300.0\" cy=\"84\" rx=\"65.0\" ry=\"3.6\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#7f9fe6\" stroke-width=\"0.9\"></ellipse>\n<rect x=\"240\" y=\"36\" width=\"4.5\" height=\"108\" rx=\"2.2\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n<path d=\"M351 142.0 H361\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M355 117.5 H361\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M351 93.0 H361\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M355 68.5 H361\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<ellipse cx=\"300.0\" cy=\"23\" rx=\"68.5\" ry=\"3.6\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<path d=\"M229 19 Q234 20 234 27 L234 154 Q234 164 244 164 L356 164 Q366 164 366 154 L366 27 Q366 21 369 20\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M429 46 L429 154 Q429 163 438 163 L550 163 Q559 163 559 154 L559 46 Z\" fill=\"url(#gL20_5)\"></path>\n<ellipse cx=\"494.0\" cy=\"46\" rx=\"65.0\" ry=\"3.6\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#7f9fe6\" stroke-width=\"0.9\"></ellipse>\n<rect x=\"434\" y=\"36\" width=\"4.5\" height=\"108\" rx=\"2.2\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n<path d=\"M545 142.0 H555\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M549 117.5 H555\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M545 93.0 H555\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M549 68.5 H555\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<ellipse cx=\"494.0\" cy=\"23\" rx=\"68.5\" ry=\"3.6\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<path d=\"M423 19 Q428 20 428 27 L428 154 Q428 164 438 164 L550 164 Q560 164 560 154 L560 27 Q560 21 563 20\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<circle cx=\"70\" cy=\"116\" r=\"14.5\" fill=\"url(#gL20_6)\" stroke=\"#c22d2d\" stroke-width=\"1.2\"></circle><path d=\"M61 111 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"69\" y=\"120.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan></text>\n<circle cx=\"128\" cy=\"112\" r=\"14.5\" fill=\"url(#gL20_7)\" stroke=\"#0b6b4e\" stroke-width=\"1.2\"></circle><path d=\"M119 107 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"126.5\" y=\"116.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan></text>\n<circle cx=\"98\" cy=\"146\" r=\"14.5\" fill=\"url(#gL20_7)\" stroke=\"#0b6b4e\" stroke-width=\"1.2\"></circle><path d=\"M89 141 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"96.5\" y=\"150.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan></text>\n<circle cx=\"144\" cy=\"144\" r=\"14.5\" fill=\"url(#gL20_6)\" stroke=\"#c22d2d\" stroke-width=\"1.2\"></circle><path d=\"M135 139 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"143\" y=\"148.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan></text>\n<circle cx=\"264\" cy=\"114\" r=\"14.5\" fill=\"url(#gL20_8)\" stroke=\"#1f3f95\" stroke-width=\"1.2\"></circle><path d=\"M255 109 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"262.5\" y=\"118.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">OH<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan></text>\n<circle cx=\"326\" cy=\"116\" r=\"14.5\" fill=\"url(#gL20_9)\" stroke=\"#b8860b\" stroke-width=\"1.2\"></circle><path d=\"M317 111 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"324.5\" y=\"120.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan></text>\n<circle cx=\"294\" cy=\"146\" r=\"14.5\" fill=\"url(#gL20_9)\" stroke=\"#b8860b\" stroke-width=\"1.2\"></circle><path d=\"M285 141 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"292.5\" y=\"150.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan></text>\n<circle cx=\"340\" cy=\"146\" r=\"14.5\" fill=\"url(#gL20_8)\" stroke=\"#1f3f95\" stroke-width=\"1.2\"></circle><path d=\"M331 141 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"338.5\" y=\"150.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">OH<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan></text>\n<circle cx=\"458\" cy=\"74\" r=\"14.5\" fill=\"url(#gL20_9)\" stroke=\"#b8860b\" stroke-width=\"1.2\"></circle><path d=\"M449 69 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"456.5\" y=\"78.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan></text>\n<circle cx=\"528\" cy=\"72\" r=\"14.5\" fill=\"url(#gL20_7)\" stroke=\"#0b6b4e\" stroke-width=\"1.2\"></circle><path d=\"M519 67 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"526.5\" y=\"76.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan></text>\n<circle cx=\"456\" cy=\"140\" r=\"14.5\" fill=\"url(#gL20_7)\" stroke=\"#0b6b4e\" stroke-width=\"1.2\"></circle><path d=\"M447 135 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"454.5\" y=\"144.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan></text>\n<circle cx=\"534\" cy=\"132\" r=\"14.5\" fill=\"url(#gL20_9)\" stroke=\"#b8860b\" stroke-width=\"1.2\"></circle><path d=\"M525 127 q3 -6 9 -7.5\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.85\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"532.5\" y=\"136.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan></text>\n<circle cx=\"481\" cy=\"110\" r=\"7\" fill=\"url(#gL20_10)\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"507\" cy=\"110\" r=\"7\" fill=\"url(#gL20_10)\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><ellipse cx=\"494\" cy=\"102\" rx=\"16.5\" ry=\"13\" fill=\"url(#gL20_10)\" stroke=\"#6b7384\" stroke-width=\"1.2\"></ellipse><path d=\"M484 97 q3.5 -5 10 -6\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.9\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"494\" y=\"106.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H<tspan dy=\"3\" font-size=\"8.6\">2</tspan><tspan dy=\"-3\">​</tspan>O</text>\n<circle cx=\"483\" cy=\"152\" r=\"7\" fill=\"url(#gL20_10)\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"509\" cy=\"152\" r=\"7\" fill=\"url(#gL20_10)\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><ellipse cx=\"496\" cy=\"144\" rx=\"16.5\" ry=\"13\" fill=\"url(#gL20_10)\" stroke=\"#6b7384\" stroke-width=\"1.2\"></ellipse><path d=\"M486 139 q3.5 -5 10 -6\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.9\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><text x=\"496\" y=\"148.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H<tspan dy=\"3\" font-size=\"8.6\">2</tspan><tspan dy=\"-3\">​</tspan>O</text>\n<path d=\"M193.0 104 H215.0 M204.0 93 V115\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path>\n<path d=\"M378.0 104 H415.0\" stroke=\"#1c1f26\" stroke-width=\"2\" stroke-linecap=\"round\" marker-end=\"url(#arL20_13)\"></path>\n<text x=\"106.0\" y=\"187\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">묽은 염산</text>\n<text x=\"106.0\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">H<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan><tspan dy=\"4.5\">​</tspan> 2개, Cl<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan><tspan dy=\"4.5\">​</tspan> 2개</text>\n<text x=\"300.0\" y=\"187\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수산화 나트륨 수용액</text>\n<text x=\"300.0\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">Na<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan><tspan dy=\"4.5\">​</tspan> 2개, OH<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan><tspan dy=\"4.5\">​</tspan> 2개</text>\n<text x=\"494.0\" y=\"187\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">혼합 용액</text>\n<text x=\"494.0\" y=\"206\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">Na<tspan dy=\"-4.5\" font-size=\"8.6\">+</tspan><tspan dy=\"4.5\">​</tspan> 2개, Cl<tspan dy=\"-4.5\" font-size=\"8.6\">−</tspan><tspan dy=\"4.5\">​</tspan> 2개, H<tspan dy=\"3\" font-size=\"8.6\">2</tspan><tspan dy=\"-3\">​</tspan>O 2개</text>\n</svg>\n    <p class=\"cap\">중화 반응 모형</p>\n  </div>\n  <table>\n    <thead><tr><th>혼합한 이온 수</th><th>반응 뒤 남는 이온</th><th>혼합 용액의 액성</th></tr></thead>\n    <tbody>\n    <tr><td>H<sup>+</sup> 수 = OH<sup>−</sup> 수</td><td>없음(중화 반응이 완전히 일어남)</td><td><span class=\"blank\">중성</span></td></tr>\n    <tr><td>H<sup>+</sup> 수 &gt; OH<sup>−</sup> 수</td><td>H<sup>+</sup></td><td><span class=\"blank\">산성</span></td></tr>\n    <tr><td>H<sup>+</sup> 수 &lt; OH<sup>−</sup> 수</td><td>OH<sup>−</sup></td><td><span class=\"blank\">염기성</span></td></tr>\n    </tbody>\n  </table>\n  <div class=\"warn\">산과 염기를 섞었다고 항상 중성이 되는 것은 아니다. 액성은 남는 이온으로 판단한다.</div>",
+   "blanks": [
+    "물",
+    "1 : 1",
+    "중성",
+    "산성",
+    "염기성"
+   ]
+  },
+  {
+   "title": "4. 중화열과 온도 변화",
+   "html": "<ul>\n    <li><b>중화열</b>: 중화 반응이 일어날 때 발생하는 <span class=\"blank\">열</span>. 산과 염기를 혼합하면 혼합 용액의 온도가 높아진다.</li>\n    <li>반응한 수소 이온과 수산화 이온의 수가 <span class=\"blank\">많을수록</span> 중화열이 많이 발생하여 혼합 용액의 온도가 더 높다.</li>\n    <li>교과서 탐구: 농도와 온도가 같은 묽은 염산과 수산화 나트륨 수용액을 부피를 다르게 하여 혼합(전체 부피 12 mL로 같음)</li>\n  </ul>\n  <table>\n    <thead><tr><th>홈판</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr></thead>\n    <tbody>\n    <tr><td>묽은 염산의 부피(mL)</td><td>2</td><td>4</td><td>6</td><td>8</td><td>10</td></tr>\n    <tr><td>수산화 나트륨 수용액의 부피(mL)</td><td>10</td><td>8</td><td>6</td><td>4</td><td>2</td></tr>\n    <tr><td>반응한 부피(mL, 각각)</td><td>2</td><td>4</td><td>6</td><td>4</td><td>2</td></tr>\n    <tr><td>혼합 용액의 최고 온도(°C)</td><td>23</td><td>25.5</td><td>28</td><td>25.5</td><td>23</td></tr>\n    <tr><td>남는 이온</td><td>OH<sup>−</sup></td><td>OH<sup>−</sup></td><td>없음</td><td>H<sup>+</sup></td><td>H<sup>+</sup></td></tr>\n    <tr><td>액성</td><td>염기성</td><td>염기성</td><td>중성</td><td>산성</td><td>산성</td></tr>\n    <tr><td>BTB 용액을 넣은 색</td><td>파란색</td><td>파란색</td><td>초록색</td><td>노란색</td><td>노란색</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 580 318\" width=\"580\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL20_11\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"1\" stop-color=\"#ffffff\"></stop></lineargradient><lineargradient id=\"gL20_12\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbdcdc\"></stop><stop offset=\"1\" stop-color=\"#ffffff\"></stop></lineargradient><marker id=\"arL20_14\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#2f5fd0\"></path></marker><marker id=\"arL20_15\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#d93a3a\"></path></marker><radialgradient id=\"gL20_13\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#8eaef0\"></stop><stop offset=\"1\" stop-color=\"#2f5fd0\"></stop></radialgradient><radialgradient id=\"gL20_14\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#7fd6b4\"></stop><stop offset=\"1\" stop-color=\"#12916a\"></stop></radialgradient><radialgradient id=\"gL20_15\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fbe39a\"></stop><stop offset=\"1\" stop-color=\"#f2c14e\"></stop></radialgradient></defs>\n<rect x=\"196\" y=\"36\" width=\"188\" height=\"178\" fill=\"url(#gL20_11)\" fill-opacity=\"0.7\"></rect>\n<rect x=\"384\" y=\"36\" width=\"164\" height=\"178\" fill=\"url(#gL20_12)\" fill-opacity=\"0.7\"></rect>\n<path d=\"M196 162 H548\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M191 162 H196\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<text x=\"186\" y=\"166.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">23</text>\n<path d=\"M196 108 H548\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M191 108 H196\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<text x=\"186\" y=\"112.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">25.5</text>\n<path d=\"M196 54 H548\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M191 54 H196\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<text x=\"186\" y=\"58.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">28</text>\n<path d=\"M384 54 V214\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M196 30 V188 l-6 4 l12 5 l-6 4 V214 H556\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"196\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">온도(°C)</text>\n<polyline points=\"240 162 312 108 384 54 456 108 528 162\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></polyline>\n<circle cx=\"240\" cy=\"162\" r=\"4.2\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"2.2\"></circle>\n<circle cx=\"312\" cy=\"108\" r=\"4.2\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"2.2\"></circle>\n<circle cx=\"384\" cy=\"54\" r=\"4.2\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"2.2\"></circle>\n<circle cx=\"456\" cy=\"108\" r=\"4.2\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"2.2\"></circle>\n<circle cx=\"528\" cy=\"162\" r=\"4.2\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"2.2\"></circle>\n<rect x=\"362\" y=\"23\" width=\"44\" height=\"20\" rx=\"10\" fill=\"#12916a\"></rect>\n<text x=\"384\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">중성</text>\n<path d=\"M243 192 H378\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" marker-start=\"url(#arL20_14)\" marker-end=\"url(#arL20_14)\"></path>\n<text x=\"312.0\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">염기성</text>\n<path d=\"M390 192 H525\" stroke=\"#d93a3a\" stroke-width=\"1.5\" marker-start=\"url(#arL20_15)\" marker-end=\"url(#arL20_15)\"></path>\n<text x=\"456.0\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">산성</text>\n<rect x=\"14\" y=\"220\" width=\"552\" height=\"23\" rx=\"6\" class=\"f-tint\"></rect>\n<path d=\"M14 267 H566\" stroke=\"#e3e7ee\" stroke-width=\"1\"></path><path d=\"M14 290 H566\" stroke=\"#e3e7ee\" stroke-width=\"1\"></path>\n<text x=\"186\" y=\"236\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">홈판</text>\n<text x=\"240\" y=\"236\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n<text x=\"312\" y=\"236\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n<text x=\"384\" y=\"236\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n<text x=\"456\" y=\"236\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n<text x=\"528\" y=\"236\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text>\n<text x=\"186\" y=\"259\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">묽은 염산의 부피(mL)</text>\n<text x=\"240\" y=\"259\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text>\n<text x=\"312\" y=\"259\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text>\n<text x=\"384\" y=\"259\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text>\n<text x=\"456\" y=\"259\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">8</text>\n<text x=\"528\" y=\"259\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text>\n<text x=\"186\" y=\"282\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">수산화 나트륨 수용액의 부피(mL)</text>\n<text x=\"240\" y=\"282\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text>\n<text x=\"312\" y=\"282\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">8</text>\n<text x=\"384\" y=\"282\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text>\n<text x=\"456\" y=\"282\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text>\n<text x=\"528\" y=\"282\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text>\n<path d=\"M240 214 v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<path d=\"M312 214 v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<path d=\"M384 214 v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<path d=\"M456 214 v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<path d=\"M528 214 v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<text x=\"186\" y=\"305\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">BTB 용액을 넣은 색</text>\n<circle cx=\"240\" cy=\"301\" r=\"8\" fill=\"url(#gL20_13)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle>\n<circle cx=\"312\" cy=\"301\" r=\"8\" fill=\"url(#gL20_13)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle>\n<circle cx=\"384\" cy=\"301\" r=\"8\" fill=\"url(#gL20_14)\" stroke=\"#0b6b4e\" stroke-width=\"1\"></circle>\n<circle cx=\"456\" cy=\"301\" r=\"8\" fill=\"url(#gL20_15)\" stroke=\"#b8860b\" stroke-width=\"1\"></circle>\n<circle cx=\"528\" cy=\"301\" r=\"8\" fill=\"url(#gL20_15)\" stroke=\"#b8860b\" stroke-width=\"1\"></circle>\n</svg>\n    <p class=\"cap\">혼합 부피에 따른 최고 온도</p>\n  </div>\n  <ul>\n    <li>풀이 순서: ① 농도가 같으므로 같은 부피 속 H<sup>+</sup> 수와 OH<sup>−</sup> 수가 같다. ② 두 부피 중 작은 쪽만큼 반응한다. ③ 반응한 양이 많을수록 온도가 높다. ④ 부피가 큰 쪽의 이온이 남아 액성을 결정한다.</li>\n    <li>예) 홈 B: 묽은 염산 4 mL, 수산화 나트륨 수용액 8 mL → 4 mL씩 반응 → 수산화 나트륨 수용액 8 − 4 = 4 mL만큼의 OH<sup>−</sup>이 남음 → 염기성</li>\n    <li>최고 온도가 가장 높은 C에서 H<sup>+</sup>과 OH<sup>−</sup>이 모두 반응하였다(1 : 1 부피비로 완전히 중화).</li>\n  </ul>\n  <div class=\"point\">온도가 같은 두 홈(A와 E, B와 D)은 반응한 이온 수가 같지만 액성은 반대이다. 온도만으로 액성을 판단하지 않는다.</div>\n  <div class=\"deep\">[심화] 일정량의 수산화 나트륨 수용액에 묽은 염산을 조금씩 넣을 때 이온 수 변화: Na<sup>+</sup>은 일정, OH<sup>−</sup>은 감소하다가 중화점에서 0, Cl<sup>−</sup>은 계속 증가, H<sup>+</sup>은 중화점까지 0이다가 그 뒤 증가한다. 교과서에는 이온 수 변화 그래프가 없고 온도 변화 그래프만 있다.</div>",
+   "blanks": [
+    "열",
+    "많을수록"
+   ]
+  },
+  {
+   "title": "5. 중화 반응의 이용",
+   "html": "<table>\n    <thead><tr><th>사례</th><th>산성 물질</th><th>염기성 물질</th></tr></thead>\n    <tbody>\n    <tr><td>양치질(충치 예방)</td><td>입속 세균이 음식을 분해하며 만든 산성 물질</td><td><span class=\"blank\">치약</span>에 들어 있는 염기성 물질</td></tr>\n    <tr><td>중성지</td><td>산성을 띠는 펄프</td><td>염기로 중화하여 만든다.</td></tr>\n    <tr><td>생선 요리</td><td>레몬즙</td><td>생선 <span class=\"blank\">비린내</span>의 주성분</td></tr>\n    <tr><td>속 쓰림</td><td>위산</td><td><span class=\"blank\">제산제</span></td></tr>\n    <tr><td>토양·호수의 산성화</td><td>산성화된 토양이나 호수</td><td><span class=\"blank\">석회 가루</span></td></tr>\n    <tr><td>공장의 배출 기체</td><td>산성 기체</td><td>석회석</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>근대에 생산된 종이는 대부분 산성지여서 시간이 흐르면서 변색되거나 부서진다. 신라 시대의 무구정광대다라니경은 한지가 중성을 띠어 보존 상태가 좋다.</li>\n  </ul>\n  <div class=\"point\">사례가 나오면 \"어느 쪽이 산성 물질이고 어느 쪽이 염기성 물질인가\"를 먼저 정한다. 레몬즙·위산은 산성, 비린내 성분·제산제·치약·석회 가루는 염기성이다.</div>",
+   "blanks": [
+    "치약",
+    "비린내",
+    "제산제",
+    "석회 가루"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "산은 푸른색 리트머스 종이를 붉게 변화시킨다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "염기 수용액은 전류가 흐르지 않는다.",
+   "answer": "×",
+   "explain": "염기 수용액도 전류가 흐른다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "산은 탄산 칼슘과 반응하여 수소 기체를 발생시킨다.",
+   "answer": "×",
+   "explain": "산은 탄산 칼슘과 반응하여 이산화 탄소 기체를 발생시킨다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "염기는 단백질을 녹인다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "중화 반응이 일어날 때 수소 이온과 수산화 이온은 1 : 1의 개수비로 반응한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "산과 염기를 혼합하면 혼합 용액의 온도가 낮아진다.",
+   "answer": "×",
+   "explain": "중화열이 발생하여 혼합 용액의 온도가 높아진다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "산이 수용액에서 공통으로 내놓는 이온은 (　　　)이다.",
+   "answer": "수소 이온(H<sup>+</sup>)",
+   "explain": "",
+   "accept": [
+    [
+     "H^+",
+     "수소 이온",
+     "수소 이온(H^+)"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "BTB 용액은 산성에서 (　　　)색, 중성에서 (　　　)색, 염기성에서 (　　　)색을 띤다.",
+   "answer": "노란, 초록, 파란",
+   "explain": "",
+   "accept": [
+    [
+     "노란"
+    ],
+    [
+     "초록"
+    ],
+    [
+     "파란"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "중화 반응이 일어날 때 발생하는 열을 (　　　)(이)라고 한다.",
+   "answer": "중화열",
+   "explain": "",
+   "accept": [
+    [
+     "중화열"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "위산이 많이 분비되어 속이 쓰릴 때 먹는 제산제의 주성분은 (　　　) 물질이다.",
+   "answer": "염기성",
+   "explain": "",
+   "accept": [
+    [
+     "염기성"
+    ]
+   ],
+   "concept": 4
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 농도와 온도가 같은 묽은 염산과 수산화 나트륨 수용액을 부피를 다르게 하여 혼합한 용액 (가)~(다)에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>혼합 용액</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead>\n      <tbody>\n      <tr><td>묽은 염산의 부피(mL)</td><td>4</td><td>8</td><td>12</td></tr>\n      <tr><td>수산화 나트륨 수용액의 부피(mL)</td><td>12</td><td>8</td><td>4</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 혼합 용액의 최고 온도는 (나)가 가장 높다.</p><p>ㄴ. (가)에 BTB 용액을 떨어뜨리면 파란색을 띤다.</p><p>ㄷ. 중화 반응으로 생성된 물의 양은 (가)와 (다)가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>농도가 같으므로 반응하는 부피는 (가) 4 mL씩, (나) 8 mL씩, (다) 4 mL씩이다. 전체 부피는 모두 16 mL로 같다.</p>\n    <p>ㄱ. (○) 반응한 이온 수가 가장 많은 (나)에서 중화열이 가장 많이 발생한다.</p>\n    <p>ㄴ. (○) (가)는 수산화 나트륨 수용액 12 − 4 = 8 mL만큼의 OH<sup>−</sup>이 남아 염기성이다.</p>\n    <p>ㄷ. (○) (가)와 (다)는 반응한 H<sup>+</sup>과 OH<sup>−</sup>의 수가 같으므로 생성된 물의 양이 같다.</p>",
+   "why": "(가)와 (다)는 액성이 다르므로 생성된 물의 양도 다르다고 생각한다.",
+   "concept": 3
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 산성을 나타내는 이온을 확인하는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 질산 칼륨 수용액에 적신 푸른색 리트머스 종이의 양 끝에 (+)극과 (−)극을 연결한다.</p>\n    <p>(나) 리트머스 종이의 가운데에 아세트산 수용액에 적신 실을 올린 뒤 전류를 흘려준다.</p>\n    <p>[결과] 실에서부터 한쪽 극 쪽으로 리트머스 종이가 붉게 변하였다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 리트머스 종이는 실에서부터 (+)극 쪽으로 붉게 변하였다.</p><p>ㄴ. 리트머스 종이를 붉게 변화시킨 이온은 H<sup>+</sup>이다.</p><p>ㄷ. (나)에서 수산화 나트륨 수용액에 적신 실을 사용해도 리트머스 종이가 붉게 변한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) H<sup>+</sup>은 양이온이므로 (−)극 쪽으로 이동한다. (−)극 쪽으로 붉게 변한다.</p>\n    <p>ㄴ. (○) 아세트산은 수용액에서 H<sup>+</sup>을 내놓는다.</p>\n    <p>ㄷ. (×) 염기는 푸른색 리트머스 종이를 붉게 변화시키지 않는다.</p>",
+   "why": "양이온이 (+)극으로 이동한다고 거꾸로 기억한다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 수용액 (가)와 (나)의 성질을 관찰한 결과이다. (가)와 (나)는 각각 산 수용액과 염기 수용액 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>수용액</th><th>리트머스 종이</th><th>마그네슘 리본을 넣었을 때</th></tr></thead>\n      <tbody>\n      <tr><td>(가)</td><td>푸른색 → 붉은색</td><td>기체가 발생한다.</td></tr>\n      <tr><td>(나)</td><td>붉은색 → 푸른색</td><td>변화가 없다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에 탄산 칼슘을 넣으면 수소 기체가 발생한다.</p><p>ㄴ. (나)에는 OH<sup>−</sup>이 들어 있다.</p><p>ㄷ. (가)와 (나)는 모두 전류가 흐른다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>(가)는 산 수용액, (나)는 염기 수용액이다.</p>\n    <p>ㄱ. (×) 산과 탄산 칼슘이 반응하면 이산화 탄소 기체가 발생한다.</p>\n    <p>ㄴ. (○) 염기는 수용액에서 수산화 이온을 내놓는다.</p>\n    <p>ㄷ. (○) 산과 염기는 물에 녹아 이온화하므로 수용액은 모두 전류가 흐른다.</p>",
+   "why": "마그네슘과 반응할 때 나오는 수소 기체를 탄산 칼슘과의 반응에도 그대로 적용한다.",
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "표는 묽은 염산과 수산화 나트륨 수용액을 혼합하기 전 각 용액에 들어 있는 이온의 종류와 수를 모형으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>용액</th><th>들어 있는 이온과 그 수</th></tr></thead>\n      <tbody>\n      <tr><td>묽은 염산</td><td>H<sup>+</sup> 3개, Cl<sup>−</sup> 3개</td></tr>\n      <tr><td>수산화 나트륨 수용액</td><td>Na<sup>+</sup> 2개, OH<sup>−</sup> 2개</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">두 용액을 모두 혼합한 용액에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 중화 반응으로 생성된 물 분자는 2개이다.</p><p>ㄴ. 혼합 용액의 액성은 산성이다.</p><p>ㄷ. 혼합 용액에 들어 있는 Na<sup>+</sup>의 수는 Cl<sup>−</sup>의 수보다 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>H<sup>+</sup> 3개와 OH<sup>−</sup> 2개 중 2개씩 반응한다. 반응 뒤 H<sup>+</sup> 3 − 2 = 1개, Cl<sup>−</sup> 3개, Na<sup>+</sup> 2개, H<sub>2</sub>O 2개가 있다.</p>\n    <p>ㄱ. (○) 1 : 1로 반응하므로 물 분자 2개가 생성된다.</p>\n    <p>ㄴ. (○) H<sup>+</sup> 1개가 남아 산성이다.</p>\n    <p>ㄷ. (×) Na<sup>+</sup> 2개, Cl<sup>−</sup> 3개이므로 Cl<sup>−</sup>이 더 많다.</p>",
+   "why": "Na<sup>+</sup>과 Cl<sup>−</sup>도 반응하여 수가 줄어든다고 생각한다. 교과서 모형에서 두 이온은 혼합 용액에 그대로 남아 있다.",
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "중화 반응을 이용하는 사례로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "용광로에 철광석과 코크스를 넣고 가열하여 철을 얻는다.",
+    "산성화된 호수에 석회 가루를 살포한다.",
+    "생선 요리를 할 때 레몬즙을 뿌려 비린내를 줄인다.",
+    "위산이 많이 분비되어 속이 쓰릴 때 제산제를 먹는다.",
+    "산성을 띠는 펄프를 염기로 처리하여 중성지를 만든다."
+   ],
+   "answer": 1,
+   "solution": "<p>① 철의 제련은 산화·환원 반응을 이용하는 사례이다.</p>\n    <p>②~⑤는 모두 산성 물질과 염기성 물질의 중화 반응을 이용한다.</p>",
+   "why": "앞 단원의 이용 사례와 섞어서 기억한다.",
+   "concept": 4
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 수용액 (가)~(다)에 BTB 용액과 페놀프탈레인 용액을 각각 떨어뜨렸을 때의 색을 나타낸 것이다. (가)~(다)의 액성은 각각 산성, 중성, 염기성 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>수용액</th><th>BTB 용액</th><th>페놀프탈레인 용액</th></tr></thead>\n      <tbody>\n      <tr><td>(가)</td><td>노란색</td><td>무색</td></tr>\n      <tr><td>(나)</td><td>초록색</td><td>㉠</td></tr>\n      <tr><td>(다)</td><td>파란색</td><td>㉡</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠과 ㉡은 같은 색이다.</p><p>ㄴ. (가)에 달걀 껍데기(탄산 칼슘)를 넣으면 이산화 탄소 기체가 발생한다.</p><p>ㄷ. (다)는 달걀 흰자의 단백질을 녹인다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>BTB 용액의 색으로 보아 (가)는 산성, (나)는 중성, (다)는 염기성이다.</p>\n    <p>ㄱ. (×) 페놀프탈레인 용액은 중성에서 무색, 염기성에서 붉은색이다. ㉠은 무색, ㉡은 붉은색이다.</p>\n    <p>ㄴ. (○) 산은 탄산 칼슘과 반응하여 이산화 탄소 기체를 발생시킨다.</p>\n    <p>ㄷ. (○) 염기는 단백질을 녹인다.</p>",
+   "why": "페놀프탈레인 용액이 산성에서만 무색이라고 기억한다. 산성과 중성에서 모두 무색이다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림은 질산 칼륨 수용액에 적신 붉은색 리트머스 종이 위에 수산화 칼륨 수용액에 적신 실을 올리고 전류를 흘려준 결과를 나타낸 것이다. 리트머스 종이는 실에서부터 전극 A 쪽으로 푸르게 변하였다. 전극 A와 B는 각각 (+)극과 (−)극 중 하나이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 124\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n        <text x=\"140\" y=\"14\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수산화 칼륨 수용액에 적신 실</text>\n        <rect x=\"46\" y=\"44\" width=\"188\" height=\"26\" fill=\"#d93a3a\" fill-opacity=\"0.22\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n        <rect x=\"84\" y=\"44.6\" width=\"56\" height=\"24.8\" fill=\"#ffffff\"></rect>\n        <rect x=\"84\" y=\"44.6\" width=\"56\" height=\"24.8\" fill=\"#2f5fd0\" fill-opacity=\"0.42\"></rect>\n        <line x1=\"140\" y1=\"22\" x2=\"140\" y2=\"82\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\"></line>\n        <rect x=\"30\" y=\"48\" width=\"20\" height=\"18\" rx=\"2\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n        <rect x=\"230\" y=\"48\" width=\"20\" height=\"18\" rx=\"2\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n        <line x1=\"6\" y1=\"57\" x2=\"30\" y2=\"57\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line>\n        <line x1=\"250\" y1=\"57\" x2=\"274\" y2=\"57\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line>\n        <text x=\"40\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전극 A</text>\n        <text x=\"240\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전극 B</text>\n        <text x=\"140\" y=\"100\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">질산 칼륨 수용액에 적신</text>\n        <text x=\"140\" y=\"116\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">붉은색 리트머스 종이</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 전극 A는 (+)극이다.</p><p>ㄴ. 리트머스 종이를 푸르게 변화시킨 이온은 K<sup>+</sup>이다.</p><p>ㄷ. 수산화 칼슘 수용액에 적신 실로 바꾸어 실험하면 리트머스 종이는 실에서부터 전극 B 쪽으로 푸르게 변한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 붉은색 리트머스 종이를 푸르게 변화시키는 OH<sup>−</sup>은 음이온이므로 (+)극 쪽으로 이동한다. 푸르게 변한 쪽에 있는 전극 A가 (+)극이다.</p>\n    <p>ㄴ. (×) 염기성을 나타내는 이온은 OH<sup>−</sup>이다. K<sup>+</sup>은 양이온이므로 (−)극인 전극 B 쪽으로 이동하며, 리트머스 종이의 색을 변화시키지 않는다.</p>\n    <p>ㄷ. (×) 수산화 칼슘도 수용액에서 OH<sup>−</sup>을 내놓으므로 같은 결과가 나타난다. 전극 A 쪽으로 푸르게 변한다.</p>",
+   "why": "색이 번진 방향으로 이동한 이온의 전하를 먼저 정하지 않고, 실에 적신 수용액의 양이온(K<sup>+</sup>)을 답으로 고른다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 물질 (가)~(다)가 물에 녹아 이온화하는 것을 식으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물질</th><th>이온화</th></tr></thead>\n      <tbody>\n      <tr><td>(가)</td><td>HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>−</sup></td></tr>\n      <tr><td>(나)</td><td>H<sub>2</sub>SO<sub>4</sub> → 2H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup></td></tr>\n      <tr><td>(다)</td><td>Ba(OH)<sub>2</sub> → Ba<sup>2+</sup> + 2OH<sup>−</sup></td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 수용액과 (나)의 수용액에 공통으로 들어 있는 양이온은 H<sup>+</sup>이다.</p><p>ㄴ. (가)~(다)의 수용액 중 전류가 흐르는 것은 2가지이다.</p><p>ㄷ. 같은 수의 (나)와 (다)가 각각 이온화할 때 (나)가 내놓는 H<sup>+</sup> 수와 (다)가 내놓는 OH<sup>−</sup> 수는 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가) 질산과 (나) 황산은 산, (다) 수산화 바륨은 염기이다.</p>\n    <p>ㄱ. (○) 두 식의 오른쪽에 공통으로 있는 양이온은 H<sup>+</sup>이다.</p>\n    <p>ㄴ. (×) (가)~(다)는 모두 물에 녹아 이온화하므로 수용액은 3가지 모두 전류가 흐른다.</p>\n    <p>ㄷ. (○) (나) 1개는 H<sup>+</sup> 2개를, (다) 1개는 OH<sup>−</sup> 2개를 내놓는다. 같은 수가 이온화하면 2 : 2 = 1 : 1로 같다.</p>",
+   "why": "전류가 흐르는 성질을 산만의 성질 또는 염기만의 성질로 생각한다. 식에서 이온의 계수(2H<sup>+</sup>, 2OH<sup>−</sup>)를 보지 않는 실수도 많다.",
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "그림은 온도가 20 °C로 같은 묽은 염산과 수산화 나트륨 수용액을 부피를 다르게 하여 혼합한 용액 A~E의 최고 온도를 나타낸 것이다. A~E에서 혼합한 두 수용액의 부피의 합은 30 mL로 같고, 두 수용액의 농도는 서로 다르다. B에서 H<sup>+</sup>과 OH<sup>−</sup>이 모두 반응하였다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 270 180\" width=\"270\" xmlns=\"http://www.w3.org/2000/svg\">\n        <text x=\"8\" y=\"13\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">최고 온도(°C)</text>\n        <line x1=\"46\" y1=\"115\" x2=\"252\" y2=\"115\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"46\" y1=\"90\" x2=\"252\" y2=\"90\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"46\" y1=\"65\" x2=\"252\" y2=\"65\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"46\" y1=\"40\" x2=\"252\" y2=\"40\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n        <path d=\"M46 22 L46 140 L258 140\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n        <text x=\"40\" y=\"144\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text>\n        <text x=\"40\" y=\"119\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">21</text>\n        <text x=\"40\" y=\"94\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">22</text>\n        <text x=\"40\" y=\"69\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">23</text>\n        <text x=\"40\" y=\"44\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">24</text>\n        <line x1=\"76\" y1=\"140\" x2=\"76\" y2=\"144\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n        <line x1=\"116\" y1=\"140\" x2=\"116\" y2=\"144\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n        <line x1=\"156\" y1=\"140\" x2=\"156\" y2=\"144\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n        <line x1=\"196\" y1=\"140\" x2=\"196\" y2=\"144\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n        <line x1=\"236\" y1=\"140\" x2=\"236\" y2=\"144\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n        <text x=\"76\" y=\"157\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text>\n        <text x=\"116\" y=\"157\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text>\n        <text x=\"156\" y=\"157\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">15</text>\n        <text x=\"196\" y=\"157\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text>\n        <text x=\"236\" y=\"157\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">25</text>\n        <text x=\"156\" y=\"175\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">묽은 염산의 부피(mL)</text>\n        <path d=\"M76 90 L116 40 L156 65 L196 90 L236 115\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path>\n        <circle cx=\"76\" cy=\"90\" r=\"3\" fill=\"#d93a3a\"></circle>\n        <circle cx=\"116\" cy=\"40\" r=\"3\" fill=\"#d93a3a\"></circle>\n        <circle cx=\"156\" cy=\"65\" r=\"3\" fill=\"#d93a3a\"></circle>\n        <circle cx=\"196\" cy=\"90\" r=\"3\" fill=\"#d93a3a\"></circle>\n        <circle cx=\"236\" cy=\"115\" r=\"3\" fill=\"#d93a3a\"></circle>\n        <text x=\"65\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n        <text x=\"116\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n        <text x=\"167\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n        <text x=\"207\" y=\"85\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n        <text x=\"247\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은? (단, 각 수용액에 들어 있는 이온 수는 수용액의 부피에 비례한다.)</p><div class=\"bogi\"><p>ㄱ. 묽은 염산 1 mL에 들어 있는 H<sup>+</sup> 수는 수산화 나트륨 수용액 1 mL에 들어 있는 OH<sup>−</sup> 수의 <span class=\"frac\"><span>1</span><span>2</span></span>배이다.</p><p>ㄴ. D에 BTB 용액을 떨어뜨리면 파란색을 띤다.</p><p>ㄷ. 반응하지 않고 남아 있는 H<sup>+</sup> 수는 C에서가 E에서의 <span class=\"frac\"><span>1</span><span>3</span></span>배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>B는 묽은 염산 10 mL와 수산화 나트륨 수용액 30 − 10 = 20 mL를 혼합한 용액이다. B에서 H<sup>+</sup>과 OH<sup>−</sup>이 모두 반응하였으므로 묽은 염산 10 mL에 들어 있는 H<sup>+</sup> 수와 수산화 나트륨 수용액 20 mL에 들어 있는 OH<sup>−</sup> 수가 같다.</p>\n    <p>수산화 나트륨 수용액 1 mL에 들어 있는 OH<sup>−</sup> 수를 N이라고 하면, 묽은 염산 1 mL에 들어 있는 H<sup>+</sup> 수는 20N ÷ 10 = 2N이다.</p>\n    <p>ㄱ. (×) 2N ÷ N = 2배이다.</p>\n    <p>ㄴ. (×) D는 묽은 염산 20 mL, 수산화 나트륨 수용액 10 mL이다. H<sup>+</sup> 20 × 2N = 40N, OH<sup>−</sup> 10 × N = 10N이므로 H<sup>+</sup> 40N − 10N = 30N이 남아 산성이다. BTB 용액은 노란색을 띤다.</p>\n    <p>ㄷ. (○) C는 묽은 염산 15 mL, 수산화 나트륨 수용액 15 mL: H<sup>+</sup> 15 × 2N = 30N, OH<sup>−</sup> 15N → 남은 H<sup>+</sup> 30N − 15N = 15N. E는 묽은 염산 25 mL, 수산화 나트륨 수용액 5 mL: H<sup>+</sup> 25 × 2N = 50N, OH<sup>−</sup> 5N → 남은 H<sup>+</sup> 50N − 5N = 45N. 15N ÷ 45N = <span class=\"frac\"><span>1</span><span>3</span></span>배이다.</p>\n    <p>검산: 반응한 H<sup>+</sup> 수는 A 10N, B 20N, C 15N, D 10N, E 5N이다. 5N당 0.5 °C씩 높아져 22, 24, 23, 22, 21 °C로 그래프와 맞는다.</p>",
+   "why": "부피가 2배인 쪽의 이온 수가 많다고 생각하여 농도 비를 거꾸로 구한다. 완전히 중화되는 데 부피가 적게 든 쪽이 같은 부피에 이온이 더 많이 들어 있다.",
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 중화 반응 실험이다. 묽은 염산과 수산화 나트륨 수용액의 농도는 같다.",
+   "body": "<div class=\"box\">\n    <p>(가) 수산화 나트륨 수용액 10 mL에 페놀프탈레인 용액을 2~3방울 떨어뜨린다.</p>\n    <p>(나) (가)의 용액에 묽은 염산을 5 mL씩 넣고 섞으면서 혼합 용액의 색을 관찰한다.</p>\n    <table>\n      <thead><tr><th>넣은 묽은 염산의 전체 부피(mL)</th><th>0</th><th>5</th><th>10</th><th>15</th></tr></thead>\n      <tbody>\n      <tr><td>혼합 용액의 색</td><td>붉은색</td><td>붉은색</td><td>무색</td><td>무색</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 묽은 염산을 5 mL 넣었을 때 혼합 용액에 들어 있는 OH<sup>−</sup> 수는 (가)의 용액에 들어 있는 OH<sup>−</sup> 수의 <span class=\"frac\"><span>1</span><span>2</span></span>배이다.</p><p>ㄴ. 묽은 염산을 15 mL 넣었을 때의 혼합 용액에 마그네슘 리본을 넣으면 수소 기체가 발생한다.</p><p>ㄷ. 중화 반응으로 생성된 물 분자의 전체 수는 묽은 염산을 10 mL 넣었을 때와 15 mL 넣었을 때가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>농도가 같으므로 같은 부피에 들어 있는 H<sup>+</sup> 수와 OH<sup>−</sup> 수가 같다. 수산화 나트륨 수용액 10 mL에 들어 있는 OH<sup>−</sup> 수를 10N이라고 하면 묽은 염산 5 mL에 들어 있는 H<sup>+</sup> 수는 5N이다.</p>\n    <p>ㄱ. (○) 5 mL를 넣으면 OH<sup>−</sup> 10N − 5N = 5N이 남는다. 5N ÷ 10N = <span class=\"frac\"><span>1</span><span>2</span></span>배이다.</p>\n    <p>ㄴ. (○) 15 mL를 넣으면 H<sup>+</sup> 15N 중 10N이 반응하고 15N − 10N = 5N이 남아 산성이다. 산은 금속과 반응하여 수소 기체를 발생시킨다.</p>\n    <p>ㄷ. (○) 10 mL를 넣었을 때 OH<sup>−</sup> 10N이 모두 반응하여 물 분자 10N이 생성되었다. 그 뒤에는 반응할 OH<sup>−</sup>이 없으므로 15 mL를 넣었을 때에도 10N이다.</p>",
+   "why": "10 mL와 15 mL에서 색이 모두 무색이므로 액성도 같다고 판단한다. 페놀프탈레인 용액은 산성과 중성에서 모두 무색이다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "표는 수용액 A와 B에 메틸 오렌지 용액과 페놀프탈레인 용액을 각각 떨어뜨렸을 때의 색을 나타낸 것이다. A와 B는 각각 산 수용액과 염기 수용액 중 하나이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>수용액</th><th>메틸 오렌지 용액</th><th>페놀프탈레인 용액</th></tr></thead><tbody><tr><td>A</td><td>붉은색</td><td>㉠</td></tr><tr><td>B</td><td>노란색</td><td>㉡</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 무색이다.</p><p>ㄴ. B에 마그네슘 리본을 넣으면 수소 기체가 발생한다.</p><p>ㄷ. 식초와 하수구 세정제로 실험하면 B와 같은 결과가 나타나는 것은 식초이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>메틸 오렌지 용액이 붉은색인 A는 산 수용액, 노란색인 B는 염기 수용액이다.</p><p>ㄱ. (○) A는 산 수용액이다. 페놀프탈레인 용액은 산성에서 무색이다.</p><p>ㄴ. (×) 마그네슘과 반응하여 수소 기체를 발생시키는 것은 산 수용액인 A이다.</p><p>ㄷ. (×) 식초는 산, 하수구 세정제는 염기이다. B와 같은 결과가 나타나는 것은 하수구 세정제이다.</p>",
+   "why": "붉은색이 나타나면 모두 염기성이라고 판단한다. 메틸 오렌지 용액은 산성에서, 페놀프탈레인 용액은 염기성에서 붉은색을 띤다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 세 가지 액체를 기준에 따라 분류하는 과정을 나타낸 것이다. A~C는 묽은 염산, 수산화 나트륨 수용액, 증류수를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 252\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x20_12\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"20\" y=\"8\" width=\"276\" height=\"32\" rx=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"158\" y=\"29\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">묽은 염산, 수산화 나트륨 수용액, 증류수</text><path d=\"M158 40V61\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_12)\"></path><rect x=\"50\" y=\"64\" width=\"216\" height=\"46\" rx=\"18\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"158\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">마그네슘 리본을 넣으면</text><text x=\"158\" y=\"101\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">기체가 발생하는가?</text><path d=\"M90 110V203\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_12)\"></path><path d=\"M210 110V139\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_12)\"></path><text x=\"82\" y=\"132\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예</text><text x=\"218\" y=\"130\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><rect x=\"152\" y=\"142\" width=\"116\" height=\"32\" rx=\"14\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"210\" y=\"163\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><path d=\"M180 174V203\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_12)\"></path><path d=\"M244 174V203\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_12)\"></path><text x=\"172\" y=\"194\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예</text><text x=\"252\" y=\"194\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><rect x=\"70\" y=\"206\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"90\" y=\"226\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><rect x=\"160\" y=\"206\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"180\" y=\"226\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><rect x=\"224\" y=\"206\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"244\" y=\"226\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div><p>(단, 증류수에는 전류가 흐르지 않는다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 마그네슘 리본을 넣은 A에서 발생하는 기체는 이산화 탄소이다.</p><p>ㄴ. ‘페놀프탈레인 용액을 떨어뜨리면 붉은색으로 변하는가?’가 ㉠이면, B는 수산화 나트륨 수용액이다.</p><p>ㄷ. ‘전류가 흐르는가?’가 ㉠이면, A와 B를 혼합할 때 중화 반응이 일어난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) A는 묽은 염산이다. 산은 마그네슘과 반응하여 수소 기체를 발생시킨다.</p><p>ㄴ. (○) 페놀프탈레인 용액은 염기성에서 붉은색, 중성에서 무색이다. 따라서 B는 수산화 나트륨 수용액, C는 증류수이다.</p><p>ㄷ. (○) 수산화 나트륨 수용액은 전류가 흐르고 증류수는 흐르지 않으므로 B는 수산화 나트륨 수용액이다. 묽은 염산과 수산화 나트륨 수용액을 혼합하면 중화 반응이 일어나 물이 생성된다.</p>",
+   "why": "전류가 흐르는 것은 산만의 성질이라고 생각한다. 염기도 물에 녹아 이온화하므로 염기 수용액에도 전류가 흐른다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 수용액 (가)와 (나)에 들어 있는 이온을 모형으로 나타낸 것이다. (가)와 (나)는 묽은 염산과 황산 수용액을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 304 190\" width=\"304\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M20 34H134\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M20 18V118Q20 124 26 124H128Q134 124 134 118V18\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M172 34H286\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M172 18V118Q172 124 178 124H280Q286 124 286 118V18\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"38\" cy=\"52\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"84\" cy=\"50\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"116\" cy=\"66\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"36\" cy=\"88\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"72\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"114\" cy=\"102\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><rect x=\"53\" y=\"63\" width=\"14\" height=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><rect x=\"85\" y=\"71\" width=\"14\" height=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><rect x=\"47\" y=\"103\" width=\"14\" height=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><circle cx=\"192\" cy=\"52\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"238\" cy=\"56\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"270\" cy=\"84\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"212\" cy=\"104\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M214 64L222 78H206Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><path d=\"M262 46L270 60H254Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><path d=\"M190 84L198 98H182Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><path d=\"M244 92L252 106H236Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><text x=\"77\" y=\"144\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"229\" y=\"144\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><circle cx=\"66\" cy=\"170\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><rect x=\"145\" y=\"163\" width=\"14\" height=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><path d=\"M238 163L246 177H230Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><text x=\"80\" y=\"174\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"166\" y=\"174\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"252\" y=\"174\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div><p>(단, 물 분자는 나타내지 않았다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 황산 수용액이다.</p><p>ㄴ. ㉠은 푸른색 리트머스 종이를 붉게 변화시키는 이온이다.</p><p>ㄷ. (나)에 전류를 흘려주면 ㉢은 (−)극 쪽으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>㉠은 H<sup>+</sup>, ㉡은 SO<sub>4</sub><sup>2−</sup>, ㉢은 Cl<sup>−</sup>이다.</p><p>ㄱ. (○) (가)에서 ㉠과 ㉡의 개수비는 6 : 3 = 2 : 1이다. 황산은 H<sub>2</sub>SO<sub>4</sub> → 2H<sup>+</sup> + SO<sub>4</sub><sup>2−</sup>으로 이온화하므로 (가)는 황산 수용액이다.</p><p>ㄴ. (○) ㉠은 두 산의 수용액에 공통으로 들어 있는 H<sup>+</sup>이다. 산성은 H<sup>+</sup> 때문에 나타난다.</p><p>ㄷ. (×) ㉢은 Cl<sup>−</sup>이다. 음이온이므로 (+)극 쪽으로 이동한다.</p>",
+   "why": "산 수용액에서는 양이온과 음이온의 수가 항상 같다고 생각한다. 같아야 하는 것은 이온의 수가 아니라 양전하와 음전하의 총량이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 묽은 염산 (가)에 수산화 나트륨 수용액을 10 mL씩 2번 넣어 혼합 용액 (나)와 (다)를 만드는 과정을 나타낸 것이다. (가)와 (나)에는 용액에 들어 있는 이온을 모형으로 나타내었다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 198\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x20_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M10 38H84\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M10 26V110Q10 116 16 116H78Q84 116 84 110V26\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M118 36H192\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M118 26V110Q118 116 124 116H186Q192 116 192 110V26\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M236 34H310\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M236 26V110Q236 116 242 116H304Q310 116 310 110V26\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"24\" cy=\"58\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"62\" cy=\"54\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"42\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"70\" cy=\"98\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"44\" cy=\"52\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"24\" cy=\"98\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"66\" cy=\"76\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"46\" cy=\"100\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"134\" cy=\"50\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"174\" cy=\"78\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"152\" cy=\"60\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"132\" cy=\"78\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"170\" cy=\"102\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"150\" cy=\"88\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M174 44L182 58H166Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><path d=\"M130 94L138 108H122Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><text x=\"273\" y=\"82\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">?</text><path d=\"M89 78H112\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_14)\"></path><path d=\"M198 78H230\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x20_14)\"></path><text x=\"47\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"155\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><text x=\"273\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다)</text><text x=\"101\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수산화 나트륨</text><text x=\"101\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수용액 10 mL</text><text x=\"214\" y=\"154\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수산화 나트륨</text><text x=\"214\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수용액 10 mL</text><path d=\"M101 141V80M214 141V80\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"70\" cy=\"188\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"150\" cy=\"188\" r=\"7\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M230 181L238 195H222Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><text x=\"84\" y=\"192\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"164\" y=\"192\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"244\" y=\"192\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div><p>(단, 물 분자는 나타내지 않았고, 넣은 수산화 나트륨 수용액의 농도는 같다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉢은 Na<sup>+</sup>이다.</p><p>ㄴ. (가)에서 (나)로 될 때 생성된 물 분자는 2개이다.</p><p>ㄷ. (다)에 BTB 용액을 떨어뜨리면 초록색을 띤다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>수가 줄어든 ㉠은 H<sup>+</sup>, 수가 변하지 않은 ㉡은 Cl<sup>−</sup>, 새로 나타난 ㉢은 Na<sup>+</sup>이다.</p><p>ㄱ. (○) ㉢은 수산화 나트륨 수용액을 넣은 뒤에 새로 나타났으므로 Na<sup>+</sup>이다.</p><p>ㄴ. (○) ㉠(H<sup>+</sup>)은 4개에서 2개로 줄었다. H<sup>+</sup> 2개가 OH<sup>−</sup> 2개와 반응하여 물 분자 2개가 생성되었다.</p><p>ㄷ. (○) 수산화 나트륨 수용액 10 mL에는 OH<sup>−</sup> 2개가 들어 있다. (나)에 남은 H<sup>+</sup> 2개가 모두 반응하므로 (다)는 중성이다.</p>",
+   "why": "(나)에 OH<sup>−</sup>이 없는 것을 보고 OH<sup>−</sup>을 넣지 않았다고 생각한다. 넣은 OH<sup>−</sup>은 H<sup>+</sup>과 모두 반응하여 물이 되었다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": true,
+   "stem": "표는 묽은 염산과 수산화 나트륨 수용액의 부피를 다르게 하여 혼합한 용액 (가)와 (나)에 대한 자료이고, 그림은 (가)와 (나)에 들어 있는 이온 수를 상댓값으로 나타낸 것이다. ㉠~㉣은 H<sup>+</sup>, Cl<sup>−</sup>, Na<sup>+</sup>, OH<sup>−</sup>을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>혼합 용액</th><th>(가)</th><th>(나)</th></tr></thead><tbody><tr><td>묽은 염산의 부피(mL)</td><td>10</td><td>10</td></tr><tr><td>수산화 나트륨 수용액의 부피(mL)</td><td>10</td><td>20</td></tr></tbody></table><div class=\"fig svg\"><svg viewBox=\"0 0 304 112\" width=\"304\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"20\" y=\"36\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><rect x=\"42\" y=\"14\" width=\"96\" height=\"34\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"90.0\" y=\"36\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠ 3</text><rect x=\"138\" y=\"14\" width=\"64\" height=\"34\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"170.0\" y=\"36\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡ 2</text><rect x=\"202\" y=\"14\" width=\"32\" height=\"34\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"218.0\" y=\"36\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢ 1</text><text x=\"20\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><rect x=\"42\" y=\"66\" width=\"96\" height=\"34\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"90.0\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠ 3</text><rect x=\"138\" y=\"66\" width=\"128\" height=\"34\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"202.0\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡ 4</text><rect x=\"266\" y=\"66\" width=\"32\" height=\"34\" fill=\"#f3c9d3\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"282.0\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉣ 1</text></svg></div><p>(단, (가)와 (나)에 사용한 묽은 염산의 농도는 서로 같고, (가)와 (나)에 사용한 수산화 나트륨 수용액의 농도도 서로 같다. 물이 이온화하여 생긴 이온은 무시한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 Cl<sup>−</sup>이다.</p><p>ㄴ. (가)의 액성은 염기성이다.</p><p>ㄷ. 중화 반응으로 생성된 물 분자 수의 비는 (가) : (나) = 2 : 3이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>㉠은 Cl<sup>−</sup>, ㉡은 Na<sup>+</sup>, ㉢은 H<sup>+</sup>, ㉣은 OH<sup>−</sup>이다. 처음에 넣은 이온 수의 비는 묽은 염산 10 mL의 H<sup>+</sup> 3, 수산화 나트륨 수용액 10 mL의 OH<sup>−</sup> 2이다.</p><p>ㄱ. (○) ㉠과 ㉡은 두 용액에 모두 있으므로 Cl<sup>−</sup>과 Na<sup>+</sup> 중 하나이다. 수산화 나트륨 수용액의 부피만 2배가 될 때 ㉠에 대한 ㉡의 비가 2배가 되므로 ㉡이 Na<sup>+</sup>, ㉠이 Cl<sup>−</sup>이다.</p><p>ㄴ. (×) (가)에는 Cl<sup>−</sup> 3, Na<sup>+</sup> 2가 있으므로 전하의 합이 0이 되려면 ㉢은 양이온인 H<sup>+</sup>이어야 한다. (가)는 산성이다.</p><p>ㄷ. (○) (가)에서는 넣은 OH<sup>−</sup> 2가 모두 반응하여 물 분자 2가 생성된다. (나)에서는 넣은 H<sup>+</sup> 3이 모두 반응하여 물 분자 3이 생성된다.</p>",
+   "why": "혼합 용액에 남아 있는 H<sup>+</sup>이나 OH<sup>−</sup>의 수를 생성된 물 분자 수로 생각한다. 물 분자 수는 남은 이온이 아니라 반응하여 없어진 이온의 수와 같다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "표는 물에 산과 염기를 함께 녹여 만든 혼합 용액 (가)~(다)에 대한 자료이다. 녹인 산과 염기의 입자 수는 상댓값이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>혼합 용액</th><th>녹인 산의 입자 수</th><th>녹인 염기의 입자 수</th></tr></thead><tbody><tr><td>(가)</td><td>HCl 4</td><td>Ca(OH)<sub>2</sub> 2</td></tr><tr><td>(나)</td><td>HNO<sub>3</sub> 2</td><td>KOH 3</td></tr><tr><td>(다)</td><td>H<sub>2</sub>SO<sub>4</sub> 2</td><td>NaOH 3</td></tr></tbody></table><p>(단, 산과 염기는 물에 녹아 모두 이온화한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 액성은 중성이다.</p><p>ㄴ. (나)에 페놀프탈레인 용액을 떨어뜨리면 무색이다.</p><p>ㄷ. 중화 반응으로 생성된 물 분자 수는 (다)가 가장 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) HCl 4는 H<sup>+</sup> 4를, Ca(OH)<sub>2</sub> 2는 OH<sup>−</sup> 2 × 2 = 4를 내놓는다. H<sup>+</sup>과 OH<sup>−</sup>이 모두 반응하므로 중성이다.</p><p>ㄴ. (×) (나)에서는 H<sup>+</sup> 2와 OH<sup>−</sup> 3 중 2씩 반응하고 OH<sup>−</sup> 1이 남는다. 염기성이므로 페놀프탈레인 용액은 붉은색을 띤다.</p><p>ㄷ. (×) 생성된 물 분자 수는 (가) 4, (나) 2, (다) 3이다. (다)에서는 H<sup>+</sup> 2 × 2 = 4와 OH<sup>−</sup> 3 중 3씩 반응한다.</p>",
+   "why": "녹인 산과 염기의 입자 수를 그대로 비교하여 액성을 판단한다. H<sub>2</sub>SO<sub>4</sub> 1은 H<sup>+</sup> 2를, Ca(OH)<sub>2</sub> 1은 OH<sup>−</sup> 2를 내놓으므로 이온 수로 비교해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": true,
+   "stem": "표는 농도가 같고 온도가 20 °C인 묽은 염산과 수산화 나트륨 수용액을 부피를 다르게 하여 혼합한 용액 (가)~(다)에 대한 자료이다. 혼합한 두 수용액의 부피의 합은 모두 20 mL이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>혼합 용액</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead><tbody><tr><td>묽은 염산의 부피(mL)</td><td>8</td><td>㉠</td><td>10</td></tr><tr><td>수산화 나트륨 수용액의 부피(mL)</td><td>12</td><td>20 − ㉠</td><td>10</td></tr><tr><td>혼합 용액의 최고 온도(°C)</td><td>24</td><td>22</td><td>㉡</td></tr></tbody></table><p>○ (나)에 BTB 용액을 떨어뜨리면 노란색을 띤다.</p><p>(단, 혼합 용액의 온도 변화는 반응한 H<sup>+</sup> 수에 비례한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 4이다.</p><p>ㄴ. ㉡은 25이다.</p><p>ㄷ. (가)와 (나)를 모두 섞은 용액은 중성이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>농도가 같으므로 두 수용액은 같은 부피씩 반응하고, 부피가 큰 쪽의 이온이 남는다.</p><p>ㄱ. (×) (나)의 온도 변화는 2 °C로 (가)의 절반이므로 4 mL씩 반응하였다. 노란색을 띠므로 산성이고, 부피가 작은 쪽인 수산화 나트륨 수용액이 4 mL이다. 따라서 ㉠은 20 − 4 = 16이다.</p><p>ㄴ. (○) (가)에서 8 mL씩 반응할 때 온도가 4 °C 높아졌으므로 (다)에서 10 mL씩 반응하면 5 °C 높아진다. ㉡은 20 + 5 = 25이다.</p><p>ㄷ. (×) 섞은 용액에 들어간 묽은 염산은 8 + 16 = 24 mL, 수산화 나트륨 수용액은 12 + 4 = 16 mL이다. H<sup>+</sup>이 남으므로 산성이다.</p>",
+   "why": "온도 변화로 구한 4 mL를 바로 묽은 염산의 부피라고 생각한다. 온도로는 반응한 양만 알 수 있으므로 지시약의 색으로 어느 쪽이 더 많은지 판단해야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "그림은 수산화 나트륨 수용액 20 mL에 묽은 염산을 조금씩 넣을 때 넣은 묽은 염산의 부피에 따른 혼합 용액의 온도를 나타낸 것이다. 두 수용액의 농도와 처음 온도는 같고, 혼합 용액의 온도는 Q에서 가장 높다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 304 190\" width=\"304\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x20_18\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M44 22V152H288\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x20_18)\" marker-end=\"url(#x20_18)\"></path><path d=\"M44.0 140.0L47.3 135.1L50.6 130.5L53.9 126.0L57.2 121.8L60.5 117.8L63.8 113.9L67.1 110.2L70.4 106.7L73.7 103.3L77.0 100.0L80.3 96.9L83.6 93.8L86.9 90.9L90.2 88.1L93.5 85.5L96.8 82.9L100.1 80.4L103.4 77.9L106.7 75.6L110.0 73.3L113.3 71.1L116.6 69.0L119.9 67.0L123.2 65.0L126.5 63.1L129.8 61.2L133.1 59.4L136.4 57.6L139.7 55.9L143.0 54.3L146.3 52.7L149.6 51.1L152.9 49.6L156.2 48.1L159.5 46.7L162.8 45.3L166.1 43.9L169.4 42.6L172.7 41.3L176.0 40.0L179.3 41.2L182.6 42.4L185.9 43.6L189.2 44.8L192.5 45.9L195.8 47.0L199.1 48.0L202.4 49.1L205.7 50.1L209.0 51.1L212.3 52.1L215.6 53.0L218.9 54.0L222.2 54.9L225.5 55.8L228.8 56.7L232.1 57.5L235.4 58.4L238.7 59.2L242.0 60.0L245.3 60.8L248.6 61.6L251.9 62.3L255.2 63.1L258.5 63.8L261.8 64.5L265.1 65.2L268.4 65.9\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M176.0 40.0V152\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"96.8\" cy=\"82.9\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"176.0\" cy=\"40.0\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"255.2\" cy=\"63.1\" r=\"3.2\" fill=\"#1c1f26\"></circle><text x=\"91.8\" y=\"75.85714285714286\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"176.0\" y=\"31.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"257.2\" y=\"53.07692307692308\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">R</text><text x=\"176.0\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"38\" y=\"166\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">온도</text><text x=\"288\" y=\"184\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">넣은 묽은 염산의 부피(mL)</text></svg></div><p>(단, 외부와의 열 출입은 무시한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. P의 혼합 용액에 BTB 용액을 떨어뜨리면 파란색을 띤다.</p><p>ㄴ. ㉠은 20이다.</p><p>ㄷ. Q에서 R까지 묽은 염산을 넣는 동안 새로 생성되는 물 분자는 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) P는 완전히 중화되기 전이므로 혼합 용액에 OH<sup>−</sup>이 남아 있어 염기성이다.</p><p>ㄴ. (○) 온도가 가장 높은 Q에서 H<sup>+</sup>과 OH<sup>−</sup>이 모두 반응하였다. 두 수용액의 농도가 같으므로 넣은 묽은 염산의 부피는 수산화 나트륨 수용액의 부피와 같은 20 mL이다.</p><p>ㄷ. (○) Q에서 OH<sup>−</sup>이 모두 반응하였으므로 묽은 염산을 더 넣어도 중화 반응이 일어나지 않는다. 혼합 용액보다 온도가 낮은 묽은 염산이 들어가므로 온도가 낮아진다.</p>",
+   "why": "Q 이후 온도가 낮아지는 것을 보고 중화 반응이 열을 흡수한다고 생각한다. 중화 반응이 끝나 열이 더 발생하지 않는데 온도가 낮은 묽은 염산이 들어가기 때문이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "표는 중화 반응을 이용하는 사례 (가)~(다)를 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>사례</th><th>이용 방법</th></tr></thead><tbody><tr><td>(가)</td><td>생선 요리에 ㉠레몬즙을 뿌려 비린내를 줄인다.</td></tr><tr><td>(나)</td><td>산성화된 토양에 ㉡석회 가루를 뿌린다.</td></tr><tr><td>(다)</td><td>공장에서 배출되는 산성 기체를 ㉢석회석으로 중화한다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠에 BTB 용액을 떨어뜨리면 파란색을 띤다.</p><p>ㄴ. ㉡과 ㉢은 모두 염기성 물질이다.</p><p>ㄷ. 생선 비린내의 주성분은 염기성 물질이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 레몬즙은 산성이므로 BTB 용액을 떨어뜨리면 노란색을 띤다.</p><p>ㄴ. (○) 석회 가루와 석회석은 각각 산성화된 토양과 산성 기체를 중화하는 염기성 물질이다.</p><p>ㄷ. (○) 산성인 레몬즙으로 중화하므로 비린내의 주성분은 염기성 물질이다.</p>",
+   "why": "(가)~(다)에서 뿌리거나 넣는 물질이 모두 염기성이라고 생각한다. 생선 요리에서는 없애려는 물질이 염기성이므로 산성인 레몬즙을 쓴다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "중화 반응의 이용에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "펄프는 염기성을 띠므로 산으로 처리하여 중성지를 만든다.",
+    "치약에 들어 있는 염기성 물질은 입속 세균이 만든 산성 물질을 중화한다.",
+    "근대에 생산된 종이는 대부분 중성지여서 시간이 지나도 변색되지 않는다.",
+    "무구정광대다라니경은 한지가 산성을 띠어 보존 상태가 좋다.",
+    "제산제는 위산의 분비가 부족할 때 먹는 산성 물질이다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 입속 세균은 음식을 분해하며 산성 물질을 만든다. 치약에 들어 있는 염기성 물질이 이를 중화하여 충치를 예방한다.</p><p>① 펄프는 산성을 띠므로 염기로 중화하여 중성지를 만든다.</p><p>③ 근대에 생산된 종이는 대부분 산성지여서 시간이 흐르면서 변색되거나 부서진다.</p><p>④ 무구정광대다라니경은 한지가 중성을 띠어 보존 상태가 좋다.</p><p>⑤ 제산제는 위산이 많이 분비되어 속이 쓰릴 때 먹는 염기성 물질이다.</p>",
+   "why": "오래 보존된 종이가 산성지라고 바꾸어 기억한다. 산성지는 시간이 흐르면 변색되거나 부서지고, 중성을 띠는 한지는 보존 상태가 좋다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 산과 염기의 성질·지시약(20분) → 이온화식과 이온 확인 실험(30분). 2차시: 중화 반응과 액성(15분) → 중화열과 온도 그래프 풀이(20분) → 이용 사례·문제(15분).</li>\n    <li><b>설명 순서</b> 성질 비교표 → \"왜 공통 성질이 나타나는가\"(H<sup>+</sup>, OH<sup>−</sup>) → 리트머스 종이 이온 이동 실험 → H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O, 1 : 1 → 남는 이온으로 액성 판단 → 탐구 표와 온도 그래프 → 이용.</li>\n    <li><b>판서</b> 산·염기 성질 비교표, 이온화식 8개, 비커 3개 중화 모형, 부피–온도 꺾은선 그래프(꼭짓점에 중성, 왼쪽 염기성, 오른쪽 산성).</li>\n    <li><b>2015 개정과 달라진 점</b> 강산·약산 구분, 탄산·암모니아의 이온화, 진한 황산의 탈수 작용, 조해성, 암모니아 분수 실험, 알짜 이온·구경꾼 이온 용어, 전류 세기 그래프는 비상 교과서에 없다. 이온 수 변화 그래프도 교과서에 없어 [심화]로만 넣었다. \"미끈거린다\"는 표현 대신 \"단백질을 녹인다\"로 쓴다. 필기의 Ca(OH<sub>2</sub>)는 Ca(OH)<sub>2</sub>가 맞다. 교과서 염기 예시에 수산화 바륨이 들어 있다.</li>\n    <li><b>수능 포인트</b> ① 색이 번지는 극의 방향으로 이온의 전하 판단 ② 부피비에서 반응한 양과 남는 이온 계산 ③ 온도가 가장 높은 지점 = 완전히 중화된 지점 ④ 온도가 같아도 액성은 다를 수 있음 ⑤ 사례에서 산성 물질과 염기성 물질 구분.</li>\n    <li><b>확인 필요</b> 메틸 오렌지 용액의 색은 40쪽 그림의 색(붉은색·주황색·노란색 계열)을 눈으로 읽은 것이며, 교과서 본문에 색 이름은 적혀 있지 않다. 페놀프탈레인 용액과 BTB 용액의 색도 그림에서 읽었다(BTB 색은 43쪽 그래프와 54쪽 문제에서 '파란색' 확인). 반응식 H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O는 교과서에 식으로는 없고 문장과 모형으로 나온다. 질산 칼륨 수용액을 쓰는 까닭은 교과서에 설명이 없어 넣지 않았다. 수능형 09번의 부피(합 30 mL)·온도(20~24 °C)와 \"두 수용액의 농도가 다르다\"는 조건, 10번의 부피(10 mL, 5 mL씩)는 문제용으로 만든 것이다. 교과서 탐구는 농도가 같은 경우만 다루며, 09번은 1 : 1 반응과 \"반응한 이온 수가 많을수록 온도가 높다\"는 교과서 내용으로 계산하게 만들었다. 07번의 수산화 칼륨 수용액은 교과서 41쪽 본문(\"같은 결과가 나타나며\")에 근거한다.</li>\n  </ul>"
+}

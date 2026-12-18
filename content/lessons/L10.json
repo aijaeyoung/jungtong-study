@@ -1,0 +1,523 @@
+{
+ "id": "L10",
+ "book": "통합과학1",
+ "unit": "Ⅱ. 물질과 규칙성",
+ "chapter": "2. 물질의 규칙성과 성질",
+ "no": "10",
+ "title": "물질의 전기적 성질",
+ "pages": "비상 통합과학1 80~85쪽",
+ "code": "[10통과1-02-06]",
+ "goals": [
+  "지구를 구성하는 물질을 전기적 성질에 따라 구분할 수 있다.",
+  "물질의 전기적 성질을 응용하여 일상생활과 첨단 기술에서 다양한 소재로 활용됨을 설명할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 전기적 성질에 따른 물질의 구분",
+   "html": "<ul>\n    <li>물질을 이루는 원자에는 원자핵의 <span class=\"blank\">전기력</span>에 의해 속박된 전자가 있다. (속박: 전자가 원자나 분자 속에 갇혀 있어 자유롭게 움직이지 못하는 상태)</li>\n    <li><b>자유 전자</b>: 원자들이 결합할 때 원자 간의 상호작용으로 원자에서 떨어져 나와 물질 내를 자유롭게 이동하는 전자. <span class=\"blank\">음(−)</span>전하를 띤다.</li>\n    <li>물질은 자유 전자의 이동에 따라 도체, 부도체, 반도체로 구분한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>도체</th><th>부도체(절연체)</th><th>반도체</th></tr></thead>\n    <tbody>\n      <tr><td>자유 전자</td><td><span class=\"blank\">많다</span></td><td><span class=\"blank\">거의 없다</span></td><td>특정 조건에 따라 생긴다</td></tr>\n      <tr><td>전류</td><td>잘 흐른다</td><td>잘 흐르지 않는다</td><td>약간의 불순물을 첨가하거나 에너지를 가하면 흐른다</td></tr>\n      <tr><td>예</td><td>철, 구리, 금</td><td>고무, 유리</td><td>규소, <span class=\"blank\">저마늄</span></td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 250\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><radialgradient id=\"gL10_1\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#ffe9e9\"></stop><stop offset=\"0.55\" stop-color=\"#ef7f7f\"></stop><stop offset=\"1\" stop-color=\"#c93434\"></stop></radialgradient><radialgradient id=\"gL10_2\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"0.55\" stop-color=\"#4f7be0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient><lineargradient id=\"gL10_3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f3f7ff\"></stop><stop offset=\"1\" stop-color=\"#d3e0fa\"></stop></lineargradient><lineargradient id=\"gL10_4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6f7f9\"></stop><stop offset=\"1\" stop-color=\"#dfe3ea\"></stop></lineargradient><lineargradient id=\"gL10_5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8b93a3\"></stop><stop offset=\"1\" stop-color=\"#454b59\"></stop></lineargradient><lineargradient id=\"gL10_6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6cf8a\"></stop><stop offset=\"1\" stop-color=\"#d98a2b\"></stop></lineargradient><radialgradient id=\"gL10_7\" cx=\"50%\" cy=\"45%\" r=\"60%\"><stop offset=\"0\" stop-color=\"#fffbe0\"></stop><stop offset=\"0.55\" stop-color=\"#ffd94a\"></stop><stop offset=\"1\" stop-color=\"#f0a81c\"></stop></radialgradient><radialgradient id=\"gL10_8\" cx=\"50%\" cy=\"50%\" r=\"50%\"><stop offset=\"0\" stop-color=\"#ffd94a\" stop-opacity=\"0.75\"></stop><stop offset=\"1\" stop-color=\"#ffd94a\" stop-opacity=\"0\"></stop></radialgradient><lineargradient id=\"gL10_9\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3e7ee\"></stop></lineargradient><marker id=\"arL10_1\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"5.5\" markerheight=\"5.5\" orient=\"auto-start-reverse\"><path d=\"M1,1.5 L9,5 L1,8.5 Z\" fill=\"#2f5fd0\" stroke=\"#2f5fd0\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker></defs>\n      <path d=\"M34,90.0 H20 Q12,90.0 12,98.0 V202 Q12,210 20,210 H92\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <path d=\"M214,90.0 H250 Q258,90.0 258,98.0 V202 Q258,210 250,210 H164\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <rect x=\"34\" y=\"40\" width=\"180\" height=\"100\" rx=\"12\" fill=\"url(#gL10_3)\" stroke=\"#5f7fcf\" stroke-width=\"1.5\"></rect>\n      <rect x=\"40\" y=\"45\" width=\"168\" height=\"9\" rx=\"4.5\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n      <circle cx=\"58\" cy=\"72\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"53.4\" y1=\"72\" x2=\"62.6\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"58\" y1=\"67.4\" x2=\"58\" y2=\"76.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"102\" cy=\"72\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"97.4\" y1=\"72\" x2=\"106.6\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"102\" y1=\"67.4\" x2=\"102\" y2=\"76.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"146\" cy=\"72\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"141.4\" y1=\"72\" x2=\"150.6\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"146\" y1=\"67.4\" x2=\"146\" y2=\"76.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"190\" cy=\"72\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"185.4\" y1=\"72\" x2=\"194.6\" y2=\"72\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"190\" y1=\"67.4\" x2=\"190\" y2=\"76.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"58\" cy=\"112\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"53.4\" y1=\"112\" x2=\"62.6\" y2=\"112\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"58\" y1=\"107.4\" x2=\"58\" y2=\"116.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"102\" cy=\"112\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"97.4\" y1=\"112\" x2=\"106.6\" y2=\"112\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"102\" y1=\"107.4\" x2=\"102\" y2=\"116.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"146\" cy=\"112\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"141.4\" y1=\"112\" x2=\"150.6\" y2=\"112\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"146\" y1=\"107.4\" x2=\"146\" y2=\"116.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"190\" cy=\"112\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"185.4\" y1=\"112\" x2=\"194.6\" y2=\"112\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"190\" y1=\"107.4\" x2=\"190\" y2=\"116.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"75\" y1=\"53\" x2=\"87\" y2=\"53\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"68\" cy=\"53\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"65.4\" y1=\"53\" x2=\"70.6\" y2=\"53\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"125\" y1=\"53\" x2=\"137\" y2=\"53\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"118\" cy=\"53\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"115.4\" y1=\"53\" x2=\"120.6\" y2=\"53\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"177\" y1=\"53\" x2=\"189\" y2=\"53\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"170\" cy=\"53\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"167.4\" y1=\"53\" x2=\"172.6\" y2=\"53\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"61\" y1=\"92\" x2=\"73\" y2=\"92\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"54\" cy=\"92\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"51.4\" y1=\"92\" x2=\"56.6\" y2=\"92\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"111\" y1=\"92\" x2=\"123\" y2=\"92\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"104\" cy=\"92\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"101.4\" y1=\"92\" x2=\"106.6\" y2=\"92\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"153\" y1=\"92\" x2=\"165\" y2=\"92\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"146\" cy=\"92\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"143.4\" y1=\"92\" x2=\"148.6\" y2=\"92\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"193\" y1=\"92\" x2=\"205\" y2=\"92\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"186\" cy=\"92\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"183.4\" y1=\"92\" x2=\"188.6\" y2=\"92\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"81\" y1=\"130\" x2=\"93\" y2=\"130\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"74\" cy=\"130\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"71.4\" y1=\"130\" x2=\"76.6\" y2=\"130\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"133\" y1=\"130\" x2=\"145\" y2=\"130\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"126\" cy=\"130\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"123.4\" y1=\"130\" x2=\"128.6\" y2=\"130\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"183\" y1=\"130\" x2=\"195\" y2=\"130\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL10_1)\"></line>\n      <circle cx=\"176\" cy=\"130\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"173.4\" y1=\"130\" x2=\"178.6\" y2=\"130\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <rect x=\"92\" y=\"198\" width=\"48\" height=\"24\" rx=\"3\" fill=\"url(#gL10_5)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n      <rect x=\"138\" y=\"198\" width=\"22\" height=\"24\" rx=\"3\" fill=\"url(#gL10_6)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n      <rect x=\"160\" y=\"205\" width=\"4.5\" height=\"10\" rx=\"1.5\" fill=\"#c9ced8\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n      <text x=\"98\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(−)극</text>\n      <text x=\"158\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(+)극</text>\n      <circle cx=\"258\" cy=\"128\" r=\"27\" fill=\"url(#gL10_8)\"></circle>\n      <line x1=\"238.5\" y1=\"128\" x2=\"232.5\" y2=\"128\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"241.1\" y1=\"118.2\" x2=\"235.9\" y2=\"115.2\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"248.2\" y1=\"111.1\" x2=\"245.2\" y2=\"105.9\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"258\" y1=\"108.5\" x2=\"258\" y2=\"102.5\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"267.8\" y1=\"111.1\" x2=\"270.8\" y2=\"105.9\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"274.9\" y1=\"118.2\" x2=\"280.1\" y2=\"115.2\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <line x1=\"277.5\" y1=\"128\" x2=\"283.5\" y2=\"128\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <rect x=\"251.5\" y=\"139.0\" width=\"13\" height=\"11\" rx=\"2\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n      <line x1=\"251.5\" y1=\"143\" x2=\"264.5\" y2=\"143\" stroke=\"#1c1f26\" stroke-width=\"0.8\" stroke-linecap=\"round\"></line>\n      <line x1=\"251.5\" y1=\"146.5\" x2=\"264.5\" y2=\"146.5\" stroke=\"#1c1f26\" stroke-width=\"0.8\" stroke-linecap=\"round\"></line>\n      <circle cx=\"258\" cy=\"128\" r=\"14.5\" fill=\"url(#gL10_7)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n      <path d=\"M254,139.0 V130.0 Q254,123.0 258,123.0 Q262,123.0 262,130.0 V139.0\" fill=\"none\" stroke=\"#b5560f\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n      <text x=\"301\" y=\"106\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#e0701f\">전구</text>\n      <text x=\"301\" y=\"121\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#e0701f\">켜짐</text>\n      <text x=\"124\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">도체</text>\n      <text x=\"124\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">자유 전자가 (+)극 쪽으로 이동</text>\n      <path d=\"M356,90.0 H342 Q334,90.0 334,98.0 V202 Q334,210 342,210 H414\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <path d=\"M536,90.0 H572 Q580,90.0 580,98.0 V202 Q580,210 572,210 H486\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <rect x=\"356\" y=\"40\" width=\"180\" height=\"100\" rx=\"12\" fill=\"url(#gL10_4)\" stroke=\"#8a93a6\" stroke-width=\"1.5\"></rect>\n      <rect x=\"362\" y=\"45\" width=\"168\" height=\"9\" rx=\"4.5\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n      <circle cx=\"380\" cy=\"68\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"380\" cy=\"68\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"375.4\" y1=\"68\" x2=\"384.6\" y2=\"68\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"380\" y1=\"63.4\" x2=\"380\" y2=\"72.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"391.7\" cy=\"79.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"389.1\" y1=\"79.7\" x2=\"394.3\" y2=\"79.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"424\" cy=\"68\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"424\" cy=\"68\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"419.4\" y1=\"68\" x2=\"428.6\" y2=\"68\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"424\" y1=\"63.4\" x2=\"424\" y2=\"72.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"435.7\" cy=\"79.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"433.1\" y1=\"79.7\" x2=\"438.3\" y2=\"79.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"468\" cy=\"68\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"468\" cy=\"68\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"463.4\" y1=\"68\" x2=\"472.6\" y2=\"68\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"468\" y1=\"63.4\" x2=\"468\" y2=\"72.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"479.7\" cy=\"79.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"477.1\" y1=\"79.7\" x2=\"482.3\" y2=\"79.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"512\" cy=\"68\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"512\" cy=\"68\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"507.4\" y1=\"68\" x2=\"516.6\" y2=\"68\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"512\" y1=\"63.4\" x2=\"512\" y2=\"72.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"523.7\" cy=\"79.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"521.1\" y1=\"79.7\" x2=\"526.3\" y2=\"79.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"380\" cy=\"113\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"380\" cy=\"113\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"375.4\" y1=\"113\" x2=\"384.6\" y2=\"113\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"380\" y1=\"108.4\" x2=\"380\" y2=\"117.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"391.7\" cy=\"124.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"389.1\" y1=\"124.7\" x2=\"394.3\" y2=\"124.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"424\" cy=\"113\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"424\" cy=\"113\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"419.4\" y1=\"113\" x2=\"428.6\" y2=\"113\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"424\" y1=\"108.4\" x2=\"424\" y2=\"117.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"435.7\" cy=\"124.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"433.1\" y1=\"124.7\" x2=\"438.3\" y2=\"124.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"468\" cy=\"113\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"468\" cy=\"113\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"463.4\" y1=\"113\" x2=\"472.6\" y2=\"113\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"468\" y1=\"108.4\" x2=\"468\" y2=\"117.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"479.7\" cy=\"124.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"477.1\" y1=\"124.7\" x2=\"482.3\" y2=\"124.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <circle cx=\"512\" cy=\"113\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 2.5\"></circle>\n      <circle cx=\"512\" cy=\"113\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"507.4\" y1=\"113\" x2=\"516.6\" y2=\"113\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"512\" y1=\"108.4\" x2=\"512\" y2=\"117.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"523.7\" cy=\"124.7\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"521.1\" y1=\"124.7\" x2=\"526.3\" y2=\"124.7\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <rect x=\"414\" y=\"198\" width=\"48\" height=\"24\" rx=\"3\" fill=\"url(#gL10_5)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n      <rect x=\"460\" y=\"198\" width=\"22\" height=\"24\" rx=\"3\" fill=\"url(#gL10_6)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n      <rect x=\"482\" y=\"205\" width=\"4.5\" height=\"10\" rx=\"1.5\" fill=\"#c9ced8\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n      <text x=\"420\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(−)극</text>\n      <text x=\"480\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(+)극</text>\n      <rect x=\"573.5\" y=\"139.0\" width=\"13\" height=\"11\" rx=\"2\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n      <line x1=\"573.5\" y1=\"143\" x2=\"586.5\" y2=\"143\" stroke=\"#1c1f26\" stroke-width=\"0.8\" stroke-linecap=\"round\"></line>\n      <line x1=\"573.5\" y1=\"146.5\" x2=\"586.5\" y2=\"146.5\" stroke=\"#1c1f26\" stroke-width=\"0.8\" stroke-linecap=\"round\"></line>\n      <circle cx=\"580\" cy=\"128\" r=\"14.5\" fill=\"url(#gL10_9)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n      <path d=\"M576,139.0 V130.0 Q576,123.0 580,123.0 Q584,123.0 584,130.0 V139.0\" fill=\"none\" stroke=\"#8a93a6\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n      <text x=\"623\" y=\"106\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">전구</text>\n      <text x=\"623\" y=\"121\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">꺼짐</text>\n      <text x=\"446\" y=\"26\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">부도체</text>\n      <text x=\"446\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전자가 원자에 속박되어 있음</text>\n      <circle cx=\"274\" cy=\"22\" r=\"10.5\" fill=\"url(#gL10_1)\" stroke=\"#a82626\" stroke-width=\"1\"></circle>\n      <line x1=\"269.4\" y1=\"22\" x2=\"278.6\" y2=\"22\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <line x1=\"274\" y1=\"17.4\" x2=\"274\" y2=\"26.6\" stroke=\"#fff\" stroke-width=\"1.9\" stroke-linecap=\"round\"></line>\n      <text x=\"289\" y=\"26.3\" font-size=\"12\" text-anchor=\"start\" fill=\"#6b7384\">원자</text>\n      <circle cx=\"330\" cy=\"22\" r=\"5\" fill=\"url(#gL10_2)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <line x1=\"327.4\" y1=\"22\" x2=\"332.6\" y2=\"22\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line>\n      <text x=\"339\" y=\"26.3\" font-size=\"12\" text-anchor=\"start\" fill=\"#6b7384\">전자</text>\n    </svg>\n    <p class=\"cap\">도체와 부도체 속의 전자</p>\n  </div>\n  <div class=\"point\">구분 기준은 전자의 수가 아니라 자유 전자의 수이다. 부도체에도 전자는 있지만 원자에 속박되어 있다.</div>\n  <div class=\"warn\">도체에 전원을 연결하면 자유 전자는 (+)극 쪽으로 이동한다. 자유 전자가 음(−)전하를 띠기 때문이다.</div>",
+   "blanks": [
+    "전기력",
+    "음(−)",
+    "많다",
+    "거의 없다",
+    "저마늄"
+   ]
+  },
+  {
+   "title": "2. 순수 반도체와 불순물 반도체",
+   "html": "<ul>\n    <li>반도체 소자는 초기에 저마늄으로 만들었으나, 현재는 지각에서 두 번째로 많은 <span class=\"blank\">규소</span>로 만든다.</li>\n    <li><b>순수 반도체</b>: 규소는 원자가 전자가 <span class=\"blank\">4</span>개로, 이웃한 4개의 규소 원자와 공유 결합을 하고 있어 전류가 잘 흐르지 않는다.</li>\n    <li><b>불순물 반도체</b>: 순수 반도체에 약간의 불순물을 첨가하여 전류가 잘 흐르게 한 반도체. 반도체 소자로 활용된다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>n형 반도체</th><th>p형 반도체</th></tr></thead>\n    <tbody>\n      <tr><td>첨가하는 원소</td><td>원자가 전자가 <span class=\"blank\">5</span>개인 원소 (인, 비소 등)</td><td>원자가 전자가 <span class=\"blank\">3</span>개인 원소 (붕소, 알루미늄, 갈륨 등)</td></tr>\n      <tr><td>공유 결합 결과</td><td>인의 원자가 전자 4개가 규소와 공유 결합을 하고 전자 1개가 남는다.</td><td>공유 결합에 전자 1개가 부족하여 빈 자리인 <span class=\"blank\">양공</span>이 생긴다.</td></tr>\n      <tr><td>전압을 걸면</td><td>여분의 전자가 자유 전자가 되어 전류가 흐른다.</td><td>양공 주위의 전자가 이동하여 양공을 채우고, 전자가 이동한 자리에 또 다른 양공이 생긴다. 양공을 채우는 과정에서 전류가 흐른다.</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>양공</b>: 전자의 빈자리로 양(+)전하를 띤 입자처럼 행동하는 가상의 입자.</li>\n    <li>반도체 제조 공정: 규소를 녹여 만든 기둥을 얇게 잘라 원판 모양의 웨이퍼를 만든 뒤, 그 위에 자외선으로 전자 회로를 구현하여 반도체 소자를 만든다. (규산염 광물 → 웨이퍼 → 반도체 소자 → 연산 처리 장치)</li>\n  </ul>\n  <div class=\"fig photo tall\"><img src=\"content/photos/L10_wafer.jpg\" alt=\"\"><p class=\"cap\">웨이퍼</p></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 280\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><radialgradient id=\"gL10_10\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"0.55\" stop-color=\"#eef1f6\"></stop><stop offset=\"1\" stop-color=\"#cfd5e0\"></stop></radialgradient><radialgradient id=\"gL10_11\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#fff0e0\"></stop><stop offset=\"0.55\" stop-color=\"#f5b377\"></stop><stop offset=\"1\" stop-color=\"#e0701f\"></stop></radialgradient><radialgradient id=\"gL10_12\" cx=\"35%\" cy=\"30%\" r=\"75%\"><stop offset=\"0\" stop-color=\"#e2f6ee\"></stop><stop offset=\"0.55\" stop-color=\"#86d2b6\"></stop><stop offset=\"1\" stop-color=\"#12916a\"></stop></radialgradient></defs>\n      <rect x=\"6\" y=\"6\" width=\"308\" height=\"244\" rx=\"10\" fill=\"#f7f9fd\" stroke=\"#e1e6ef\" stroke-width=\"1\"></rect>\n      <text x=\"160\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">n형 반도체</text>\n      <text x=\"160\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">규소(Si)에 인(P) 첨가</text>\n      <line x1=\"42\" y1=\"82\" x2=\"112\" y2=\"82\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"72.4\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"81.6\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"42\" y1=\"82\" x2=\"42\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"42\" cy=\"112.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"42\" cy=\"121.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"112\" y1=\"82\" x2=\"182\" y2=\"82\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"142.4\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"151.6\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"112\" y1=\"82\" x2=\"112\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"112\" cy=\"112.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"112\" cy=\"121.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"182\" y1=\"82\" x2=\"182\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"182\" cy=\"112.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"182\" cy=\"121.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"42\" y1=\"152\" x2=\"112\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"72.4\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"81.6\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"42\" y1=\"152\" x2=\"42\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"42\" cy=\"182.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"42\" cy=\"191.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"112\" y1=\"152\" x2=\"182\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"142.4\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"151.6\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"112\" y1=\"152\" x2=\"112\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"112\" cy=\"182.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"112\" cy=\"191.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"182\" y1=\"152\" x2=\"182\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"182\" cy=\"182.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"182\" cy=\"191.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"42\" y1=\"222\" x2=\"112\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"72.4\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"81.6\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"112\" y1=\"222\" x2=\"182\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"142.4\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"151.6\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"42\" cy=\"82\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"42\" y=\"86.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"112\" cy=\"82\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"112\" y=\"86.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"182\" cy=\"82\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"182\" y=\"86.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"42\" cy=\"152\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"42\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"112\" cy=\"152\" r=\"19\" fill=\"url(#gL10_11)\" stroke=\"#b5560f\" stroke-width=\"1.3\"></circle>\n      <text x=\"112\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text>\n      <circle cx=\"182\" cy=\"152\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"182\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"42\" cy=\"222\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"42\" y=\"226.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"112\" cy=\"222\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"112\" y=\"226.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"182\" cy=\"222\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"182\" y=\"226.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <line x1=\"156\" y1=\"128.5\" x2=\"214\" y2=\"128.5\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line>\n      <circle cx=\"150\" cy=\"128.5\" r=\"8.5\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"0.9\" stroke-dasharray=\"2 2\"></circle>\n      <circle cx=\"150\" cy=\"128.5\" r=\"4.8\" fill=\"#d93a3a\"></circle>\n      <text x=\"219\" y=\"127.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\">자유 전자</text>\n      <text x=\"219\" y=\"143.5\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#6b7384\">(남는 전자 1개)</text>\n      <rect x=\"326\" y=\"6\" width=\"308\" height=\"244\" rx=\"10\" fill=\"#f7f9fd\" stroke=\"#e1e6ef\" stroke-width=\"1\"></rect>\n      <text x=\"480\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">p형 반도체</text>\n      <text x=\"480\" y=\"46\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">규소(Si)에 붕소(B) 첨가</text>\n      <line x1=\"362\" y1=\"82\" x2=\"432\" y2=\"82\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"392.4\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"401.6\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"362\" y1=\"82\" x2=\"362\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"362\" cy=\"112.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"362\" cy=\"121.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"432\" y1=\"82\" x2=\"502\" y2=\"82\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"462.4\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"471.6\" cy=\"82\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"432\" y1=\"82\" x2=\"432\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"432\" cy=\"112.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"432\" cy=\"121.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"502\" y1=\"82\" x2=\"502\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"502\" cy=\"112.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"502\" cy=\"121.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"362\" y1=\"152\" x2=\"432\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"392.4\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"401.6\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"362\" y1=\"152\" x2=\"362\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"362\" cy=\"182.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"362\" cy=\"191.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"432\" y1=\"152\" x2=\"502\" y2=\"152\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"462.4\" cy=\"152\" r=\"3.4\" fill=\"#fff\" stroke=\"#d93a3a\" stroke-width=\"1.2\" stroke-dasharray=\"2 1.6\"></circle>\n      <circle cx=\"471.6\" cy=\"152\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"432\" y1=\"152\" x2=\"432\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"432\" cy=\"182.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"432\" cy=\"191.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"502\" y1=\"152\" x2=\"502\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"502\" cy=\"182.4\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"502\" cy=\"191.6\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"362\" y1=\"222\" x2=\"432\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"392.4\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"401.6\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <line x1=\"432\" y1=\"222\" x2=\"502\" y2=\"222\" stroke=\"#dbe6fb\" stroke-width=\"11\" stroke-linecap=\"round\"></line>\n      <circle cx=\"462.4\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"471.6\" cy=\"222\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"362\" cy=\"82\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"362\" y=\"86.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"432\" cy=\"82\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"432\" y=\"86.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"502\" cy=\"82\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"502\" y=\"86.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"362\" cy=\"152\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"362\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"432\" cy=\"152\" r=\"19\" fill=\"url(#gL10_12)\" stroke=\"#0d6f51\" stroke-width=\"1.3\"></circle>\n      <text x=\"432\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n      <circle cx=\"502\" cy=\"152\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"502\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"362\" cy=\"222\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"362\" y=\"226.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"432\" cy=\"222\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"432\" y=\"226.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"502\" cy=\"222\" r=\"19\" fill=\"url(#gL10_10)\" stroke=\"#6b7384\" stroke-width=\"1.3\"></circle>\n      <text x=\"502\" y=\"226.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <polyline points=\"464.4,155.6 481.4,175.5 534,175.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></polyline>\n      <text x=\"539\" y=\"174.5\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\">양공</text>\n      <text x=\"539\" y=\"190.5\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#6b7384\">(전자의 빈자리)</text>\n      <circle cx=\"236\" cy=\"266\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"245\" cy=\"266\" r=\"2.7\" fill=\"#2f5fd0\"></circle>\n      <text x=\"254\" y=\"270.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#6b7384\">공유 결합을 하는 전자쌍</text>\n    </svg>\n    <p class=\"cap\">n형 반도체와 p형 반도체</p>\n  </div>\n  <div class=\"point\">원자가 전자 5개 → 전자 1개 남음 → n형. 원자가 전자 3개 → 전자 1개 부족(양공) → p형. 규소의 원자가 전자 4개와 비교한다.</div>",
+   "blanks": [
+    "규소",
+    "4",
+    "5",
+    "3",
+    "양공"
+   ]
+  },
+  {
+   "title": "3. 반도체 소자",
+   "html": "<ul>\n    <li><b>반도체 소자</b>: 반도체 물질의 전기적 성질을 이용하기 위해 만든 전자 부품. 개별 부품 형태(다이오드, 트랜지스터)와 집적 회로 형태(마이크로프로세서, 마이크로컨트롤러(MCU) 등)로 구분된다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>소자</th><th>만드는 방법</th><th>기능</th><th>이용</th></tr></thead>\n    <tbody>\n      <tr><td><span class=\"blank\">다이오드</span></td><td>n형 반도체와 p형 반도체를 결합</td><td>전류를 <span class=\"blank\">한 방향</span>으로만 흐르게 한다.</td><td>교류를 직류로 바꾸는 전자 부품</td></tr>\n      <tr><td>발광 다이오드(LED)</td><td>갈륨, 비소, 인, 질소 등을 이용</td><td>첨가하는 원소에 따라 방출하는 빛의 색이 달라 빛의 3원색을 구현한다.</td><td>—</td></tr>\n      <tr><td><span class=\"blank\">트랜지스터</span></td><td>n형 반도체와 p형 반도체를 복합적으로 결합</td><td>약한 전류와 전압을 크게 하는 <span class=\"blank\">증폭</span> 작용, 전류의 흐름을 조절하는 스위치 작용</td><td>크기와 소비 전력이 매우 작아 대부분의 전자 기기</td></tr>\n      <tr><td><span class=\"blank\">집적 회로</span></td><td>다양한 반도체 소자의 회로를 하나의 기판 위에 정밀하게 만듦</td><td>회로 사이의 거리가 짧아 신호를 빠르게 전달한다.</td><td>데이터를 처리하거나 저장하는 디지털 기기</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L10_led.jpg\" alt=\"\"><figcaption>발광 다이오드(LED)</figcaption></figure>\n    <figure><img src=\"content/photos/L10_transistor.jpg\" alt=\"\"><figcaption>트랜지스터</figcaption></figure>\n    <figure><img src=\"content/photos/L10_ic.jpg\" alt=\"\"><figcaption>집적 회로</figcaption></figure>\n  </div>\n  <ul>\n    <li>유기 발광 다이오드(OLED): 물질 자체에서 빛을 낸다. 얇고 가벼워 휘어지는 디스플레이에 이용된다.</li>\n    <li>마이크로프로세서: 컴퓨터의 중앙 처리 장치로 제어 장치, 연산 장치, 저항을 하나로 집적한 회로.</li>\n    <li>마이크로컨트롤러(MCU): 마이크로프로세서, 메모리, 입출력 장치 등을 하나의 칩으로 만들어 정해진 기능을 수행하는 컴퓨터.</li>\n  </ul>\n  <div class=\"point\">반도체 소자의 기능: 전류 제어(다이오드), 신호 증폭 및 스위치(트랜지스터), 데이터 저장(집적 회로) → 전기적 신호를 처리한다.</div>",
+   "blanks": [
+    "다이오드",
+    "한 방향",
+    "트랜지스터",
+    "증폭",
+    "집적 회로"
+   ]
+  },
+  {
+   "title": "4. 물질의 전기적 성질 활용",
+   "html": "<table>\n    <thead><tr><th>구분</th><th>전기 전도도</th><th>활용</th><th>소재의 예</th></tr></thead>\n    <tbody>\n      <tr><td>도체</td><td><span class=\"blank\">크다</span></td><td>전기 부품이나 전기 장치를 연결하는 소재</td><td>구리: 은보다 가격이 저렴하여 전선에 이용 / 금: 부식이 적고 얇게 가공하기 쉬워 고성능 마이크로프로세서에 이용</td></tr>\n      <tr><td>부도체</td><td>매우 작다</td><td>전기 <span class=\"blank\">절연</span> 소재</td><td>고무: 습기와 화학 물질에 대한 저항성이 우수하고 유연성이 있어 전선의 외피 / 세라믹: 고온을 견딜 수 있어 고전압 전기 분야의 절연체 / 유리: 투명도가 높아 디스플레이, 센서 등의 보호막</td></tr>\n      <tr><td>반도체</td><td>조건에 따라 달라진다</td><td>온도, 습도, 압력, 가스, 자외선 등을 감지하는 각종 <span class=\"blank\">센서</span></td><td>자율주행 장치, 태양광 발전 장치, 인공지능 장치 등 첨단 기술의 핵심 소재</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>전기 전도도</b>: 전기 전도성을 정량적으로 나타내는 물리량. 자유 전자와 이온의 양에 따라 결정된다.</li>\n    <li>전자 기기에 주로 이용되는 도체의 전기 전도도: <span class=\"blank\">은</span> &gt; 구리 &gt; 금</li>\n    <li>첨단 기술 제품은 도체, 부도체, 반도체 소재가 같이 구성되어 있다.</li>\n    <li>전선: 구리(도체, 금속선) + 고무·합성 수지(부도체, 외피 — 전기적 충격과 오염 방지)</li>\n    <li>터치스크린: 강화 유리(부도체) – 필름 접착제(부도체) – 투명 전극(반도체) – 유리(부도체) – 투명 전극(반도체) – 보호 필름(부도체)</li>\n    <li>태양 전지판: 유리(부도체) – 투명 수지(부도체) – 태양 전지(반도체) – 투명 수지(부도체) – 후면 필름(부도체)</li>\n    <li>필요에 따라 유연성, 내열성, 투명성 등 물질의 다른 성질도 함께 활용한다.</li>\n  </ul>\n  <div class=\"warn\">전선에 구리를 쓰는 까닭은 전기 전도도가 가장 커서가 아니다. 전기 전도도는 은이 더 크지만 구리가 더 저렴하기 때문이다.</div>",
+   "blanks": [
+    "크다",
+    "절연",
+    "센서",
+    "은"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "자유 전자는 양(+)전하를 띤다.",
+   "answer": "×",
+   "explain": "자유 전자는 음(−)전하를 띤다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "도체는 자유 전자가 많아 전류가 잘 흐르는 물질이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "부도체는 절연체라고도 한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "순수한 규소는 이웃한 4개의 규소 원자와 공유 결합을 하고 있어 전류가 잘 흐른다.",
+   "answer": "×",
+   "explain": "순수한 규소는 전류가 잘 흐르지 않는다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "p형 반도체는 규소에 원자가 전자가 5개인 원소를 첨가한 반도체이다.",
+   "answer": "×",
+   "explain": "p형 반도체는 원자가 전자가 3개인 원소를 첨가한 반도체이다. 5개인 원소를 첨가하면 n형 반도체이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "트랜지스터에는 증폭 작용과 스위치 작용이 있다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "특정 조건에 따라 자유 전자가 생겨 전류가 흐르는 물질을 (　　　)(이)라고 하며, 그 예로 규소와 (　　　)이 있다.",
+   "answer": "반도체, 저마늄",
+   "explain": "",
+   "accept": [
+    [
+     "반도체"
+    ],
+    [
+     "저마늄"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "p형 반도체에서 공유 결합에 전자 1개가 부족하여 생긴 빈 자리를 (　　　)(이)라고 한다.",
+   "answer": "양공",
+   "explain": "",
+   "accept": [
+    [
+     "양공"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "n형 반도체와 p형 반도체를 결합하여 전류를 한 방향으로만 흐르게 하는 반도체 소자는 (　　　)이다.",
+   "answer": "다이오드",
+   "explain": "",
+   "accept": [
+    [
+     "다이오드"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "전자 기기에 주로 이용되는 도체의 전기 전도도는 은, (　　　), 금의 순으로 크다.",
+   "answer": "구리",
+   "explain": "",
+   "accept": [
+    [
+     "구리"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 물질 A~C의 전기적 성질을 나타낸 것이다. A~C는 각각 구리, 유리, 규소 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물질</th><th>전기적 성질</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>자유 전자가 많아 전류가 잘 흐른다.</td></tr>\n        <tr><td>B</td><td>자유 전자가 거의 없어 전류가 잘 흐르지 않는다.</td></tr>\n        <tr><td>C</td><td>약간의 불순물을 첨가하면 자유 전자가 생겨 전류가 흐른다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 구리이다.</p><p>ㄴ. B와 같은 성질의 물질을 절연체라고도 한다.</p><p>ㄷ. 전기 전도도는 B가 A보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 자유 전자가 많은 A는 도체인 구리이다. B는 부도체인 유리, C는 반도체인 규소이다.</p>\n    <p>ㄴ. (○) 부도체는 절연체라고도 한다.</p>\n    <p>ㄷ. (×) 도체는 전기 전도도가 크고 부도체는 전기 전도도가 매우 작다. 전기 전도도는 A가 B보다 크다.</p>",
+   "why": "전기 전도도가 \"전류가 잘 흐르는 정도\"라는 뜻임을 놓쳐 크기 비교를 거꾸로 한다.",
+   "concept": 3
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 불순물 반도체 (가)와 (나)에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 규소에 원소 X를 첨가하였더니 X의 원자가 전자 중 4개가 규소와 공유 결합을 하고 전자 1개가 남았다.</p>\n    <p>(나) 규소에 원소 Y를 첨가하였더니 공유 결합에 전자 1개가 부족하여 빈 자리 ㉠이 생겼다.</p>\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 286 140\" width=\"286\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"43.5\" cy=\"17.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"43.5\" cy=\"24.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"21.8\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"28.2\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"80.5\" cy=\"17.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"80.5\" cy=\"24.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"58.8\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"65.2\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"95.8\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"102.2\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"43.5\" cy=\"54.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"43.5\" cy=\"61.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"21.8\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"28.2\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"80.5\" cy=\"54.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"80.5\" cy=\"61.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"58.8\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"65.2\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"95.8\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"102.2\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"43.5\" cy=\"91.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"43.5\" cy=\"98.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"80.5\" cy=\"91.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"80.5\" cy=\"98.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"25\" cy=\"21\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"25\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"62\" cy=\"21\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"62\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"99\" cy=\"21\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"99\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"25\" cy=\"58\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"25\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"62\" cy=\"58\" r=\"11.5\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"62\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">X</text>\n      <circle cx=\"99\" cy=\"58\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"99\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"25\" cy=\"95\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"25\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"62\" cy=\"95\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"62\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"99\" cy=\"95\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"99\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"79\" cy=\"41\" r=\"2.6\" fill=\"#2f5fd0\"></circle>\n      <text x=\"62\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text>\n      <circle cx=\"177.5\" cy=\"17.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"177.5\" cy=\"24.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"155.8\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"162.2\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"214.5\" cy=\"17.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"214.5\" cy=\"24.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"192.8\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"199.2\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"229.8\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"236.2\" cy=\"39.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"177.5\" cy=\"54.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"177.5\" cy=\"61.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"155.8\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"162.2\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"214.5\" cy=\"54.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"192.8\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"199.2\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"229.8\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"236.2\" cy=\"76.5\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"177.5\" cy=\"91.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"177.5\" cy=\"98.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"214.5\" cy=\"91.8\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"214.5\" cy=\"98.2\" r=\"1.9\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"159\" cy=\"21\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"159\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"196\" cy=\"21\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"196\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"233\" cy=\"21\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"233\" y=\"25\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"159\" cy=\"58\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"159\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"196\" cy=\"58\" r=\"11.5\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"196\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Y</text>\n      <circle cx=\"233\" cy=\"58\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"233\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"159\" cy=\"95\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"159\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"196\" cy=\"95\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"196\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <circle cx=\"233\" cy=\"95\" r=\"11.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"233\" y=\"99\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">Si</text>\n      <line x1=\"217.5\" y1=\"64.6\" x2=\"262\" y2=\"80\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n      <circle cx=\"214.5\" cy=\"61.6\" r=\"3.2\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-dasharray=\"2 1.5\"></circle>\n      <text x=\"271\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">㉠</text>\n      <text x=\"196\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text>\n    </svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X의 원자가 전자는 5개이다.</p><p>ㄴ. (나)에 전압을 걸면 ㉠ 주위의 전자가 이동하여 ㉠을 채운다.</p><p>ㄷ. 순수한 규소는 (가)와 (나)보다 전류가 잘 흐르지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 4개가 공유 결합을 하고 1개가 남았으므로 X의 원자가 전자는 4 + 1 = 5개이다. (가)는 n형 반도체이다.</p>\n    <p>ㄴ. (○) ㉠은 양공이다. 전압을 걸면 양공 주위의 전자가 이동하여 양공을 채우고, 전자가 이동한 자리에 또 다른 양공이 생기면서 전류가 흐른다.</p>\n    <p>ㄷ. (○) 순수한 규소는 이웃한 4개의 규소 원자와 공유 결합을 하고 있어 전류가 잘 흐르지 않는다. 불순물을 첨가하면 전류가 잘 흐르는 불순물 반도체가 된다.</p>",
+   "why": "n형과 p형을 원자가 전자 수(5개, 3개)로 구분하지 않고 이름만 외워 ㄱ에서 막힌다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 반도체 소자 (가)~(다)의 특징을 나타낸 것이다. (가)~(다)는 각각 다이오드, 트랜지스터, 집적 회로 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>소자</th><th>특징</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>n형 반도체와 p형 반도체를 결합한 소자로, 전류를 한 방향으로만 흐르게 한다.</td></tr>\n        <tr><td>(나)</td><td>n형 반도체와 p형 반도체를 복합적으로 결합한 소자로, 크기와 소비 전력이 매우 작다.</td></tr>\n        <tr><td>(다)</td><td>다양한 반도체 소자의 회로를 하나의 기판 위에 정밀하게 만든 소자이다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 약한 전류와 전압을 크게 하는 증폭 작용을 한다.</p><p>ㄴ. (나)는 교류를 직류로 바꾸는 전자 부품에 이용되는 다이오드이다.</p><p>ㄷ. (다)는 데이터를 처리하거나 저장하는 디지털 기기에 이용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 다이오드이다. 증폭 작용은 트랜지스터의 기능이다.</p>\n    <p>ㄴ. (×) (나)는 트랜지스터이다. 교류를 직류로 바꾸는 전자 부품에 이용되는 것은 다이오드인 (가)이다.</p>\n    <p>ㄷ. (○) (다)는 집적 회로이다. 회로 사이의 거리가 짧아 신호를 빠르게 전달할 수 있어 데이터를 처리하거나 저장하는 디지털 기기에 이용된다.</p>",
+   "why": "다이오드와 트랜지스터 모두 n형·p형 반도체를 결합한 것이라 기능을 서로 바꿔 기억한다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "표는 터치스크린을 이루는 층을 바깥쪽부터 차례대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>층</th><th>소재</th><th>전기적 성질에 따른 구분</th></tr></thead>\n      <tbody>\n        <tr><td>1</td><td>강화 유리</td><td>부도체</td></tr>\n        <tr><td>2</td><td>필름 접착제</td><td>부도체</td></tr>\n        <tr><td>3</td><td>투명 전극</td><td>반도체</td></tr>\n        <tr><td>4</td><td>유리</td><td>부도체</td></tr>\n        <tr><td>5</td><td>투명 전극</td><td>반도체</td></tr>\n        <tr><td>6</td><td>보호 필름</td><td>부도체</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 강화 유리에는 자유 전자가 거의 없다.</p><p>ㄴ. 투명 전극은 전기 전도도가 매우 작아 전기 절연 소재로 쓰인 것이다.</p><p>ㄷ. 터치스크린에는 전기적 성질이 서로 다른 소재가 함께 이용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 강화 유리는 부도체이고, 부도체는 자유 전자가 거의 없다.</p>\n    <p>ㄴ. (×) 투명 전극은 반도체이다. 전기 전도도가 매우 작아 절연 소재로 쓰이는 것은 부도체이다.</p>\n    <p>ㄷ. (○) 부도체와 반도체가 함께 이용된다.</p>",
+   "why": "표의 구분을 확인하지 않고 \"유리와 붙어 있으니 부도체\"라고 짐작한다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 전자 기기에 주로 이용되는 도체 A~C에 대한 자료이다. A~C는 각각 금, 은, 구리 중 하나이다.",
+   "body": "<div class=\"box\">\n    <p>• 전기 전도도는 A &gt; B &gt; C이다.</p>\n    <p>• B는 A보다 가격이 저렴하여 전선에 널리 이용된다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 은이다.</p><p>ㄴ. C는 구리이다.</p><p>ㄷ. B를 전선에 이용하는 까닭은 A~C 중 전기 전도도가 가장 크기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 전기 전도도는 은 &gt; 구리 &gt; 금이므로 A는 은, B는 구리, C는 금이다.</p>\n    <p>ㄴ. (×) C는 금이다.</p>\n    <p>ㄷ. (×) 전기 전도도가 가장 큰 것은 A(은)이다. B(구리)는 은보다 가격이 저렴하여 전선에 이용된다.</p>",
+   "why": "전선에 쓰이는 구리가 전기 전도도도 가장 크다고 생각한다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림과 같이 전지, 전구, 막대를 연결하여 회로를 만들었다. 표는 P와 Q 사이에 막대 A, B를 각각 연결했을 때 전구의 상태를 나타낸 것이다. A와 B는 각각 도체와 부도체 중 하나이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 270 146\" width=\"270\" xmlns=\"http://www.w3.org/2000/svg\">\n        <polyline points=\"85,34 30,34 30,112 124,112\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></polyline>\n        <polyline points=\"134,112 240,112 240,34 185,34\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></polyline>\n        <line x1=\"124\" y1=\"99\" x2=\"124\" y2=\"125\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line>\n        <line x1=\"134\" y1=\"105\" x2=\"134\" y2=\"119\" stroke=\"#1c1f26\" stroke-width=\"3.2\" stroke-linecap=\"round\"></line>\n        <text x=\"118\" y=\"141\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">(+)극</text>\n        <text x=\"140\" y=\"141\" font-size=\"11\" text-anchor=\"start\" fill=\"#1c1f26\">(−)극</text>\n        <rect x=\"85\" y=\"23\" width=\"100\" height=\"22\" rx=\"3\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n        <text x=\"135\" y=\"38\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">막대</text>\n        <circle cx=\"85\" cy=\"34\" r=\"2.6\" fill=\"#1c1f26\"></circle>\n        <circle cx=\"185\" cy=\"34\" r=\"2.6\" fill=\"#1c1f26\"></circle>\n        <text x=\"85\" y=\"15\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text>\n        <text x=\"185\" y=\"15\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Q</text>\n        <circle cx=\"240\" cy=\"73\" r=\"10\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n        <line x1=\"234\" y1=\"67\" x2=\"246\" y2=\"79\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n        <line x1=\"234\" y1=\"79\" x2=\"246\" y2=\"67\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n        <text x=\"224\" y=\"77\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">전구</text>\n        <text x=\"129\" y=\"92\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">전지</text>\n      </svg>\n    </div>\n    <table>\n      <thead><tr><th>연결한 막대</th><th>전구</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>켜진다.</td></tr>\n        <tr><td>B</td><td>켜지지 않는다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 자유 전자는 A에 B보다 많다.</p><p>ㄴ. A를 연결했을 때 A의 자유 전자는 P에서 Q 쪽으로 이동한다.</p><p>ㄷ. B의 전자는 원자에 속박되어 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 전구가 켜진 A는 전류가 잘 흐르는 도체이고, B는 부도체이다. 도체는 자유 전자가 많고 부도체는 자유 전자가 거의 없다.</p><p>ㄴ. (×) 자유 전자는 음(−)전하를 띠므로 전지의 (+)극 쪽으로 이동한다. P가 (+)극에 연결되어 있으므로 자유 전자는 Q에서 P 쪽으로 이동한다.</p><p>ㄷ. (○) 부도체의 전자는 원자에 속박되어 있어 자유롭게 이동하지 못한다.</p>",
+   "why": "그림에서 P와 Q가 전지의 어느 극에 연결되어 있는지 확인하지 않고 자유 전자의 이동 방향을 정한다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 반도체 소자를 만드는 과정에 대한 설명이다.",
+   "body": "<div class=\"box\">\n    <p>• 지각에서 두 번째로 많은 원소 ㉠을 녹여 기둥을 만든다.</p>\n    <p>• 이 기둥을 얇게 잘라 원판 모양의 ㉡을 만든다.</p>\n    <p>• ㉡ 위에 자외선으로 전자 회로를 구현하여 반도체 소자를 만든다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉡은 다이오드이다.</p><p>ㄴ. ㉠의 원자가 전자는 4개이다.</p><p>ㄷ. 순수한 ㉠은 자유 전자가 많아 불순물을 첨가하지 않아도 전류가 잘 흐른다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>㉠은 규소, ㉡은 웨이퍼이다.</p>\n    <p>ㄱ. (×) ㉡은 웨이퍼이다. 다이오드는 웨이퍼 위에 전자 회로를 구현하여 만든 반도체 소자 중 하나이다.</p><p>ㄴ. (○) 규소는 원자가 전자가 4개로, 이웃한 4개의 규소 원자와 공유 결합을 한다.</p><p>ㄷ. (×) 순수한 규소는 공유 결합을 하고 있어 전류가 잘 흐르지 않는다. 약간의 불순물을 첨가해야 전류가 잘 흐르는 불순물 반도체가 된다.</p>",
+   "why": "재료(규소), 중간 단계(웨이퍼), 완성된 부품(반도체 소자)을 구분하지 않고 한 덩어리로 기억한다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 어느 전자 기기에 들어 있는 반도체 소자 (가)~(다)의 특징을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>소자</th><th>특징</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>전류를 한 방향으로만 흐르게 하여 교류를 직류로 바꾸는 데 이용된다.</td></tr>\n        <tr><td>(나)</td><td>갈륨, 비소, 인, 질소 등을 이용하여 만들며, 첨가하는 원소에 따라 방출하는 빛의 색이 다르다.</td></tr>\n        <tr><td>(다)</td><td>마이크로프로세서, 메모리, 입출력 장치 등을 하나의 칩으로 만들어 정해진 기능을 수행한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 n형 반도체와 p형 반도체를 결합하여 만든다.</p><p>ㄴ. (나)를 이용하면 빛의 3원색을 구현할 수 있다.</p><p>ㄷ. (다)는 집적 회로 형태의 반도체 소자이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>(가)는 다이오드, (나)는 발광 다이오드(LED), (다)는 마이크로컨트롤러(MCU)이다.</p>\n    <p>ㄱ. (○) 다이오드는 n형 반도체와 p형 반도체를 결합한 반도체 소자이다.</p><p>ㄴ. (○) 발광 다이오드(LED)는 첨가하는 원소에 따라 방출하는 빛의 색이 달라 빛의 3원색을 구현할 수 있다.</p><p>ㄷ. (○) 반도체 소자는 개별 부품 형태의 다이오드와 트랜지스터, 집적 회로 형태의 마이크로프로세서와 마이크로컨트롤러(MCU) 등으로 구분된다.</p>",
+   "why": "마이크로컨트롤러(MCU)를 반도체 소자가 아닌 별개의 장치로 생각하여 ㄷ을 틀렸다고 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 원소 X~Z의 원자가 전자 수를, 자료는 X~Z로 만든 반도체 (가)~(다)를 나타낸 것이다. Y는 지각에서 두 번째로 많은 원소이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>원소</th><th>X</th><th>Y</th><th>Z</th></tr></thead>\n      <tbody>\n        <tr><td>원자가 전자 수</td><td><i>n</i> − 1</td><td><i>n</i></td><td><i>n</i> + 1</td></tr>\n      </tbody>\n    </table>\n    <p>(가) Y만으로 이루어진 반도체</p>\n    <p>(나) Y에 X를 약간 첨가한 반도체</p>\n    <p>(다) Y에 Z를 약간 첨가한 반도체</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)에는 양공이 생긴다.</p><p>ㄴ. (다)에서 Z의 원자가 전자는 모두 Y와 공유 결합을 한다.</p><p>ㄷ. 전압을 걸 때 전류는 (가)가 (다)보다 잘 흐른다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>지각에서 두 번째로 많은 원소 Y는 규소이므로 <i>n</i> = 4이다. X의 원자가 전자는 3개, Z의 원자가 전자는 5개이다.</p>\n    <p>ㄱ. (○) (나)는 규소에 원자가 전자가 3개인 원소를 첨가한 p형 반도체이다. 공유 결합에 전자 1개가 부족하여 양공이 생긴다.</p><p>ㄴ. (×) (다)는 n형 반도체이다. Z의 원자가 전자 5개 중 4개가 규소와 공유 결합을 하고 1개가 남는다.</p><p>ㄷ. (×) (가)는 순수 반도체로 전류가 잘 흐르지 않는다. (다)는 전압을 걸면 여분의 전자가 자유 전자가 되어 전류가 흐른다. 전류는 (다)가 (가)보다 잘 흐른다.</p>",
+   "why": "Y가 규소라는 단서에서 <i>n</i> = 4를 먼저 구하지 않고, X와 Z 중 어느 것이 n형을 만드는지 짐작으로 정한다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 전자 제품에 이용되는 소재 (가)~(라)의 활용과 그 활용에 이용된 성질을 나타낸 것이다. (가)~(라)는 각각 금, 고무, 세라믹, 유리 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>소재</th><th>활용</th><th>이용된 성질</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>고성능 마이크로프로세서</td><td>부식이 적고 얇게 가공하기 쉽다.</td></tr>\n        <tr><td>(나)</td><td>전선의 외피</td><td>습기와 화학 물질에 대한 저항성이 우수하고 유연성이 있다.</td></tr>\n        <tr><td>(다)</td><td>고전압 전기 분야의 절연체</td><td>고온을 견딜 수 있다.</td></tr>\n        <tr><td>(라)</td><td>디스플레이, 센서 등의 보호막</td><td>투명도가 높다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 은, 구리보다 전기 전도도가 크다.</p><p>ㄴ. (나)와 (다)는 모두 전기 전도도가 매우 작다.</p><p>ㄷ. (라)는 터치스크린과 태양 전지판에서 부도체로 이용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>(가)는 금, (나)는 고무, (다)는 세라믹, (라)는 유리이다.</p>\n    <p>ㄱ. (×) 전자 기기에 주로 이용되는 도체의 전기 전도도는 은 &gt; 구리 &gt; 금이다. 금은 부식이 적고 얇게 가공하기 쉬워 고성능 마이크로프로세서에 이용된다.</p><p>ㄴ. (○) 고무와 세라믹은 부도체이다. 부도체는 전기 전도도가 매우 작아 전기 절연 소재로 활용된다.</p><p>ㄷ. (○) 터치스크린의 강화 유리와 유리, 태양 전지판의 유리는 모두 부도체로 이용된다.</p>",
+   "why": "고성능 부품에 쓰이는 금이 전기 전도도도 가장 크다고 생각한다. 소재는 전기적 성질과 다른 성질을 함께 보고 고른다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 물질 A와 B를 각각 전원에 연결했을 때 물질 속의 모습을 모형으로 나타낸 것이다. A와 B는 도체와 부도체를 순서 없이 나타낸 것이고, ㉠과 ㉡은 전원의 (+)극과 (−)극을 순서 없이 나타낸 것이다. 화살표는 전자의 이동 방향이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 318 228\" width=\"318\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x10_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"40\" y=\"24\" width=\"236\" height=\"64\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><path d=\"M22 56H40M276 56H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"66\" cy=\"56\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"66\" cy=\"56\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"112\" cy=\"56\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"112\" cy=\"56\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"158\" cy=\"56\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"158\" cy=\"56\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"204\" cy=\"56\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"204\" cy=\"56\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"250\" cy=\"56\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"250\" cy=\"56\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"78\" cy=\"34\" r=\"3.6\" fill=\"#1c1f26\"></circle><path d=\"M84 34H97\" stroke=\"#1c1f26\" stroke-width=\"1.4\" marker-end=\"url(#x10_11)\"></path><circle cx=\"124\" cy=\"78\" r=\"3.6\" fill=\"#1c1f26\"></circle><path d=\"M130 78H143\" stroke=\"#1c1f26\" stroke-width=\"1.4\" marker-end=\"url(#x10_11)\"></path><circle cx=\"170\" cy=\"34\" r=\"3.6\" fill=\"#1c1f26\"></circle><path d=\"M176 34H189\" stroke=\"#1c1f26\" stroke-width=\"1.4\" marker-end=\"url(#x10_11)\"></path><circle cx=\"216\" cy=\"78\" r=\"3.6\" fill=\"#1c1f26\"></circle><path d=\"M222 78H235\" stroke=\"#1c1f26\" stroke-width=\"1.4\" marker-end=\"url(#x10_11)\"></path><circle cx=\"52\" cy=\"78\" r=\"3.6\" fill=\"#1c1f26\"></circle><path d=\"M58 78H71\" stroke=\"#1c1f26\" stroke-width=\"1.4\" marker-end=\"url(#x10_11)\"></path><text x=\"158\" y=\"17\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"12\" y=\"61\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"305\" y=\"61\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><rect x=\"40\" y=\"120\" width=\"236\" height=\"64\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><path d=\"M22 152H40M276 152H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"66\" cy=\"152\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"66\" cy=\"152\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"51\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"81\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"112\" cy=\"152\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"112\" cy=\"152\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"97\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"127\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"158\" cy=\"152\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"158\" cy=\"152\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"143\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"173\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"204\" cy=\"152\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"204\" cy=\"152\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"189\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"219\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"250\" cy=\"152\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"250\" cy=\"152\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"235\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><circle cx=\"265\" cy=\"152\" r=\"3.6\" fill=\"#1c1f26\"></circle><text x=\"158\" y=\"113\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"12\" y=\"157\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"305\" y=\"157\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><circle cx=\"84\" cy=\"208\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"84\" cy=\"208\" r=\"5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"104\" y=\"213\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">원자</text><circle cx=\"188\" cy=\"208\" r=\"3.6\" fill=\"#1c1f26\"></circle><text x=\"198\" y=\"213\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전자</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉡은 (+)극이다.</p><p>ㄴ. B는 전자가 없어 전류가 잘 흐르지 않는다.</p><p>ㄷ. 구리의 전기적 성질은 A보다 B에 가깝다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>A는 자유 전자가 많은 도체, B는 전자가 원자에 속박된 부도체이다.</p><p>ㄱ. (○) A에서 자유 전자가 ㉡ 쪽으로 이동한다. 자유 전자는 음(−)전하를 띠어 (+)극 쪽으로 이동하므로 ㉡은 (+)극이다.</p><p>ㄴ. (×) B에도 전자가 있다. 전자가 원자에 속박되어 있어 자유롭게 이동하지 못하므로 전류가 잘 흐르지 않는다.</p><p>ㄷ. (×) 구리는 자유 전자가 많은 도체이므로 전기적 성질이 A에 가깝다.</p>",
+   "why": "부도체에는 전자가 없다고 생각한다. 부도체에도 전자는 있지만 원자에 속박되어 있다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "다음은 물질의 전기적 성질에 대한 수업 시간의 대화이다.",
+   "body": "<div class=\"box\"><p>교사: 물질은 자유 전자의 이동에 따라 도체, 부도체, 반도체로 구분합니다. 자유 전자와 세 물질의 특징을 이야기해 봅시다.</p><p>학생 A: 자유 전자는 원자핵의 전기력에 의해 원자에 속박된 전자예요.</p><p>학생 B: 유리에 전류가 잘 흐르지 않는 것은 자유 전자가 거의 없기 때문이에요.</p><p>학생 C: 저마늄에 에너지를 가하면 전류가 흐를 수 있어요.</p></div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "B",
+    "A, C",
+    "B, C",
+    "A, B, C"
+   ],
+   "answer": 4,
+   "solution": "<p>A. (×) 자유 전자는 원자들이 결합할 때 원자에서 떨어져 나와 물질 내를 자유롭게 이동하는 전자이다.</p><p>B. (○) 유리는 부도체이다. 부도체에는 자유 전자가 거의 없어 전류가 잘 흐르지 않는다.</p><p>C. (○) 저마늄은 반도체이다. 반도체는 약간의 불순물을 첨가하거나 에너지를 가하면 전류가 흐른다.</p>",
+   "why": "물질 속의 모든 전자를 자유 전자라고 생각한다. 원자에 속박되지 않고 물질 내를 이동하는 전자만 자유 전자이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": true,
+   "stem": "그림은 규소에 어떤 원소를 약간 첨가하여 만든 불순물 반도체에 전압을 걸었을 때, 한 줄로 늘어선 자리에서 전자와 양공의 위치를 시간 순서대로 간단히 나타낸 모형이다. 양공은 바로 옆에 있는 전자가 이동하여 채운다. ㉠과 ㉡은 전원의 (+)극과 (−)극을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 184\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"96\" y=\"17\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠ 쪽</text><text x=\"236\" y=\"17\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡ 쪽</text><rect x=\"76\" y=\"27\" width=\"180\" height=\"30\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"48\" y=\"47\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">처음</text><circle cx=\"96\" cy=\"42\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"131\" cy=\"42\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"166\" cy=\"42\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"201\" cy=\"42\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"></circle><circle cx=\"236\" cy=\"42\" r=\"8\" fill=\"#1c1f26\"></circle><rect x=\"76\" y=\"67\" width=\"180\" height=\"30\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"48\" y=\"87\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">잠시 후</text><circle cx=\"96\" cy=\"82\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"131\" cy=\"82\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"166\" cy=\"82\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"></circle><circle cx=\"201\" cy=\"82\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"236\" cy=\"82\" r=\"8\" fill=\"#1c1f26\"></circle><rect x=\"76\" y=\"107\" width=\"180\" height=\"30\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"48\" y=\"127\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">그 후</text><circle cx=\"96\" cy=\"122\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"131\" cy=\"122\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"></circle><circle cx=\"166\" cy=\"122\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"201\" cy=\"122\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"236\" cy=\"122\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"96\" cy=\"166\" r=\"8\" fill=\"#1c1f26\"></circle><text x=\"110\" y=\"171\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전자</text><circle cx=\"196\" cy=\"166\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"></circle><text x=\"210\" y=\"171\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">양공</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 양공을 채우는 전자는 ㉡ 쪽으로 이동한다.</p><p>ㄴ. ㉠은 (+)극이다.</p><p>ㄷ. 첨가한 원소의 원자가 전자는 3개이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>양공이 생겨 전류가 흐르는 p형 반도체이다.</p><p>ㄱ. (○) 양공의 위치가 ㉠ 쪽으로 한 자리씩 옮겨 갔다. 양공의 왼쪽에 있던 전자가 오른쪽인 ㉡ 쪽으로 이동하여 양공을 채우고, 전자가 있던 자리에 또 다른 양공이 생겼기 때문이다.</p><p>ㄴ. (×) 전자는 음(−)전하를 띠므로 (+)극 쪽으로 이동한다. 전자가 ㉡ 쪽으로 이동하였으므로 ㉡이 (+)극, ㉠이 (−)극이다.</p><p>ㄷ. (○) 양공은 공유 결합에 전자 1개가 부족하여 생긴 빈자리이다. 규소에 원자가 전자가 3개인 원소를 첨가하면 양공이 생긴다.</p>",
+   "why": "양공이 옮겨 가는 방향과 전자가 이동하는 방향을 같다고 생각한다. 전자가 이동하면 전자가 있던 자리가 새로운 양공이 되므로 두 방향은 서로 반대이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 순수한 규소에 원소를 한 가지씩 약간 첨가하여 만든 불순물 반도체 A~C에 대한 자료이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>반도체</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>첨가한 원소</td><td>인</td><td>알루미늄</td><td>비소</td></tr><tr><td>첨가한 원소의 원자가 전자 수</td><td>5</td><td>3</td><td>㉠</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 5이다.</p><p>ㄴ. A와 B를 결합하면 다이오드를 만들 수 있다.</p><p>ㄷ. C에 전압을 걸면 공유 결합을 하고 남은 전자가 자유 전자가 되어 전류가 흐른다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>A와 C는 n형 반도체, B는 p형 반도체이다.</p><p>ㄱ. (○) 비소의 원자가 전자는 인과 같이 5개이다.</p><p>ㄴ. (○) A는 n형 반도체, B는 p형 반도체이다. 다이오드는 n형 반도체와 p형 반도체를 결합하여 만든다.</p><p>ㄷ. (○) C는 n형 반도체이다. 비소의 원자가 전자 5개 중 4개가 규소와 공유 결합을 하고 남은 1개가 자유 전자가 된다.</p>",
+   "why": "첨가한 원소가 다르면 반도체의 종류도 모두 다르다고 생각한다. 인과 비소처럼 원자가 전자가 5개인 원소를 첨가하면 모두 n형 반도체가 된다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "반도체에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "반도체 소자는 초기에 저마늄으로 만들었으나 현재는 규소로 만든다.",
+    "양공은 원자에서 떨어져 나와 물질 속을 이동하는 전자이다.",
+    "웨이퍼는 규소를 녹여 만든 기둥을 얇게 잘라 만든 원판이다.",
+    "순수한 규소에서 규소 원자는 이웃한 4개의 규소 원자와 공유 결합을 한다.",
+    "규소에 갈륨을 약간 첨가하면 p형 반도체가 된다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 양공은 전자가 아니라 공유 결합에서 전자가 부족하여 생긴 빈자리이다. 양(+)전하를 띤 입자처럼 행동한다.</p><p>① 현재는 지각에서 두 번째로 많은 규소로 반도체 소자를 만든다.</p><p>③ 웨이퍼 위에 자외선으로 전자 회로를 구현하여 반도체 소자를 만든다.</p><p>④ 규소의 원자가 전자는 4개이다.</p><p>⑤ 갈륨의 원자가 전자는 3개이므로 양공이 생겨 p형 반도체가 된다.</p>",
+   "why": "양공을 자유 전자와 같은 것으로 생각한다. 양공은 전자의 빈자리이고, 자유 전자는 물질 내를 이동하는 전자이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "그림은 반도체 소자 A와 B에 각각 전류를 흐르게 했을 때, 소자를 지나기 전과 지난 후의 전류를 시간에 따라 간단히 나타낸 것이다. A와 B는 다이오드와 트랜지스터를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 318 206\" width=\"318\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x10_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><text x=\"54\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">지나기 전</text><text x=\"258\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">지난 후</text><path d=\"M8 94V28\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><path d=\"M8 62H106\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><text x=\"13\" y=\"32\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전류</text><text x=\"108\" y=\"56\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><path d=\"M8.0 62.0L9.0 59.0L10.0 56.1L11.0 53.3L12.0 50.7L13.0 48.4L14.0 46.4L15.0 44.7L16.0 43.4L17.0 42.5L18.0 42.1L19.0 42.1L20.0 42.5L21.0 43.4L22.0 44.7L23.0 46.4L24.0 48.4L25.0 50.7L26.0 53.3L27.0 56.1L28.0 59.0L29.0 62.0L30.0 65.0L31.0 67.9L32.0 70.7L33.0 73.3L34.0 75.6L35.0 77.6L36.0 79.3L37.0 80.6L38.0 81.5L39.0 81.9L40.0 81.9L41.0 81.5L42.0 80.6L43.0 79.3L44.0 77.6L45.0 75.6L46.0 73.3L47.0 70.7L48.0 67.9L49.0 65.0L50.0 62.0L51.0 59.0L52.0 56.1L53.0 53.3L54.0 50.7L55.0 48.4L56.0 46.4L57.0 44.7L58.0 43.4L59.0 42.5L60.0 42.1L61.0 42.1L62.0 42.5L63.0 43.4L64.0 44.7L65.0 46.4L66.0 48.4L67.0 50.7L68.0 53.3L69.0 56.1L70.0 59.0L71.0 62.0L72.0 65.0L73.0 67.9L74.0 70.7L75.0 73.3L76.0 75.6L77.0 77.6L78.0 79.3L79.0 80.6L80.0 81.5L81.0 81.9L82.0 81.9L83.0 81.5L84.0 80.6L85.0 79.3L86.0 77.6L87.0 75.6L88.0 73.3L89.0 70.7L90.0 67.9L91.0 65.0L92.0 62.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\"></path><path d=\"M112 62H130M186 62H202\" stroke=\"#1c1f26\" stroke-width=\"1.5\" marker-end=\"url(#x10_16)\"></path><rect x=\"134\" y=\"44\" width=\"50\" height=\"36\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"159\" y=\"67\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><path d=\"M212 94V28\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><path d=\"M212 62H310\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><text x=\"217\" y=\"32\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전류</text><text x=\"312\" y=\"56\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><path d=\"M212.0 62.0L213.0 59.0L214.0 56.1L215.0 53.3L216.0 50.7L217.0 48.4L218.0 46.4L219.0 44.7L220.0 43.4L221.0 42.5L222.0 42.1L223.0 42.1L224.0 42.5L225.0 43.4L226.0 44.7L227.0 46.4L228.0 48.4L229.0 50.7L230.0 53.3L231.0 56.1L232.0 59.0L233.0 62.0L234.0 62.0L235.0 62.0L236.0 62.0L237.0 62.0L238.0 62.0L239.0 62.0L240.0 62.0L241.0 62.0L242.0 62.0L243.0 62.0L244.0 62.0L245.0 62.0L246.0 62.0L247.0 62.0L248.0 62.0L249.0 62.0L250.0 62.0L251.0 62.0L252.0 62.0L253.0 62.0L254.0 62.0L255.0 59.0L256.0 56.1L257.0 53.3L258.0 50.7L259.0 48.4L260.0 46.4L261.0 44.7L262.0 43.4L263.0 42.5L264.0 42.1L265.0 42.1L266.0 42.5L267.0 43.4L268.0 44.7L269.0 46.4L270.0 48.4L271.0 50.7L272.0 53.3L273.0 56.1L274.0 59.0L275.0 62.0L276.0 62.0L277.0 62.0L278.0 62.0L279.0 62.0L280.0 62.0L281.0 62.0L282.0 62.0L283.0 62.0L284.0 62.0L285.0 62.0L286.0 62.0L287.0 62.0L288.0 62.0L289.0 62.0L290.0 62.0L291.0 62.0L292.0 62.0L293.0 62.0L294.0 62.0L295.0 62.0L296.0 62.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\"></path><path d=\"M8 190V124\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><path d=\"M8 158H106\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><text x=\"13\" y=\"128\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전류</text><text x=\"108\" y=\"152\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><path d=\"M8.0 158.0L9.0 157.1L10.0 156.2L11.0 155.4L12.0 154.6L13.0 153.9L14.0 153.3L15.0 152.8L16.0 152.4L17.0 152.2L18.0 152.0L19.0 152.0L20.0 152.2L21.0 152.4L22.0 152.8L23.0 153.3L24.0 153.9L25.0 154.6L26.0 155.4L27.0 156.2L28.0 157.1L29.0 158.0L30.0 158.9L31.0 159.8L32.0 160.6L33.0 161.4L34.0 162.1L35.0 162.7L36.0 163.2L37.0 163.6L38.0 163.8L39.0 164.0L40.0 164.0L41.0 163.8L42.0 163.6L43.0 163.2L44.0 162.7L45.0 162.1L46.0 161.4L47.0 160.6L48.0 159.8L49.0 158.9L50.0 158.0L51.0 157.1L52.0 156.2L53.0 155.4L54.0 154.6L55.0 153.9L56.0 153.3L57.0 152.8L58.0 152.4L59.0 152.2L60.0 152.0L61.0 152.0L62.0 152.2L63.0 152.4L64.0 152.8L65.0 153.3L66.0 153.9L67.0 154.6L68.0 155.4L69.0 156.2L70.0 157.1L71.0 158.0L72.0 158.9L73.0 159.8L74.0 160.6L75.0 161.4L76.0 162.1L77.0 162.7L78.0 163.2L79.0 163.6L80.0 163.8L81.0 164.0L82.0 164.0L83.0 163.8L84.0 163.6L85.0 163.2L86.0 162.7L87.0 162.1L88.0 161.4L89.0 160.6L90.0 159.8L91.0 158.9L92.0 158.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\"></path><path d=\"M112 158H130M186 158H202\" stroke=\"#1c1f26\" stroke-width=\"1.5\" marker-end=\"url(#x10_16)\"></path><rect x=\"134\" y=\"140\" width=\"50\" height=\"36\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"159\" y=\"163\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><path d=\"M212 190V124\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><path d=\"M212 158H310\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-end=\"url(#x10_16)\"></path><text x=\"217\" y=\"128\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전류</text><text x=\"312\" y=\"152\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><path d=\"M212.0 158.0L213.0 154.7L214.0 151.5L215.0 148.5L216.0 145.6L217.0 143.0L218.0 140.8L219.0 138.9L220.0 137.5L221.0 136.6L222.0 136.1L223.0 136.1L224.0 136.6L225.0 137.5L226.0 138.9L227.0 140.8L228.0 143.0L229.0 145.6L230.0 148.5L231.0 151.5L232.0 154.7L233.0 158.0L234.0 161.3L235.0 164.5L236.0 167.5L237.0 170.4L238.0 173.0L239.0 175.2L240.0 177.1L241.0 178.5L242.0 179.4L243.0 179.9L244.0 179.9L245.0 179.4L246.0 178.5L247.0 177.1L248.0 175.2L249.0 173.0L250.0 170.4L251.0 167.5L252.0 164.5L253.0 161.3L254.0 158.0L255.0 154.7L256.0 151.5L257.0 148.5L258.0 145.6L259.0 143.0L260.0 140.8L261.0 138.9L262.0 137.5L263.0 136.6L264.0 136.1L265.0 136.1L266.0 136.6L267.0 137.5L268.0 138.9L269.0 140.8L270.0 143.0L271.0 145.6L272.0 148.5L273.0 151.5L274.0 154.7L275.0 158.0L276.0 161.3L277.0 164.5L278.0 167.5L279.0 170.4L280.0 173.0L281.0 175.2L282.0 177.1L283.0 178.5L284.0 179.4L285.0 179.9L286.0 179.9L287.0 179.4L288.0 178.5L289.0 177.1L290.0 175.2L291.0 173.0L292.0 170.4L293.0 167.5L294.0 164.5L295.0 161.3L296.0 158.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\"></path></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 전류의 흐름을 조절하는 스위치 작용에 이용되는 트랜지스터이다.</p><p>ㄴ. B는 n형 반도체와 p형 반도체를 복합적으로 결합하여 만든다.</p><p>ㄷ. A는 교류를 직류로 바꾸는 전자 부품에 이용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 다이오드, B는 트랜지스터이다.</p><p>ㄱ. (×) A를 지난 전류는 한 방향으로만 흐르므로 A는 다이오드이다.</p><p>ㄴ. (○) 전류를 크게 한 B는 증폭 작용을 하는 트랜지스터이다. 트랜지스터는 n형 반도체와 p형 반도체를 복합적으로 결합하여 만든다.</p><p>ㄷ. (○) 다이오드는 전류를 한 방향으로만 흐르게 하므로 교류를 직류로 바꾸는 데 이용된다.</p>",
+   "why": "전류가 변하면 모두 증폭이라고 생각한다. 한쪽 방향의 전류만 남으면 다이오드, 전류가 커지면 트랜지스터의 증폭 작용이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "그림은 집적 회로, 트랜지스터, 발광 다이오드(LED)를 특징에 따라 구분하는 과정을 나타낸 것이다. A~C는 이 세 가지 반도체 소자를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 208\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x10_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"8\" y=\"8\" width=\"196\" height=\"46\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"106\" y=\"27\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">다양한 소자의 회로를</text><text x=\"106\" y=\"45\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">하나의 기판 위에 만든 것인가?</text><rect x=\"8\" y=\"92\" width=\"196\" height=\"46\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"106\" y=\"111\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전류가 흐를 때 빛을 방출하여</text><text x=\"106\" y=\"129\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">빛의 3원색 구현에 쓰이는가?</text><rect x=\"258\" y=\"16\" width=\"44\" height=\"30\" rx=\"15\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"280\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><rect x=\"258\" y=\"100\" width=\"44\" height=\"30\" rx=\"15\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"280\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><rect x=\"84\" y=\"170\" width=\"44\" height=\"30\" rx=\"15\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"106\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><path d=\"M204 31H256\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x10_17)\"></path><path d=\"M204 115H256\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x10_17)\"></path><path d=\"M106 54V90\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x10_17)\"></path><path d=\"M106 138V168\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x10_17)\"></path><text x=\"229\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">예</text><text x=\"229\" y=\"108\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">예</text><text x=\"114\" y=\"77\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><text x=\"114\" y=\"158\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 회로 사이의 거리가 짧아 신호를 빠르게 전달한다.</p><p>ㄴ. B는 갈륨, 비소, 인, 질소 등을 이용하여 만든다.</p><p>ㄷ. C는 전류를 한 방향으로만 흐르게 하는 것이 주된 기능이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>A는 집적 회로, B는 발광 다이오드(LED), C는 트랜지스터이다.</p><p>ㄱ. (○) A는 집적 회로이다. 하나의 기판 위에 회로를 정밀하게 만들어 회로 사이의 거리가 짧으므로 신호를 빠르게 전달한다.</p><p>ㄴ. (○) B는 발광 다이오드(LED)이다. 갈륨, 비소, 인, 질소 등을 이용하며, 첨가하는 원소에 따라 방출하는 빛의 색이 다르다.</p><p>ㄷ. (×) C는 트랜지스터이다. 트랜지스터의 기능은 증폭 작용과 스위치 작용이다. 전류를 한 방향으로만 흐르게 하는 것은 다이오드의 기능이다.</p>",
+   "why": "트랜지스터와 다이오드의 기능을 바꾸어 기억한다. 트랜지스터는 증폭과 스위치, 다이오드는 전류를 한 방향으로만 흐르게 하는 기능을 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "다음은 전자 기기에 이용되는 반도체 소자 (가)~(다)에 대한 설명이다. (가)~(다)는 마이크로컨트롤러(MCU), 마이크로프로세서, 유기 발광 다이오드(OLED)를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가) 물질 자체에서 빛을 내며, 얇고 가벼워 휘어지는 디스플레이에 이용된다.</p><p>(나) 컴퓨터의 중앙 처리 장치로, 제어 장치와 연산 장치 등을 하나로 집적한 회로이다.</p><p>(다) 하나의 칩으로 만들어져 정해진 기능을 수행하는 컴퓨터이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 마이크로컨트롤러이다.</p><p>ㄴ. (다)에는 메모리와 입출력 장치가 포함되어 있다.</p><p>ㄷ. (나)와 (다)는 모두 다이오드와 같은 개별 부품 형태의 반도체 소자이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>(가)는 유기 발광 다이오드(OLED), (나)는 마이크로프로세서, (다)는 마이크로컨트롤러(MCU)이다.</p><p>ㄱ. (×) 물질 자체에서 빛을 내는 (가)는 유기 발광 다이오드(OLED)이다.</p><p>ㄴ. (○) (다)는 마이크로컨트롤러이다. 마이크로프로세서, 메모리, 입출력 장치 등을 하나의 칩으로 만든 것이다.</p><p>ㄷ. (×) 마이크로프로세서와 마이크로컨트롤러는 모두 집적 회로 형태의 반도체 소자이다.</p>",
+   "why": "마이크로프로세서와 마이크로컨트롤러를 같은 것으로 생각한다. 마이크로컨트롤러는 마이크로프로세서에 메모리, 입출력 장치 등을 더해 하나의 칩으로 만든 것이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "그림 (가)는 전선의 단면을, (나)는 태양 전지판의 단면을 나타낸 것이다. ㉠은 구리로 된 금속선, ㉡은 고무로 된 외피, ㉢은 태양 전지이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 178\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"66\" cy=\"88\" r=\"44\" fill=\"#dde1e8\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"66\" cy=\"88\" r=\"29\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"66\" cy=\"88\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"84\" cy=\"88\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"48\" cy=\"88\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"75\" cy=\"103.6\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"57\" cy=\"103.6\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"75\" cy=\"72.4\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"57\" cy=\"72.4\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M84 88L126 66M98 108L126 122\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><circle cx=\"84\" cy=\"88\" r=\"2\" fill=\"#1c1f26\"></circle><circle cx=\"98\" cy=\"108\" r=\"2\" fill=\"#1c1f26\"></circle><text x=\"137\" y=\"68\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"137\" y=\"129\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><rect x=\"176\" y=\"32\" width=\"126\" height=\"24\" fill=\"#e8f1fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"239\" y=\"48.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">유리</text><rect x=\"176\" y=\"56\" width=\"126\" height=\"22\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"239\" y=\"71.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">투명 수지</text><rect x=\"176\" y=\"78\" width=\"126\" height=\"24\" fill=\"#8fb0ee\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"239\" y=\"94.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text><rect x=\"176\" y=\"102\" width=\"126\" height=\"22\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"239\" y=\"117.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">투명 수지</text><rect x=\"176\" y=\"124\" width=\"126\" height=\"24\" fill=\"#dde1e8\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"239\" y=\"140.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">후면 필름</text><text x=\"66\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"239\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉡과 (나)의 유리는 모두 전기 전도도가 매우 작다.</p><p>ㄴ. 자유 전자는 ㉡에 ㉠보다 많다.</p><p>ㄷ. ㉢은 전기 절연 소재로 이용되었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>㉠은 도체, ㉡은 부도체, ㉢은 반도체이다.</p><p>ㄱ. (○) 고무와 유리는 모두 부도체이다. 부도체의 전기 전도도는 매우 작다.</p><p>ㄴ. (×) ㉠은 도체, ㉡은 부도체이므로 자유 전자는 ㉠에 ㉡보다 많다.</p><p>ㄷ. (×) ㉢은 반도체이다. 전기 절연 소재로 이용되는 것은 부도체이다.</p>",
+   "why": "태양 전지판은 전기를 만드는 장치이므로 모든 층이 도체나 반도체라고 생각한다. 유리, 투명 수지, 후면 필름은 부도체이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": true,
+   "stem": "다음은 물질 A~C의 전기적 성질을 알아보는 실험이다. A~C는 구리, 유리, 규소를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>[과정]</p><p>(가) 모양과 크기가 같은 A~C에 각각 같은 전압을 걸고 전류의 세기를 측정한다.</p><p>(나) (가)의 A~C에 자외선을 비추면서 전류의 세기를 측정한다.</p><p>[결과]</p><table><thead><tr><th>전류의 세기(상댓값)</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>(가)</td><td>0</td><td>1</td><td>50000</td></tr><tr><td>(나)</td><td>0</td><td>30</td><td>50000</td></tr></tbody></table><p>(단, 전압과 온도는 (가)와 (나)에서 같고, 0은 측정되지 않을 만큼 전류가 약한 것이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 투명도가 높아 디스플레이의 보호막으로 이용된다.</p><p>ㄴ. B를 이용하면 자외선을 감지하는 센서를 만들 수 있다.</p><p>ㄷ. 전기 부품을 연결하는 소재로는 C가 B보다 적절하다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>전류가 거의 흐르지 않는 A는 유리, 자외선을 비추면 전류가 세어지는 B는 규소, 항상 전류가 잘 흐르는 C는 구리이다.</p><p>ㄱ. (○) A는 유리이다. 유리는 투명도가 높은 부도체로 디스플레이, 센서 등의 보호막으로 이용된다.</p><p>ㄴ. (○) B는 자외선을 비추었을 때 전류가 세어지므로 전기 전도도가 조건에 따라 달라지는 반도체이다. 이러한 성질은 자외선을 감지하는 센서에 이용된다.</p><p>ㄷ. (○) C는 전기 전도도가 큰 도체이다. 도체는 전기 부품이나 전기 장치를 연결하는 소재로 이용된다.</p>",
+   "why": "(가)의 결과만 보고 전류가 약한 B를 부도체로 판단한다. 조건을 바꾸었을 때 전류의 세기가 달라지는지를 함께 보아야 반도체를 찾을 수 있다.",
+   "concept": 3,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시(50분): 자유 전자와 도체·부도체·반도체 15분 + 순수 반도체와 n형·p형 반도체 25분 + 개념 확인 1~5번, 7~8번 10분. 2차시(50분): 반도체 소자 15분 + 전기적 성질 활용 10분 + 나머지 개념 확인 5분 + 수능형 문제 20분.</li>\n    <li><b>설명 순서</b> 속박된 전자와 자유 전자 → 자유 전자 수로 도체·부도체·반도체 구분 → 규소의 원자가 전자 4개와 공유 결합 → 인(5개)을 넣으면 전자가 남고, 붕소(3개)를 넣으면 양공이 생김 → n형과 p형을 붙이면 다이오드, 복합적으로 붙이면 트랜지스터, 한 기판에 모으면 집적 회로 → 도체·부도체·반도체를 한 제품에 같이 쓰는 예(전선, 터치스크린, 태양 전지판).</li>\n    <li><b>판서</b> ① 도체·부도체·반도체 비교 표. ② 규소 격자에 인을 넣은 그림과 붕소를 넣은 그림(자유 전자, 양공 표시). ③ 반도체 소자 세 가지 기능 표. ④ 전기 전도도 은 &gt; 구리 &gt; 금.</li>\n    <li><b>2015 개정과 달라진 점</b> 단원 제목이 신소재에서 물질의 전기적 성질로 바뀌었다. 초전도체(임계 온도, 마이스너 효과), 그래핀과 탄소 동소체, 네오디뮴 자석, 액정은 모두 빠졌다. 자유 전자로 도체·부도체·반도체를 구분하는 내용이 앞에 새로 들어왔고, 발광 다이오드(LED)·유기 발광 다이오드(OLED)·집적 회로·마이크로컨트롤러와 터치스크린·태양 전지판 같은 활용 사례가 늘었다. 다이오드의 순방향·역방향 연결 그림, 트랜지스터의 p-n-p·n-p-n 구분, \"온도가 높아지면 저항이 작아진다\", 14족·15족·13족이라는 표현은 이 단원 교과서에 없다. 교과서는 \"원자가 전자 4개·5개·3개\"로 설명한다. 첨가 원소 예는 n형 인·비소, p형 붕소·알루미늄·갈륨이다(예전 필기의 안티모니, 인듐은 없음).</li>\n    <li><b>수능 포인트</b> ① 도체·부도체·반도체의 구분 기준은 자유 전자이다. ② 원자가 전자 5개 첨가 → n형(남는 전자), 3개 첨가 → p형(양공). ③ 다이오드 = 한 방향 전류(교류 → 직류), 트랜지스터 = 증폭·스위치, 집적 회로 = 데이터 처리·저장. ④ 전기 전도도 은 &gt; 구리 &gt; 금, 전선에 구리를 쓰는 까닭은 가격. ⑤ 터치스크린·태양 전지판 그림에서 각 층이 도체·부도체·반도체 중 무엇인지.</li>\n    <li><b>확인 필요</b> 교과서 그림 Ⅱ-37(터치스크린, 태양 전지판)에는 도체로 표시된 층이 없다. 투명 전극이 반도체로 표시되어 있어 그대로 옮겼다. 발광 다이오드(LED)의 쓰임은 교과서 본문에 따로 적혀 있지 않아 표에서 비워 두었다.</li>\n  </ul>"
+}

@@ -1,0 +1,525 @@
+{
+ "id": "L15",
+ "book": "통합과학1",
+ "unit": "Ⅲ. 시스템과 상호작용",
+ "chapter": "3. 생명 시스템",
+ "no": "15",
+ "title": "생명 시스템과 화학 반응",
+ "pages": "비상 통합과학1 128~135쪽",
+ "code": "[10통과1-03-05]",
+ "goals": [
+  "생명 시스템을 유지하기 위해서 다양한 화학 반응과 물질 출입이 필요하다는 것을 설명할 수 있다.",
+  "일상생활에서 활용되는 화학 반응 사례를 조사하여 발표할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 생명 시스템의 기본 단위",
+   "html": "<ul>\n    <li>생명체는 주변 환경요인 및 다른 생명체와 상호작용하며 생명활동을 수행하는 하나의 <b>생명 시스템</b>이다.</li>\n    <li>생명 시스템의 기본 단위: <span class=\"blank\">세포</span></li>\n    <li>다세포생물의 구성: 세포 → <span class=\"blank\">조직</span> → <span class=\"blank\">기관</span> → 개체</li>\n    <li>세포도 여러 세포소기관이 상호작용하여 생명활동이 일어나는 하나의 시스템이다.</li>\n    <li>단백질의 합성과 분비: 핵 속 DNA의 유전정보 → <span class=\"blank\">라이보솜</span>(단백질 합성) → 소포체 → <span class=\"blank\">골지체</span> → 세포 밖으로 분비</li>\n  </ul>\n  <table>\n    <thead><tr><th>세포소기관</th><th>기능</th></tr></thead>\n    <tbody>\n      <tr><td>핵</td><td>세포의 생명활동 조절</td></tr>\n      <tr><td>라이보솜</td><td>단백질 합성 장소</td></tr>\n      <tr><td>소포체</td><td>물질 이동 통로</td></tr>\n      <tr><td>골지체</td><td>물질 분비</td></tr>\n      <tr><td>마이토콘드리아</td><td>세포의 생명활동에 필요한 에너지 생산</td></tr>\n      <tr><td>세포막</td><td>세포 안팎으로의 물질 출입 조절</td></tr>\n      <tr><td>엽록체</td><td>광합성 장소</td></tr>\n      <tr><td>액포</td><td>물, 노폐물 등을 저장</td></tr>\n      <tr><td>세포벽</td><td>세포의 형태 유지</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 306\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><radialgradient id=\"gL15_1a\" cx=\"0.45\" cy=\"0.4\" r=\"0.65\"><stop offset=\"0\" stop-color=\"#fffdf5\"></stop><stop offset=\"1\" stop-color=\"#fbeccb\"></stop></radialgradient><radialgradient id=\"gL15_1b\" cx=\"0.38\" cy=\"0.35\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#eef3fe\"></stop><stop offset=\"1\" stop-color=\"#a9c1f2\"></stop></radialgradient><lineargradient id=\"gL15_1c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fdeceb\"></stop><stop offset=\"1\" stop-color=\"#f3b4ae\"></stop></lineargradient><lineargradient id=\"gL15_1d\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#def4ea\"></stop><stop offset=\"1\" stop-color=\"#8fd3b6\"></stop></lineargradient><lineargradient id=\"gL15_1e\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6f9ff\"></stop><stop offset=\"1\" stop-color=\"#cfe0fb\"></stop></lineargradient><lineargradient id=\"gL15_1f\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9ead9\"></stop><stop offset=\"1\" stop-color=\"#9fd6bf\"></stop></lineargradient></defs>\n      <text x=\"150\" y=\"24\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">동물 세포</text>\n      <text x=\"488\" y=\"24\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">식물 세포</text>\n      <path d=\"M267 172C267 188.1 259.9 205.2 252.7 220.2C245.5 235.1 236.3 251.1 223.6 261.9C210.9 272.7 193 281.9 176.5 285.1C160 288.3 140.6 285.7 124.4 281.2C108.3 276.7 92.7 268 79.5 258C66.4 248 53.6 235.4 45.5 221C37.4 206.7 31.3 188.5 31 172C30.7 155.5 35.7 136.6 43.7 122.1C51.7 107.6 65.5 95.1 78.9 85.2C92.4 75.3 108.2 67 124.4 62.8C140.6 58.6 159.9 56.4 176.3 59.9C192.6 63.4 209.6 73 222.3 83.7C235.1 94.3 245.3 109.1 252.7 123.8C260.2 138.6 267 155.9 267 172z\" fill=\"url(#gL15_1a)\" stroke=\"#c08a1e\" stroke-width=\"2.6\" stroke-linejoin=\"round\"></path>\n      <path d=\"M262.5 172C262.5 187.4 255.6 203.8 248.7 218.2C241.7 232.6 233 248 220.8 258.4C208.6 268.8 191.4 277.6 175.5 280.7C159.6 283.8 140.9 281.2 125.4 276.8C109.9 272.4 95 264.1 82.4 254.5C69.7 244.9 57.4 232.8 49.5 219.1C41.7 205.3 35.8 187.8 35.5 172C35.2 156.2 40 137.9 47.7 124.1C55.4 110.2 68.8 98.2 81.7 88.7C94.7 79.3 109.8 71.3 125.4 67.2C141 63.1 159.6 60.9 175.3 64.3C190.9 67.6 207.3 76.9 219.5 87.2C231.8 97.4 241.5 111.7 248.7 125.8C255.8 139.9 262.5 156.6 262.5 172z\" fill=\"none\" stroke=\"#e9c877\" stroke-width=\"1\"></path>\n      <path d=\"M187.8 159.6A44 44 0 0 1 103.7 133.9M193.9 166.3A52 52 0 0 1 94.4 139.7M203.1 164.5A60 60 0 0 1 86 148.1\" fill=\"none\" stroke=\"#4f74d6\" stroke-width=\"4.6\" stroke-linecap=\"round\"></path><path d=\"M187.8 159.6A44 44 0 0 1 103.7 133.9M193.9 166.3A52 52 0 0 1 94.4 139.7M203.1 164.5A60 60 0 0 1 86 148.1\" fill=\"none\" stroke=\"#dbe6fb\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path><g fill=\"#39404f\"><circle cx=\"189.5\" cy=\"165.4\" r=\"1.15\"></circle><circle cx=\"184.6\" cy=\"173.9\" r=\"1.15\"></circle><circle cx=\"178.1\" cy=\"181.2\" r=\"1.15\"></circle><circle cx=\"170.2\" cy=\"187\" r=\"1.15\"></circle><circle cx=\"161.3\" cy=\"191.1\" r=\"1.15\"></circle><circle cx=\"151.7\" cy=\"193.3\" r=\"1.15\"></circle><circle cx=\"141.9\" cy=\"193.4\" r=\"1.15\"></circle><circle cx=\"132.3\" cy=\"191.6\" r=\"1.15\"></circle><circle cx=\"123.3\" cy=\"187.8\" r=\"1.15\"></circle><circle cx=\"115.2\" cy=\"182.3\" r=\"1.15\"></circle><circle cx=\"108.4\" cy=\"175.2\" r=\"1.15\"></circle><circle cx=\"103.2\" cy=\"166.9\" r=\"1.15\"></circle><circle cx=\"99.9\" cy=\"157.7\" r=\"1.15\"></circle><circle cx=\"98.4\" cy=\"148\" r=\"1.15\"></circle><circle cx=\"99\" cy=\"138.2\" r=\"1.15\"></circle><circle cx=\"194.6\" cy=\"173\" r=\"1.15\"></circle><circle cx=\"189.2\" cy=\"181\" r=\"1.15\"></circle><circle cx=\"182.5\" cy=\"188\" r=\"1.15\"></circle><circle cx=\"174.6\" cy=\"193.7\" r=\"1.15\"></circle><circle cx=\"165.9\" cy=\"197.9\" r=\"1.15\"></circle><circle cx=\"156.6\" cy=\"200.6\" r=\"1.15\"></circle><circle cx=\"147\" cy=\"201.6\" r=\"1.15\"></circle><circle cx=\"137.3\" cy=\"200.9\" r=\"1.15\"></circle><circle cx=\"127.9\" cy=\"198.6\" r=\"1.15\"></circle><circle cx=\"119\" cy=\"194.6\" r=\"1.15\"></circle><circle cx=\"111\" cy=\"189.2\" r=\"1.15\"></circle><circle cx=\"104\" cy=\"182.5\" r=\"1.15\"></circle><circle cx=\"98.3\" cy=\"174.6\" r=\"1.15\"></circle><circle cx=\"94.1\" cy=\"165.9\" r=\"1.15\"></circle><circle cx=\"91.4\" cy=\"156.6\" r=\"1.15\"></circle><circle cx=\"90.4\" cy=\"147\" r=\"1.15\"></circle><circle cx=\"204.1\" cy=\"171.9\" r=\"1.15\"></circle><circle cx=\"199.5\" cy=\"180.3\" r=\"1.15\"></circle><circle cx=\"193.8\" cy=\"188\" r=\"1.15\"></circle><circle cx=\"186.9\" cy=\"194.7\" r=\"1.15\"></circle><circle cx=\"179.1\" cy=\"200.3\" r=\"1.15\"></circle><circle cx=\"170.5\" cy=\"204.7\" r=\"1.15\"></circle><circle cx=\"161.4\" cy=\"207.7\" r=\"1.15\"></circle><circle cx=\"151.9\" cy=\"209.3\" r=\"1.15\"></circle><circle cx=\"142.3\" cy=\"209.5\" r=\"1.15\"></circle><circle cx=\"132.8\" cy=\"208.2\" r=\"1.15\"></circle><circle cx=\"123.6\" cy=\"205.5\" r=\"1.15\"></circle><circle cx=\"114.8\" cy=\"201.4\" r=\"1.15\"></circle><circle cx=\"106.8\" cy=\"196.1\" r=\"1.15\"></circle><circle cx=\"99.7\" cy=\"189.6\" r=\"1.15\"></circle><circle cx=\"93.7\" cy=\"182.2\" r=\"1.15\"></circle><circle cx=\"88.8\" cy=\"173.9\" r=\"1.15\"></circle><circle cx=\"85.3\" cy=\"164.9\" r=\"1.15\"></circle><circle cx=\"83.1\" cy=\"155.6\" r=\"1.15\"></circle></g>\n      <circle cx=\"146\" cy=\"146\" r=\"35\" fill=\"url(#gL15_1b)\" stroke=\"#1f3f95\" stroke-width=\"1.5\"></circle><circle cx=\"146\" cy=\"146\" r=\"31.8\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"0.8\" stroke-dasharray=\"7 2.5\"></circle><circle cx=\"139.7\" cy=\"149.5\" r=\"10.5\" fill=\"#3f66cf\"></circle><circle cx=\"136.9\" cy=\"146.7\" r=\"3.5\" fill=\"#a9c1f2\" fill-opacity=\"0.8\"></circle>\n      <g transform=\"translate(214 228) rotate(-32) scale(1.0)\"><path d=\"M-19 -9Q0 -1.5 19 -9M-16.4 -3Q0 4.5 16.4 -3M-13.8 3Q0 10.5 13.8 3M-11.2 9Q0 16.5 11.2 9\" fill=\"none\" stroke=\"#c95f14\" stroke-width=\"4.4\" stroke-linecap=\"round\"></path><path d=\"M-19 -9Q0 -1.5 19 -9M-16.4 -3Q0 4.5 16.4 -3M-13.8 3Q0 10.5 13.8 3M-11.2 9Q0 16.5 11.2 9\" fill=\"none\" stroke=\"#fbd3b0\" stroke-width=\"2\" stroke-linecap=\"round\"></path><circle cx=\"-22\" cy=\"-2\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle><circle cx=\"22.5\" cy=\"-1\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle><circle cx=\"19\" cy=\"7\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle><circle cx=\"-17\" cy=\"9\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle></g>\n      <g transform=\"translate(163 262) rotate(-8)\"><rect x=\"-23\" y=\"-10.5\" width=\"46\" height=\"21\" rx=\"10.5\" fill=\"url(#gL15_1c)\" stroke=\"#b82e2e\" stroke-width=\"1.3\"></rect><path d=\"M-17 -3.5C-16.2 -2.2 -13.7 4.7 -12 4.5C-10.3 4.3 -8.7 -4.5 -7 -4.5C-5.3 -4.5 -3.7 4.5 -2 4.5C-0.3 4.5 1.3 -4.5 3 -4.5C4.7 -4.5 6.3 4.5 8 4.5C9.7 4.5 11.5 -4.2 13 -4.5C14.5 -4.8 16.3 1.8 17 3\" fill=\"none\" stroke=\"#b82e2e\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path></g>\n      <g transform=\"translate(70 206) rotate(62)\"><rect x=\"-23\" y=\"-10.5\" width=\"46\" height=\"21\" rx=\"10.5\" fill=\"url(#gL15_1c)\" stroke=\"#b82e2e\" stroke-width=\"1.3\"></rect><path d=\"M-17 -3.5C-16.2 -2.2 -13.7 4.7 -12 4.5C-10.3 4.3 -8.7 -4.5 -7 -4.5C-5.3 -4.5 -3.7 4.5 -2 4.5C-0.3 4.5 1.3 -4.5 3 -4.5C4.7 -4.5 6.3 4.5 8 4.5C9.7 4.5 11.5 -4.2 13 -4.5C14.5 -4.8 16.3 1.8 17 3\" fill=\"none\" stroke=\"#b82e2e\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path></g>\n      <g transform=\"translate(88 98) rotate(-28)\"><rect x=\"-21\" y=\"-10\" width=\"42\" height=\"20\" rx=\"10\" fill=\"url(#gL15_1c)\" stroke=\"#b82e2e\" stroke-width=\"1.3\"></rect><path d=\"M-15 -3.5C-14.2 -2.2 -11.7 4.7 -10 4.5C-8.3 4.3 -6.7 -4.5 -5 -4.5C-3.3 -4.5 -1.7 4.5 0 4.5C1.7 4.5 3.3 -4.5 5 -4.5C6.7 -4.5 8.3 4.5 10 4.5C11.7 4.5 14.2 -4.2 15 -4.5C15.8 -4.8 15 1.8 15 3\" fill=\"none\" stroke=\"#b82e2e\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path></g>\n      <g fill=\"#39404f\"><circle cx=\"236\" cy=\"190\" r=\"1.8\"></circle><circle cx=\"246\" cy=\"176\" r=\"1.8\"></circle><circle cx=\"240\" cy=\"206\" r=\"1.8\"></circle><circle cx=\"118\" cy=\"232\" r=\"1.8\"></circle><circle cx=\"132\" cy=\"246\" r=\"1.8\"></circle><circle cx=\"104\" cy=\"250\" r=\"1.8\"></circle><circle cx=\"60\" cy=\"150\" r=\"1.8\"></circle><circle cx=\"52\" cy=\"168\" r=\"1.8\"></circle><circle cx=\"190\" cy=\"86\" r=\"1.8\"></circle><circle cx=\"204\" cy=\"98\" r=\"1.8\"></circle><circle cx=\"180\" cy=\"240\" r=\"1.8\"></circle><circle cx=\"236\" cy=\"150\" r=\"1.8\"></circle><circle cx=\"130\" cy=\"80\" r=\"1.8\"></circle><circle cx=\"230\" cy=\"250\" r=\"1.8\"></circle></g>\n      <rect x=\"398\" y=\"44\" width=\"180\" height=\"250\" rx=\"15\" fill=\"url(#gL15_1f)\" stroke=\"#0c6b4e\" stroke-width=\"1.5\"></rect>\n      <rect x=\"407.5\" y=\"53.5\" width=\"161\" height=\"231\" rx=\"9\" fill=\"url(#gL15_1a)\" stroke=\"#c08a1e\" stroke-width=\"2.2\"></rect>\n      <path d=\"M556 172C556.4 184.6 556.4 199.5 553.2 210.5C550.1 221.5 543.2 232.2 537 237.8C530.8 243.4 522.8 244.3 516 244C509.2 243.7 502.2 241.7 496 236.1C489.8 230.5 482.3 221.2 478.8 210.5C475.3 199.8 474.3 184.4 475 172C475.7 159.6 479.8 147 483.1 136C486.4 125 489.5 113 495 106.2C500.5 99.3 509.2 94.6 516 95C522.8 95.4 529.7 102.1 535.5 108.8C541.3 115.4 547.2 124.5 550.6 135C554.1 145.5 555.6 159.4 556 172z\" fill=\"url(#gL15_1e)\" stroke=\"#2f5fd0\" stroke-width=\"1.4\"></path>\n      <path d=\"M492 150C490 128 498 112 510 106\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path>\n      <path d=\"M469 115.3A30 30 0 0 1 419.5 110.1M472.9 122.9A38 38 0 0 1 415.7 118.9M481.2 125.6A46 46 0 0 1 414 129.1\" fill=\"none\" stroke=\"#4f74d6\" stroke-width=\"4.6\" stroke-linecap=\"round\"></path><path d=\"M469 115.3A30 30 0 0 1 419.5 110.1M472.9 122.9A38 38 0 0 1 415.7 118.9M481.2 125.6A46 46 0 0 1 414 129.1\" fill=\"none\" stroke=\"#dbe6fb\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path><g fill=\"#39404f\"><circle cx=\"469.3\" cy=\"120.2\" r=\"1.15\"></circle><circle cx=\"461.1\" cy=\"126\" r=\"1.15\"></circle><circle cx=\"451.4\" cy=\"129.2\" r=\"1.15\"></circle><circle cx=\"441.3\" cy=\"129.3\" r=\"1.15\"></circle><circle cx=\"431.6\" cy=\"126.4\" r=\"1.15\"></circle><circle cx=\"423.2\" cy=\"120.7\" r=\"1.15\"></circle><circle cx=\"472.2\" cy=\"128.3\" r=\"1.15\"></circle><circle cx=\"463.8\" cy=\"133.6\" r=\"1.15\"></circle><circle cx=\"454.4\" cy=\"136.7\" r=\"1.15\"></circle><circle cx=\"444.5\" cy=\"137.6\" r=\"1.15\"></circle><circle cx=\"434.7\" cy=\"136\" r=\"1.15\"></circle><circle cx=\"425.6\" cy=\"132.2\" r=\"1.15\"></circle><circle cx=\"417.6\" cy=\"126.4\" r=\"1.15\"></circle><circle cx=\"480.5\" cy=\"131.7\" r=\"1.15\"></circle><circle cx=\"472.8\" cy=\"137.7\" r=\"1.15\"></circle><circle cx=\"464.1\" cy=\"142.2\" r=\"1.15\"></circle><circle cx=\"454.7\" cy=\"144.8\" r=\"1.15\"></circle><circle cx=\"444.9\" cy=\"145.6\" r=\"1.15\"></circle><circle cx=\"435.2\" cy=\"144.4\" r=\"1.15\"></circle><circle cx=\"426\" cy=\"141.4\" r=\"1.15\"></circle><circle cx=\"417.5\" cy=\"136.6\" r=\"1.15\"></circle></g>\n      <circle cx=\"446\" cy=\"96\" r=\"22\" fill=\"url(#gL15_1b)\" stroke=\"#1f3f95\" stroke-width=\"1.5\"></circle><circle cx=\"446\" cy=\"96\" r=\"18.8\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"0.8\" stroke-dasharray=\"7 2.5\"></circle><circle cx=\"442\" cy=\"98.2\" r=\"6.6\" fill=\"#3f66cf\"></circle><circle cx=\"440.3\" cy=\"96.4\" r=\"2.2\" fill=\"#a9c1f2\" fill-opacity=\"0.8\"></circle>\n      <g transform=\"translate(440 204) rotate(0) scale(0.9)\"><path d=\"M-19 -9Q0 -1.5 19 -9M-16.4 -3Q0 4.5 16.4 -3M-13.8 3Q0 10.5 13.8 3M-11.2 9Q0 16.5 11.2 9\" fill=\"none\" stroke=\"#c95f14\" stroke-width=\"4.4\" stroke-linecap=\"round\"></path><path d=\"M-19 -9Q0 -1.5 19 -9M-16.4 -3Q0 4.5 16.4 -3M-13.8 3Q0 10.5 13.8 3M-11.2 9Q0 16.5 11.2 9\" fill=\"none\" stroke=\"#fbd3b0\" stroke-width=\"2\" stroke-linecap=\"round\"></path><circle cx=\"-22\" cy=\"-2\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle><circle cx=\"22.5\" cy=\"-1\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle><circle cx=\"19\" cy=\"7\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle><circle cx=\"-17\" cy=\"9\" r=\"2.3\" fill=\"#fbd3b0\" stroke=\"#c95f14\" stroke-width=\"1.1\"></circle></g>\n      <g transform=\"translate(441 250) rotate(8)\"><rect x=\"-22\" y=\"-10\" width=\"44\" height=\"20\" rx=\"10\" fill=\"url(#gL15_1c)\" stroke=\"#b82e2e\" stroke-width=\"1.3\"></rect><path d=\"M-16 -3.5C-15.2 -2.2 -12.7 4.7 -11 4.5C-9.3 4.3 -7.7 -4.5 -6 -4.5C-4.3 -4.5 -2.7 4.5 -1 4.5C0.7 4.5 2.3 -4.5 4 -4.5C5.7 -4.5 7.3 4.5 9 4.5C10.7 4.5 12.8 -4.2 14 -4.5C15.2 -4.8 15.7 1.8 16 3\" fill=\"none\" stroke=\"#b82e2e\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path></g>\n      <g transform=\"translate(528 74) rotate(4)\"><ellipse rx=\"24\" ry=\"11.5\" fill=\"url(#gL15_1d)\" stroke=\"#0c6b4e\" stroke-width=\"1.3\"></ellipse><path d=\"M-16 0H16\" stroke=\"#0c6b4e\" stroke-width=\"0.9\"></path><rect x=\"-16\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect></g>\n      <g transform=\"translate(492 268) rotate(-5)\"><ellipse rx=\"23\" ry=\"11\" fill=\"url(#gL15_1d)\" stroke=\"#0c6b4e\" stroke-width=\"1.3\"></ellipse><path d=\"M-15 0H15\" stroke=\"#0c6b4e\" stroke-width=\"0.9\"></path><rect x=\"-16\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect></g>\n      <g transform=\"translate(543 264) rotate(6)\"><ellipse rx=\"22\" ry=\"11\" fill=\"url(#gL15_1d)\" stroke=\"#0c6b4e\" stroke-width=\"1.3\"></ellipse><path d=\"M-14 0H14\" stroke=\"#0c6b4e\" stroke-width=\"0.9\"></path><rect x=\"-16\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-16\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"-4\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"-5.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"-2.6\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"0.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect><rect x=\"8\" y=\"3.4\" width=\"8\" height=\"2.2\" rx=\"1.1\" fill=\"#0c6b4e\"></rect></g>\n      <g fill=\"#39404f\"><circle cx=\"421\" cy=\"170\" r=\"1.8\"></circle><circle cx=\"434\" cy=\"178\" r=\"1.8\"></circle><circle cx=\"452\" cy=\"166\" r=\"1.8\"></circle><circle cx=\"417\" cy=\"186\" r=\"1.8\"></circle><circle cx=\"462\" cy=\"180\" r=\"1.8\"></circle><circle cx=\"466\" cy=\"232\" r=\"1.8\"></circle><circle cx=\"420\" cy=\"230\" r=\"1.8\"></circle><circle cx=\"470\" cy=\"76\" r=\"1.8\"></circle><circle cx=\"478\" cy=\"250\" r=\"1.8\"></circle><circle cx=\"462\" cy=\"150\" r=\"1.8\"></circle></g>\n      <path d=\"M295 62L222.3 83.7\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"222.3\" cy=\"83.7\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M349 62L407.5 70\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"407.5\" cy=\"70\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"322\" y=\"66.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">세포막</text>\n      <path d=\"M308 102L168 134\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"168\" cy=\"134\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M336 102L431 98\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"431\" cy=\"98\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"322\" y=\"106.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">핵</text>\n      <path d=\"M295 142L191.5 171.5\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"191.5\" cy=\"171.5\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M349 142L415.5 118\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"415.5\" cy=\"118\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"322\" y=\"146.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">소포체</text>\n      <path d=\"M289 182L236 190\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"236\" cy=\"190\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M355 182L421 170\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"421\" cy=\"170\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"322\" y=\"186.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">라이보솜</text>\n      <path d=\"M295 222L226 224\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"226\" cy=\"224\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M349 222L422 204\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"422\" cy=\"204\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"322\" y=\"226.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">골지체</text>\n      <path d=\"M270 262L185 259\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"185\" cy=\"259\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M374 262L420 247\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"420\" cy=\"247\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"322\" y=\"266.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">마이토콘드리아</text>\n      <path d=\"M583 74L551 75\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"551\" cy=\"75\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"587\" y=\"78.3\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#0c6b4e\">엽록체</text>\n      <path d=\"M583 172L548 172\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"548\" cy=\"172\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"587\" y=\"176.3\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">액포</text>\n      <path d=\"M583 236L573.5 236\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"573.5\" cy=\"236\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"587\" y=\"240.3\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">세포벽</text>\n      </svg>\n    <p class=\"cap\">동물 세포와 식물 세포</p>\n  </div>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L15_onion_cells.jpg\" alt=\"\"><figcaption>양파세포</figcaption></figure>\n    <figure><img src=\"content/photos/L15_chloroplast.jpg\" alt=\"\"><figcaption>엽록체</figcaption></figure>\n    <figure><img src=\"content/photos/L15_mitochondria.jpg\" alt=\"\"><figcaption>마이토콘드리아</figcaption></figure>\n  </div>\n  <div class=\"point\">교과서 그림 Ⅲ-24에서 엽록체, 액포, 세포벽은 식물 세포 쪽에만 표시되어 있다. 마이토콘드리아는 동물 세포와 식물 세포에 모두 표시되어 있다.</div>\n  <div class=\"warn\">단백질 합성 장소는 라이보솜이다. 소포체는 이동 통로, 골지체는 분비이다. 세 기능을 서로 바꾼 선지가 나온다.</div>",
+   "blanks": [
+    "세포",
+    "조직",
+    "기관",
+    "라이보솜",
+    "골지체"
+   ]
+  },
+  {
+   "title": "2. 세포막의 구조와 선택적 투과성",
+   "html": "<ul>\n    <li>세포막: 세포를 둘러싸고 있는 얇은 막이다. 세포막을 통해 물질이 세포 안팎으로 이동한다.</li>\n    <li>주성분: <span class=\"blank\">인지질</span>과 <span class=\"blank\">단백질</span></li>\n    <li>인지질: 친수성 부분과 소수성 부분으로 되어 있다. <span class=\"blank\">소수성</span> 부분이 마주 보며 배열되어 인지질 2중층을 이룬다.</li>\n    <li>단백질: 인지질 2중층에 파묻혀 있거나 관통하고 있다.</li>\n    <li><b>선택적 투과성</b>: 물질의 종류에 따라 어떤 물질은 잘 투과시키고 어떤 물질은 잘 투과시키지 않는 세포막의 특성이다.</li>\n    <li>친수성: 물과 잘 섞이는 성질. 소수성: 물과 잘 섞이지 않는 성질.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 252\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><radialgradient id=\"gL15_2a\" cx=\"0.35\" cy=\"0.32\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#eef3fe\"></stop><stop offset=\"0.55\" stop-color=\"#9db8f0\"></stop><stop offset=\"1\" stop-color=\"#5f82dc\"></stop></radialgradient><lineargradient id=\"gL15_2b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eaf2fd\"></stop><stop offset=\"1\" stop-color=\"#d3e3fa\"></stop></lineargradient><lineargradient id=\"gL15_2c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fdf3d6\"></stop><stop offset=\"1\" stop-color=\"#fbe9b7\"></stop></lineargradient><lineargradient id=\"gL15_2d\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbe3a0\"></stop><stop offset=\"1\" stop-color=\"#e9b43a\"></stop></lineargradient></defs>\n      <path d=\"M57 84C46 108 62 128 54 152S56 186 58 198M79 84C90 108 74 128 82 152S80 186 78 198\" fill=\"none\" stroke=\"#8a93a6\" stroke-width=\"5\" stroke-linecap=\"round\"></path>\n      <path d=\"M57 84C46 108 62 128 54 152S56 186 58 198M79 84C90 108 74 128 82 152S80 186 78 198\" fill=\"none\" stroke=\"#d5dae4\" stroke-width=\"2\" stroke-linecap=\"round\"></path>\n      <circle cx=\"68\" cy=\"66\" r=\"24\" fill=\"url(#gL15_2a)\" stroke=\"#1f3f95\" stroke-width=\"1.4\"></circle>\n      <ellipse cx=\"59\" cy=\"56\" rx=\"7\" ry=\"4.5\" fill=\"#fff\" fill-opacity=\"0.75\" transform=\"rotate(-30 59 56)\"></ellipse>\n      <path d=\"M104 44h6v44h-6M110 66h8M104 96h6v102h-6M110 147h8\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <text x=\"122\" y=\"70.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">친수성 부분</text>\n      <text x=\"122\" y=\"151.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">소수성 부분</text>\n      <text x=\"68\" y=\"230\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">인지질</text>\n      <path d=\"M204 24V236\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n      <path d=\"M222 50a12 12 0 0 1 12 -12H496a12 12 0 0 1 12 12V98H222z\" fill=\"url(#gL15_2b)\"></path>\n      <path d=\"M222 176H508V224a12 12 0 0 1 -12 12H234a12 12 0 0 1 -12 -12z\" fill=\"url(#gL15_2c)\"></path>\n      <rect x=\"222\" y=\"107\" width=\"286\" height=\"60\" fill=\"#f4f5f8\"></rect>\n      <path d=\"M230.2 105q-2.5 7.8 0 15.5t0 15.5M235.8 105q2.5 7.8 0 15.5t0 15.5M230.2 169q-2.5 -7.8 0 -15.5t0 -15.5M235.8 169q2.5 -7.8 0 -15.5t0 -15.5M247.8 105q-2.5 7.8 0 15.5t0 15.5M253.4 105q2.5 7.8 0 15.5t0 15.5M247.8 169q-2.5 -7.8 0 -15.5t0 -15.5M253.4 169q2.5 -7.8 0 -15.5t0 -15.5M265.4 105q-2.5 7.8 0 15.5t0 15.5M271 105q2.5 7.8 0 15.5t0 15.5M265.4 169q-2.5 -7.8 0 -15.5t0 -15.5M271 169q2.5 -7.8 0 -15.5t0 -15.5M283 105q-2.5 7.8 0 15.5t0 15.5M288.6 105q2.5 7.8 0 15.5t0 15.5M283 169q-2.5 -7.8 0 -15.5t0 -15.5M288.6 169q2.5 -7.8 0 -15.5t0 -15.5M300.6 105q-2.5 7.8 0 15.5t0 15.5M306.2 105q2.5 7.8 0 15.5t0 15.5M300.6 169q-2.5 -7.8 0 -15.5t0 -15.5M306.2 169q2.5 -7.8 0 -15.5t0 -15.5M371 105q-2.5 7.8 0 15.5t0 15.5M376.6 105q2.5 7.8 0 15.5t0 15.5M371 169q-2.5 -7.8 0 -15.5t0 -15.5M376.6 169q2.5 -7.8 0 -15.5t0 -15.5M388.6 105q-2.5 7.8 0 15.5t0 15.5M394.2 105q2.5 7.8 0 15.5t0 15.5M388.6 169q-2.5 -7.8 0 -15.5t0 -15.5M394.2 169q2.5 -7.8 0 -15.5t0 -15.5M406.2 105q-2.5 7.8 0 15.5t0 15.5M411.8 105q2.5 7.8 0 15.5t0 15.5M406.2 169q-2.5 -7.8 0 -15.5t0 -15.5M411.8 169q2.5 -7.8 0 -15.5t0 -15.5M423.8 169q-2.5 -7.8 0 -15.5t0 -15.5M429.4 169q2.5 -7.8 0 -15.5t0 -15.5M441.4 169q-2.5 -7.8 0 -15.5t0 -15.5M447 169q2.5 -7.8 0 -15.5t0 -15.5M459 169q-2.5 -7.8 0 -15.5t0 -15.5M464.6 169q2.5 -7.8 0 -15.5t0 -15.5M476.6 105q-2.5 7.8 0 15.5t0 15.5M482.2 105q2.5 7.8 0 15.5t0 15.5M476.6 169q-2.5 -7.8 0 -15.5t0 -15.5M482.2 169q2.5 -7.8 0 -15.5t0 -15.5M494.2 105q-2.5 7.8 0 15.5t0 15.5M499.8 105q2.5 7.8 0 15.5t0 15.5M494.2 169q-2.5 -7.8 0 -15.5t0 -15.5M499.8 169q2.5 -7.8 0 -15.5t0 -15.5\" fill=\"none\" stroke=\"#8a93a6\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path>\n      <g fill=\"url(#gL15_2a)\" stroke=\"#1f3f95\" stroke-width=\"1.1\"><circle cx=\"233\" cy=\"98\" r=\"8\"></circle><circle cx=\"233\" cy=\"176\" r=\"8\"></circle><circle cx=\"250.6\" cy=\"98\" r=\"8\"></circle><circle cx=\"250.6\" cy=\"176\" r=\"8\"></circle><circle cx=\"268.2\" cy=\"98\" r=\"8\"></circle><circle cx=\"268.2\" cy=\"176\" r=\"8\"></circle><circle cx=\"285.8\" cy=\"98\" r=\"8\"></circle><circle cx=\"285.8\" cy=\"176\" r=\"8\"></circle><circle cx=\"303.4\" cy=\"98\" r=\"8\"></circle><circle cx=\"303.4\" cy=\"176\" r=\"8\"></circle><circle cx=\"373.8\" cy=\"98\" r=\"8\"></circle><circle cx=\"373.8\" cy=\"176\" r=\"8\"></circle><circle cx=\"391.4\" cy=\"98\" r=\"8\"></circle><circle cx=\"391.4\" cy=\"176\" r=\"8\"></circle><circle cx=\"409\" cy=\"98\" r=\"8\"></circle><circle cx=\"409\" cy=\"176\" r=\"8\"></circle><circle cx=\"426.6\" cy=\"176\" r=\"8\"></circle><circle cx=\"444.2\" cy=\"176\" r=\"8\"></circle><circle cx=\"461.8\" cy=\"176\" r=\"8\"></circle><circle cx=\"479.4\" cy=\"98\" r=\"8\"></circle><circle cx=\"479.4\" cy=\"176\" r=\"8\"></circle><circle cx=\"497\" cy=\"98\" r=\"8\"></circle><circle cx=\"497\" cy=\"176\" r=\"8\"></circle></g>\n      <path transform=\"translate(-1.5 0)\" d=\"M312 92C306 76 318 64 332 66C340 58 356 60 362 70C374 74 376 90 368 102C374 122 372 150 368 170C376 184 370 204 356 206C346 214 328 212 320 204C306 200 302 184 310 172C304 150 306 116 312 92z\" fill=\"url(#gL15_2d)\" stroke=\"#a87708\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path>\n      <path d=\"M339 76C334 100 344 124 338 150S342 184 339 198\" fill=\"none\" stroke=\"#a87708\" stroke-width=\"1\" stroke-opacity=\"0.55\" stroke-linecap=\"round\"></path>\n      <path transform=\"translate(11 0)\" d=\"M412 96C408 82 420 72 432 78C442 72 454 80 452 94C458 108 452 126 440 130C428 136 414 128 414 116C410 110 410 102 412 96z\" fill=\"url(#gL15_2d)\" stroke=\"#a87708\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path>\n      <path d=\"M372 24L344 64\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"344\" cy=\"64\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <path d=\"M396 24L440 76\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"440\" cy=\"76\" r=\"1.9\" fill=\"#6b7384\"></circle>\n      <text x=\"384\" y=\"21\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">단백질</text>\n      <text x=\"234\" y=\"60\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">세포 밖</text>\n      <text x=\"234\" y=\"226\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#8a5f06\">세포 안</text>\n      <path d=\"M514 90h6V184h-6M520 137h7\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <text x=\"531\" y=\"141.3\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" class=\"t-ac\">인지질 2중층</text>\n      </svg>\n    <p class=\"cap\">인지질과 세포막의 구조</p>\n  </div>",
+   "blanks": [
+    "인지질",
+    "단백질",
+    "소수성"
+   ]
+  },
+  {
+   "title": "3. 세포막을 통한 물질의 이동",
+   "html": "<ul>\n    <li><b>확산</b>: 분자가 무작위로 움직여 농도가 <span class=\"blank\">높은</span> 쪽에서 <span class=\"blank\">낮은</span> 쪽으로 이동하는 현상이다.</li>\n    <li><b>삼투</b>: 물이 세포막을 경계로 용액의 농도가 <span class=\"blank\">낮은</span> 쪽에서 <span class=\"blank\">높은</span> 쪽으로 이동하는 현상이다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>물질</th><th>이동 경로</th></tr></thead>\n    <tbody>\n      <tr><td>산소, 이산화 탄소와 같은 기체 분자</td><td>인지질 2중층을 통해 확산한다.</td></tr>\n      <tr><td>나트륨 이온, 포도당과 같은 물질</td><td>세포막을 관통하고 있는 단백질을 통해 이동한다.</td></tr>\n    </tbody>\n  </table>\n  <table>\n    <thead><tr><th>세포</th><th>넣은 용액</th><th>물의 이동</th><th>변화</th></tr></thead>\n    <tbody>\n      <tr><td>적혈구</td><td>증류수</td><td>적혈구 안으로 물이 많이 들어온다.</td><td>부피가 증가한다.</td></tr>\n      <tr><td>적혈구</td><td>진한 소금물</td><td>적혈구 밖으로 물이 많이 빠져나간다.</td><td>부피가 감소한다.</td></tr>\n      <tr><td>양파세포</td><td>진한 소금물</td><td>세포 밖으로 물이 많이 빠져나간다.</td><td>세포질의 부피가 작아지다가 세포막과 세포벽이 분리된다.</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>탐구(적양파 표피): 0.9 % 소금물로 현미경표본을 만들어 100배로 관찰한다. → 덮개 유리 한쪽에 10 % 소금물을 떨어뜨리고 반대쪽에서 거름종이로 흡수한다. → 세포의 변화를 확인한다. → 10 % 소금물 대신 증류수로 반복한다.</li>\n    <li>세포막은 선택적 투과를 통해 세포 안팎으로의 물질 출입을 조절한다. → 세포가 생명활동을 원활하게 수행한다.</li>\n  </ul>\n  <div class=\"point\">확산은 물질이 농도가 높은 쪽 → 낮은 쪽으로, 삼투는 물이 용액의 농도가 낮은 쪽 → 높은 쪽으로 이동한다. 방향을 서로 바꾼 선지가 나온다.</div>\n  <div class=\"warn\">단백질을 통해 이동하는 나트륨 이온과 포도당도 농도가 높은 쪽에서 낮은 쪽으로 이동한다(교과서 144쪽 3번은 단백질을 통한 이동도 확산으로 제시한다).</div>",
+   "blanks": [
+    "높은",
+    "낮은",
+    "낮은",
+    "높은"
+   ]
+  },
+  {
+   "title": "4. 물질대사와 효소",
+   "html": "<ul>\n    <li><b>물질대사</b>: 생명체에서 일어나는 화학 반응을 통틀어 말한다. 물질대사에는 <span class=\"blank\">효소</span>가 관여한다.</li>\n    <li><b>활성화에너지</b>: 반응을 일으키는 데 필요한 <span class=\"blank\">최소한</span>의 에너지이다.</li>\n    <li><b>효소</b>: 활성화에너지를 <span class=\"blank\">낮추어</span> 화학 반응이 빠르게 일어나게 한다.</li>\n    <li>효소의 주성분은 <span class=\"blank\">단백질</span>이며, 효소마다 고유의 입체 구조를 갖는다.</li>\n    <li>효소는 그 구조에 맞는 특정 반응물과 일시적으로 결합한다. → 반응이 끝나면 생성물과 분리되어 반응 전과 동일한 상태가 된다. → 다시 새로운 반응물과 결합한다.</li>\n    <li>효소는 반복적으로 사용되므로 적은 양으로도 효율적으로 작용한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>동화작용</th><th>이화작용</th></tr></thead>\n    <tbody>\n      <tr><td>반응</td><td>작은 분자를 결합하여 큰 분자로 합성</td><td>큰 분자를 작은 분자로 분해</td></tr>\n      <tr><td>에너지</td><td>흡수</td><td>방출</td></tr>\n      <tr><td>교과서 그림의 예</td><td>아미노산 → 단백질</td><td>포도당 → 이산화 탄소, 물</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 580 272\" width=\"580\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><marker id=\"arL15_3\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker><marker id=\"arL15_3r\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#d93a3a\"></path></marker><marker id=\"arL15_3b\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#2f5fd0\"></path></marker><lineargradient id=\"gL15_3a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d93a3a\" stop-opacity=\"0.16\"></stop><stop offset=\"1\" stop-color=\"#d93a3a\" stop-opacity=\"0.02\"></stop></lineargradient><lineargradient id=\"gL15_3b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2f5fd0\" stop-opacity=\"0.22\"></stop><stop offset=\"1\" stop-color=\"#2f5fd0\" stop-opacity=\"0.03\"></stop></lineargradient></defs>\n      <path d=\"M84 138H196C238 138 252 44 290 44C336 44 356 206 432 206H536V232H84z\" fill=\"url(#gL15_3a)\"></path>\n      <path d=\"M84 138H196C242 138 256 94 290 94C332 94 356 206 432 206H536V232H84z\" fill=\"url(#gL15_3b)\"></path>\n      <path d=\"M196 138H392M290 44H392M178 94H290\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n      <path d=\"M72 26V232H556\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#arL15_3)\" marker-end=\"url(#arL15_3)\"></path>\n      <path d=\"M84 138H196C238 138 252 44 290 44C336 44 356 206 432 206H536\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M84 138H196C242 138 256 94 290 94C332 94 356 206 432 206H536\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M392 134.5V47.5\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.5\" marker-start=\"url(#arL15_3r)\" marker-end=\"url(#arL15_3r)\"></path>\n      <path d=\"M178 134.5V97.5\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.5\" marker-start=\"url(#arL15_3b)\" marker-end=\"url(#arL15_3b)\"></path>\n      <text x=\"403\" y=\"86\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#d93a3a\">효소가 없을 때의</text>\n      <text x=\"403\" y=\"103\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\">활성화에너지</text>\n      <text x=\"169\" y=\"110\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#2f5fd0\">효소가 있을 때의</text>\n      <text x=\"169\" y=\"127\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#2f5fd0\">활성화에너지</text>\n      <text x=\"128\" y=\"158\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">반응물</text>\n      <text x=\"486\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">생성물</text>\n      <text x=\"62\" y=\"34\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">에너지</text>\n      <text x=\"62\" y=\"246\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text>\n      <text x=\"552\" y=\"252\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">반응의 진행</text>\n      </svg>\n    <p class=\"cap\">효소와 활성화에너지</p>\n  </div>\n  <table>\n    <thead><tr><th>카탈레이스 실험</th><th>시험관 A</th><th>시험관 B</th><th>시험관 C</th></tr></thead>\n    <tbody>\n      <tr><td>과정 1, 2: 넣은 것</td><td>과산화 수소수 3 mL</td><td>과산화 수소수 3 mL + 생간 조각</td><td>과산화 수소수 3 mL + 감자 조각</td></tr>\n      <tr><td>과정 3: 확인 방법</td><td>향의 불씨를 넣는다.</td><td>향의 불씨를 넣는다.</td><td>향의 불씨를 넣는다.</td></tr>\n      <tr><td>과정 4: 더 넣은 것</td><td>과산화 수소수 2 mL</td><td>과산화 수소수 2 mL</td><td>과산화 수소수 2 mL</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>과산화 수소는 실온에서 물과 산소로 느리게 분해된다. 생간 조각이나 감자 조각을 넣으면 빠르게 분해되어 산소가 발생한다.</li>\n    <li>까닭: 세포에 들어 있는 카탈레이스가 과산화 수소의 분해 반응을 촉진한다.</li>\n    <li>과정 4에서 알 수 있는 효소의 특성: 효소는 반응이 끝난 뒤 다시 사용된다.</li>\n    <li>과산화 수소의 분해는 이화작용에 속한다.</li>\n  </ul>\n  <div class=\"point\">효소는 활성화에너지를 낮춘다. 그래프에서 반응물과 생성물의 에너지 높이는 효소가 있을 때와 없을 때 같게 그려져 있다.</div>\n  <div class=\"warn\">효소는 반응 후 없어지지 않는다. 생성물과 분리되어 반응 전과 동일한 상태가 된다.</div>",
+   "blanks": [
+    "효소",
+    "최소한",
+    "낮추어",
+    "단백질"
+   ]
+  },
+  {
+   "title": "5. 효소의 활용",
+   "html": "<ul>\n    <li>효소가 관여하는 생명 현상: 영양소의 소화, 광합성으로 포도당 합성, 성장에 필요한 단백질 합성</li>\n    <li>효소는 생명체 <span class=\"blank\">밖</span>에서도 작용할 수 있어 일상생활에서 다양하게 활용된다.</li>\n    <li>발효 식품(고추장, 된장, 요구르트, 치즈)은 <span class=\"blank\">미생물</span>에 있는 효소의 작용으로 만들어진다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>분야</th><th>사례</th><th>효소와 작용</th></tr></thead>\n    <tbody>\n      <tr><td>생활용품</td><td>세탁 세제</td><td>때의 주성분인 단백질과 지방을 분해하는 효소</td></tr>\n      <tr><td>생활용품</td><td>효소 치약</td><td>탄수화물분해효소</td></tr>\n      <tr><td>생활용품</td><td>효소 세안제</td><td>각질분해효소, 피지분해효소</td></tr>\n      <tr><td>의약품</td><td>소화제</td><td>단백질, 지방, 녹말의 분해를 촉진하는 효소</td></tr>\n      <tr><td>의약품</td><td>요검사지</td><td>포도당분해효소 → 소변 속의 포도당을 검출하여 당뇨 가능성 진단</td></tr>\n      <tr><td>식품</td><td>과즙 음료</td><td>펙틴분해효소 → 과즙을 혼탁하게 만드는 펙틴 분해</td></tr>\n      <tr><td>의류</td><td>청바지 가공</td><td>섬유소분해효소 → 질감을 부드럽게 함</td></tr>\n      <tr><td>환경</td><td>생활 하수, 공장 폐수</td><td>미생물의 효소로 환경 오염 물질을 제거하는 연구 진행</td></tr>\n    </tbody>\n  </table>",
+   "blanks": [
+    "밖",
+    "미생물"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "생명 시스템의 기본 단위는 세포이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "라이보솜은 세포의 생명활동에 필요한 에너지를 생산한다.",
+   "answer": "×",
+   "explain": "라이보솜은 단백질 합성 장소이다. 에너지를 생산하는 것은 마이토콘드리아이다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "인지질 2중층에서 인지질은 친수성 부분이 서로 마주 보며 배열되어 있다.",
+   "answer": "×",
+   "explain": "소수성 부분이 서로 마주 보며 배열되어 있다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "산소는 세포막을 관통하고 있는 단백질을 통해서만 이동한다.",
+   "answer": "×",
+   "explain": "산소와 같은 기체 분자는 인지질 2중층을 통해 확산한다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "적혈구를 증류수에 넣으면 적혈구의 부피가 증가한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "효소는 반응이 끝나면 생성물과 분리되어 다시 사용된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "물질의 종류에 따라 투과시키는 정도가 다른 세포막의 특성을 (　　　)(이)라고 한다.",
+   "answer": "선택적 투과성",
+   "explain": "",
+   "accept": [
+    [
+     "선택적 투과성"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "물이 세포막을 경계로 용액의 농도가 낮은 쪽에서 높은 쪽으로 이동하는 현상을 (　　　)(이)라고 한다.",
+   "answer": "삼투",
+   "explain": "",
+   "accept": [
+    [
+     "삼투"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "생명체에서 일어나는 화학 반응을 통틀어 (　　　)(이)라고 한다.",
+   "answer": "물질대사",
+   "explain": "",
+   "accept": [
+    [
+     "물질대사"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "반응을 일으키는 데 필요한 최소한의 에너지를 (　　　)(이)라고 한다.",
+   "answer": "활성화에너지",
+   "explain": "",
+   "accept": [
+    [
+     "활성화에너지"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 세포소기관 A~C에 대한 설명이다. A~C는 골지체, 라이보솜, 엽록체를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 핵 속에 있는 DNA의 유전정보에 따라 A에서 단백질을 합성하고, 합성된 단백질은 소포체와 B를 거쳐 세포 밖으로 분비된다.</p>\n    <p>(나) 식물 세포의 C에서는 광합성이 일어난다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 라이보솜이다.</p><p>ㄴ. B는 물질 분비에 관여한다.</p><p>ㄷ. C는 세포의 생명활동에 필요한 에너지를 생산하는 장소이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>A는 라이보솜, B는 골지체, C는 엽록체이다.</p>\n    <p>ㄱ. (○) 단백질 합성 장소는 라이보솜이다.</p>\n    <p>ㄴ. (○) 합성된 단백질은 소포체와 골지체를 거쳐 분비된다. 골지체의 기능은 물질 분비이다.</p>\n    <p>ㄷ. (×) C는 광합성 장소인 엽록체이다. 세포의 생명활동에 필요한 에너지를 생산하는 세포소기관은 마이토콘드리아이다.</p>",
+   "why": "소포체(이동 통로)와 골지체(분비)의 순서와 기능을 바꾸어 기억한다.",
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "그림은 물질 X와 Y가 세포막을 통해 세포 밖에서 세포 안으로 확산하는 모습을 나타낸 것이다. X와 Y는 산소와 포도당을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 148\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n        <defs><marker id=\"arL15_4\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs>\n        <path d=\"M15.7 57.8q-3 4.2 0 8.5t0 8.5M20.3 57.8q3 4.2 0 8.5t0 8.5M15.7 98.2q-3 -4.2 0 -8.5t0 -8.5M20.3 98.2q3 -4.2 0 -8.5t0 -8.5M31.7 57.8q-3 4.2 0 8.5t0 8.5M36.3 57.8q3 4.2 0 8.5t0 8.5M31.7 98.2q-3 -4.2 0 -8.5t0 -8.5M36.3 98.2q3 -4.2 0 -8.5t0 -8.5M47.7 57.8q-3 4.2 0 8.5t0 8.5M52.3 57.8q3 4.2 0 8.5t0 8.5M47.7 98.2q-3 -4.2 0 -8.5t0 -8.5M52.3 98.2q3 -4.2 0 -8.5t0 -8.5M63.7 57.8q-3 4.2 0 8.5t0 8.5M68.3 57.8q3 4.2 0 8.5t0 8.5M63.7 98.2q-3 -4.2 0 -8.5t0 -8.5M68.3 98.2q3 -4.2 0 -8.5t0 -8.5M79.7 57.8q-3 4.2 0 8.5t0 8.5M84.3 57.8q3 4.2 0 8.5t0 8.5M79.7 98.2q-3 -4.2 0 -8.5t0 -8.5M84.3 98.2q3 -4.2 0 -8.5t0 -8.5M103.7 57.8q-3 4.2 0 8.5t0 8.5M108.3 57.8q3 4.2 0 8.5t0 8.5M103.7 98.2q-3 -4.2 0 -8.5t0 -8.5M108.3 98.2q3 -4.2 0 -8.5t0 -8.5M119.7 57.8q-3 4.2 0 8.5t0 8.5M124.3 57.8q3 4.2 0 8.5t0 8.5M119.7 98.2q-3 -4.2 0 -8.5t0 -8.5M124.3 98.2q3 -4.2 0 -8.5t0 -8.5M135.7 57.8q-3 4.2 0 8.5t0 8.5M140.3 57.8q3 4.2 0 8.5t0 8.5M135.7 98.2q-3 -4.2 0 -8.5t0 -8.5M140.3 98.2q3 -4.2 0 -8.5t0 -8.5M151.7 57.8q-3 4.2 0 8.5t0 8.5M156.3 57.8q3 4.2 0 8.5t0 8.5M151.7 98.2q-3 -4.2 0 -8.5t0 -8.5M156.3 98.2q3 -4.2 0 -8.5t0 -8.5M226.7 57.8q-3 4.2 0 8.5t0 8.5M231.3 57.8q3 4.2 0 8.5t0 8.5M226.7 98.2q-3 -4.2 0 -8.5t0 -8.5M231.3 98.2q3 -4.2 0 -8.5t0 -8.5M242.7 57.8q-3 4.2 0 8.5t0 8.5M247.3 57.8q3 4.2 0 8.5t0 8.5M242.7 98.2q-3 -4.2 0 -8.5t0 -8.5M247.3 98.2q3 -4.2 0 -8.5t0 -8.5M258.7 57.8q-3 4.2 0 8.5t0 8.5M263.3 57.8q3 4.2 0 8.5t0 8.5M258.7 98.2q-3 -4.2 0 -8.5t0 -8.5M263.3 98.2q3 -4.2 0 -8.5t0 -8.5\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path><g class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.2\"><circle cx=\"18\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"18\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"34\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"34\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"50\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"50\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"66\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"66\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"82\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"82\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"106\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"106\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"122\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"122\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"138\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"138\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"154\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"154\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"229\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"229\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"245\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"245\" cy=\"104\" r=\"5.8\"></circle><circle cx=\"261\" cy=\"52\" r=\"5.8\"></circle><circle cx=\"261\" cy=\"104\" r=\"5.8\"></circle></g>\n        <g fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\"><rect x=\"169\" y=\"40\" width=\"18\" height=\"76\" rx=\"8\"></rect><rect x=\"199\" y=\"40\" width=\"18\" height=\"76\" rx=\"8\"></rect></g>\n        <g fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\"><path d=\"M94 22V134\" marker-end=\"url(#arL15_4)\"></path><path d=\"M193 22V134\" marker-end=\"url(#arL15_4)\"></path></g>\n        <text x=\"104\" y=\"26\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">X</text>\n        <text x=\"204\" y=\"26\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">Y</text>\n        <text x=\"6\" y=\"22\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">세포 밖</text>\n        <text x=\"6\" y=\"140\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">세포 안</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 산소이다.</p><p>ㄴ. Y의 농도는 세포 안이 세포 밖보다 높다.</p><p>ㄷ. 인지질 2중층에서 인지질의 친수성 부분은 서로 마주 보고 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 인지질 2중층을 통해 확산하는 X는 기체 분자인 산소이다. Y는 단백질을 통해 이동하는 포도당이다.</p>\n    <p>ㄴ. (×) 확산은 농도가 높은 쪽에서 낮은 쪽으로 일어난다. Y는 세포 밖에서 안으로 이동하므로 Y의 농도는 세포 밖이 더 높다.</p>\n    <p>ㄷ. (×) 인지질은 소수성 부분이 서로 마주 보며 배열되어 있다.</p>",
+   "why": "이동 방향(밖 → 안)을 보고 도착하는 쪽의 농도가 높다고 거꾸로 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "다음은 세포막을 통한 물질의 이동을 알아보는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(1) 적양파 표피 조각을 0.9 % 소금물 한 방울과 함께 받침 유리에 놓고 덮개 유리를 덮어 현미경으로 관찰한다.</p>\n    <p>(2) 덮개 유리 한쪽에 10 % 소금물을 떨어뜨리고 반대쪽에서 거름종이로 흡수하여 안쪽으로 스며들게 한 뒤 관찰한다.</p>\n    <p>[결과] (2)에서 세포막과 세포벽이 분리된 세포가 관찰되었다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (1)에서 (2)로 되는 동안 세포질의 부피는 커졌다.</p><p>ㄴ. (2)에서 세포 밖으로 빠져나간 물이 세포 안으로 들어온 물보다 많다.</p><p>ㄷ. 적혈구를 진한 소금물에 넣었을 때 부피가 감소하는 것은 (2)의 결과와 같은 원리로 설명된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 진한 소금물에서는 세포 밖으로 물이 많이 빠져나가 세포질의 부피가 작아지다가 세포막과 세포벽이 분리된다.</p>\n    <p>ㄴ. (○) 물은 용액의 농도가 낮은 쪽(세포 안)에서 높은 쪽(10 % 소금물)으로 이동한다. 세포 밖으로 물이 많이 빠져나갔다.</p>\n    <p>ㄷ. (○) 두 경우 모두 삼투로 세포 밖으로 물이 많이 빠져나간 결과이다.</p>",
+   "why": "삼투에서 물의 이동 방향을 확산처럼 \"농도가 높은 쪽 → 낮은 쪽\"으로 생각한다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 효소의 작용을 알아보는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(1) 시험관 A~C에 과산화 수소수를 3 mL씩 넣는다.</p>\n    <p>(2) A는 그대로 두고, B에는 생간 조각을, C에는 감자 조각을 넣은 뒤 기포가 발생하는지 관찰한다.</p>\n    <p>(3) 기포 발생이 끝난 뒤 A~C에 과산화 수소수를 2 mL씩 더 넣고 관찰한다.</p>\n    <table>\n      <thead><tr><th>구분</th><th>시험관 A</th><th>시험관 B</th><th>시험관 C</th></tr></thead>\n      <tbody>\n        <tr><td>(2)의 결과</td><td>기포가 거의 발생하지 않음</td><td>기포가 발생함</td><td>기포가 발생함</td></tr>\n        <tr><td>(3)의 결과</td><td>기포가 거의 발생하지 않음</td><td>기포가 다시 발생함</td><td>기포가 다시 발생함</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (2)의 B에서 발생한 기포에는 산소가 들어 있다.</p><p>ㄴ. 생간과 감자에는 과산화 수소의 분해 반응을 촉진하는 물질이 들어 있다.</p><p>ㄷ. (3)의 결과로 효소가 반복적으로 사용된다는 것을 알 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 과산화 수소는 물과 산소로 분해된다. 기포에는 산소가 들어 있다.</p>\n    <p>ㄴ. (○) A와 달리 B와 C에서만 기포가 발생하였다. 간세포와 감자세포에 들어 있는 카탈레이스가 과산화 수소의 분해 반응을 촉진한다.</p>\n    <p>ㄷ. (○) 기포 발생이 끝난 뒤 과산화 수소수를 더 넣었을 때 B와 C에서 다시 기포가 발생하였다. 효소가 생성물과 분리되어 다시 새로운 반응물과 결합하였기 때문이다.</p>",
+   "why": "기포 발생이 끝난 것을 효소가 다 쓰여 없어진 것으로 생각한다. 끝난 것은 반응물(과산화 수소)이다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "그림은 어떤 화학 반응에서 효소가 있을 때와 없을 때의 에너지 변화를 나타낸 것이다. ㉠과 ㉡은 효소가 있을 때와 없을 때를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 168\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n        <defs><marker id=\"arL15_5\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs>\n        <path d=\"M34 16V146H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#arL15_5)\" marker-end=\"url(#arL15_5)\"></path>\n        <path d=\"M40 84H74C100 84 112 30 134 30C160 30 172 122 214 122H262\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n        <path d=\"M40 84H74C104 84 114 60 134 60C158 60 172 122 214 122H262\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"></path>\n        <text x=\"134\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text>\n        <text x=\"134\" y=\"78\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text>\n        <text x=\"56\" y=\"100\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">반응물</text>\n        <text x=\"240\" y=\"114\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">생성물</text>\n        <text x=\"8\" y=\"14\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">에너지</text>\n        <text x=\"28\" y=\"158\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text>\n        <text x=\"274\" y=\"162\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">반응의 진행</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 효소가 있을 때이다.</p><p>ㄴ. 반응의 활성화에너지는 ㉡이 ㉠보다 작다.</p><p>ㄷ. 효소는 반응이 끝난 뒤 생성물과 결합한 상태로 남는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 효소는 활성화에너지를 낮춘다. 봉우리가 낮은 ㉡이 효소가 있을 때이고, ㉠은 효소가 없을 때이다.</p>\n    <p>ㄴ. (○) 활성화에너지는 반응물에서 봉우리까지의 높이이다. ㉡이 ㉠보다 작다.</p>\n    <p>ㄷ. (×) 반응이 끝나면 효소는 생성물과 분리되어 반응 전과 동일한 상태가 된다.</p>",
+   "why": "봉우리가 높은 쪽을 \"효소가 에너지를 더해 준 것\"으로 잘못 읽는다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 세포 (가)와 (나)에서 세포소기관 A와 B의 유무를 나타낸 것이다. (가)와 (나)는 동물 세포와 식물 세포를 순서 없이 나타낸 것이고, A와 B는 마이토콘드리아와 엽록체를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>(가)</th><th>(나)</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>있음</td><td>있음</td></tr>\n        <tr><td>B</td><td>없음</td><td>있음</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 식물 세포이다.</p><p>ㄴ. A는 세포의 생명활동에 필요한 에너지를 생산한다.</p><p>ㄷ. (나)에는 세포의 형태를 유지하는 세포벽이 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>(가)와 (나)에 모두 있는 A는 마이토콘드리아, (나)에만 있는 B는 엽록체이다. 엽록체가 있는 (나)가 식물 세포, (가)가 동물 세포이다.</p>\n    <p>ㄱ. (×) (가)는 엽록체가 없는 동물 세포이다.</p>\n    <p>ㄴ. (○) 마이토콘드리아는 세포의 생명활동에 필요한 에너지를 생산한다.</p>\n    <p>ㄷ. (○) 식물 세포에는 세포의 형태를 유지하는 세포벽이 있다.</p>",
+   "why": "마이토콘드리아가 동물 세포에만 있다고 생각하여 A와 B를 바꾸어 정한다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림은 같은 적혈구를 용액 ㉠과 ㉡에 각각 넣은 뒤 시간에 따른 적혈구의 부피를 나타낸 것이다. ㉠과 ㉡은 증류수와 진한 소금물을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 172\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n        <defs><marker id=\"arL15_7\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs>\n        <path d=\"M44 88H236\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n        <path d=\"M44 26V146H272\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#arL15_7)\" marker-end=\"url(#arL15_7)\"></path>\n        <path d=\"M44 88C80 62 120 46 236 44\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n        <path d=\"M44 88C80 112 120 126 236 128\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"5 3\"></path>\n        <text x=\"244\" y=\"48\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text>\n        <text x=\"244\" y=\"132\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text>\n        <text x=\"236\" y=\"82\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">처음 부피</text>\n        <text x=\"6\" y=\"14\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">적혈구의 부피</text>\n        <text x=\"38\" y=\"160\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text>\n        <text x=\"272\" y=\"164\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 증류수이다.</p><p>ㄴ. ㉠에 넣은 적혈구에서 물은 용액의 농도가 높은 쪽에서 낮은 쪽으로 많이 이동하였다.</p><p>ㄷ. 양파세포를 ㉡에 넣으면 세포질의 부피가 작아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 적혈구를 증류수에 넣으면 적혈구 안으로 물이 많이 들어와 부피가 증가한다. 부피가 증가한 ㉠이 증류수, 부피가 감소한 ㉡이 진한 소금물이다.</p>\n    <p>ㄴ. (×) 삼투에서 물은 용액의 농도가 낮은 쪽(증류수)에서 높은 쪽(적혈구 안)으로 이동한다.</p>\n    <p>ㄷ. (○) 양파세포를 진한 소금물에 넣으면 세포 밖으로 물이 많이 빠져나가 세포질의 부피가 작아진다.</p>",
+   "why": "물의 이동 방향을 확산처럼 \"농도가 높은 쪽 → 낮은 쪽\"으로 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "다음은 세탁 세제에 들어 있는 효소 X의 작용을 알아보는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(1) 시험관 A~C에 표와 같이 물질을 넣고 일정 시간 뒤 단백질과 녹말이 분해되었는지 확인한다.</p>\n    <table>\n      <thead><tr><th>시험관</th><th>넣은 물질</th><th>(1)의 결과</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>증류수 + 단백질</td><td>분해되지 않음</td></tr>\n        <tr><td>B</td><td>X 용액 + 단백질</td><td>분해됨</td></tr>\n        <tr><td>C</td><td>X 용액 + 녹말</td><td>분해되지 않음</td></tr>\n      </tbody>\n    </table>\n    <p>(2) B에서 반응이 끝난 뒤 B에 단백질을 더 넣었더니 단백질이 다시 분해되었다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A와 B를 비교하면 X가 단백질의 분해 반응을 촉진한다는 것을 알 수 있다.</p><p>ㄴ. B와 C를 비교하면 X가 특정 반응물에만 작용한다는 것을 알 수 있다.</p><p>ㄷ. (2)의 결과로 X가 반응이 끝난 뒤 다시 사용된다는 것을 알 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 단백질은 X가 없는 A에서는 분해되지 않고 X가 있는 B에서는 분해되었다.</p>\n    <p>ㄴ. (○) X는 단백질은 분해하고 녹말은 분해하지 않았다. 효소는 그 구조에 맞는 특정 반응물과 결합한다.</p>\n    <p>ㄷ. (○) 반응이 끝난 뒤 더 넣은 단백질이 다시 분해되었다. 효소는 생성물과 분리되어 반응 전과 동일한 상태가 되므로 다시 새로운 반응물과 결합한다.</p>",
+   "why": "C에서 녹말이 분해되지 않은 것을 X가 없어졌기 때문이라고 생각한다. C에는 X의 구조에 맞는 반응물이 없다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "다음은 막을 통한 물질의 이동에 대한 자료이다. X와 Y는 이산화 탄소와 나트륨 이온을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 막 Ⅰ은 인지질 2중층으로만 이루어져 있고, 막 Ⅱ는 인지질 2중층과 이를 관통하고 있는 단백질로 이루어져 있다.</p>\n    <p>(나) 표는 X와 Y가 막 Ⅰ과 Ⅱ를 투과하는지를 나타낸 것이다.</p>\n    <table>\n      <thead><tr><th>물질</th><th>막 Ⅰ</th><th>막 Ⅱ</th></tr></thead>\n      <tbody>\n        <tr><td>X</td><td>투과함</td><td>투과함</td></tr>\n        <tr><td>Y</td><td>투과하지 못함</td><td>투과함</td></tr>\n      </tbody>\n    </table>\n    <p>(다) 막 Ⅱ를 경계로 용액 ㉠과 ㉡이 나뉘어 있고, Y의 농도는 ㉠이 ㉡보다 높다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 이산화 탄소이다.</p><p>ㄴ. Y는 막 Ⅱ의 인지질 2중층을 통해 이동한다.</p><p>ㄷ. (다)에서 Y는 ㉡에서 ㉠으로 확산한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>단백질이 없는 막 Ⅰ도 투과하는 X는 인지질 2중층을 통해 확산하는 이산화 탄소이다. 단백질이 있는 막 Ⅱ만 투과하는 Y는 단백질을 통해 이동하는 나트륨 이온이다.</p>\n    <p>ㄱ. (○) 이산화 탄소와 같은 기체 분자는 인지질 2중층을 통해 확산한다.</p>\n    <p>ㄴ. (×) Y는 인지질 2중층으로만 된 막 Ⅰ을 투과하지 못한다. Y는 막 Ⅱ를 관통하고 있는 단백질을 통해 이동한다.</p>\n    <p>ㄷ. (×) 확산은 농도가 높은 쪽에서 낮은 쪽으로 일어난다. Y는 농도가 높은 ㉠에서 낮은 ㉡으로 확산한다.</p>",
+   "why": "막 Ⅱ를 투과한다는 것만 보고 Y도 인지질 2중층을 통해 이동한다고 판단한다. 막 Ⅰ의 결과와 비교해야 한다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 과산화 수소가 물과 산소로 분해되는 반응에서 (가)와 (나)일 때의 에너지를 나타낸 것이다. (가)와 (나)는 카탈레이스가 있을 때와 없을 때를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>반응물</th><th>반응 중 가장 높을 때</th><th>생성물</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>40</td><td>90</td><td>15</td></tr>\n        <tr><td>(나)</td><td>40</td><td>60</td><td>15</td></tr>\n      </tbody>\n    </table>\n    <p>(에너지는 상댓값이다.)</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 카탈레이스가 있을 때이다.</p><p>ㄴ. 카탈레이스는 이 반응의 활성화에너지를 30만큼 낮춘다.</p><p>ㄷ. 과산화 수소수에 생간 조각을 넣었을 때 일어나는 반응의 에너지 변화는 (가)와 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>활성화에너지 = 반응 중 가장 높을 때의 에너지 − 반응물의 에너지</p>\n    <p>(가)의 활성화에너지 = 90 − 40 = 50</p>\n    <p>(나)의 활성화에너지 = 60 − 40 = 20</p>\n    <p>ㄱ. (×) 효소는 활성화에너지를 낮춘다. 활성화에너지가 작은 (나)가 카탈레이스가 있을 때이고, (가)는 카탈레이스가 없을 때이다.</p>\n    <p>ㄴ. (○) 50 − 20 = 30이므로 카탈레이스는 활성화에너지를 30만큼 낮춘다.</p>\n    <p>ㄷ. (×) 생간 조각의 세포에는 카탈레이스가 들어 있다. 이때의 에너지 변화는 (나)와 같다.</p>",
+   "why": "반응 중 가장 높을 때의 에너지(90, 60)를 그대로 활성화에너지로 읽는다. 반응물의 에너지(40)를 빼야 한다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": true,
+   "stem": "표 (가)는 세포소기관 A~C에서 특징 ㉠~㉢의 유무를, (나)는 ㉠~㉢을 순서 없이 나타낸 것이다. A~C는 라이보솜, 마이토콘드리아, 엽록체를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가)</p><table><thead><tr><th>구분</th><th>㉠</th><th>㉡</th><th>㉢</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>○</td><td>×</td></tr><tr><td>B</td><td>○</td><td>×</td><td>×</td></tr><tr><td>C</td><td>○</td><td>○</td><td>○</td></tr></tbody></table><p>(○: 있음, ×: 없음)</p><p>(나) 특징 ㉠~㉢</p><p>• 동물 세포에 있다.</p><p>• 식물 세포에 있다.</p><p>• 단백질을 합성하는 장소이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉡은 ‘동물 세포에 있다.’이다.</p><p>ㄴ. A에서는 광합성이 일어난다.</p><p>ㄷ. 세포 밖으로 분비되는 단백질은 C에서 합성된 뒤 소포체와 골지체를 거친다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>세 세포소기관은 모두 식물 세포에 있고(㉠), 동물 세포에는 라이보솜과 마이토콘드리아만 있으며(㉡), 단백질 합성 장소는 라이보솜뿐이다(㉢). 따라서 A는 마이토콘드리아, B는 엽록체, C는 라이보솜이다.</p><p>ㄱ. (○) ㉡은 A와 C 2가지에만 있는 특징이므로 ‘동물 세포에 있다.’이다.</p><p>ㄴ. (×) A는 마이토콘드리아이다. 광합성이 일어나는 곳은 엽록체인 B이다.</p><p>ㄷ. (○) 라이보솜(C)에서 합성된 단백질은 소포체와 골지체를 거쳐 세포 밖으로 분비된다.</p>",
+   "why": "마이토콘드리아가 식물 세포에는 없다고 생각한다. 마이토콘드리아는 동물 세포와 식물 세포에 모두 있다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "다음은 어떤 세포에서 단백질이 합성되어 세포 밖으로 분비되기까지의 과정을 나타낸 것이다. ㉠~㉢은 골지체, 라이보솜, 소포체를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>핵 속 DNA의 유전정보 → ㉠ → ㉡ → ㉢ → 세포 밖으로 분비</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 세포의 생명활동에 필요한 에너지를 생산한다.</p><p>ㄴ. ㉡은 세포의 형태를 유지한다.</p><p>ㄷ. ㉢은 골지체이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) ㉠은 단백질을 합성하는 라이보솜이다. 에너지를 생산하는 것은 마이토콘드리아이다.</p><p>ㄴ. (×) ㉡은 물질의 이동 통로인 소포체이다. 세포의 형태를 유지하는 것은 세포벽이다.</p><p>ㄷ. (○) ㉢은 물질을 분비하는 골지체이다.</p>",
+   "why": "소포체와 골지체의 순서를 바꾸어 기억한다. 단백질은 라이보솜 → 소포체 → 골지체 순으로 이동한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 세포막의 구조를 나타낸 것이다. A와 B는 단백질과 인지질을 순서 없이 나타낸 것이고, ⓐ와 ⓑ는 각각 B의 친수성 부분과 소수성 부분 중 하나이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 280 160\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M17.6 52v24M22.4 52v24M17.6 108v-24M22.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"20\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"20\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M34.6 52v24M39.4 52v24M34.6 108v-24M39.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"37\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"37\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M51.6 52v24M56.4 52v24M51.6 108v-24M56.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"54\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"54\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M68.6 52v24M73.4 52v24M68.6 108v-24M73.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"71\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"71\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M85.6 52v24M90.4 52v24M85.6 108v-24M90.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"88\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"88\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M149.6 52v24M154.4 52v24M149.6 108v-24M154.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"152\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"152\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M166.6 52v24M171.4 52v24M166.6 108v-24M171.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"169\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"169\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M183.6 52v24M188.4 52v24M183.6 108v-24M188.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"186\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"186\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M200.6 52v24M205.4 52v24M200.6 108v-24M205.4 108v-24\" stroke=\"#6b7384\" stroke-width=\"1.3\" fill=\"none\"></path><circle cx=\"203\" cy=\"46\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"203\" cy=\"114\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><rect x=\"101\" y=\"32\" width=\"38\" height=\"96\" rx=\"15\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M120 30V18M210 44L236 34M207 68L236 72M228 110Q236 110 236 96M228 110\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\" opacity=\"0\"></path><path d=\"M120 31V20M210 45L238 38M207 66L238 70\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><text x=\"120\" y=\"15\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"245\" y=\"42\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">ⓐ</text><text x=\"245\" y=\"75\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">ⓑ</text><path d=\"M12 128V134H88V128M50 134V140\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"50\" y=\"154\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ⓐ는 친수성 부분이다.</p><p>ㄴ. 포도당은 A를 통해 세포막을 통과한다.</p><p>ㄷ. 인지질 2중층에서는 ⓐ가 서로 마주 보며 배열되어 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 단백질, B는 인지질이다.</p><p>ㄱ. (○) 물과 접하는 바깥쪽에 있는 ⓐ가 친수성 부분, 안쪽에 있는 ⓑ가 소수성 부분이다.</p><p>ㄴ. (○) 포도당은 세포막을 관통하고 있는 단백질(A)을 통해 이동한다.</p><p>ㄷ. (×) 서로 마주 보며 배열된 부분은 소수성 부분인 ⓑ이다.</p>",
+   "why": "둥근 머리 부분을 소수성으로 바꾸어 생각한다. 세포 안팎에는 물이 많으므로 친수성 부분이 바깥쪽을 향한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 물질 X가 세포 밖에서 세포 안으로 확산할 때 세포 안과 밖에서 X의 농도를 시간에 따라 나타낸 것이다. ㉠과 ㉡은 세포 안과 밖의 농도를 순서 없이 나타낸 것이다. X는 산소와 포도당 중 하나이며, 세포막을 관통하고 있는 단백질을 통해 이동한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 176\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x15_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M40 22V146H278\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x15_14)\" marker-end=\"url(#x15_14)\"></path><path d=\"M40 40C90 78 140 88 250 89\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M40 138C90 100 140 91 250 90\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><path d=\"M78 64V146M190 89V146\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><text x=\"60\" y=\"42\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"52\" y=\"120\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"78\" y=\"161\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><text x=\"190\" y=\"161\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₂</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">X의 농도</text><text x=\"278\" y=\"161\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><text x=\"33\" y=\"160\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 세포 밖의 농도이다.</p><p>ㄴ. X는 산소이다.</p><p>ㄷ. 세포 안과 밖의 X의 농도 차는 t₁일 때가 t₂일 때보다 작다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) X는 세포 밖에서 안으로 이동하므로 농도가 점점 낮아지는 ㉠이 세포 밖, 점점 높아지는 ㉡이 세포 안의 농도이다.</p><p>ㄴ. (×) 단백질을 통해 이동하는 X는 포도당이다. 산소는 인지질 2중층을 통해 확산한다.</p><p>ㄷ. (×) 두 곡선 사이의 간격은 t₁일 때가 t₂일 때보다 크다. 확산이 일어나면 농도 차가 줄어든다.</p>",
+   "why": "물질이 들어오는 쪽인 세포 안의 농도가 처음부터 높다고 생각한다. 확산은 농도가 높은 쪽에서 낮은 쪽으로 일어난다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": true,
+   "stem": "표는 같은 적혈구를 농도가 서로 다른 소금물 ㉠~㉢에 각각 넣고 충분한 시간이 지난 뒤 적혈구의 부피를 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>소금물</th><th>㉠</th><th>㉡</th><th>㉢</th></tr></thead><tbody><tr><td>적혈구의 부피(상댓값)</td><td>0.7</td><td>1.0</td><td>1.3</td></tr></tbody></table><p>(단, 소금물에 넣기 전 적혈구의 부피는 1.0이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 소금물의 농도는 ㉠이 ㉢보다 높다.</p><p>ㄴ. ㉢에 넣은 적혈구에서는 적혈구 안으로 들어온 물이 밖으로 빠져나간 물보다 많다.</p><p>ㄷ. ㉠에 넣었던 적혈구를 ㉡으로 옮기면 적혈구의 부피가 증가한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>삼투에서 물은 용액의 농도가 낮은 쪽에서 높은 쪽으로 이동한다.</p><p>ㄱ. (○) ㉠에서는 물이 밖으로 많이 빠져나갔으므로 ㉠의 농도는 적혈구 안보다 높다. ㉢에서는 물이 안으로 많이 들어왔으므로 ㉢의 농도는 적혈구 안보다 낮다.</p><p>ㄴ. (○) 부피가 1.0에서 1.3으로 증가하였으므로 안으로 들어온 물이 더 많다.</p><p>ㄷ. (○) ㉠에서 물이 빠져나가 적혈구 안의 농도가 ㉡보다 높아졌다. ㉡으로 옮기면 물이 적혈구 안으로 많이 들어와 부피가 증가한다.</p>",
+   "why": "부피가 커진 용액의 농도가 더 높다고 거꾸로 판단한다. 농도가 높은 용액에 넣으면 물이 빠져나가 부피가 작아진다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "그림 (가)는 0.9 % 소금물에 넣은 양파세포를, (나)는 이 양파세포를 용액 X에 넣었을 때의 모습을 나타낸 것이다. X는 증류수와 10 % 소금물 중 하나이고, ⓐ와 ⓑ는 세포막과 세포벽을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 144\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"14\" y=\"30\" width=\"110\" height=\"80\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"4\"></rect><rect x=\"17.0\" y=\"33.0\" width=\"104\" height=\"74\" rx=\"3\" fill=\"#dcc6e8\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"166\" y=\"30\" width=\"110\" height=\"80\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"4\"></rect><rect x=\"186.0\" y=\"46.0\" width=\"70\" height=\"48\" rx=\"18\" fill=\"#dcc6e8\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><path d=\"M222 30V17M238 46L262 17\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><text x=\"220\" y=\"13\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">ⓐ</text><text x=\"268\" y=\"13\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">ⓑ</text><text x=\"69\" y=\"134\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"221\" y=\"134\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 증류수이다.</p><p>ㄴ. ⓐ는 세포벽이다.</p><p>ㄷ. (가)에서 (나)로 되는 동안 세포 밖으로 빠져나간 물이 세포 안으로 들어온 물보다 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 세포질의 부피가 작아졌으므로 X는 세포 안보다 농도가 높은 10 % 소금물이다.</p><p>ㄴ. (○) 바깥쪽에서 형태를 유지하고 있는 ⓐ가 세포벽, 안쪽으로 분리된 ⓑ가 세포막이다.</p><p>ㄷ. (○) 물이 세포 밖으로 많이 빠져나가 세포질의 부피가 작아지고 세포막과 세포벽이 분리되었다.</p>",
+   "why": "세포벽도 세포질과 함께 줄어든다고 생각한다. 세포벽은 형태를 유지하고 세포막만 안쪽으로 분리된다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 생명체에서 일어나는 물질대사 (가)와 (나)를 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가) 아미노산 → 단백질</p><p>(나) 포도당 → 이산화 탄소, 물</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 이화작용이다.</p><p>ㄴ. (나)에서는 에너지가 흡수된다.</p><p>ㄷ. (가)와 (나)에는 모두 효소가 관여한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 작은 분자인 아미노산을 결합하여 큰 분자인 단백질을 합성하는 동화작용이다.</p><p>ㄴ. (×) (나)는 큰 분자를 작은 분자로 분해하는 이화작용이며, 이때 에너지가 방출된다.</p><p>ㄷ. (○) 물질대사에는 효소가 관여한다.</p>",
+   "why": "합성과 분해에서 에너지의 흡수와 방출을 바꾸어 기억한다. 합성할 때 흡수하고 분해할 때 방출한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": true,
+   "stem": "그림은 과산화 수소가 물과 산소로 분해되는 반응에서 카탈레이스가 있을 때와 없을 때의 에너지 변화를 나타낸 것이다. A~C는 각각 표시된 두 지점의 에너지 차이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 196\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x15_18\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M66 39V107\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\" marker-start=\"url(#x15_18)\" marker-end=\"url(#x15_18)\"></path><path d=\"M34 22V172H290\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x15_18)\" marker-end=\"url(#x15_18)\"></path><path d=\"M40 108H84C112 108 120 38 142 38C168 38 180 148 218 148H280\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M40 108H84C114 108 122 74 142 74C166 74 180 148 218 148H280\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><path d=\"M84 108H262\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M62 38H142\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M142 75V107\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\" marker-start=\"url(#x15_18)\" marker-end=\"url(#x15_18)\"></path><path d=\"M34 22V172H290\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x15_18)\" marker-end=\"url(#x15_18)\"></path><path d=\"M40 108H84C112 108 120 38 142 38C168 38 180 148 218 148H280\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M40 108H84C114 108 122 74 142 74C166 74 180 148 218 148H280\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><path d=\"M84 108H262\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M62 38H142\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M250 109V147\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\" marker-start=\"url(#x15_18)\" marker-end=\"url(#x15_18)\"></path><text x=\"57\" y=\"78\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"153\" y=\"96\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"262\" y=\"133\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"56\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">반응물</text><text x=\"244\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">생성물</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">에너지</text><text x=\"290\" y=\"189\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">반응의 진행</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 카탈레이스가 있을 때 이 반응의 활성화에너지는 B이다.</p><p>ㄴ. 카탈레이스가 있으면 C가 작아진다.</p><p>ㄷ. 이 반응은 이화작용에 속한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 효소는 활성화에너지를 낮춘다. 봉우리가 낮은 점선이 카탈레이스가 있을 때이며, 반응물에서 봉우리까지의 높이인 B가 이때의 활성화에너지이다.</p><p>ㄴ. (×) 반응물과 생성물의 에너지는 카탈레이스가 있을 때와 없을 때 같다. 따라서 C는 변하지 않는다.</p><p>ㄷ. (○) 과산화 수소가 물과 산소로 분해되는 반응이므로 이화작용에 속한다.</p>",
+   "why": "효소가 반응물과 생성물의 에너지 차이까지 줄인다고 생각한다. 효소가 낮추는 것은 활성화에너지뿐이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "그림은 효소가 작용하는 과정을 모형으로 나타낸 것이다. ㉠~㉢은 반응물, 생성물, 효소를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 150\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x15_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M22 12H45V48L38 39H22Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M45 12H68V39H52L45 48Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M9 64H21V82H37L45 92L53 82H69V64H81V104Q81 118 67 118H23Q9 118 9 104Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><path d=\"M88 88H112\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x15_19)\"></path><path d=\"M120 64H132V82H148L156 92L164 82H180V64H192V104Q192 118 178 118H134Q120 118 120 104Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><path d=\"M133 54H156V90L149 81H133Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M156 54H179V81H163L156 90Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M200 88H224\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x15_19)\"></path><path d=\"M236 64H248V82H264L272 92L280 82H296V64H308V104Q308 118 294 118H250Q236 118 236 104Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><path d=\"M230 8H253V44L246 35H230Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M290 8H313V35H297L290 44Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"84\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"45\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"272\" y=\"136\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"271\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 효소이다.</p><p>ㄴ. ㉡은 ㉢과 분리된 뒤 새로운 ㉠과 결합할 수 있다.</p><p>ㄷ. ㉡은 이 반응의 활성화에너지를 높인다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>㉠은 반응물, ㉡은 효소, ㉢은 생성물이다.</p><p>ㄱ. (×) 반응 전후에 모양이 그대로인 ㉡이 효소이고, ㉠은 효소와 결합하는 반응물이다.</p><p>ㄴ. (○) 효소는 반응이 끝나면 생성물과 분리되어 반응 전과 동일한 상태가 되므로 새로운 반응물과 다시 결합한다.</p><p>ㄷ. (×) 효소는 활성화에너지를 낮추어 반응이 빠르게 일어나게 한다.</p>",
+   "why": "효소도 반응하면서 다른 물질로 바뀐다고 생각한다. 반응 전후에 모양이 변하지 않는 것이 효소이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "효소의 활용에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "된장과 요구르트는 미생물에 있는 효소의 작용으로 만들어진다.",
+    "요검사지는 포도당분해효소를 이용하여 소변 속의 포도당을 검출한다.",
+    "효소는 생명체 안에서만 작용하므로 세탁 세제에 넣으면 작용하지 않는다.",
+    "과즙 음료를 만들 때 과즙을 혼탁하게 만드는 펙틴을 효소로 분해한다.",
+    "소화제에는 단백질, 지방, 녹말의 분해를 촉진하는 효소가 들어 있다."
+   ],
+   "answer": 3,
+   "solution": "<p>③ 효소는 생명체 밖에서도 작용할 수 있다. 세탁 세제에는 때의 주성분인 단백질과 지방을 분해하는 효소가 들어 있다.</p><p>①, ②, ④, ⑤는 교과서에 나오는 효소의 활용 사례이다.</p>",
+   "why": "효소는 세포 안에서만 작용한다고 생각한다. 효소는 생명체 밖에서도 작용하여 일상생활에 활용된다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 세포와 세포소기관 15분 → 세포막 구조 10분 → 확산과 삼투 25분. 2차시: 물질대사와 활성화에너지 15분 → 카탈레이스 실험과 효소의 작용 15분 → 효소의 활용 5분 → 문제 15분.</li>\n    <li><b>설명 순서</b> 세포 → 조직 → 기관 → 개체 → 세포소기관 기능표 → 단백질 합성·분비 경로 → 세포막 구조 → 확산(경로 2가지) → 삼투(적혈구, 양파세포) → 물질대사 → 활성화에너지 그래프 → 효소의 작용 3단계 → 활용 사례.</li>\n    <li><b>판서</b> ① 세포소기관 기능표 ② 세포막 단면(인지질 2중층 + 관통 단백질, 산소·나트륨 이온·포도당 화살표) ③ 적혈구 3가지 모양 ④ 활성화에너지 그래프 ⑤ 효소의 작용 그림(결합 → 반응 → 분리 → 재사용).</li>\n    <li><b>2015 개정과 달라진 점</b> 용어가 마이토콘드리아, 라이보솜으로 바뀌었다. 핵공·인·염색사, 리소좀, 단일막·2중막 구분은 교과서에 없다. 단순 확산·촉진 확산, 저장액·등장액·고장액, 원형질 분리, 용혈이라는 용어를 쓰지 않는다. 교과서 표현은 \"인지질 2중층을 통해 확산\", \"단백질을 통해 이동\", \"세포막과 세포벽이 분리된다\", \"부피가 증가한다\"이다. 확산 속도 그래프, 연소와 세포 호흡 비교, 정촉매·부촉매, 기질 농도에 따른 반응 속도 그래프도 없다. \"기질\", \"기질 특이성\", \"효소·기질 복합체\" 대신 \"구조에 맞는 특정 반응물과 결합한다\"로 설명한다. 동화작용·이화작용은 본문이 아니라 옆 주(생명과학과 연계)에 나온다. 효소의 활용 사례가 새로 늘었다.</li>\n    <li><b>수능 포인트</b> ① 세포소기관과 기능 짝짓기(라이보솜·소포체·골지체·마이토콘드리아). ② 산소는 인지질 2중층, 나트륨 이온·포도당은 단백질. ③ 삼투에서 물의 이동 방향과 세포 부피 변화. ④ 효소는 활성화에너지를 낮추고, 반응 후 다시 사용된다. ⑤ 카탈레이스 실험에서 과산화 수소수를 더 넣는 과정의 의미.</li>\n    <li><b>확인 필요</b> 카탈레이스 실험의 결과표는 교과서에 빈칸으로 실려 있다. 본문 설명(생간·감자 조각을 넣으면 산소가 발생, 효소는 반복 사용)으로 결과를 정리하였다. 과정 3에서 불씨가 어떻게 변하는지(다시 타오름)는 교과서에 문장으로 나오지 않아 본문에 쓰지 않았다. 양파세포를 증류수에 넣었을 때의 모습도 교과서에 설명이 없어 뺐다. 엽록체·액포·세포벽이 \"식물 세포에만 있다\"는 문장은 교과서에 없고 그림 Ⅲ-24의 표시로만 확인된다. 추가 문제(06~10)용으로 만든 것: 07번 적혈구 부피 그래프의 모양(수치 없음), 08번 효소 X 실험의 설정과 결과, 09번 막 Ⅰ·Ⅱ의 설정과 투과 결과, 10번 에너지 상댓값(반응물 40, 가장 높을 때 90·60, 생성물 15)은 교과서에 없는 문제용 자료이다.</li>\n  </ul>"
+}

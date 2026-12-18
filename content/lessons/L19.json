@@ -1,0 +1,520 @@
+{
+ "id": "L19",
+ "book": "통합과학2",
+ "unit": "Ⅰ. 변화와 다양성",
+ "chapter": "2. 화학 변화",
+ "no": "03",
+ "title": "산화와 환원",
+ "pages": "비상 통합과학2 32~37쪽",
+ "code": "[10통과2-01-03]",
+ "goals": [
+  "광합성, 철의 제련, 화석 연료의 사용에서 공통점을 찾아 산화와 환원을 이해한다.",
+  "생활 주변의 다양한 변화를 산화와 환원의 특징과 규칙성으로 분석한다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 자연과 인류의 역사에 변화를 가져온 화학 반응",
+   "html": "<table>\n    <thead><tr><th>반응</th><th>내용</th><th>가져온 변화</th></tr></thead>\n    <tbody>\n    <tr><td><b>광합성</b></td><td>원시 바다에서 <span class=\"blank\">남세균</span>이 최초로 광합성을 하여 산소 발생 → 산소가 바다에 녹아 있던 철과 결합하여 산화 철 생성 → 철과 충분히 반응한 뒤 대기 중으로 방출</td><td>대기 중 산소 농도 증가, 산소 호흡으로 에너지를 얻는 생물 출현</td></tr>\n    <tr><td><b>철의 제련</b></td><td>자연에서 철은 주로 산화 철로 존재한다. 산화 철에서 <span class=\"blank\">산소</span>를 떼어 내어 순수한 철을 얻는 과정</td><td>무기, 농기구 제작 → 철기 시대, 인류 문명 발달</td></tr>\n    <tr><td><b>화석 연료의 연소</b></td><td>화석 연료가 산소와 결합하는 연소 과정에서 에너지 방출</td><td>18세기 후반 증기 기관 발명 → 증기 기관차 → 산업 혁명</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>공통점: 세 반응 모두 <span class=\"blank\">산소</span>가 이동한다. 산소가 이동하는 반응을 <b>산화·환원 반응</b>이라고 한다.</li>\n    <li>원시 지구 대기의 주성분은 질소, 이산화 탄소, 수증기 등이었다. 현재 산소는 지구 대기의 약 21 %를 차지한다.</li>\n  </ul>\n  <div class=\"point\">\"세 반응의 공통점\"을 물으면 답은 산소의 이동(산화·환원 반응)이다. 공통으로 관여하는 원소는 산소이다.</div>",
+   "blanks": [
+    "남세균",
+    "산소",
+    "산소"
+   ]
+  },
+  {
+   "title": "2. 산소의 이동과 산화·환원 반응",
+   "html": "<ul>\n    <li><b>산화</b>: 물질이 산소를 <span class=\"blank\">얻는</span> 반응</li>\n    <li><b>환원</b>: 물질이 산소를 <span class=\"blank\">잃는</span> 반응</li>\n    <li>산화 구리(Ⅱ)와 탄소의 반응: 검은색 산화 구리(Ⅱ)와 탄소를 섞어 가열하면 <b>붉은색</b>의 구리와 이산화 탄소가 생성된다.</li>\n  </ul>\n  <div class=\"formula\">2CuO + C → 2Cu + CO<sub>2</sub></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 520 204\" width=\"520\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialgradient id=\"gL19_1\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f6b877\"></stop><stop offset=\"1\" stop-color=\"#d2671a\"></stop></radialgradient><radialgradient id=\"gL19_2\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f08a8a\"></stop><stop offset=\"1\" stop-color=\"#c22d2d\"></stop></radialgradient><radialgradient id=\"gL19_3\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#9198a6\"></stop><stop offset=\"1\" stop-color=\"#454b59\"></stop></radialgradient><marker id=\"arL19_11\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#d93a3a\"></path></marker><marker id=\"arL19_12\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#2f5fd0\"></path></marker></defs>\n<rect x=\"14\" y=\"56\" width=\"492\" height=\"94\" rx=\"12\" class=\"f-tint\"></rect>\n<circle cx=\"70.5\" cy=\"84\" r=\"9.5\" fill=\"url(#gL19_2)\" stroke=\"#8f1f1f\" stroke-width=\"1\"></circle><text x=\"70.5\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text>\n<circle cx=\"51\" cy=\"84\" r=\"12\" fill=\"url(#gL19_1)\" stroke=\"#8a4410\" stroke-width=\"1\"></circle><text x=\"51\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">Cu</text>\n<circle cx=\"120.5\" cy=\"84\" r=\"9.5\" fill=\"url(#gL19_2)\" stroke=\"#8f1f1f\" stroke-width=\"1\"></circle><text x=\"120.5\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text>\n<circle cx=\"101\" cy=\"84\" r=\"12\" fill=\"url(#gL19_1)\" stroke=\"#8a4410\" stroke-width=\"1\"></circle><text x=\"101\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">Cu</text>\n<circle cx=\"212\" cy=\"84\" r=\"10\" fill=\"url(#gL19_3)\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"212\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">C</text>\n<circle cx=\"320\" cy=\"84\" r=\"12\" fill=\"url(#gL19_1)\" stroke=\"#8a4410\" stroke-width=\"1\"></circle><text x=\"320\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">Cu</text>\n<circle cx=\"348\" cy=\"84\" r=\"12\" fill=\"url(#gL19_1)\" stroke=\"#8a4410\" stroke-width=\"1\"></circle><text x=\"348\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">Cu</text>\n<circle cx=\"436\" cy=\"84\" r=\"9.5\" fill=\"url(#gL19_2)\" stroke=\"#8f1f1f\" stroke-width=\"1\"></circle><text x=\"436\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text>\n<circle cx=\"468\" cy=\"84\" r=\"9.5\" fill=\"url(#gL19_2)\" stroke=\"#8f1f1f\" stroke-width=\"1\"></circle><text x=\"468\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text>\n<circle cx=\"452\" cy=\"84\" r=\"10\" fill=\"url(#gL19_3)\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"452\" y=\"87.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">C</text>\n<text x=\"84\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">2CuO</text>\n<text x=\"160\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1c1f26\">+</text>\n<text x=\"212\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n<path d=\"M256 84 H284\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path><path d=\"M278 78 L285 84 L278 90\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"334\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">2Cu</text>\n<text x=\"400\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1c1f26\">+</text>\n<text x=\"452\" y=\"121\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">CO<tspan dy=\"3\" font-size=\"10\">2</tspan></text>\n<text x=\"84\" y=\"139\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">산화 구리(Ⅱ)</text>\n<text x=\"212\" y=\"139\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">탄소</text>\n<text x=\"334\" y=\"139\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">구리</text>\n<text x=\"452\" y=\"139\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">이산화 탄소</text>\n<path d=\"M212 66 V44 Q212 34 222 34 H442 Q452 34 452 44 V64\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL19_11)\"></path>\n<text x=\"332.0\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">산화: 산소를 얻음</text>\n<path d=\"M84 148 V162 Q84 172 94 172 H324 Q334 172 334 162 V150\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL19_12)\"></path>\n<text x=\"209.0\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">환원: 산소를 잃음</text>\n</svg>\n    <p class=\"cap\">산소의 이동과 산화·환원</p>\n  </div>\n  <table>\n    <thead><tr><th>물질</th><th>변화</th><th>산소의 이동</th><th>판단</th></tr></thead>\n    <tbody>\n    <tr><td>탄소(C)</td><td>C → CO<sub>2</sub></td><td>산소를 얻음</td><td><span class=\"blank\">산화</span></td></tr>\n    <tr><td>산화 구리(Ⅱ)(CuO)</td><td>CuO → Cu</td><td>산소를 잃음</td><td><span class=\"blank\">환원</span></td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 590 236\" width=\"590\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL19_4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3e8f1\"></stop></lineargradient><lineargradient id=\"gL19_5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f4f6fb\"></stop><stop offset=\"1\" stop-color=\"#dfe6f3\"></stop></lineargradient><lineargradient id=\"gL19_6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fbe3a0\"></stop><stop offset=\"1\" stop-color=\"#e0701f\"></stop></lineargradient><lineargradient id=\"gL19_7\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#8c93a2\"></stop><stop offset=\"1\" stop-color=\"#5b6272\"></stop></lineargradient><lineargradient id=\"gL19_8\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f1f3f7\"></stop><stop offset=\"1\" stop-color=\"#c9cfdb\"></stop></lineargradient><lineargradient id=\"gL19_9\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"1\" stop-color=\"#b9cdf5\"></stop></lineargradient></defs>\n<path d=\"M22 212 H568\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n<rect x=\"30\" y=\"203\" width=\"104\" height=\"9\" rx=\"2.5\" fill=\"url(#gL19_7)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n<rect x=\"60\" y=\"28\" width=\"6\" height=\"175\" rx=\"2\" fill=\"url(#gL19_8)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n<rect x=\"54\" y=\"92\" width=\"18\" height=\"12\" rx=\"2.5\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<path d=\"M72 98 H268\" stroke=\"#1c1f26\" stroke-width=\"5\" stroke-linecap=\"round\"></path><path d=\"M72 98 H268\" stroke=\"#c9cfdb\" stroke-width=\"2.8\" stroke-linecap=\"round\"></path>\n<g transform=\"rotate(5 215 98)\"><path d=\"M312 85 H146 A13 13 0 0 0 146 111 H312 Z\" fill=\"url(#gL19_4)\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><path d=\"M138 107 C150 99 176 100 196 105 C206 107 214 109 220 110 H146 C142 110 139 109 138 107 Z\" fill=\"#1c1f26\"></path><path d=\"M150 104 q14 -4 30 -1\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path><path d=\"M150 89 H300\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><rect x=\"262\" y=\"82\" width=\"12\" height=\"32\" rx=\"3\" fill=\"#6b7384\" fill-opacity=\"0.85\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M306 83 L324 86 V110 L306 113 Z\" fill=\"url(#gL19_7)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><path d=\"M296 98 H340\" stroke=\"#1c1f26\" stroke-width=\"5.4\" stroke-linecap=\"round\"></path><path d=\"M296 98 H340\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"></path></g>\n<path d=\"M336 109 C372 114 388 74 424 78 C452 82 452 120 452 176\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"6.6\" stroke-linecap=\"round\"></path><path d=\"M336 109 C372 114 388 74 424 78 C452 82 452 120 452 176\" fill=\"none\" stroke=\"#b9bfcc\" stroke-width=\"4.2\" stroke-linecap=\"round\"></path><path d=\"M344 108 C374 110 388 72 424 75\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<path d=\"M405 152 L405 202 Q405 211 414 211 L486 211 Q495 211 495 202 L495 152 Z\" fill=\"url(#gL19_9)\"></path>\n<ellipse cx=\"450.0\" cy=\"152\" rx=\"45.0\" ry=\"3.6\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#7f9fe6\" stroke-width=\"0.9\"></ellipse>\n<rect x=\"410\" y=\"142\" width=\"4.5\" height=\"50\" rx=\"2.2\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n<path d=\"M481 190.0 H491\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M485 180.0 H491\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M481 170.0 H491\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M485 160.0 H491\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<ellipse cx=\"450.0\" cy=\"129\" rx=\"48.5\" ry=\"3.6\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<path d=\"M399 125 Q404 126 404 133 L404 202 Q404 212 414 212 L486 212 Q496 212 496 202 L496 133 Q496 127 499 126\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<circle cx=\"446\" cy=\"184\" r=\"2.6\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.8\"></circle>\n<circle cx=\"458\" cy=\"170\" r=\"2.2\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.8\"></circle>\n<circle cx=\"444\" cy=\"162\" r=\"1.8\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.8\"></circle>\n<circle cx=\"462\" cy=\"192\" r=\"2\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"0.8\"></circle>\n<path d=\"M414 170 q10 -6 20 0 M468 182 q9 -5 18 0 M418 196 q11 -6 22 0 M466 160 q8 -4 16 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.6\" stroke-opacity=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M146 212 C138 204 142 186 162 182 H182 C202 186 206 204 198 212 Z\" fill=\"url(#gL19_5)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<path d=\"M143.5 200 C162 196 182 196 200.5 200 C202 205 201 209 198 211.2 H146 C143 209 142 205 143.5 200 Z\" fill=\"#dbe6fb\"></path>\n<path d=\"M172 176 C169 188 176 196 170 206\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<rect x=\"163\" y=\"174\" width=\"18\" height=\"9\" rx=\"2\" fill=\"url(#gL19_7)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n<rect x=\"169\" y=\"169\" width=\"6\" height=\"6\" rx=\"1\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<path d=\"M172 126 C175 140 185 148 183 161 C182 169 176 172 172 172 C168 172 162 169 161 161 C159 148 168 142 172 126 Z\" fill=\"url(#gL19_6)\" stroke=\"#e0701f\" stroke-width=\"1\"></path>\n<path d=\"M172 146 C174 154 178 158 177 164 C176 169 173 170 172 170 C171 170 168 169 167 164 C166 158 170 154 172 146 Z\" fill=\"#fff6d6\"></path>\n<text x=\"216\" y=\"160\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#e0701f\">가열</text>\n<text x=\"232\" y=\"26\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">산화 구리(Ⅱ) + 탄소</text>\n<text x=\"232\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#d93a3a\">검은색 → 붉은색</text>\n<path d=\"M196 50 L178 94\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"178\" cy=\"94\" r=\"1.8\" fill=\"#9aa3b5\"></circle>\n<text x=\"408\" y=\"44\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">고무관</text>\n<path d=\"M408 50 V72\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"408\" cy=\"74\" r=\"1.8\" fill=\"#9aa3b5\"></circle>\n<path d=\"M506 168 H484\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"482\" cy=\"168\" r=\"1.8\" fill=\"#9aa3b5\"></circle>\n<text x=\"510\" y=\"166\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">석회수</text>\n<text x=\"510\" y=\"184\" font-size=\"12\" text-anchor=\"start\" fill=\"#d93a3a\">뿌옇게 흐려짐</text>\n</svg>\n    <p class=\"cap\">산화 구리(Ⅱ)와 탄소의 반응</p>\n  </div>\n  <ul>\n    <li>검산: 왼쪽 Cu 2개, O 2개, C 1개 = 오른쪽 Cu 2개, C 1개, O 2개</li>\n    <li><b>동시성</b>: 어떤 물질이 산소를 얻으려면 산소를 잃는 다른 물질이 있어야 한다. 산화와 환원은 항상 <span class=\"blank\">동시에</span> 일어난다.</li>\n  </ul>\n  <div class=\"warn\">\"산화 구리(Ⅱ)가 산화된다\"는 틀린 문장이다. 이름에 '산화'가 들어 있어도 이 반응에서 산화 구리(Ⅱ)는 산소를 잃으므로 환원된다.</div>",
+   "blanks": [
+    "얻는",
+    "잃는",
+    "산화",
+    "환원",
+    "동시에"
+   ]
+  },
+  {
+   "title": "3. 전자의 이동과 산화·환원 반응",
+   "html": "<ul>\n    <li><b>산화</b>: 전자를 <span class=\"blank\">잃는</span> 반응 / <b>환원</b>: 전자를 <span class=\"blank\">얻는</span> 반응</li>\n    <li>전자의 이동으로 정의하면 산소의 이동이 없는 반응도 산화와 환원으로 설명할 수 있다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>마그네슘의 연소</th><th>질산 은 수용액과 구리의 반응</th></tr></thead>\n    <tbody>\n    <tr><td>화학 반응식</td><td>2Mg + O<sub>2</sub> → 2MgO</td><td>2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup></td></tr>\n    <tr><td>산화(전자를 잃음)</td><td>Mg → Mg<sup>2+</sup></td><td>Cu → Cu<sup>2+</sup></td></tr>\n    <tr><td>환원(전자를 얻음)</td><td>O → O<sup>2−</sup></td><td>Ag<sup>+</sup> → Ag</td></tr>\n    <tr><td>관찰</td><td>밝은 빛을 내며 연소, 흰색의 산화 마그네슘 생성</td><td>무색 수용액이 <span class=\"blank\">푸른색</span>으로 변함, 구리 선 표면이 은색 물질로 덮임</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L19_magnesium.jpg\" alt=\"\"><figcaption>마그네슘의 연소</figcaption></figure>\n    <figure><img src=\"content/photos/L19_silver_copper.jpg\" alt=\"\"><figcaption>질산 은 수용액과 구리의 반응</figcaption></figure>\n  </div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 550 212\" width=\"550\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL19_10\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f7f9fc\"></stop><stop offset=\"1\" stop-color=\"#e9edf5\"></stop></lineargradient><lineargradient id=\"gL19_11\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#cfe0fb\"></stop><stop offset=\"1\" stop-color=\"#9dbcf3\"></stop></lineargradient><marker id=\"arL19_13\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#1c1f26\"></path></marker></defs>\n<path d=\"M35 80 L35 154 Q35 163 44 163 L142 163 Q151 163 151 154 L151 80 Z\" fill=\"url(#gL19_10)\"></path>\n<ellipse cx=\"93.0\" cy=\"80\" rx=\"58.0\" ry=\"3.6\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<rect x=\"40\" y=\"60\" width=\"4.5\" height=\"84\" rx=\"2.2\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n<path d=\"M137 142.0 H147\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M141 123.5 H147\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M137 105.0 H147\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M141 86.5 H147\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<ellipse cx=\"93.0\" cy=\"47\" rx=\"61.5\" ry=\"3.6\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<path d=\"M29 43 Q34 44 34 51 L34 154 Q34 164 44 164 L142 164 Q152 164 152 154 L152 51 Q152 45 155 44\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M93.0 12 V94 C110.0 94 110.0 103 93.0 103 C76.0 103 76.0 112 93.0 112 C110.0 112 110.0 121 93.0 121 C76.0 121 76.0 130 93.0 130 C110.0 130 110.0 139 93.0 139 C76.0 139 76.0 148 93.0 148\" fill=\"none\" stroke=\"#a94e10\" stroke-width=\"4.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M93.0 12 V94 C110.0 94 110.0 103 93.0 103 C76.0 103 76.0 112 93.0 112 C110.0 112 110.0 121 93.0 121 C76.0 121 76.0 130 93.0 130 C110.0 130 110.0 139 93.0 139 C76.0 139 76.0 148 93.0 148\" fill=\"none\" stroke=\"#e0701f\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M93.0 12 V94 C110.0 94 110.0 103 93.0 103 C76.0 103 76.0 112 93.0 112 C110.0 112 110.0 121 93.0 121 C76.0 121 76.0 130 93.0 130 C110.0 130 110.0 139 93.0 139 C76.0 139 76.0 148 93.0 148\" fill=\"none\" stroke=\"#f6c79c\" stroke-width=\"0.8\" stroke-linecap=\"round\" transform=\"translate(-0.8 -0.6)\"></path>\n<text x=\"105.0\" y=\"24\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">구리 선</text>\n<text x=\"93.0\" y=\"184\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">질산 은 수용액</text>\n<text x=\"93.0\" y=\"202\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">무색</text>\n<path d=\"M172 108 H210\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL19_13)\"></path>\n<path d=\"M233 80 L233 154 Q233 163 242 163 L340 163 Q349 163 349 154 L349 80 Z\" fill=\"url(#gL19_11)\"></path>\n<ellipse cx=\"291.0\" cy=\"80\" rx=\"58.0\" ry=\"3.6\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#5f8be6\" stroke-width=\"0.9\"></ellipse>\n<rect x=\"238\" y=\"60\" width=\"4.5\" height=\"84\" rx=\"2.2\" fill=\"#fff\" fill-opacity=\"0.7\"></rect>\n<path d=\"M335 142.0 H345\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M339 123.5 H345\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M335 105.0 H345\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<path d=\"M339 86.5 H345\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path>\n<ellipse cx=\"291.0\" cy=\"47\" rx=\"61.5\" ry=\"3.6\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></ellipse>\n<path d=\"M227 43 Q232 44 232 51 L232 154 Q232 164 242 164 L340 164 Q350 164 350 154 L350 51 Q350 45 353 44\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M291.0 12 V82\" stroke=\"#a94e10\" stroke-width=\"4.2\" stroke-linecap=\"round\"></path><path d=\"M291.0 12 V82\" stroke=\"#e0701f\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path>\n<path d=\"M291.0 82 V94 C308.0 94 308.0 103 291.0 103 C274.0 103 274.0 112 291.0 112 C308.0 112 308.0 121 291.0 121 C274.0 121 274.0 130 291.0 130 C308.0 130 308.0 139 291.0 139 C274.0 139 274.0 148 291.0 148\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M291.0 82 V94 C308.0 94 308.0 103 291.0 103 C274.0 103 274.0 112 291.0 112 C308.0 112 308.0 121 291.0 121 C274.0 121 274.0 130 291.0 130 C308.0 130 308.0 139 291.0 139 C274.0 139 274.0 148 291.0 148\" fill=\"none\" stroke=\"#d5d9e2\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<circle cx=\"289.7\" cy=\"94.2\" r=\"1.7\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"298.0\" cy=\"95.8\" r=\"1.4\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"299.8\" cy=\"100.2\" r=\"1.6\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"302.7\" cy=\"105.5\" r=\"1.8\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"303.9\" cy=\"107.4\" r=\"1.9\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"295.8\" cy=\"111.5\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"291.1\" cy=\"113.2\" r=\"2.0\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"282.3\" cy=\"112.1\" r=\"1.9\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"278.7\" cy=\"105.2\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"277.9\" cy=\"104.1\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"280.8\" cy=\"100.6\" r=\"1.7\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"286.0\" cy=\"94.9\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"292.9\" cy=\"110.0\" r=\"1.4\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"296.1\" cy=\"115.5\" r=\"1.7\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"302.9\" cy=\"115.5\" r=\"1.8\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"303.4\" cy=\"120.3\" r=\"1.9\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"302.7\" cy=\"127.5\" r=\"2.0\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"299.6\" cy=\"130.6\" r=\"2.3\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"291.9\" cy=\"128.3\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"286.8\" cy=\"130.8\" r=\"1.9\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"280.8\" cy=\"124.1\" r=\"2.1\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"278.4\" cy=\"119.9\" r=\"1.4\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"281.5\" cy=\"118.9\" r=\"1.4\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"286.0\" cy=\"112.8\" r=\"1.5\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"290.0\" cy=\"131.3\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"295.2\" cy=\"131.8\" r=\"1.3\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"303.4\" cy=\"133.7\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"306.4\" cy=\"139.0\" r=\"2.3\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"301.3\" cy=\"141.4\" r=\"1.9\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"295.2\" cy=\"145.3\" r=\"1.7\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"291.6\" cy=\"146.3\" r=\"1.3\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"286.3\" cy=\"145.9\" r=\"2.3\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"281.7\" cy=\"142.9\" r=\"1.8\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"278.1\" cy=\"139.7\" r=\"1.9\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"280.0\" cy=\"135.1\" r=\"2.2\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<circle cx=\"284.5\" cy=\"130.9\" r=\"2.0\" fill=\"#f4f5f8\" stroke=\"#6b7384\" stroke-width=\"0.7\"></circle>\n<text x=\"303.0\" y=\"24\" font-size=\"12\" text-anchor=\"start\" fill=\"#6b7384\">은색 물질로 덮임</text>\n<path d=\"M315.0 30 L305.0 102\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"305.0\" cy=\"102\" r=\"1.8\" fill=\"#9aa3b5\"></circle>\n<text x=\"291.0\" y=\"184\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">반응 뒤</text>\n<text x=\"291.0\" y=\"202\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2f5fd0\">수용액이 푸른색으로 변함</text>\n<rect x=\"392\" y=\"52\" width=\"146\" height=\"52\" rx=\"10\" fill=\"#fdeeee\"></rect>\n<text x=\"404\" y=\"74\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\">산화</text>\n<text x=\"442\" y=\"74\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">Cu → Cu<tspan dy=\"-4.5\" font-size=\"9\">2+</tspan></text>\n<text x=\"442\" y=\"93\" font-size=\"12\" text-anchor=\"start\" fill=\"#6b7384\">전자를 잃음</text>\n<rect x=\"392\" y=\"114\" width=\"146\" height=\"52\" rx=\"10\" fill=\"#eaf0fd\"></rect>\n<text x=\"404\" y=\"136\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#2f5fd0\">환원</text>\n<text x=\"442\" y=\"136\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">Ag<tspan dy=\"-4.5\" font-size=\"9\">+</tspan><tspan dy=\"4.5\">​</tspan> → Ag</text>\n<text x=\"442\" y=\"155\" font-size=\"12\" text-anchor=\"start\" fill=\"#6b7384\">전자를 얻음</text>\n</svg>\n    <p class=\"cap\">질산 은 수용액과 구리의 반응</p>\n  </div>\n  <ul>\n    <li>수용액이 푸른색이 되는 까닭: 구리가 전자를 잃고 산화되어 <span class=\"blank\">구리 이온(Cu<sup>2+</sup>)</span>으로 수용액에 녹아 들어가기 때문이다.</li>\n    <li>은색 물질이 생기는 까닭: 은 이온(Ag<sup>+</sup>)이 전자를 얻고 환원되어 은(Ag)으로 석출되기 때문이다.</li>\n    <li>검산(전하): 왼쪽 (+1)×2 = +2, 오른쪽 +2</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>산화</th><th>환원</th></tr></thead>\n    <tbody>\n    <tr><td>산소</td><td>얻음</td><td>잃음</td></tr>\n    <tr><td>전자</td><td>잃음</td><td>얻음</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">산소와 전자는 방향이 반대이다. 산소를 얻으면 산화, 전자를 얻으면 환원이다.</div>\n  <div class=\"deep\">[심화] 2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup>에서 은 이온 2개가 반응할 때 구리 이온 1개가 생성된다. 반응이 진행될수록 수용액 속 양이온 수는 감소한다. (교과서에는 이온 수 변화를 다루지 않는다.)</div>",
+   "blanks": [
+    "잃는",
+    "얻는",
+    "푸른색",
+    "구리 이온(Cu2+)"
+   ]
+  },
+  {
+   "title": "4. 산화·환원 반응의 이용",
+   "html": "<table>\n    <thead><tr><th>사례</th><th>화학 반응식</th><th>산화되는 물질</th><th>환원되는 물질</th><th>이용</th></tr></thead>\n    <tbody>\n    <tr><td>철의 제련</td><td>Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></td><td><span class=\"blank\">일산화 탄소</span></td><td><span class=\"blank\">산화 철(Ⅲ)</span></td><td>기구 제작, 건축물</td></tr>\n    <tr><td>수소 연료 전지</td><td>2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O</td><td>수소</td><td>산소</td><td>수소 자동차의 동력원, 우주선의 에너지원</td></tr>\n    <tr><td>메테인의 연소</td><td>CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</td><td>메테인</td><td>산소</td><td>조리, 난방</td></tr>\n    <tr><td>광합성</td><td>6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub></td><td>물</td><td><span class=\"blank\">이산화 탄소</span></td><td>포도당은 생명 현상 유지에 이용, 산소는 공기 중으로 방출</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>철의 제련 과정: 용광로에 철광석과 <span class=\"blank\">코크스</span>를 넣고 가열한다. ① 코크스가 산화되어 일산화 탄소 생성(2C + O<sub>2</sub> → 2CO) ② 철광석의 주성분인 산화 철(Ⅲ)이 산소를 잃어 철로 환원되고, 일산화 탄소는 산소를 얻어 이산화 탄소로 산화된다.</li>\n    <li>코크스: 석탄을 원료로 하여 만든 것으로, 탄소의 함량이 높다.</li>\n    <li>수소 연료 전지: 수소와 산소가 반응하여 물이 생성되며, 물질의 화학 에너지가 <span class=\"blank\">전기 에너지</span>로 전환된다.</li>\n    <li>예술 분야: 에칭은 산성 부식액이 금속판을 부식시키는 산화·환원 반응을 이용한다. 고려청자의 푸른색은 가마 안에서 철 이온이 환원되어 나타난다.</li>\n    <li>계수 검산: Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub>에서 Fe 2 = 2, C 3 = 3, O 3 + 3 = 6 = 3 × 2. 광합성에서 C 6 = 6, H 12 = 12, O 12 + 6 = 18 = 6 + 12.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L19_blast_furnace.jpg\" alt=\"\"><figcaption>용광로</figcaption></figure>\n    <figure><img src=\"content/photos/L19_celadon2.jpg\" alt=\"\"><figcaption>고려청자</figcaption></figure>\n  </div>\n  <div class=\"point\">화학 반응식이 주어지면 \"어떤 물질이 산소를 얻어 무엇이 되었는가\"를 화살표로 표시한다. 철의 제련에서는 코크스도, 일산화 탄소도 산화된다. 산화 철(Ⅲ)은 산소를 잃어 환원된다.</div>\n  <div class=\"warn\">광합성에서 이산화 탄소는 포도당으로 환원되고, 물은 산소로 산화된다. 연소와 반대로 외우지 말고 교과서 화살표 방향대로 확인한다.</div>",
+   "blanks": [
+    "일산화 탄소",
+    "산화 철(Ⅲ)",
+    "이산화 탄소",
+    "코크스",
+    "전기 에너지"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "물질이 산소를 얻는 반응은 산화이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "물질이 전자를 얻는 반응은 산화이다.",
+   "answer": "×",
+   "explain": "물질이 전자를 얻는 반응은 환원이다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "산화와 환원은 항상 동시에 일어난다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "산화 구리(Ⅱ)와 탄소를 섞어 가열하면 산화 구리(Ⅱ)는 산화되어 구리가 된다.",
+   "answer": "×",
+   "explain": "산화 구리(Ⅱ)는 산소를 잃어 환원되어 구리가 된다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "질산 은 수용액에 구리 선을 넣으면 수용액이 푸른색으로 변한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "광합성에서는 산화·환원 반응이 일어나지 않는다.",
+   "answer": "×",
+   "explain": "광합성에서도 산화·환원 반응이 일어난다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "마그네슘이 연소할 때 마그네슘은 전자를 잃어 (　　　)이/가 된다.",
+   "answer": "마그네슘 이온(Mg<sup>2+</sup>)",
+   "explain": "",
+   "accept": [
+    [
+     "Mg^2+",
+     "마그네슘 이온",
+     "마그네슘 이온(Mg^2+)"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "철의 제련에서 산화 철(Ⅲ)과 반응하여 이산화 탄소로 산화되는 물질은 (　　　)이다.",
+   "answer": "일산화 탄소",
+   "explain": "",
+   "accept": [
+    [
+     "일산화 탄소"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "수소 연료 전지에서 수소와 산소가 반응하여 생성되는 물질은 (　　　)이다.",
+   "answer": "물",
+   "explain": "",
+   "accept": [
+    [
+     "물"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "광합성, 철의 제련, 화석 연료의 연소에 공통적으로 관여하는 원소는 (　　　)이다.",
+   "answer": "산소",
+   "explain": "",
+   "accept": [
+    [
+     "산소"
+    ]
+   ],
+   "concept": 0
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 산화 구리(Ⅱ)와 탄소의 반응 실험이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 검은색 산화 구리(Ⅱ)와 탄소를 섞어 시험관에 넣고, 시험관을 고무관으로 석회수가 든 비커와 연결한다.</p>\n    <p>(나) 시험관을 충분히 가열한 뒤 시험관 속 고체의 색과 석회수의 변화를 관찰한다.</p>\n    <p>[화학 반응식] 2CuO + C → 2Cu + CO<sub>2</sub></p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)에서 시험관 속 고체는 붉은색으로 변한다.</p><p>ㄴ. 탄소는 산소를 얻어 산화된다.</p><p>ㄷ. 석회수가 뿌옇게 흐려지는 것은 구리가 생성되었기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 검은색 산화 구리(Ⅱ)가 산소를 잃어 붉은색 구리가 된다.</p>\n    <p>ㄴ. (○) 탄소는 산화 구리(Ⅱ)의 산소를 얻어 이산화 탄소가 된다.</p>\n    <p>ㄷ. (×) 구리는 시험관 속에 남는다. 석회수의 변화는 고무관을 따라 이동한 이산화 탄소 때문이다.</p>",
+   "why": "생성 물질 두 가지(구리, 이산화 탄소)가 각각 어디에서 확인되는지 구분하지 않는다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 질산 은 수용액에 구리 선을 넣었을 때의 변화와 화학 반응식이다.",
+   "body": "<div class=\"box\">\n    <p>○ 무색이던 수용액이 푸른색으로 변하였다.</p>\n    <p>○ 구리 선 표면이 은색 물질로 덮였다.</p>\n    <p>[화학 반응식] 2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup></p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 반응에서 물질 사이에 산소가 이동한다.</p><p>ㄴ. 구리는 전자를 잃어 산화된다.</p><p>ㄷ. 수용액이 푸른색으로 변한 것은 Cu<sup>2+</sup>이 생성되었기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 화학 반응식에 산소가 없다. 전자의 이동으로 설명하는 산화·환원 반응이다.</p>\n    <p>ㄴ. (○) Cu → Cu<sup>2+</sup>으로 전자를 잃으므로 산화된다.</p>\n    <p>ㄷ. (○) 구리가 산화되어 생긴 구리 이온이 수용액에 녹아 들어가 푸른색을 나타낸다.</p>",
+   "why": "산화·환원 반응이면 반드시 산소가 이동한다고 생각한다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 우리 주변에서 일어나는 세 가지 반응 (가)~(다)의 화학 반응식을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>반응</th><th>화학 반응식</th></tr></thead>\n      <tbody>\n      <tr><td>(가) 철의 제련</td><td>Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></td></tr>\n      <tr><td>(나) 메테인의 연소</td><td>CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</td></tr>\n      <tr><td>(다) 광합성</td><td>6CO<sub>2</sub> + 6H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub></td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 일산화 탄소는 산화된다.</p><p>ㄴ. (나)에서 산소(O<sub>2</sub>)는 산화된다.</p><p>ㄷ. (다)에서 이산화 탄소는 산화되어 포도당이 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) CO → CO<sub>2</sub>로 산소를 얻으므로 산화된다.</p>\n    <p>ㄴ. (×) 메테인이 산화되고, 산소는 환원된다.</p>\n    <p>ㄷ. (×) 이산화 탄소는 환원되어 포도당이 된다. 산화되는 물질은 물이다.</p>",
+   "why": "산소(O<sub>2</sub>)가 반응에 참여하면 산소가 산화된다고 착각한다. 산소와 결합한 상대 물질이 산화된다.",
+   "concept": 3
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 마그네슘의 연소에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>○ 마그네슘에 불을 붙이면 밝은 빛을 내면서 연소하여 흰색의 산화 마그네슘이 생성된다.</p>\n    <p>○ 화학 반응식: 2Mg + O<sub>2</sub> → 2MgO</p>\n    <p>○ 이 반응에서 마그네슘(Mg)은 마그네슘 이온(Mg<sup>2+</sup>)이 되고, 산소(O)는 산화 이온(O<sup>2−</sup>)이 된다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 마그네슘은 전자를 잃는다.</p><p>ㄴ. 산소는 환원된다.</p><p>ㄷ. 마그네슘은 산소를 얻으므로, 산소의 이동으로 판단해도 산화된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) Mg → Mg<sup>2+</sup>이 되려면 전자를 잃어야 한다.</p>\n    <p>ㄴ. (○) O → O<sup>2−</sup>으로 전자를 얻으므로 환원된다.</p>\n    <p>ㄷ. (○) Mg → MgO로 산소를 얻으므로 산소의 이동으로도 산화이다.</p>",
+   "why": "전자의 이동과 산소의 이동으로 내린 판단이 서로 다를 수 있다고 생각한다. 두 정의의 결론은 같다.",
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "자연과 인류의 역사에 변화를 가져온 화학 반응과 산화·환원 반응의 이용에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "남세균의 광합성으로 발생한 산소는 바다에 녹아 있던 철과 결합하여 산화 철을 생성하였다.",
+    "철의 제련은 철에 산소를 결합시켜 산화 철을 얻는 과정이다.",
+    "화석 연료는 산소와 결합하는 연소 과정에서 에너지를 방출한다.",
+    "수소 연료 전지에서는 물질의 화학 에너지가 전기 에너지로 전환된다.",
+    "광합성, 철의 제련, 화석 연료의 연소는 모두 산소가 이동하는 반응이다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 철의 제련은 산화 철에서 산소를 떼어 내어 순수한 철을 얻는 과정이다.</p>\n    <p>①, ③, ④, ⑤는 교과서 본문 내용과 같다.</p>",
+   "why": "제련을 '철이 녹스는 과정'과 혼동한다. 제련은 산화 철이 환원되는 과정이다.",
+   "concept": 0
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "다음은 원시 지구에서 일어난 변화를 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 원시 바다에서 남세균이 광합성을 하여 기체 ㉠이 발생하였다.</p>\n    <p>(나) ㉠이 바다에 녹아 있던 철과 결합하여 ㉡이 생성되었다.</p>\n    <p>(다) ㉠이 바닷속의 철과 충분히 반응한 뒤 대기 중으로 방출되었다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)에서 철은 산화된다.</p><p>ㄴ. 철의 제련에서 ㉡은 산소를 얻는다.</p><p>ㄷ. (다) 이후 대기 중 ㉠의 농도가 증가하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>㉠은 산소, ㉡은 산화 철이다.</p>\n    <p>ㄱ. (○) 철은 산소와 결합하여 산화 철이 되므로 산소를 얻어 산화된다.</p>\n    <p>ㄴ. (×) 철의 제련은 산화 철에서 산소를 떼어 내는 과정이다. 산화 철은 산소를 잃어 환원된다.</p>\n    <p>ㄷ. (○) 산소가 대기 중으로 방출되어 대기 중 산소의 농도가 증가하였다.</p>",
+   "why": "(나)는 철이 산소를 얻는 변화이고, 제련은 산화 철이 산소를 잃는 변화인데 둘의 방향을 구분하지 않는다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 화학 반응에서 일어나는 물질의 변화 ㉠~㉣을 나타낸 것이다. ㉠과 ㉡은 산화 구리(Ⅱ)와 탄소의 반응에서, ㉢은 마그네슘의 연소에서, ㉣은 질산 은 수용액과 구리의 반응에서 일어난다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>변화</th><th>반응 전 → 반응 후</th></tr></thead>\n      <tbody>\n      <tr><td>㉠</td><td>CuO → Cu</td></tr>\n      <tr><td>㉡</td><td>C → CO<sub>2</sub></td></tr>\n      <tr><td>㉢</td><td>Mg → Mg<sup>2+</sup></td></tr>\n      <tr><td>㉣</td><td>Ag<sup>+</sup> → Ag</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 산화에 해당하는 것은 ㉡과 ㉢이다.</p><p>ㄴ. ㉠에서 산화 구리(Ⅱ)는 산소를 얻는다.</p><p>ㄷ. ㉣이 일어날 때 산화되는 물질은 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>㉠은 산소를 잃으므로 환원, ㉡은 산소를 얻으므로 산화, ㉢은 전자를 잃으므로 산화, ㉣은 전자를 얻으므로 환원이다.</p>\n    <p>ㄱ. (○) ㉡은 산소를 얻고 ㉢은 전자를 잃으므로 둘 다 산화이다.</p>\n    <p>ㄴ. (×) CuO → Cu에서 산화 구리(Ⅱ)는 산소를 잃는다.</p>\n    <p>ㄷ. (×) 산화와 환원은 항상 동시에 일어난다. ㉣이 일어날 때 구리가 전자를 잃어 산화된다(Cu → Cu<sup>2+</sup>).</p>",
+   "why": "산소는 얻으면 산화, 전자는 얻으면 환원인데 두 기준의 방향을 같게 적용한다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 수소 연료 전지에서 일어나는 반응 (가)와 도시가스의 주성분인 메테인이 연소하는 반응 (나)의 화학 반응식을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>반응</th><th>화학 반응식</th></tr></thead>\n      <tbody>\n      <tr><td>(가)</td><td>2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O</td></tr>\n      <tr><td>(나)</td><td>CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)에서 산소(O<sub>2</sub>)는 모두 환원된다.</p><p>ㄴ. (가)가 일어날 때 물질의 화학 에너지가 전기 에너지로 전환된다.</p><p>ㄷ. 산소(O<sub>2</sub>) 분자 1개가 반응할 때 생성되는 물 분자 수는 (가)에서가 (나)에서의 2배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) (가)에서는 수소가, (나)에서는 메테인이 산화되고, 산소는 두 반응에서 모두 환원된다.</p>\n    <p>ㄴ. (○) 수소 연료 전지에서는 물질의 화학 에너지가 전기 에너지로 전환된다.</p>\n    <p>ㄷ. (○) (가)는 O<sub>2</sub> 1개당 H<sub>2</sub>O 2개가 생성된다. (나)는 O<sub>2</sub> 2개당 H<sub>2</sub>O 2개이므로 O<sub>2</sub> 1개당 H<sub>2</sub>O 2 ÷ 2 = 1개가 생성된다. 2 ÷ 1 = 2배이다.</p>",
+   "why": "두 식의 H<sub>2</sub>O 계수가 2로 같다는 것만 보고, O<sub>2</sub>의 계수가 1과 2로 다르다는 것을 놓친다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "그림 (가)는 질산 은 수용액에 구리 선을 넣기 전, (나)는 구리 선을 넣어 반응이 일부 진행된 뒤 수용액에 들어 있는 양이온만을 모형으로 나타낸 것이다. ○와 ●는 각각 Ag<sup>+</sup>과 Cu<sup>2+</sup> 중 하나이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 150\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL19_4\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#1c1f26\"></path></marker></defs>\n        <rect x=\"21.5\" y=\"56\" width=\"97\" height=\"63\" class=\"f-tint\"></rect>\n        <path d=\"M20 30 L20 120 L120 120 L120 30\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n        <line x1=\"21\" y1=\"56\" x2=\"119\" y2=\"56\" class=\"s-ac\" stroke-width=\"1\"></line>\n        <circle cx=\"40\" cy=\"74\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"70\" cy=\"70\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"100\" cy=\"76\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"48\" cy=\"102\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"76\" cy=\"98\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"103\" cy=\"104\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <path d=\"M132 80 L156 80\" stroke=\"#1c1f26\" stroke-width=\"1.4\" fill=\"none\" marker-end=\"url(#arL19_4)\"></path>\n        <rect x=\"171.5\" y=\"56\" width=\"97\" height=\"63\" class=\"f-tint\"></rect>\n        <path d=\"M170 30 L170 120 L270 120 L270 30\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n        <line x1=\"171\" y1=\"56\" x2=\"269\" y2=\"56\" class=\"s-ac\" stroke-width=\"1\"></line>\n        <path d=\"M220 10 L220 104\" stroke=\"#e0701f\" stroke-width=\"2.6\" stroke-linecap=\"round\" fill=\"none\"></path>\n        <text x=\"228\" y=\"20\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">구리 선</text>\n        <circle cx=\"192\" cy=\"74\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"250\" cy=\"102\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"196\" cy=\"103\" r=\"7.5\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <circle cx=\"248\" cy=\"73\" r=\"7.5\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n        <text x=\"70\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text>\n        <text x=\"220\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text>\n      </svg>\n    </div>\n    <p>[화학 반응식] 2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup></p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ●는 전자를 얻어 생성된 이온이다.</p><p>ㄴ. (가)에서 (나)로 될 때 구리 선 표면에 석출된 은 원자는 4개이다.</p><p>ㄷ. (나)에서 반응이 더 진행되어 ○가 모두 반응하면 수용액 속 ●는 3개가 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>반응 전 수용액의 양이온은 Ag<sup>+</sup>뿐이므로 ○는 Ag<sup>+</sup>, ●는 Cu<sup>2+</sup>이다. (가) Ag<sup>+</sup> 6개 → (나) Ag<sup>+</sup> 2개, Cu<sup>2+</sup> 2개</p>\n    <p>ㄱ. (×) Cu<sup>2+</sup>은 구리가 전자를 잃어 생성된 이온이다.</p>\n    <p>ㄴ. (○) 반응한 Ag<sup>+</sup>은 6 − 2 = 4개이고, Ag<sup>+</sup> 1개가 은 원자 1개가 되므로 은 원자 4개가 석출된다. 이때 Cu<sup>2+</sup>은 4 ÷ 2 = 2개 생성되어 그림과 맞는다.</p>\n    <p>ㄷ. (○) 남은 Ag<sup>+</sup> 2개가 반응하면 Cu<sup>2+</sup> 1개가 더 생성된다. 2 + 1 = 3개</p>",
+   "why": "Ag<sup>+</sup> 1개가 반응할 때 Cu<sup>2+</sup> 1개가 생성된다고 계산한다. 화학 반응식의 계수는 Ag<sup>+</sup> 2 : Cu<sup>2+</sup> 1이다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 용광로에 철광석과 코크스를 넣고 가열하여 철을 제련할 때 차례로 일어나는 두 반응의 화학 반응식이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 2C + O<sub>2</sub> → 2CO</p>\n    <p>(나) Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)에서 탄소를 포함한 반응물은 모두 환원된다.</p><p>ㄴ. (나)에서 철 원자 4개가 생성되는 데 필요한 일산화 탄소를 모두 (가)에서 얻으려면 (가)에서 산소(O<sub>2</sub>) 분자 3개가 반응해야 한다.</p><p>ㄷ. (나)에서 산화 철(Ⅲ)이 잃은 산소 원자 수는 일산화 탄소가 얻은 산소 원자 수보다 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)에서 코크스(C)는 산소를 얻어 일산화 탄소로, (나)에서 일산화 탄소는 산소를 얻어 이산화 탄소로 산화된다.</p>\n    <p>ㄴ. (○) (나)에서 Fe 2개당 CO 3개가 필요하므로 Fe 4개에는 CO 3 × 2 = 6개가 필요하다. (가)에서 O<sub>2</sub> 1개당 CO 2개가 생성되므로 O<sub>2</sub>는 6 ÷ 2 = 3개가 반응해야 한다.</p>\n    <p>ㄷ. (×) Fe<sub>2</sub>O<sub>3</sub>이 잃은 산소 원자는 3개이고, CO 3개가 CO<sub>2</sub> 3개로 되면서 얻은 산소 원자는 1 × 3 = 3개이다. 두 수는 같다.</p>",
+   "why": "코크스가 산화 철(Ⅲ)을 환원시키는 데 쓰이므로 코크스 자신도 환원된다고 생각한다. 산소를 얻는 쪽이 산화된다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "표는 자연과 인류의 역사에 변화를 가져온 화학 반응 (가)~(다)와 각 반응이 가져온 변화를 나타낸 것이다. (가)~(다)는 광합성, 철의 제련, 화석 연료의 연소를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>반응</th><th>가져온 변화</th></tr></thead><tbody><tr><td>(가)</td><td>산소 호흡으로 에너지를 얻는 생물이 출현하였다.</td></tr><tr><td>(나)</td><td>무기와 농기구가 만들어지면서 철기 시대가 열렸다.</td></tr><tr><td>(다)</td><td>방출된 에너지가 증기 기관에 이용되어 산업 혁명으로 이어졌다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 일어난 결과 대기 중 산소의 농도가 증가하였다.</p><p>ㄴ. (나)에서 철은 산소와 결합하여 산화 철이 된다.</p><p>ㄷ. (다)에서 화석 연료는 산소를 잃는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>(가)는 광합성, (나)는 철의 제련, (다)는 화석 연료의 연소이다.</p><p>ㄱ. (○) 남세균의 광합성으로 발생한 산소가 바닷속 철과 충분히 반응한 뒤 대기 중으로 방출되어 대기 중 산소의 농도가 증가하였다.</p><p>ㄴ. (×) 철의 제련은 산화 철에서 산소를 떼어 내어 철을 얻는 과정이다.</p><p>ㄷ. (×) 화석 연료는 연소할 때 산소와 결합하여 산화된다.</p>",
+   "why": "철의 제련을 철이 산소와 결합하는 반응으로 생각한다. 제련은 자연에 있는 산화 철에서 산소를 떼어 내는 반응이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 산화 구리(Ⅱ)와 탄소를 섞어 가열할 때 일어나는 반응을 원자 모형으로 간단히 나타낸 것이다. ㉠~㉢은 구리 원자, 산소 원자, 탄소 원자를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 190\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x19_12\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"28\" cy=\"36\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"54\" cy=\"36\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M47 40L58 29M50 44L62 32\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"28\" cy=\"84\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"54\" cy=\"84\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M47 88L58 77M50 92L62 80\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"84\" y=\"64\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1c1f26\">+</text><circle cx=\"110\" cy=\"60\" r=\"11\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M134 60H172\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_12)\"></path><circle cx=\"198\" cy=\"36\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"198\" cy=\"84\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"228\" y=\"64\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1c1f26\">+</text><circle cx=\"254\" cy=\"60\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M247 64L258 53M250 68L262 56\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"276\" cy=\"60\" r=\"11\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"298\" cy=\"60\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M291 64L302 53M294 68L306 56\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"62\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">반응 전</text><text x=\"245\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">반응 후</text><rect x=\"30\" y=\"138\" width=\"250\" height=\"42\" rx=\"6\" fill=\"none\" stroke=\"#8790a0\" stroke-width=\"1\"></rect><circle cx=\"56\" cy=\"159\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"78\" y=\"164\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><circle cx=\"142\" cy=\"159\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M135 163L146 152M138 167L150 155\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"160\" y=\"164\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><circle cx=\"222\" cy=\"159\" r=\"11\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"240\" y=\"164\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 산소 원자이다.</p><p>ㄴ. 이 반응에서 ㉢으로 이루어진 물질은 산화된다.</p><p>ㄷ. ㉠ 4개가 ㉡과 분리될 때 생성되는 이산화 탄소 분자는 4개이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>화학 반응식은 2CuO + C → 2Cu + CO<sub>2</sub>이다. ㉠은 구리 원자, ㉡은 산소 원자, ㉢은 탄소 원자이다.</p><p>ㄱ. (×) ㉠은 반응 전에 ㉡과 결합해 있다가 반응 후에 분리되는 구리 원자이다.</p><p>ㄴ. (○) 탄소는 산화 구리(Ⅱ)가 잃은 산소를 얻어 이산화 탄소로 산화된다.</p><p>ㄷ. (×) 구리 원자 2개가 산소 원자와 분리될 때 이산화 탄소 분자 1개가 생성된다. 따라서 구리 원자가 4개이면 이산화 탄소 분자는 2개이다.</p>",
+   "why": "구리 원자와 이산화 탄소 분자가 같은 수만큼 생성된다고 생각한다. 이산화 탄소 분자 1개에는 산소 원자가 2개 있으므로 산화 구리(Ⅱ)의 산소 원자 2개가 필요하다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "다음은 산화 구리(Ⅱ)와 탄소의 반응에 대한 수업 시간의 대화이다.",
+   "body": "<div class=\"box\"><p>교사: 산화 구리(Ⅱ)와 탄소를 섞어 가열하면 구리와 이산화 탄소가 생성됩니다. 이때 탄소는 ( ㉠ )됩니다.</p><p>학생 A: 산화 구리(Ⅱ)는 이름에 ‘산화’가 들어 있으니까 이 반응에서 산화되는 물질이에요.</p><p>학생 B: 탄소가 산소를 얻으려면 산소를 ( ㉡ ) 다른 물질이 있어야 해요.</p><p>학생 C: 산소가 이동하지 않는 반응도 전자가 이동하면 산화·환원 반응이에요.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ‘환원’은 ㉠에 들어갈 말로 적절하다.</p><p>ㄴ. ‘잃는’은 ㉡에 들어갈 말로 적절하다.</p><p>ㄷ. A와 C 중 옳게 말한 학생은 C뿐이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 탄소는 산소를 얻어 이산화 탄소가 되므로 ㉠에 들어갈 말은 ‘산화’이다.</p><p>ㄴ. (○) 산화와 환원은 항상 동시에 일어난다. 탄소가 산소를 얻을 때 산화 구리(Ⅱ)는 산소를 잃는다.</p><p>ㄷ. (○) 산화 구리(Ⅱ)는 산소를 잃어 환원되므로 A는 옳지 않다. 산화·환원은 전자의 이동으로도 설명하므로 C는 옳다.</p>",
+   "why": "물질의 이름에 ‘산화’가 있으면 산화되는 물질이라고 판단한다. 이름이 아니라 반응에서 산소를 얻는지 잃는지로 판단해야 한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 산화 구리(Ⅱ)와 탄소의 혼합물을 시험관에 넣고 가열할 때 시험관 속 고체의 질량을 시간에 따라 나타낸 것이다. 산화 구리(Ⅱ)와 탄소는 남김없이 모두 반응하였고, 생성된 기체는 모두 시험관 밖으로 빠져나갔다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 182\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x19_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M46 24V150H286\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x19_14)\" marker-end=\"url(#x19_14)\"></path><path d=\"M46 48H78C112 50 150 112 196 112H272\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M46 112H196M132.5 81V150M196 112V150\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M46 129V135\" stroke=\"#fff\" stroke-width=\"4\"></path><path d=\"M40 132L52 126M40 138L52 132\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><circle cx=\"132.5\" cy=\"80.75\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"39\" y=\"52\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">w₁</text><text x=\"39\" y=\"116\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">w₂</text><text x=\"132\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><text x=\"196\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₂</text><text x=\"4\" y=\"14\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">고체의 질량</text><text x=\"286\" y=\"166\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><text x=\"40\" y=\"164\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text></svg></div><p>[화학 반응식] 2CuO + C → 2Cu + CO<sub>2</sub></p><p>(단, 시험관에서는 제시된 반응만 일어난다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. t₁일 때 시험관 속에는 붉은색 고체가 있다.</p><p>ㄴ. 고체의 질량이 감소한 까닭은 이산화 탄소가 시험관 밖으로 빠져나갔기 때문이다.</p><p>ㄷ. 처음에 넣은 산화 구리(Ⅱ)의 질량은 w₂보다 작다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) t₁은 질량이 감소하고 있는 때이므로 반응이 일부 진행되어 붉은색의 구리가 생성되어 있다.</p><p>ㄴ. (○) 생성물 중 구리는 고체로 시험관에 남고, 기체인 이산화 탄소는 시험관 밖으로 빠져나간다.</p><p>ㄷ. (×) t₂ 이후에 남은 고체는 구리이므로 w₂는 구리의 질량이다. 산화 구리(Ⅱ)의 질량은 이 구리에 산소의 질량을 더한 값이므로 w₂보다 크다.</p>",
+   "why": "고체의 질량이 줄어들면 구리가 없어진다고 생각한다. 줄어든 질량은 탄소와 산소가 이산화 탄소로 되어 빠져나간 양이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 마그네슘이 연소할 때 원자 A와 B 사이에서 전자가 이동하여 이온이 생성되는 과정을 나타낸 것이다. A와 B는 마그네슘 원자와 산소 원자를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 130\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x19_15\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"34\" cy=\"78\" r=\"24\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"34\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"110\" cy=\"78\" r=\"20\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"110\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><path d=\"M38 50C50 24 92 24 105 53\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_15)\"></path><text x=\"72\" y=\"20\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전자 2개</text><path d=\"M144 78H178\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_15)\"></path><circle cx=\"212\" cy=\"78\" r=\"22\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"212\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A<tspan dy=\"-5\" font-size=\"10\">2+</tspan></text><circle cx=\"280\" cy=\"78\" r=\"24\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"280\" y=\"83\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B<tspan dy=\"-5\" font-size=\"10\">2−</tspan></text><text x=\"72\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">원자</text><text x=\"246\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">이온</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 마그네슘 원자이다.</p><p>ㄴ. B는 환원된다.</p><p>ㄷ. A 3개가 모두 이온이 될 때 이동하는 전자는 6개이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 마그네슘은 전자를 잃고 Mg<sup>2+</sup>이 되고, 산소는 전자를 얻어 O<sup>2−</sup>이 된다. 전자를 잃는 A가 마그네슘 원자이다.</p><p>ㄴ. (○) 산소 원자인 B는 전자를 얻으므로 환원된다.</p><p>ㄷ. (○) A 1개가 전자 2개를 잃으므로 A 3개가 잃는 전자는 3 × 2 = 6개이다.</p>",
+   "why": "전자를 잃으면 음전하를 띤다고 생각한다. 전자는 음전하를 띠므로 전자를 잃으면 양이온이 되고, 얻으면 음이온이 된다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": true,
+   "stem": "그림은 질산 은 수용액에 충분한 양의 구리 선을 넣었을 때 수용액 속 전체 양이온 수를 시간에 따라 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 190\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x19_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 24V158H286\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x19_16)\" marker-end=\"url(#x19_16)\"></path><path d=\"M50 38C68 58 84 72 108 78C136 85 166 98 200 98H272\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M50 78H108V158M50 98H200V158\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"108\" cy=\"78\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"43\" y=\"42\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">12N</text><text x=\"43\" y=\"82\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">8N</text><text x=\"43\" y=\"102\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">6N</text><text x=\"108\" y=\"174\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><text x=\"200\" y=\"174\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₂</text><text x=\"4\" y=\"14\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전체 양이온 수</text><text x=\"286\" y=\"174\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><text x=\"43\" y=\"172\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text></svg></div><p>[화학 반응식] 2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup></p><p>(단, 반응 전 수용액에 들어 있는 양이온은 Ag<sup>+</sup>뿐이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. t₁일 때 수용액 속 Ag<sup>+</sup> 수와 Cu<sup>2+</sup> 수는 같다.</p><p>ㄴ. 반응이 시작된 때부터 t₁까지 구리가 잃은 전자는 4N개이다.</p><p>ㄷ. t₂ 이후 수용액 속 양이온은 Cu<sup>2+</sup> 한 종류이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>반응 전 Ag<sup>+</sup>은 12N개이다. t₁일 때 Ag<sup>+</sup> 4N개와 Cu<sup>2+</sup> 4N개, t₂ 이후 Cu<sup>2+</sup> 6N개가 있다.</p><p>ㄱ. (○) Ag<sup>+</sup> 2개가 반응할 때 Cu<sup>2+</sup> 1개가 생성되므로 전체 양이온 수는 1개 감소한다. t₁까지 4N개 감소하였으므로 Cu<sup>2+</sup>은 4N개 생성되었고, Ag<sup>+</sup>은 12N − 8N = 4N개 남아 있다.</p><p>ㄴ. (×) 구리 원자 1개가 Cu<sup>2+</sup>이 될 때 전자 2개를 잃는다. Cu<sup>2+</sup> 4N개가 생성되었으므로 잃은 전자는 8N개이다.</p><p>ㄷ. (○) Ag<sup>+</sup> 12N개가 모두 반응하면 Cu<sup>2+</sup> 6N개가 생성된다. t₂ 이후 전체 양이온 수가 6N이므로 Ag<sup>+</sup>은 남아 있지 않다.</p>",
+   "why": "감소한 양이온 수를 반응한 Ag<sup>+</sup> 수로 생각한다. Ag<sup>+</sup>이 줄어드는 동안 Cu<sup>2+</sup>이 생성되므로 감소한 수는 반응한 Ag<sup>+</sup> 수의 절반이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "그림은 수소 자동차에서 수소 연료 전지에 공급되는 물질과 생성되는 물질을 나타낸 것이다. ㉠~㉢은 물, 산소, 수소를 순서 없이 나타낸 것이고, ⓐ는 수소 연료 전지에서 얻어 자동차를 움직이는 데 쓰는 에너지이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 164\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x19_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"8\" y=\"22\" width=\"76\" height=\"38\" rx=\"14\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"46\" y=\"46\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">연료 탱크</text><rect x=\"8\" y=\"98\" width=\"76\" height=\"38\" rx=\"3\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\"></rect><text x=\"46\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">공기</text><rect x=\"134\" y=\"22\" width=\"74\" height=\"114\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><text x=\"171\" y=\"75\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수소</text><text x=\"171\" y=\"93\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">연료 전지</text><path d=\"M84 41H131\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_17)\"></path><path d=\"M84 117H131\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_17)\"></path><path d=\"M208 41H256\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_17)\"></path><path d=\"M208 117H256\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x19_17)\"></path><text x=\"107\" y=\"33\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"107\" y=\"109\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"264\" y=\"46\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">ⓐ</text><text x=\"264\" y=\"122\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 환원된다.</p><p>ㄴ. ㉢은 물이다.</p><p>ㄷ. ⓐ는 화학 에너지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>연료 탱크에서 공급되는 ㉠은 수소, 공기에서 공급되는 ㉡은 산소, 생성되는 ㉢은 물이다(2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O).</p><p>ㄱ. (×) ㉠은 수소이다. 수소는 산소와 결합하여 물이 되므로 산화된다.</p><p>ㄴ. (○) 수소와 산소가 반응하여 생성되는 ㉢은 물이다.</p><p>ㄷ. (×) 수소 연료 전지에서는 물질의 화학 에너지가 전기 에너지로 전환된다. ⓐ는 전기 에너지이다.</p>",
+   "why": "화학 에너지와 전기 에너지의 전환 방향을 바꾸어 기억한다. 연료 전지는 물질이 가진 화학 에너지를 전기 에너지로 바꾼다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "다음은 산화·환원 반응의 사례 (가)~(다)에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>(가) 고려청자를 가마에서 구울 때 철 이온이 환원되어 푸른색이 나타난다.</p><p>(나) 에칭은 산성 부식액이 금속판을 부식시키는 반응을 이용한다.</p><p>(다) 광합성은 이산화 탄소와 물로부터 포도당과 산소가 생성되는 반응이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 철 이온은 전자를 얻는다.</p><p>ㄴ. (나)에서는 산화만 일어나고 환원은 일어나지 않는다.</p><p>ㄷ. (다)에서 물은 산소로 환원된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 환원은 전자를 얻는 반응이다. 철 이온이 환원되므로 전자를 얻는다.</p><p>ㄴ. (×) 산화와 환원은 항상 동시에 일어난다. 금속판이 산화될 때 환원되는 물질도 있다.</p><p>ㄷ. (×) 광합성에서 물은 산소로 산화되고, 이산화 탄소는 포도당으로 환원된다.</p>",
+   "why": "광합성에서 물과 이산화 탄소의 변화를 바꾸어 기억한다. 산화되는 물질은 물, 환원되는 물질은 이산화 탄소이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "표는 용기에 산화 철(Ⅲ)과 일산화 탄소를 넣고 반응시켰을 때 반응 전과 후에 용기에 들어 있는 물질 ㉠~㉣의 양을 상댓값으로 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>물질</th><th>㉠</th><th>㉡</th><th>㉢</th><th>㉣</th></tr></thead><tbody><tr><td>반응 전의 양(상댓값)</td><td>9</td><td>2</td><td>0</td><td>0</td></tr><tr><td>반응 후의 양(상댓값)</td><td>3</td><td>0</td><td>4</td><td>6</td></tr></tbody></table><p>[화학 반응식] Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></p><p>(단, 용기에서는 제시된 반응만 일어나고, 각 물질의 양은 질량이 아니라 화학 반응식의 계수비에 따라 변하는 입자 수의 상댓값이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 이 반응에서 산화된다.</p><p>ㄴ. ㉢은 이산화 탄소이다.</p><p>ㄷ. 반응 후 용기에 ㉡ 1을 더 넣어 모두 반응시키면 ㉠은 남지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>반응한 양은 ㉠이 9 − 3 = 6, ㉡이 2이고, 생성된 양은 ㉢이 4, ㉣이 6이다. ㉡ : ㉠ : ㉢ : ㉣ = 1 : 3 : 2 : 3이므로 ㉠은 일산화 탄소, ㉡은 산화 철(Ⅲ), ㉢은 철, ㉣은 이산화 탄소이다.</p><p>ㄱ. (○) ㉠은 일산화 탄소이며, 산소를 얻어 이산화 탄소로 산화된다.</p><p>ㄴ. (×) 생성된 ㉢과 ㉣의 양의 비는 4 : 6 = 2 : 3이다. 화학 반응식의 계수비와 비교하면 ㉢은 철, ㉣은 이산화 탄소이다.</p><p>ㄷ. (○) ㉡과 ㉠은 1 : 3으로 반응하므로 ㉡ 1이 모두 반응하려면 ㉠ 3이 필요하다. 반응 후 남아 있는 ㉠이 3이므로 ㉠도 모두 반응한다.</p>",
+   "why": "반응 후에도 남아 있는 ㉠을 생성물로 생각한다. 양이 9에서 3으로 감소하였으므로 ㉠은 반응물이며, 반응하고 남은 것이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "자연과 인류의 역사에 변화를 가져온 화학 반응에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "원시 지구 대기의 주성분은 산소였으며, 광합성이 시작된 뒤 산소의 농도가 감소하였다.",
+    "남세균의 광합성으로 발생한 산소는 바다에 녹아 있던 철을 환원시켰다.",
+    "자연에서 철은 주로 순수한 철로 존재하므로 산소를 떼어 내는 과정 없이 얻는다.",
+    "철의 제련에서 산화 철이 산소를 잃을 때 산소를 얻는 물질이 있다.",
+    "증기 기관은 화석 연료가 산소를 잃을 때 방출하는 에너지를 이용하였다."
+   ],
+   "answer": 4,
+   "solution": "<p>④ 산화와 환원은 항상 동시에 일어나므로 산화 철이 산소를 잃을 때 산소를 얻는 다른 물질이 있다.</p><p>① 원시 지구 대기의 주성분은 질소, 이산화 탄소, 수증기 등이었고, 광합성으로 산소의 농도가 증가하였다.</p><p>② 철은 산소와 결합하여 산화 철이 되었으므로 산화되었다.</p><p>③ 자연에서 철은 주로 산화 철로 존재하므로 산소를 떼어 내야 한다.</p><p>⑤ 화석 연료가 산소와 결합하는 연소 과정에서 에너지가 방출된다.</p>",
+   "why": "원시 지구의 대기에도 지금처럼 산소가 많았다고 생각한다. 대기 중 산소는 광합성이 시작된 뒤에 증가하였다.",
+   "concept": 0,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 역사 속 세 반응(10분) → 산소의 이동(15분) → 전자의 이동(25분). 2차시: 이용 사례 4가지 화학 반응식 분석(25분) → 개념 확인·수능형 문제(25분).</li>\n    <li><b>설명 순서</b> 광합성·철의 제련·연소의 공통점(산소) → 산화 구리(Ⅱ)와 탄소로 산소의 이동 정의 → 동시성 → 마그네슘 연소로 전자의 이동 정의 → 질산 은 수용액과 구리(산소 없는 반응) → 이용 사례.</li>\n    <li><b>판서</b> 산소·전자 2행 표(산화/환원), 화학 반응식 위아래로 산화·환원 화살표(교과서 방식: 위쪽 산화, 아래쪽 환원), 산화 구리(Ⅱ) 실험 장치 그림.</li>\n    <li><b>2015 개정과 달라진 점</b> 산화수와 산화수 구하는 공식, 금속의 반응성 서열, 수소(H)의 이동에 의한 정의, 겉불꽃·속불꽃 실험, 슬래그와 석회석 반응은 비상 교과서에 없다. 판단 기준은 산소와 전자 두 가지뿐이다. 수소 연료 전지, 에칭, 고려청자가 이용 사례로 새로 들어왔다. 필기의 이온 수 변화 문제(Q1, Q2)는 교과서 밖이므로 [심화]로만 다룬다.</li>\n    <li><b>수능 포인트</b> ① 화학 반응식에서 산소를 얻은 물질 찾기 ② 산화와 환원의 동시성 ③ 질산 은 수용액과 구리 반응에서 푸른색의 원인(Cu<sup>2+</sup>) ④ 철의 제련에서 코크스·일산화 탄소는 산화, 산화 철(Ⅲ)은 환원 ⑤ 광합성에서 이산화 탄소는 환원.</li>\n    <li><b>확인 필요</b> 석회수가 뿌옇게 흐려진다는 문장은 교과서 본문에 없고 34쪽 사진(가열한 후 비커)으로만 확인된다. 코크스의 산화 반응식 2C + O<sub>2</sub> → 2CO는 본문이 아니라 54쪽 중단원 마무리 03번에 나온다. 수능형 09번의 이온 수(Ag<sup>+</sup> 6개 → Ag<sup>+</sup> 2개, Cu<sup>2+</sup> 2개)와 10번의 개수(철 원자 4개, 일산화 탄소 6개, 산소 분자 3개)는 문제용으로 만든 수치이며, 교과서 화학 반응식의 계수비로 계산한 것이다. 교과서 본문은 이온 수·분자 수 계산을 다루지 않는다.</li>\n  </ul>"
+}
