@@ -1,0 +1,531 @@
+{
+ "id": "L14",
+ "book": "통합과학1",
+ "unit": "Ⅲ. 시스템과 상호작용",
+ "chapter": "2. 역학 시스템",
+ "no": "14",
+ "title": "운동과 충돌",
+ "pages": "비상 통합과학1 118~123쪽",
+ "code": "[10통과1-03-04]",
+ "goals": [
+  "상호작용이 없을 때 물체가 가속되지 않음을 설명할 수 있다.",
+  "운동량과 충격량을 알고, 그 관계를 충돌 관련 안전장치와 스포츠에 적용할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 관성과 관성 법칙",
+   "html": "<ul>\n    <li><b>관성</b>: 물체가 현재의 <span class=\"blank\">운동 상태</span>를 유지하려는 성질이다.</li>\n    <li>관성의 크기: 물체의 <span class=\"blank\">질량</span>이 클수록 크다.</li>\n    <li><b>알짜힘</b>: 한 물체에 여러 힘이 동시에 작용할 때 모든 힘을 합성하여 하나로 나타낸 힘이다.</li>\n    <li><b>관성 법칙</b>: 물체에 작용하는 알짜힘이 <span class=\"blank\">0</span>이면 정지해 있는 물체는 계속 정지해 있고, 운동하던 물체는 <span class=\"blank\">등속 직선 운동</span>을 한다.</li>\n    <li>운동하는 물체에 외부 힘이 작용하지 않으면 물체는 속도를 유지하며 계속 운동한다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 236\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL14_1r\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#d93a3a\"></path></marker><radialgradient id=\"gL14_1\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"0.5\" stop-color=\"#aab2c2\"></stop><stop offset=\"1\" stop-color=\"#5a6274\"></stop></radialgradient><lineargradient id=\"gL14_1b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6e7d2\"></stop><stop offset=\"1\" stop-color=\"#e9cfa9\"></stop></lineargradient></defs><path d=\"M34,34 C88,104 122,172 206,172 H588 V190 H34z\" fill=\"url(#gL14_1b)\"></path><path d=\"M250,172 C312,172 338,104 376,34\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><path d=\"M250,172 C372,172 452,104 548,34\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path><path d=\"M34,34 C88,104 122,172 206,172 H588\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"78.0143\" y1=\"62\" x2=\"482.694\" y2=\"62\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><circle cx=\"66.0143\" cy=\"61.9715\" r=\"9\" fill=\"url(#gL14_1)\" stroke=\"#3d4455\" stroke-width=\"1\"></circle><circle cx=\"351.0\" cy=\"62.0\" r=\"9\" fill=\"url(#gL14_1)\" fill-opacity=\"0.55\" stroke=\"#3d4455\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></circle><circle cx=\"494.7\" cy=\"62.0\" r=\"9\" fill=\"url(#gL14_1)\" fill-opacity=\"0.55\" stroke=\"#3d4455\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></circle><circle cx=\"438\" cy=\"161.7\" r=\"9\" fill=\"url(#gL14_1)\" stroke=\"#3d4455\" stroke-width=\"1\"></circle><line x1=\"82.7168\" y1=\"69.5892\" x2=\"100.404\" y2=\"93.821\" stroke=\"#d93a3a\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL14_1r)\"></line><line x1=\"454\" y1=\"161.7\" x2=\"509\" y2=\"161.7\" stroke=\"#d93a3a\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL14_1r)\"></line><text x=\"64.0143\" y=\"44.9715\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"196\" y=\"54\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5162\">P와 같은 높이</text><text x=\"554\" y=\"40\" font-size=\"13.5\" font-weight=\"700\" class=\"t-ac\">(가)</text><text x=\"566\" y=\"162\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text><text x=\"128\" y=\"214\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#4a5162\">마찰이 없는 경사면</text><text x=\"430\" y=\"214\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나) 수평면: 속도를 유지하며 계속 운동</text></svg>\n    <p class=\"cap\">경사면에서 쇠구슬의 운동</p>\n  </div>\n  <table>\n    <thead><tr><th>상황</th><th>관성으로 설명</th></tr></thead>\n    <tbody>\n      <tr><td>페달을 밟다가 멈춘 자전거</td><td>바로 멈추지 않고 얼마 동안 계속 달린다.</td></tr>\n      <tr><td>달리던 자전거·자동차가 갑자기 멈출 때</td><td>탑승자의 몸이 앞으로 쏠린다.</td></tr>\n      <tr><td>자동차의 안전띠</td><td>탑승자의 몸이 앞으로 쏠리는 것을 막는다.</td></tr>\n      <tr><td>안전띠 내부 장치</td><td>속력이 갑자기 느려지면 흔들이가 관성 때문에 앞쪽으로 움직인다. → 잠금쇠가 톱니바퀴의 움직임을 방해한다. → 안전띠가 쉽게 풀리지 않는다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">관성의 크기는 질량으로만 비교한다. 속도가 빠르다고 관성이 큰 것이 아니다.</div>\n  <div class=\"warn\">정지해 있는 물체에도 관성이 있다. 알짜힘이 0일 때 정지한 물체가 계속 정지해 있는 것이 관성이다.</div>",
+   "blanks": [
+    "운동 상태",
+    "질량",
+    "0",
+    "등속 직선 운동"
+   ]
+  },
+  {
+   "title": "2. 운동량",
+   "html": "<ul>\n    <li><b>운동량</b>: 운동하는 물체의 <span class=\"blank\">질량</span>과 <span class=\"blank\">속도</span>를 곱한 물리량이다.</li>\n    <li>방향: <span class=\"blank\">속도</span>의 방향과 같다.</li>\n    <li>단위: <span class=\"blank\">kg·m/s</span></li>\n    <li>크기: 물체의 질량이 클수록, 속도가 빠를수록 크다.</li>\n  </ul>\n  <div class=\"formula\">운동량 = 질량 × 속도 &nbsp;&nbsp;(p = mv)</div>\n  <table>\n    <thead><tr><th>비교</th><th>물체</th><th>질량</th><th>속도</th><th>운동량 = 질량 × 속도</th></tr></thead>\n    <tbody>\n      <tr><td>속도가 같을 때</td><td>트럭</td><td>2000 kg</td><td>10 m/s</td><td>2000 kg × 10 m/s = 20000 kg·m/s</td></tr>\n      <tr><td>속도가 같을 때</td><td>승용차</td><td>1000 kg</td><td>10 m/s</td><td>1000 kg × 10 m/s = 10000 kg·m/s</td></tr>\n      <tr><td>질량이 같을 때</td><td>빠른 승용차</td><td>1000 kg</td><td>20 m/s</td><td>1000 kg × 20 m/s = 20000 kg·m/s</td></tr>\n      <tr><td>질량이 같을 때</td><td>느린 승용차</td><td>1000 kg</td><td>10 m/s</td><td>1000 kg × 10 m/s = 10000 kg·m/s</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>계산 순서: ① 질량을 kg으로 맞춘다. ② 속도를 m/s로 맞춘다. ③ 두 값을 곱하고 단위 kg·m/s를 붙인다.</li>\n    <li>예) 질량 150 g인 공이 20 m/s로 운동할 때: 150 g = 0.15 kg → 0.15 kg × 20 m/s = 3 kg·m/s</li>\n  </ul>\n  <div class=\"warn\">질량이 g으로 주어지면 kg으로 바꾼 뒤 곱한다. (1000 g = 1 kg) 정지해 있는 물체는 속도가 0이므로 운동량도 0이다.</div>",
+   "blanks": [
+    "질량",
+    "속도",
+    "속도",
+    "kg·m/s"
+   ]
+  },
+  {
+   "title": "3. 충격량과 힘-시간 그래프",
+   "html": "<ul>\n    <li>물체가 충돌하면 물체에 힘이 작용하여 운동량이 변한다.</li>\n    <li><b>충격량</b>: 물체가 받는 <span class=\"blank\">충격</span>의 정도이다. 물체에 작용한 힘과 힘이 작용한 <span class=\"blank\">시간</span>의 곱으로 나타낸다.</li>\n    <li>단위: <span class=\"blank\">N·s</span></li>\n    <li>크기: 작용한 힘의 크기가 클수록, 힘이 작용한 시간이 길수록 크다.</li>\n  </ul>\n  <div class=\"formula\">충격량 = 힘 × 시간 &nbsp;&nbsp;(I = FΔt)</div>\n  <ul>\n    <li>예) 20 N의 힘이 0.5초 동안 작용할 때: 20 N × 0.5 s = 10 N·s</li>\n    <li><b>힘-시간 그래프</b>: 그래프 아랫부분의 <span class=\"blank\">넓이</span>는 충격량을 나타낸다. 힘이 일정할 때뿐 아니라 힘이 일정하지 않을 때에도 적용된다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 580 232\" width=\"580\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL14_2\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#1c1f26\"></path></marker><lineargradient id=\"gL14_2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2f5fd0\" stop-opacity=\"0.30\"></stop><stop offset=\"1\" stop-color=\"#2f5fd0\" stop-opacity=\"0.06\"></stop></lineargradient></defs><rect x=\"56\" y=\"92\" width=\"140\" height=\"104\" fill=\"url(#gL14_2)\"></rect><path d=\"M196 92V196\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path><path d=\"M56 44V196H268\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#arL14_2)\" marker-end=\"url(#arL14_2)\"></path><text x=\"47\" y=\"50\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">힘</text><text x=\"48\" y=\"211\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><text x=\"270\" y=\"214\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><path d=\"M56 92H196\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><text x=\"47\" y=\"96.5\" font-size=\"13\" text-anchor=\"end\" font-style=\"italic\" fill=\"#1c1f26\">F</text><text x=\"196\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" font-style=\"italic\" fill=\"#1c1f26\">t</text><text x=\"126\" y=\"149\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">넓이 = 충격량</text><text x=\"156\" y=\"22\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">힘이 일정할 때</text><path d=\"M354 196C400 196 406 70 448 70C490 70 496 196 542 196z\" fill=\"url(#gL14_2)\"></path><path d=\"M344 44V196H556\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#arL14_2)\" marker-end=\"url(#arL14_2)\"></path><text x=\"335\" y=\"50\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">힘</text><text x=\"336\" y=\"211\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><text x=\"558\" y=\"214\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><path d=\"M354 196C400 196 406 70 448 70C490 70 496 196 542 196\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><text x=\"448\" y=\"143\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">넓이</text><text x=\"448\" y=\"161\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">= 충격량</text><text x=\"444\" y=\"22\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">힘이 일정하지 않을 때</text></svg>\n    <p class=\"cap\">힘-시간 그래프와 충격량</p>\n  </div>\n  <div class=\"point\">힘이 일정할 때 그래프 아랫부분은 직사각형이다. 넓이 = 세로(힘 F) × 가로(시간 t) = 충격량.</div>",
+   "blanks": [
+    "충격",
+    "시간",
+    "N·s",
+    "넓이"
+   ]
+  },
+  {
+   "title": "4. 충격량과 운동량의 관계",
+   "html": "<ul>\n    <li>물체가 일정한 시간 동안 힘을 받으면 힘을 받는 동안 속도가 변하여 운동량이 변한다.</li>\n    <li>물체가 받는 <span class=\"blank\">충격량</span>만큼 운동량이 변한다.</li>\n  </ul>\n  <div class=\"formula\">충격량 = 운동량의 변화량 = 나중 운동량 − 처음 운동량</div>\n  <ul>\n    <li>충격량과 운동량의 변화량은 같은 양이므로, kg·m/s로 구한 운동량의 변화량을 그대로 N·s로 쓴다.</li>\n    <li>충격량 = 힘 × 시간이므로, 충격량을 <span class=\"blank\">시간</span>으로 나누면 힘이 나온다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>순서</th><th>계산 (질량 2 kg인 물체가 1 m/s로 운동하다가 운동 방향으로 0.5초 동안 일정한 힘을 받아 6 m/s가 된 경우)</th></tr></thead>\n    <tbody>\n      <tr><td>① 처음 운동량</td><td>2 kg × 1 m/s = 2 kg·m/s</td></tr>\n      <tr><td>② 나중 운동량</td><td>2 kg × 6 m/s = 12 kg·m/s</td></tr>\n      <tr><td>③ 운동량의 변화량</td><td>12 kg·m/s − 2 kg·m/s = 10 kg·m/s</td></tr>\n      <tr><td>④ 충격량</td><td>운동량의 변화량과 같다. → 10 N·s</td></tr>\n      <tr><td>⑤ 힘의 크기</td><td>충격량 ÷ 시간 = 10 N·s ÷ 0.5 s = 20 N</td></tr>\n    </tbody>\n  </table>\n  <div class=\"warn\">충격량은 \"나중 운동량\"이 아니라 \"나중 운동량 − 처음 운동량\"이다. 처음에 운동하고 있던 물체는 처음 운동량을 반드시 뺀다.</div>\n  <div class=\"point\">멈추는 물체는 나중 운동량이 0이다. 이때 운동량의 변화량의 크기는 처음 운동량의 크기와 같다.</div>",
+   "blanks": [
+    "충격량",
+    "시간"
+   ]
+  },
+  {
+   "title": "5. 충돌과 안전장치",
+   "html": "<ul>\n    <li>같은 높이에서 동일한 달걀을 단단한 바닥(A)과 푹신한 방석(B) 위로 떨어뜨린 경우를 비교한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>비교</th><th>단단한 바닥(A)</th><th>푹신한 방석(B)</th><th>관계</th></tr></thead>\n    <tbody>\n      <tr><td>닿기 직전의 속도·운동량</td><td>같은 높이에서 떨어짐</td><td>같은 높이에서 떨어짐</td><td>A = B</td></tr>\n      <tr><td>멈출 때까지 운동량의 변화량</td><td>멈춘다.</td><td>멈춘다.</td><td>A = B</td></tr>\n      <tr><td>받는 충격량</td><td>운동량의 변화량과 같다.</td><td>운동량의 변화량과 같다.</td><td>A = B</td></tr>\n      <tr><td>힘이 작용하는 시간</td><td>짧다.</td><td>길다.</td><td>A &lt; B</td></tr>\n      <tr><td>받는 힘의 크기</td><td>크다. → 깨진다.</td><td>작다. → 잘 깨지지 않는다.</td><td>A &gt; B</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 560 262\" width=\"560\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL14_4\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#6b7384\"></path></marker><radialgradient id=\"gL14_3e\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fffaf0\"></stop><stop offset=\"0.6\" stop-color=\"#f8e6c4\"></stop><stop offset=\"1\" stop-color=\"#eccf9c\"></stop></radialgradient><lineargradient id=\"gL14_3f\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9aa3b5\"></stop><stop offset=\"1\" stop-color=\"#6b7384\"></stop></lineargradient><lineargradient id=\"gL14_3c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eaf1fd\"></stop><stop offset=\"1\" stop-color=\"#a9c1f2\"></stop></lineargradient></defs><line x1=\"70\" y1=\"46\" x2=\"490\" y2=\"46\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><text x=\"280\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#4a5162\">같은 높이</text><g transform=\"translate(150 44) rotate(0)\"><path d=\"M0,-20 C10.5,-20.0 14.0,-2.0 14.0,4.2 C14.0,13.6 7.7,17.0 0,17 C-7.7,17.0 -14.0,13.6 -14.0,4.2 C-14.0,-2.0 -10.5,-20.0 0,-20z\" fill=\"url(#gL14_3e)\" stroke=\"#8a6a3a\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path></g><line x1=\"150\" y1=\"74\" x2=\"150\" y2=\"112\" stroke=\"#6b7384\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL14_4)\"></line><g transform=\"translate(410 44) rotate(0)\"><path d=\"M0,-20 C10.5,-20.0 14.0,-2.0 14.0,4.2 C14.0,13.6 7.7,17.0 0,17 C-7.7,17.0 -14.0,13.6 -14.0,4.2 C-14.0,-2.0 -10.5,-20.0 0,-20z\" fill=\"url(#gL14_3e)\" stroke=\"#8a6a3a\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path></g><line x1=\"410\" y1=\"74\" x2=\"410\" y2=\"112\" stroke=\"#6b7384\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL14_4)\"></line><rect x=\"64\" y=\"170\" width=\"172\" height=\"15\" rx=\"2\" fill=\"url(#gL14_3f)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M142,170 C152,163 180,161 194,165 C206,166 210,170 202,170z\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linejoin=\"round\"></path><ellipse cx=\"184\" cy=\"165.5\" rx=\"8.5\" ry=\"3.6\" fill=\"#f2c14e\" stroke=\"#c9952a\" stroke-width=\"0.8\"></ellipse><g transform=\"translate(144 155) rotate(-14)\"><path d=\"M0,-20 C10.5,-20.0 14.0,-2.0 14.0,4.2 C14.0,13.6 7.7,17.0 0,17 C-7.7,17.0 -14.0,13.6 -14.0,4.2 C-14.0,-2.0 -10.5,-20.0 0,-20z\" fill=\"url(#gL14_3e)\" stroke=\"#8a6a3a\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M-13.5,-2 L-8,-6 L-4,0 L1,-6 L5,1 L9,-5 L13.5,-1\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M1,-6 L3,-13\" fill=\"none\" stroke=\"#8a6a3a\" stroke-width=\"1\" stroke-linecap=\"round\"></path></g><line x1=\"120\" y1=\"148\" x2=\"112\" y2=\"140\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"116\" y1=\"160\" x2=\"105\" y2=\"157\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"170\" y1=\"144\" x2=\"177\" y2=\"135\" stroke=\"#d93a3a\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><g transform=\"translate(410 148) rotate(0)\"><path d=\"M0,-20 C10.5,-20.0 14.0,-2.0 14.0,4.2 C14.0,13.6 7.7,17.0 0,17 C-7.7,17.0 -14.0,13.6 -14.0,4.2 C-14.0,-2.0 -10.5,-20.0 0,-20z\" fill=\"url(#gL14_3e)\" stroke=\"#8a6a3a\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path></g><path d=\"M326,180 C316,162 326,150 348,150 C370,146 390,154 410,161 C430,154 450,146 472,150 C494,150 504,162 494,180 C470,187 350,187 326,180z\" fill=\"url(#gL14_3c)\" stroke=\"#1f3f95\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M330,172 C360,179 460,179 490,172\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"0.8\" stroke-opacity=\"0.5\" stroke-linecap=\"round\"></path><text x=\"150\" y=\"208\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A: 단단한 바닥</text><text x=\"150\" y=\"228\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">힘이 작용하는 시간이 짧다</text><text x=\"150\" y=\"247\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">→ 받는 힘이 크다</text><text x=\"410\" y=\"208\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B: 푹신한 방석</text><text x=\"410\" y=\"228\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">힘이 작용하는 시간이 길다</text><text x=\"410\" y=\"247\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">→ 받는 힘이 작다</text></svg>\n    <p class=\"cap\">달걀이 받는 힘 비교</p>\n  </div>\n  <ul>\n    <li>물체가 받는 충격량이 같을 때 힘이 작용하는 시간이 <span class=\"blank\">길수록</span> 물체가 받는 힘의 크기가 <span class=\"blank\">작아진다</span>.</li>\n    <li>예) 충격량이 10 N·s로 같을 때: 0.1초 동안 받으면 10 N·s ÷ 0.1 s = 100 N, 0.5초 동안 받으면 10 N·s ÷ 0.5 s = 20 N</li>\n    <li>충격을 줄이는 안전장치: 공기가 충전된 포장재, 자동차의 <span class=\"blank\">에어백</span>, 높이뛰기 매트, 자전거 안전모(안전모 안의 다공성 흡수층) → 힘이 작용하는 시간을 길게 하여 충돌로 받는 힘의 크기를 작게 한다.</li>\n    <li>스포츠: 운동선수는 충격을 줄이는 안전장치를 착용하고, 경기장에는 푹신한 재질의 안전장치를 설치하여 힘이 작용하는 시간을 길게 한다.</li>\n    <li>교통수단: 위험을 감지하더라도 <span class=\"blank\">관성</span> 때문에 바로 멈추기 어렵다. → 안전장치 착용과 함께 제한 속도 준수, 안전거리 확보가 필요하다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L14_airbag.jpg\" alt=\"\"><figcaption>자동차의 에어백</figcaption></figure>\n    <figure><img src=\"content/photos/L14_helmet.jpg\" alt=\"\"><figcaption>자전거 안전모</figcaption></figure>\n    <figure><img src=\"content/photos/L14_air_packing.jpg\" alt=\"\"><figcaption>공기가 충전된 포장재</figcaption></figure>\n  </div>\n  <div class=\"point\">안전장치 선지의 판단 순서: ① 충격량(운동량의 변화량)은 같다. ② 힘이 작용하는 시간이 길어진다. ③ 힘의 크기가 작아진다.</div>\n  <div class=\"warn\">\"에어백은 충격량을 줄인다\"는 틀린 문장이다. 줄어드는 것은 충격량이 아니라 힘의 크기이다.</div>\n  <div class=\"deep\">[심화] 충격량이 같은 두 충돌을 한 힘-시간 그래프에 그리면, 그래프 아랫부분의 넓이는 같고 힘이 작용한 시간이 긴 쪽의 그래프가 더 낮고 옆으로 넓다. 교과서에는 두 그래프를 겹쳐 그린 그림이 없지만 넓이 = 충격량으로 판단할 수 있다.</div>",
+   "blanks": [
+    "길수록",
+    "작아진다",
+    "에어백",
+    "관성"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "운동하는 물체에 외부 힘이 작용하지 않으면 물체는 점점 느려지다가 멈춘다.",
+   "answer": "×",
+   "explain": "외부 힘이 작용하지 않으면 물체는 속도를 유지하며 계속 운동한다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "관성은 물체의 질량이 클수록 크다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "정지해 있는 물체에는 관성이 없다.",
+   "answer": "×",
+   "explain": "알짜힘이 0이면 정지해 있는 물체는 계속 정지해 있다. 정지한 물체에도 관성이 있다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "운동량의 방향은 속도의 방향과 같다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "질량이 같을 때 속도가 빠를수록 운동량이 크다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "물체가 받는 충격량이 같을 때 힘이 작용하는 시간이 길수록 물체가 받는 힘의 크기는 커진다.",
+   "answer": "×",
+   "explain": "충격량이 같을 때 힘이 작용하는 시간이 길수록 힘의 크기는 작아진다.",
+   "accept": [],
+   "concept": 4
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "운동량은 물체의 질량과 (　　　)을/를 곱한 물리량이며, 단위는 (　　　)이다.",
+   "answer": "속도, kg·m/s",
+   "explain": "",
+   "accept": [
+    [
+     "속도"
+    ],
+    [
+     "kg·m/s"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "충격량은 물체에 작용한 힘과 힘이 작용한 (　　　)의 곱이며, 단위는 (　　　)이다.",
+   "answer": "시간, N·s",
+   "explain": "",
+   "accept": [
+    [
+     "시간"
+    ],
+    [
+     "N·s"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "힘-시간 그래프에서 그래프 아랫부분의 넓이는 (　　　)을/를 나타낸다.",
+   "answer": "충격량",
+   "explain": "",
+   "accept": [
+    [
+     "충격량"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "질량 5 kg인 물체가 2 m/s로 운동하다가 운동 방향으로 힘을 받아 6 m/s가 되었다. 이 물체가 받은 충격량의 크기는 (　　　) N·s이다.",
+   "answer": "20",
+   "explain": "처음 운동량 5 kg × 2 m/s = 10 kg·m/s, 나중 운동량 5 kg × 6 m/s = 30 kg·m/s, 변화량 30 − 10 = 20 kg·m/s이므로 충격량은 20 N·s이다.",
+   "accept": [
+    [
+     "20"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 자동차의 안전띠에 대한 설명이다.",
+   "body": "<div class=\"box\">\n    <p>빠르게 달리던 자동차의 속력이 갑자기 느려지면 탑승자의 몸이 앞으로 쏠린다. 이때 안전띠 내부 장치에 있는 흔들이가 ( ㉠ ) 쪽으로 움직이고, 잠금쇠가 안전띠와 연결된 톱니바퀴의 움직임을 방해하여 안전띠가 쉽게 풀리지 않는다. 이 자동차에는 질량이 50 kg인 탑승자 A와 질량이 80 kg인 탑승자 B가 타고 있다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 탑승자의 몸이 앞으로 쏠리는 것은 탑승자가 운동 상태를 유지하려는 성질이 있기 때문이다.</p><p>ㄴ. 관성은 A가 B보다 크다.</p><p>ㄷ. ㉠은 '앞'이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 물체가 현재의 운동 상태를 유지하려는 성질이 관성이다. 자동차의 속력이 느려져도 탑승자는 운동 상태를 유지하려 하므로 몸이 앞으로 쏠린다.</p>\n    <p>ㄴ. (×) 관성은 질량이 클수록 크다. 질량이 80 kg인 B의 관성이 50 kg인 A보다 크다.</p>\n    <p>ㄷ. (○) 자동차의 속력이 갑자기 느려지면 흔들이는 관성 때문에 앞쪽으로 움직인다.</p>",
+   "why": "관성의 크기를 질량이 아닌 다른 조건(자리, 속도)으로 비교하려 한다.",
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 직선상에서 운동하는 물체 A~C의 질량과 속도를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>질량</th><th>속도</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>200 g</td><td>30 m/s</td></tr>\n        <tr><td>B</td><td>4 kg</td><td>2 m/s</td></tr>\n        <tr><td>C</td><td>0.5 kg</td><td>12 m/s</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 운동량의 크기는 A가 가장 크다.</p><p>ㄴ. 운동량의 크기는 A와 C가 같다.</p><p>ㄷ. 관성은 속도가 가장 빠른 A가 가장 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>A: 200 g = 0.2 kg이므로 0.2 kg × 30 m/s = 6 kg·m/s. B: 4 kg × 2 m/s = 8 kg·m/s. C: 0.5 kg × 12 m/s = 6 kg·m/s.</p>\n    <p>ㄱ. (×) 운동량의 크기는 B(8 kg·m/s)가 가장 크다.</p>\n    <p>ㄴ. (○) A와 C는 6 kg·m/s로 같다.</p>\n    <p>ㄷ. (×) 관성은 질량이 클수록 크다. 질량이 가장 큰 B의 관성이 가장 크다.</p>",
+   "why": "200 g을 kg으로 바꾸지 않고 200 × 30으로 계산하거나, 속도가 빠르면 관성이 크다고 생각한다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "그림은 마찰이 없는 수평면에서 질량 4 kg인 물체가 2 m/s의 속도로 등속 직선 운동을 하다가 구간 P를 지난 뒤 5 m/s의 속도로 등속 직선 운동을 하는 모습을 나타낸 것이다. 물체는 P에서 0.5초 동안 운동 방향으로 일정한 힘을 받았다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 92\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n        <defs><marker id=\"arL14_3\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs>\n        <path d=\"M6 62H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n        <rect x=\"112\" y=\"62.7\" width=\"60\" height=\"7\" class=\"f-mid\"></rect>\n        <path d=\"M112 56V70M172 56V70\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-dasharray=\"3 2\"></path>\n        <g class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"><rect x=\"14\" y=\"34\" width=\"34\" height=\"27.3\"></rect><rect x=\"186\" y=\"34\" width=\"34\" height=\"27.3\"></rect></g>\n        <text x=\"31\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">4 kg</text>\n        <text x=\"203\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">4 kg</text>\n        <g fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M52 47H80\" marker-end=\"url(#arL14_3)\"></path><path d=\"M224 47H268\" marker-end=\"url(#arL14_3)\"></path></g>\n        <text x=\"68\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">2 m/s</text>\n        <text x=\"247\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">5 m/s</text>\n        <text x=\"142\" y=\"84\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은? (단, 물체의 운동 방향은 일정하다.)</p><div class=\"bogi\"><p>ㄱ. P를 지나는 동안 물체의 운동량의 변화량의 크기는 12 kg·m/s이다.</p><p>ㄴ. P에서 물체가 받은 충격량의 크기는 12 N·s이다.</p><p>ㄷ. P에서 물체에 작용한 힘의 크기는 24 N이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 처음 운동량 4 kg × 2 m/s = 8 kg·m/s, 나중 운동량 4 kg × 5 m/s = 20 kg·m/s. 변화량 = 20 − 8 = 12 kg·m/s.</p>\n    <p>ㄴ. (○) 충격량 = 운동량의 변화량이므로 12 N·s이다.</p>\n    <p>ㄷ. (○) 충격량 = 힘 × 시간이므로 힘 = 12 N·s ÷ 0.5 s = 24 N이다.</p>",
+   "why": "충격량을 나중 운동량(20)으로 착각하여 처음 운동량을 빼지 않는다.",
+   "concept": 3
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "표는 마찰이 없는 수평면에 정지해 있던 물체 A와 B에 각각 일정한 힘을 작용했을 때, 힘의 크기와 힘이 작용한 시간을 나타낸 것이다. A와 B의 질량은 2 kg으로 같다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>힘의 크기</th><th>힘이 작용한 시간</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>40 N</td><td>0.1초</td></tr>\n        <tr><td>B</td><td>10 N</td><td>0.4초</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 물체가 받은 충격량의 크기는 A가 B보다 크다.</p><p>ㄴ. 힘과 시간의 관계를 그래프로 나타내면 그래프 아랫부분의 넓이는 A와 B가 같다.</p><p>ㄷ. 힘을 받은 뒤 물체의 속도는 A와 B가 2 m/s로 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) A: 40 N × 0.1 s = 4 N·s, B: 10 N × 0.4 s = 4 N·s. 충격량의 크기는 같다.</p>\n    <p>ㄴ. (○) 힘-시간 그래프 아랫부분의 넓이는 충격량이다. 충격량이 4 N·s로 같으므로 넓이도 같다.</p>\n    <p>ㄷ. (○) 처음에 정지해 있었으므로 처음 운동량은 0이다. 나중 운동량 = 0 + 4 = 4 kg·m/s이고, 속도 = 4 kg·m/s ÷ 2 kg = 2 m/s로 A와 B가 같다.</p>",
+   "why": "힘의 크기만 보고 A의 충격량이 더 크다고 판단한다. 충격량은 힘과 시간을 곱해서 비교한다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 충돌에 관한 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정] 같은 높이에서 동일한 유리컵 A와 B를 가만히 놓아 A는 단단한 바닥 위로, B는 공기가 충전된 포장재 위로 떨어뜨린다.</p>\n    <p>[결과] A는 깨지고, B는 깨지지 않고 멈추었다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은? (단, A와 B는 충돌한 뒤 모두 멈춘다.)</p><div class=\"bogi\"><p>ㄱ. 바닥과 포장재에 닿기 직전 운동량의 크기는 A와 B가 같다.</p><p>ㄴ. 닿은 뒤 멈출 때까지 받는 충격량의 크기는 A가 B보다 크다.</p><p>ㄷ. 충돌하는 동안 힘이 작용한 시간은 A가 B보다 길다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 동일한 유리컵을 같은 높이에서 떨어뜨렸으므로 닿기 직전의 속도가 같고, 질량도 같으므로 운동량의 크기가 같다.</p>\n    <p>ㄴ. (×) 닿기 직전의 운동량이 같고 둘 다 멈추므로 운동량의 변화량이 같다. 따라서 충격량의 크기도 같다.</p>\n    <p>ㄷ. (×) 포장재에 충돌한 B가 힘이 작용한 시간이 더 길다. 그래서 B가 받는 힘의 크기가 작아 깨지지 않는다.</p>",
+   "why": "깨진 쪽이 충격량을 더 많이 받았다고 생각한다. 충격량은 같고, 힘이 작용한 시간과 힘의 크기가 다르다.",
+   "concept": 4
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 마찰이 없는 수평면에 놓인 질량이 같은 물체 A~C의 처음 운동 상태와 물체에 수평 방향으로 작용하는 힘을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>처음 운동 상태</th><th>작용하는 힘</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>정지</td><td>오른쪽 3 N, 왼쪽 3 N</td></tr>\n        <tr><td>B</td><td>오른쪽으로 2 m/s</td><td>없음</td></tr>\n        <tr><td>C</td><td>오른쪽으로 2 m/s</td><td>오른쪽 3 N</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A에 작용하는 알짜힘의 크기는 6 N이다.</p><p>ㄴ. B는 2 m/s의 속도로 등속 직선 운동을 한다.</p><p>ㄷ. C의 운동량의 크기는 힘을 받는 동안 점점 커진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) A에는 크기가 3 N으로 같고 방향이 반대인 두 힘이 작용한다. 두 힘을 합성하면 알짜힘은 0이다. A는 계속 정지해 있다.</p>\n    <p>ㄴ. (○) B에는 힘이 작용하지 않으므로 알짜힘이 0이다. 운동하던 물체는 속도를 유지하며 등속 직선 운동을 한다.</p>\n    <p>ㄷ. (○) C는 운동 방향으로 힘을 받는다. 힘을 받는 동안 속도가 빨라지고, 받은 충격량만큼 운동량이 커진다.</p>",
+   "why": "알짜힘을 두 힘의 크기를 더한 값(3 N + 3 N)으로 계산한다. 방향이 반대인 두 힘은 서로 뺀다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림은 마찰이 없는 수평면에 정지해 있던 질량 2 kg인 물체에 한 방향으로 작용한 힘을 시간에 따라 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 260 176\" width=\"260\" xmlns=\"http://www.w3.org/2000/svg\">\n        <defs><marker id=\"arL14_q7\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs>\n        <path d=\"M50 44H130V92H210V140H50z\" class=\"f-tint\"></path>\n        <path d=\"M50 92H130\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n        <path d=\"M130 92V140\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n        <path d=\"M210 92V140\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n        <path d=\"M50 24V140H246\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#arL14_q7)\" marker-end=\"url(#arL14_q7)\"></path>\n        <path d=\"M50 44H130V92H210\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n        <text x=\"42\" y=\"48\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">6</text>\n        <text x=\"42\" y=\"96\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">3</text>\n        <text x=\"42\" y=\"156\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">O</text>\n        <text x=\"130\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text>\n        <text x=\"210\" y=\"156\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text>\n        <text x=\"8\" y=\"14\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">힘(N)</text>\n        <text x=\"254\" y=\"170\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(초)</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 0초부터 2초까지 물체가 받은 충격량의 크기는 12 N·s이다.</p><p>ㄴ. 2초일 때 물체의 속도는 12 m/s이다.</p><p>ㄷ. 0초부터 4초까지 물체가 받은 충격량의 크기는 0초부터 2초까지 받은 충격량의 크기의 2배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>힘-시간 그래프 아랫부분의 넓이가 충격량이다.</p>\n    <p>0초~2초: 6 N × 2 s = 12 N·s</p>\n    <p>2초~4초: 3 N × 2 s = 6 N·s</p>\n    <p>ㄱ. (○) 0초부터 2초까지의 넓이는 12 N·s이다.</p>\n    <p>ㄴ. (×) 처음에 정지해 있었으므로 처음 운동량은 0이다. 2초일 때 운동량 = 0 + 12 = 12 kg·m/s이고, 속도 = 12 kg·m/s ÷ 2 kg = 6 m/s이다.</p>\n    <p>ㄷ. (×) 0초부터 4초까지의 충격량 = 12 N·s + 6 N·s = 18 N·s이다. 18 N·s ÷ 12 N·s = 1.5배이다.</p>",
+   "why": "운동량(12 kg·m/s)을 그대로 속도로 읽는다. 속도는 운동량을 질량으로 나누어 구한다.",
+   "concept": 3
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 질량 0.2 kg인 야구공이 30 m/s의 속도로 날아와 글러브에 닿은 뒤 멈출 때까지, 공을 받는 방법 (가)와 (나)에서 공에 힘이 작용한 시간을 나타낸 것이다. 공은 멈출 때까지 일정한 크기의 힘을 받는다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>공을 받는 방법</th><th>힘이 작용한 시간</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>손을 움직이지 않고 받는다.</td><td>0.02초</td></tr>\n        <tr><td>(나)</td><td>손을 뒤로 빼면서 받는다.</td><td>0.1초</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 공이 받은 충격량의 크기는 (가)와 (나)에서 6 N·s로 같다.</p><p>ㄴ. 공이 받은 힘의 크기는 (가)에서가 (나)에서의 5배이다.</p><p>ㄷ. 높이뛰기 매트가 충돌로 받는 힘의 크기를 작게 하는 것은 (나)와 같은 원리로 설명된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 처음 운동량 = 0.2 kg × 30 m/s = 6 kg·m/s, 나중 운동량 = 0이다. 운동량의 변화량의 크기가 6 kg·m/s이므로 충격량의 크기는 (가)와 (나)에서 6 N·s로 같다.</p>\n    <p>ㄴ. (○) 힘 = 충격량 ÷ 시간이다. (가): 6 N·s ÷ 0.02 s = 300 N, (나): 6 N·s ÷ 0.1 s = 60 N. 300 N ÷ 60 N = 5배이다.</p>\n    <p>ㄷ. (○) 높이뛰기 매트와 (나)는 모두 힘이 작용하는 시간을 길게 하여 충돌로 받는 힘의 크기를 작게 한다.</p>",
+   "why": "손을 뒤로 빼면 충격량이 줄어든다고 생각한다. 공의 처음 속도가 같고 둘 다 멈추므로 충격량은 같고, 달라지는 것은 시간과 힘의 크기이다.",
+   "concept": 4
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 마찰이 없는 수평면에서 직선 운동을 하는 질량 3 kg인 물체의 속도를 시간에 따라 나타낸 것이다. 물체는 1초부터 3초까지만 운동 방향과 반대 방향으로 일정한 힘을 받았고, 물체의 운동 방향은 변하지 않았다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시간(초)</th><th>0</th><th>1</th><th>3</th><th>4</th></tr></thead>\n      <tbody>\n        <tr><td>속도(m/s)</td><td>8</td><td>8</td><td>2</td><td>2</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 0초부터 1초까지 물체에 작용하는 알짜힘은 0이다.</p><p>ㄴ. 1초부터 3초까지 물체의 운동량의 변화량의 크기는 18 kg·m/s이다.</p><p>ㄷ. 1초부터 3초까지 물체에 작용한 힘의 크기는 18 N이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 0초부터 1초까지 속도가 8 m/s로 일정하다. 등속 직선 운동을 하는 물체에 작용하는 알짜힘은 0이다.</p>\n    <p>ㄴ. (○) 1초일 때 운동량 = 3 kg × 8 m/s = 24 kg·m/s, 3초일 때 운동량 = 3 kg × 2 m/s = 6 kg·m/s. 변화량의 크기 = 24 kg·m/s − 6 kg·m/s = 18 kg·m/s이다.</p>\n    <p>ㄷ. (×) 충격량의 크기 = 운동량의 변화량의 크기 = 18 N·s이다. 힘이 작용한 시간은 3 s − 1 s = 2 s이므로 힘의 크기 = 18 N·s ÷ 2 s = 9 N이다.</p>",
+   "why": "충격량(18 N·s)을 힘의 크기로 그대로 쓴다. 힘이 작용한 시간(2초)으로 나누어야 한다.",
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 마찰이 없는 수평면에서 등속 직선 운동을 하던 수레 A와 B가 각각 완충 장치에 충돌하여 멈출 때까지의 자료이다. A와 B는 충돌하는 동안 각각 일정한 크기의 힘을 받는다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>수레</th><th>질량</th><th>충돌 전 속도</th><th>힘이 작용한 시간</th><th>힘의 크기</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>2 kg</td><td>6 m/s</td><td>0.2초</td><td>㉠ N</td></tr>\n        <tr><td>B</td><td>3 kg</td><td>㉡ m/s</td><td>0.4초</td><td>30 N</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 120이다.</p><p>ㄴ. ㉡은 4이다.</p><p>ㄷ. 충돌 전 운동량의 크기는 A가 B보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>두 수레 모두 멈추므로 충격량의 크기 = 충돌 전 운동량의 크기이다.</p>\n    <p>A: 충돌 전 운동량 = 2 kg × 6 m/s = 12 kg·m/s → 충격량 12 N·s → 힘 = 12 N·s ÷ 0.2 s = 60 N</p>\n    <p>B: 충격량 = 30 N × 0.4 s = 12 N·s → 충돌 전 운동량 12 kg·m/s → 속도 = 12 kg·m/s ÷ 3 kg = 4 m/s</p>\n    <p>ㄱ. (×) ㉠은 60이다.</p>\n    <p>ㄴ. (○) ㉡은 4이다.</p>\n    <p>ㄷ. (×) 충돌 전 운동량의 크기는 A와 B가 12 kg·m/s로 같다.</p>",
+   "why": "A의 힘을 운동량 ÷ 시간이 아니라 6 m/s ÷ 0.2초 등으로 잘못 나누거나, 속도가 빠른 A의 운동량이 더 크다고 판단한다. 운동량은 질량과 속도를 곱해서 비교한다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 마찰이 없는 경사면의 점 P에 가만히 놓은 쇠구슬이 경사면을 내려와 마찰이 없는 수평면에서 점 Q와 R를 차례로 지나는 모습을 나타낸 것이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 128\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x14_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M14 32C50 46 66 100 112 100H300\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M14 32V100H112\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"29.6\" cy=\"29.1\" r=\"9\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"49\" y=\"27\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><circle cx=\"152\" cy=\"90.5\" r=\"9\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M170 90.5H196\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x14_11)\"></path><path d=\"M152 100v6M262 100v6\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><text x=\"152\" y=\"121\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"262\" y=\"121\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">R</text><text x=\"207\" y=\"121\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수평면</text><text x=\"48\" y=\"121\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">경사면</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Q에서 R까지 운동하는 동안 쇠구슬에 작용하는 알짜힘은 0이다.</p><p>ㄴ. 쇠구슬의 속도는 Q와 R에서 같다.</p><p>ㄷ. 질량이 더 큰 쇠구슬로 바꾸면 쇠구슬의 관성은 작아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 마찰이 없는 수평면에서 쇠구슬은 등속 직선 운동을 한다. 이때 쇠구슬에 작용하는 알짜힘은 0이다.</p><p>ㄴ. (○) 알짜힘이 0이면 운동하던 물체는 속도를 유지하며 계속 운동한다.</p><p>ㄷ. (×) 관성은 물체의 질량이 클수록 크다.</p>",
+   "why": "수평면에서 쇠구슬이 계속 움직이려면 운동 방향으로 힘이 작용해야 한다고 생각한다. 알짜힘이 0이어도 운동하던 물체는 관성에 의해 계속 운동한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "다음은 관성과 관련된 현상이다.",
+   "body": "<div class=\"box\"><p>(가) 자전거를 타고 페달을 밟다가 멈추어도 자전거가 얼마 동안 계속 달린다.</p><p>(나) 달리던 자동차가 갑자기 멈출 때 탑승자의 몸이 앞으로 쏠린다.</p><p>(다) 마찰이 없는 수평면에 놓인 상자가 계속 정지해 있다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)는 모두 물체가 운동 상태를 유지하려는 성질로 설명할 수 있다.</p><p>ㄴ. (나)에서 안전띠는 탑승자의 관성을 작게 하여 몸이 앞으로 쏠리는 것을 막는다.</p><p>ㄷ. (다)의 상자는 정지해 있으므로 관성이 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 자전거가 계속 달리는 것과 탑승자의 몸이 앞으로 쏠리는 것은 모두 운동하던 물체가 현재의 운동 상태를 유지하려는 관성 때문에 나타난다.</p><p>ㄴ. (×) 관성의 크기는 질량에 따라 달라지므로 안전띠를 매도 탑승자의 관성은 변하지 않는다. 안전띠는 탑승자의 몸을 잡아 주어 앞으로 쏠리는 것을 막는다.</p><p>ㄷ. (×) 정지해 있는 물체에도 관성이 있다. 알짜힘이 0일 때 정지해 있는 상자가 계속 정지해 있는 것이 관성이다.</p>",
+   "why": "관성을 움직이는 물체에만 있는 성질로 생각한다. 질량이 있는 물체는 정지해 있어도 관성이 있다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 직선상에서 운동하는 물체 A~C의 질량과 속도를 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 192\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x14_13\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 118H264.6M50 80H264.6M50 42H264.6M108 156V34M166 156V34M224 156V34\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M50 22V156H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x14_13)\" marker-end=\"url(#x14_13)\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">속도(m/s)</text><text x=\"306\" y=\"187\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">질량(kg)</text><text x=\"44\" y=\"171\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><text x=\"44\" y=\"122.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2</text><text x=\"44\" y=\"84.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">4</text><text x=\"44\" y=\"46.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">6</text><text x=\"108\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><text x=\"166\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"224\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><circle cx=\"108\" cy=\"42\" r=\"5\" fill=\"#1c1f26\"></circle><text x=\"121\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"224\" cy=\"118\" r=\"5\" fill=\"#1c1f26\"></circle><text x=\"237\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"166\" cy=\"80\" r=\"5\" fill=\"#1c1f26\"></circle><text x=\"179\" y=\"72\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 관성은 B가 가장 크다.</p><p>ㄴ. 운동량의 크기는 A와 B가 같다.</p><p>ㄷ. C의 속도만 3 m/s로 바꾸면 C의 운동량의 크기는 A와 같아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>운동량은 A가 6 kg·m/s, B가 6 kg·m/s, C가 2 kg × 4 m/s = 8 kg·m/s이다.</p><p>ㄱ. (○) 관성은 질량이 클수록 크므로 질량이 3 kg으로 가장 큰 B의 관성이 가장 크다.</p><p>ㄴ. (○) A의 운동량은 1 kg × 6 m/s = 6 kg·m/s, B의 운동량은 3 kg × 2 m/s = 6 kg·m/s이다.</p><p>ㄷ. (○) C의 속도가 3 m/s이면 운동량은 2 kg × 3 m/s = 6 kg·m/s가 되어 A와 같다.</p>",
+   "why": "속도가 가장 빠른 A의 운동량이 가장 크다고 생각한다. 운동량은 질량과 속도를 곱하여 비교한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 직선상에서 운동하는 물체 A와 B의 질량, 속도의 크기, 운동 방향을 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>물체</th><th>질량</th><th>속도의 크기</th><th>운동 방향</th></tr></thead><tbody><tr><td>A</td><td>500 g</td><td>4 m/s</td><td>동쪽</td></tr><tr><td>B</td><td>250 g</td><td>8 m/s</td><td>서쪽</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A의 운동량의 크기는 2 kg·m/s이다.</p><p>ㄴ. A와 B의 운동량은 방향이 같다.</p><p>ㄷ. B의 속도의 크기만 2배가 되면 B의 운동량의 크기는 4 kg·m/s가 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 500 g = 0.5 kg이므로 A의 운동량의 크기는 0.5 kg × 4 m/s = 2 kg·m/s이다.</p><p>ㄴ. (×) 운동량의 방향은 속도의 방향과 같다. A의 운동량은 동쪽, B의 운동량은 서쪽으로 방향이 서로 반대이다.</p><p>ㄷ. (○) 250 g = 0.25 kg이므로 속도의 크기가 16 m/s이면 운동량의 크기는 0.25 kg × 16 m/s = 4 kg·m/s이다.</p>",
+   "why": "질량을 g 단위 그대로 곱하거나, 크기가 같은 운동량은 방향도 같다고 생각한다. 질량은 kg으로 바꾸어 곱하고, 운동량의 방향은 속도의 방향으로 판단한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 물체 A와 B에 각각 한 방향으로 작용한 힘의 크기를 시간에 따라 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 188\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x14_15\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 46.0H146.0V150M50 98.0H98.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M50 22V150H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x14_15)\" marker-end=\"url(#x14_15)\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">힘(N)</text><text x=\"306\" y=\"181\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(초)</text><text x=\"44\" y=\"165\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><path d=\"M50 150L146.0 46.0L242.0 150\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M50 98.0H242.0V150\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 3\"></path><text x=\"44\" y=\"50.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><text x=\"44\" y=\"102.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">10</text><text x=\"146.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0.2</text><text x=\"242.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0.4</text><text x=\"162.0\" y=\"54.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"254.0\" y=\"103.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A가 0초부터 0.4초까지 받은 충격량의 크기는 8 N·s이다.</p><p>ㄴ. 0초부터 0.4초까지 받은 충격량의 크기는 A와 B가 같다.</p><p>ㄷ. B가 받은 충격량의 크기는 0초부터 0.2초까지와 0초부터 0.4초까지가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 힘-시간 그래프 아랫부분의 넓이가 충격량이다. A의 그래프는 삼각형이므로 충격량의 크기는 (1/2) × 0.4 s × 20 N = 4 N·s이다.</p><p>ㄴ. (○) B의 그래프는 직사각형이므로 충격량의 크기는 10 N × 0.4 s = 4 N·s이다. A와 같다.</p><p>ㄷ. (×) 힘의 크기가 같아도 힘이 작용한 시간이 길수록 충격량이 크다. 0초부터 0.2초까지는 10 N × 0.2 s = 2 N·s, 0초부터 0.4초까지는 4 N·s이다.</p>",
+   "why": "힘이 일정하지 않은 A의 충격량을 최댓값 20 N에 0.4초를 곱하여 구한다. 힘이 일정하지 않을 때에는 그래프 아랫부분의 넓이로 구한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "충격량에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "단위는 N·s이다.",
+    "물체가 받는 충격의 정도를 나타낸다.",
+    "작용한 힘의 크기가 같을 때, 힘이 작용한 시간이 길수록 크다.",
+    "힘의 크기가 일정하지 않으면 힘-시간 그래프 아랫부분의 넓이로 구할 수 없다.",
+    "물체의 운동량은 물체가 받은 충격량만큼 변한다."
+   ],
+   "answer": 4,
+   "solution": "<p>④ 힘-시간 그래프 아랫부분의 넓이는 힘이 일정할 때뿐만 아니라 일정하지 않을 때에도 충격량을 나타낸다.</p><p>①, ③ 충격량은 힘과 힘이 작용한 시간의 곱이므로 단위는 N·s이고, 힘의 크기가 같으면 작용한 시간이 길수록 크다.</p><p>② 충격량은 물체가 받는 충격의 정도이다.</p><p>⑤ 물체가 받은 충격량은 운동량의 변화량과 같다.</p>",
+   "why": "그래프가 직사각형일 때에만 넓이가 충격량을 나타낸다고 생각한다. 그래프의 모양과 관계없이 아랫부분의 넓이는 충격량이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "그림은 마찰이 없는 수평면에서 직선 운동을 하는 질량 2 kg인 물체의 운동량을 시간에 따라 나타낸 것이다. 물체의 운동 방향은 일정하다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 188\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x14_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 41.6H190V152M120 115.2V152\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M50 22V152H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x14_17)\" marker-end=\"url(#x14_17)\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">운동량(kg·m/s)</text><text x=\"306\" y=\"183\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(초)</text><text x=\"44\" y=\"167\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><path d=\"M50 115.2H120L190 41.6H260\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M260 152v-4\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"44\" y=\"46.10000000000001\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">12</text><text x=\"44\" y=\"119.7\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">4</text><text x=\"120\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"190\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><text x=\"260\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 2초부터 4초까지 물체가 받은 충격량의 크기는 8 N·s이다.</p><p>ㄴ. 2초부터 4초까지 물체에 작용한 힘의 크기는 8 N이다.</p><p>ㄷ. 5초일 때 물체의 속도는 12 m/s이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 충격량은 운동량의 변화량과 같다. 12 kg·m/s − 4 kg·m/s = 8 kg·m/s이므로 충격량의 크기는 8 N·s이다.</p><p>ㄴ. (×) 운동량이 일정하게 증가하므로 힘의 크기는 일정하다. 힘이 작용한 시간은 2초이므로 힘의 크기는 8 N·s ÷ 2 s = 4 N이다.</p><p>ㄷ. (×) 5초일 때 운동량은 12 kg·m/s이므로 속도는 12 kg·m/s ÷ 2 kg = 6 m/s이다.</p>",
+   "why": "운동량, 충격량, 힘, 속도의 값을 서로 구분하지 않는다. 운동량의 변화량을 시간으로 나누면 힘, 운동량을 질량으로 나누면 속도가 된다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": true,
+   "stem": "그림은 마찰이 없는 수평면에서 3 m/s의 속도로 직선 운동을 하던 질량 2 kg인 물체에 0초부터 운동 방향으로 작용한 힘의 크기를 시간에 따라 나타낸 것이다. 수평 방향으로 물체에 작용하는 힘은 이 힘뿐이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 182\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x14_18\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 92H176V146\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M50 22V146H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x14_18)\" marker-end=\"url(#x14_18)\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">힘(N)</text><text x=\"306\" y=\"177\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(초)</text><text x=\"44\" y=\"161\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><path d=\"M50 38H134V146H176V92H260V146\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2.4\" stroke-linejoin=\"round\"></path><text x=\"44\" y=\"42.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">4</text><text x=\"44\" y=\"96.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2</text><text x=\"134\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"176\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><text x=\"260\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 3초일 때 물체의 속도는 4 m/s이다.</p><p>ㄴ. 2초부터 3초까지 물체는 등속 직선 운동을 한다.</p><p>ㄷ. 5초일 때 물체의 운동량의 크기는 18 kg·m/s이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 0초일 때 운동량은 2 kg × 3 m/s = 6 kg·m/s이고, 0초부터 2초까지 받은 충격량은 4 N × 2 s = 8 N·s이다. 2초와 3초일 때 운동량은 6 + 8 = 14 kg·m/s이므로 속도는 14 ÷ 2 = 7 m/s이다.</p><p>ㄴ. (○) 2초부터 3초까지 작용한 힘이 0이다. 알짜힘이 0이면 운동하던 물체는 등속 직선 운동을 한다.</p><p>ㄷ. (○) 3초부터 5초까지 받은 충격량은 2 N × 2 s = 4 N·s이므로 5초일 때 운동량은 14 + 4 = 18 kg·m/s이다.</p>",
+   "why": "받은 충격량을 그대로 나중 운동량으로 생각한다. 처음에 운동하고 있던 물체는 처음 운동량에 충격량을 더해야 나중 운동량이 된다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "그림은 같은 높이에서 동일한 달걀을 단단한 바닥과 푹신한 방석 위로 각각 떨어뜨렸을 때, 달걀이 닿은 순간부터 멈출 때까지 달걀이 받는 힘을 시간에 따라 간단히 나타낸 것이다. ㉠과 ㉡은 단단한 바닥에 떨어뜨린 경우와 푹신한 방석에 떨어뜨린 경우를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 184\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x14_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 22V150H294\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x14_19)\" marker-end=\"url(#x14_19)\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">힘</text><text x=\"306\" y=\"181\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><text x=\"44\" y=\"165\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><path d=\"M50.0 150.0L51.4 149.3L52.8 147.3L54.2 143.9L55.6 139.3L57.0 133.6L58.4 126.9L59.8 119.4L61.2 111.3L62.6 102.8L64.0 94.0L65.4 85.2L66.8 76.7L68.2 68.6L69.6 61.1L71.0 54.4L72.4 48.7L73.8 44.1L75.2 40.7L76.6 38.7L78.0 38.0L79.4 38.7L80.8 40.7L82.2 44.1L83.6 48.7L85.0 54.4L86.4 61.1L87.8 68.6L89.2 76.7L90.6 85.2L92.0 94.0L93.4 102.8L94.8 111.3L96.2 119.4L97.6 126.9L99.0 133.6L100.4 139.3L101.8 143.9L103.2 147.3L104.6 149.3L106.0 150.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M50.0 150.0L54.0 149.8L58.0 149.0L62.0 147.9L66.0 146.3L70.0 144.3L74.0 141.9L78.0 139.3L82.0 136.5L86.0 133.5L90.0 130.4L94.0 127.3L98.0 124.3L102.0 121.5L106.0 118.9L110.0 116.5L114.0 114.5L118.0 112.9L122.0 111.8L126.0 111.0L130.0 110.8L134.0 111.0L138.0 111.8L142.0 112.9L146.0 114.5L150.0 116.5L154.0 118.9L158.0 121.5L162.0 124.3L166.0 127.3L170.0 130.4L174.0 133.5L178.0 136.5L182.0 139.3L186.0 141.9L190.0 144.3L194.0 146.3L198.0 147.9L202.0 149.0L206.0 149.8L210.0 150.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 3\"></path><text x=\"104\" y=\"60\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"150\" y=\"102\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text></svg></div><p>(단, 충돌하는 동안 달걀에 작용하는 중력의 영향은 무시한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 푹신한 방석에 떨어뜨린 경우이다.</p><p>ㄴ. 그래프 아랫부분의 넓이는 ㉠과 ㉡이 같다.</p><p>ㄷ. 방석을 더 푹신한 것으로 바꾸어 힘이 작용하는 시간이 길어지면 달걀이 받는 힘의 최댓값은 ㉡보다 커진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>㉠은 단단한 바닥, ㉡은 푹신한 방석에 떨어뜨린 경우이다.</p><p>ㄱ. (×) ㉠은 힘이 작용한 시간이 짧고 힘이 크므로 단단한 바닥에 떨어뜨린 경우이다.</p><p>ㄴ. (○) 같은 높이에서 떨어진 동일한 달걀은 닿기 직전의 운동량이 같고 모두 멈추므로 운동량의 변화량이 같다. 따라서 그래프 아랫부분의 넓이인 충격량도 같다.</p><p>ㄷ. (×) 충격량이 같을 때 힘이 작용하는 시간이 길수록 물체가 받는 힘의 크기가 작아진다.</p>",
+   "why": "그래프가 높은 ㉠의 충격량이 더 크다고 생각한다. 충격량은 그래프의 높이가 아니라 아랫부분의 넓이로 비교한다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "표는 자동차 충돌 실험에서 질량이 50 kg인 인체 모형이 충돌하여 멈출 때까지의 자료이다. 인체 모형은 멈출 때까지 일정한 크기의 힘을 받는다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>실험</th><th>충돌 직전의 속도</th><th>힘이 작용한 시간</th></tr></thead><tbody><tr><td>(가)</td><td>10 m/s</td><td>0.1초</td></tr><tr><td>(나)</td><td>10 m/s</td><td>0.2초</td></tr><tr><td>(다)</td><td>20 m/s</td><td>0.2초</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 인체 모형이 받은 충격량의 크기는 (다)에서가 (나)에서의 2배이다.</p><p>ㄴ. 에어백이 충돌로 받는 힘의 크기를 작게 하는 원리는 (가)와 (나)를 비교하여 설명할 수 있다.</p><p>ㄷ. 인체 모형이 받은 힘의 크기는 (가)와 (다)에서 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>받은 힘의 크기는 (가) 5000 N, (나) 500 N·s ÷ 0.2 s = 2500 N, (다) 5000 N이다.</p><p>ㄱ. (○) 모두 멈추므로 충격량의 크기는 충돌 직전의 운동량의 크기와 같다. (나)는 50 kg × 10 m/s = 500 kg·m/s이므로 500 N·s, (다)는 50 kg × 20 m/s = 1000 kg·m/s이므로 1000 N·s이다.</p><p>ㄴ. (○) (가)와 (나)는 충격량이 같고 힘이 작용한 시간만 다르다. 에어백은 힘이 작용하는 시간을 길게 하여 충돌로 받는 힘의 크기를 작게 한다.</p><p>ㄷ. (○) (가)는 500 N·s ÷ 0.1 s = 5000 N, (다)는 1000 N·s ÷ 0.2 s = 5000 N으로 같다.</p>",
+   "why": "힘이 작용한 시간이 길면 힘이 항상 작다고 생각한다. 시간이 길어도 속도가 빨라 충격량이 크면 받는 힘도 커지므로 안전장치와 함께 제한 속도를 지켜야 한다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 관성·관성 법칙 15분 → 운동량 15분 → 충격량과 힘-시간 그래프 20분. 2차시: 충격량 = 운동량의 변화량 계산 20분 → 달걀 비교표와 안전장치 15분 → 개념 확인·수능형 문제 15분.</li>\n    <li><b>설명 순서</b> 자전거·버스 사례 → 관성 정의 → 관성 법칙(알짜힘 0) → 트럭과 승용차로 운동량 → 충격량 식 → 그래프 넓이 → 충격량 = 운동량의 변화량 → 5단계 계산 → 달걀 비교표 → 안전장치. 식은 교과서처럼 말로 된 식을 먼저 쓰고 기호(p = mv, I = FΔt)는 옆에 덧붙인다. 기호 식은 교과서 120쪽 옆 주에만 나온다.</li>\n    <li><b>판서</b> ① 경사면 쇠구슬 그림(교과서 119쪽) ② 운동량 계산표(트럭·승용차 수치는 교과서 그림 Ⅲ-21 그대로) ③ 힘-시간 그래프 2개(직사각형, 곡선) ④ 계산 5단계 표 ⑤ 달걀 A·B 비교표(같은 것 3줄, 다른 것 2줄).</li>\n    <li><b>2015 개정과 달라진 점</b> 이 소단원에는 뉴턴 제2법칙(F = ma)과 가속도 그래프, 작용 반작용 법칙, I = Δp 유도 과정, 운동량 보존 법칙이 없다. 두 물체가 충돌하는 문제를 운동량 보존으로 푸는 설명은 하지 않는다. \"정지 관성·운동 관성\", \"충격력(평균 힘)\"이라는 용어도 교과서에 없다. 교과서 표현은 \"힘의 크기\"이다. 새로 강조된 것은 안전띠 내부 구조(흔들이·잠금쇠·톱니바퀴), 스포츠 사례, 제한 속도와 안전거리이다.</li>\n    <li><b>수능 포인트</b> ① 관성은 질량만으로 비교한다. ② 운동량은 질량과 속도를 곱해서 비교한다(g → kg 환산). ③ 같은 높이에서 떨어져 멈추면 충격량은 같다. ④ 충격량이 같을 때 시간이 길면 힘이 작다. ⑤ 힘-시간 그래프의 넓이 = 충격량 = 운동량의 변화량.</li>\n    <li><b>예상 질문 1</b> \"관성은 힘인가요?\" → 힘이 아니라 물체의 성질이다. \"관성 때문에 앞으로 쏠린다\"가 교과서 표현이다. \"관성이 작용한다\", \"관성을 받는다\"는 표현은 쓰지 않는다.</li>\n    <li><b>예상 질문 2</b> \"관성과 운동량은 무엇이 다른가요?\" → 관성은 질량만으로 정해지고 정지한 물체에도 있다. 운동량은 질량 × 속도라서 정지한 물체는 0이다.</li>\n    <li><b>예상 질문 3</b> \"N·s와 kg·m/s는 단위가 다른데 어떻게 같다고 하나요?\" → 교과서는 충격량 = 운동량의 변화량이라고만 제시한다. 같은 양이므로 숫자를 그대로 옮겨 쓴다. 교과서 127쪽 7번도 kg·m/s로 구한 변화량을 시간으로 나누어 N으로 답한다. (배경 지식: 1 N은 1 kg·m/s<sup>2</sup>이라 N·s = kg·m/s이다. 이 환산은 교과서에 없으므로 물어볼 때만 답한다.)</li>\n    <li><b>예상 질문 4</b> \"방석에 떨어진 달걀이 충격량도 더 작은 것 아닌가요?\" → 닿기 직전 속도가 같고 둘 다 멈추므로 운동량의 변화량이 같다. 그래서 충격량은 같다. 달라지는 것은 힘이 작용하는 시간과 힘의 크기이다. 달걀이 깨지는지는 힘의 크기가 정한다.</li>\n    <li><b>예상 질문 5</b> \"멈추는 물체는 나중 운동량 − 처음 운동량이 음수가 되는데요?\" → 음수는 운동 방향과 반대 방향으로 힘을 받았다는 뜻이다. 교과서는 크기만 비교하므로 문제에서는 \"변화량의 크기\"로 답한다.</li>\n    <li><b>예상 질문 6</b> \"Δt의 Δ는 무엇인가요?\" → 변화량·간격을 나타내는 기호이다. Δt는 힘이 작용한 시간이다.</li>\n    <li><b>예상 질문 7</b> \"야구 방망이를 끝까지 휘두르면 왜 공이 멀리 가나요?\" (교과서 147쪽 대단원 마무리) → 공에 힘이 작용하는 시간이 길어져 충격량이 커지고, 그만큼 공의 운동량의 변화량이 커져 공의 속도가 빨라진다. 안전장치와 달리 이 경우는 충격량 자체가 달라진다.</li>\n    <li><b>확인 필요</b> 교과서는 물체가 튕겨 나와 운동 방향이 바뀌는 충돌의 계산(부호 사용)을 다루지 않는다. 선생님 필기의 야구공 예제(10 m/s → 반대 방향 20 m/s)는 교과서 범위 밖이라 본문에서 뺐다. 힘-시간 그래프를 두 개 겹쳐 비교하는 그림도 교과서에 없어 [심화]로만 넣었다. 추가 문제(06~10)용으로 만든 수치: 06번 힘 3 N·속도 2 m/s, 07번 질량 2 kg과 계단 모양 힘-시간 그래프(6 N 2초, 3 N 2초), 08번 야구공 0.2 kg·30 m/s와 힘이 작용한 시간 0.02초·0.1초(손을 뒤로 빼며 받는 사례는 교과서에 없고 원리만 같다), 09번 질량 3 kg·속도 8 m/s → 2 m/s, 10번 수레 2 kg·6 m/s·0.2초, 3 kg·0.4초·30 N. 09번은 속도가 줄어드는 경우라 변화량의 크기만 묻는다.</li>\n  </ul>"
+}

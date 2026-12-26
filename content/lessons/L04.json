@@ -1,0 +1,517 @@
+{
+ "id": "L04",
+ "book": "통합과학1",
+ "unit": "Ⅰ. 과학의 기초",
+ "chapter": "2. 과학의 측정과 우리 사회",
+ "no": "04",
+ "title": "자연의 변화 측정과 현대 문명",
+ "pages": "비상 통합과학1 30~33쪽",
+ "code": "[10통과1-01-04]",
+ "goals": [
+  "자연에서 일어나는 다양한 변화를 측정하고 분석하여 정보를 산출할 수 있다.",
+  "정보를 디지털로 변환하는 기술이 정보 통신에 활용되어 현대 문명에 미친 영향을 인식한다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 자연의 변화 측정과 분석",
+   "html": "<ul>\n    <li>자연의 변화는 <span class=\"blank\">신호</span>로 전달되며, 이를 측정하고 분석하여 <span class=\"blank\">정보</span>를 산출할 수 있다.</li>\n    <li>예: 시계를 보고 점심 식사 시간이 되었는지 파악한다. 현재의 날씨 정보를 토대로 내일의 날씨를 예측한다.</li>\n    <li><b>센서</b>를 활용하면 <span class=\"blank\">아날로그</span> 형태의 다양한 신호를 <span class=\"blank\">전기</span> 신호로 바꿔 <span class=\"blank\">디지털</span> 데이터를 얻을 수 있다.</li>\n    <li>자연에서 일어나는 다양한 변화를 측정하고 분석하여 디지털 정보를 산출할 수 있으며, 이러한 디지털 정보를 일상생활에 이용할 수 있다.</li>\n  </ul>\n  <div class=\"formula\">자연의 변화(아날로그 형태의 신호) → 센서 → 전기 신호 → 디지털 데이터 → 분석 → 디지털 정보</div>\n  <div class=\"point\">센서의 역할은 \"아날로그 형태의 신호 → 전기 신호\"이다. 방향을 거꾸로 쓴 선지는 틀린 선지이다.</div>",
+   "blanks": [
+    "신호",
+    "정보",
+    "아날로그",
+    "전기",
+    "디지털"
+   ]
+  },
+  {
+   "title": "2. 탐구: 스마트 기기를 활용한 기본량 측정과 분석",
+   "html": "<ul>\n    <li>측정하는 기본량: <span class=\"blank\">시간</span>과 <span class=\"blank\">온도</span></li>\n    <li>준비물: 온도 센서, 스마트 기기</li>\n  </ul>\n  <table>\n    <thead><tr><th>단계</th><th>내용</th></tr></thead>\n    <tbody>\n      <tr><td>1</td><td>온도를 측정할 위치를 두세 군데 정한다. (창가, 교실 안쪽, 냉난방기 주변 등을 고려)</td></tr>\n      <tr><td>2</td><td>정한 위치에 온도 센서를 설치한다.</td></tr>\n      <tr><td>3</td><td>온도 센서를 활용하여 일정한 시간 동안 냉난방기 가동 전후의 온도를 측정한다.</td></tr>\n      <tr><td>4</td><td>온도 센서와 연결된 스마트 기기에 전송된 온도 <span class=\"blank\">그래프</span>를 저장한다.</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>결과 정리: 냉난방기 가동에 따른 교실 내 위치별 온도 변화를 비교하고, 분석하여 알게 된 내용을 문장으로 진술한다.</li>\n    <li>정보는 측정값을 근거로 산출한다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 632 232\" width=\"632\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs>\n        <marker id=\"arL04_1\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker>\n        <lineargradient id=\"gL04_1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#d3d8e2\"></stop></lineargradient>\n        <lineargradient id=\"gL04_2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#eef3fd\"></stop><stop offset=\"1\" stop-color=\"#eef3fd\" stop-opacity=\"0.2\"></stop></lineargradient>\n      </defs>\n      <text x=\"126\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">온도 센서를 설치한 위치</text>\n      <rect x=\"20\" y=\"34\" width=\"212\" height=\"182\" rx=\"6\" fill=\"#fbfcfe\" stroke=\"#6b7384\" stroke-width=\"2.2\"></rect>\n      <rect x=\"16.5\" y=\"78\" width=\"7\" height=\"94\" rx=\"1.5\" fill=\"#c9d8f7\" stroke=\"#2f5fd0\" stroke-width=\"1\"></rect>\n      <line x1=\"20\" y1=\"125\" x2=\"20\" y2=\"125\" stroke=\"#2f5fd0\" stroke-width=\"1\"></line>\n      <rect x=\"84\" y=\"64\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"84\" y=\"106\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"84\" y=\"148\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"124\" y=\"64\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"124\" y=\"106\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"124\" y=\"148\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"164\" y=\"64\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"164\" y=\"106\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect><rect x=\"164\" y=\"148\" width=\"26\" height=\"16\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#c3c9d6\" stroke-width=\"1\"></rect>\n      <rect x=\"198\" y=\"146\" width=\"28\" height=\"62\" rx=\"4\" fill=\"url(#gL04_1)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <path d=\"M203 154 H221 M203 159 H221 M203 164 H221\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <circle cx=\"212\" cy=\"196\" r=\"3\" fill=\"#2f5fd0\"></circle>\n      <text x=\"212\" y=\"139\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">냉방기</text>\n      <circle cx=\"40\" cy=\"125\" r=\"7.5\" fill=\"#e0701f\" fill-opacity=\"0.2\"></circle><circle cx=\"40\" cy=\"125\" r=\"4.4\" fill=\"#e0701f\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"51\" y=\"129.5\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#e0701f\">창가</text>\n      <circle cx=\"128\" cy=\"135\" r=\"7.5\" fill=\"#12916a\" fill-opacity=\"0.2\"></circle><circle cx=\"128\" cy=\"135\" r=\"4.4\" fill=\"#12916a\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"139\" y=\"139.5\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#12916a\">교실 안쪽</text>\n      <circle cx=\"184\" cy=\"190\" r=\"7.5\" fill=\"#2f5fd0\" fill-opacity=\"0.2\"></circle><circle cx=\"184\" cy=\"190\" r=\"4.4\" fill=\"#2f5fd0\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"173\" y=\"194.5\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#2f5fd0\">냉방기 주변</text>\n\n      <text x=\"424\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">스마트 기기에 전송된 온도 그래프</text>\n      <rect x=\"380\" y=\"50\" width=\"168\" height=\"158\" fill=\"url(#gL04_2)\"></rect>\n      <path d=\"M300 68 H548 M300 102 H548 M300 136 H548 M300 170 H548 \" fill=\"none\" stroke=\"#d5dae3\" stroke-width=\"0.8\"></path>\n      <line x1=\"300\" y1=\"208\" x2=\"300\" y2=\"44\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL04_1)\"></line>\n      <line x1=\"300\" y1=\"208\" x2=\"560\" y2=\"208\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL04_1)\"></line>\n      <text x=\"294\" y=\"50\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">온도(℃)</text>\n      <text x=\"560\" y=\"226\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text>\n      <line x1=\"380\" y1=\"50\" x2=\"380\" y2=\"208\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></line>\n      <text x=\"380\" y=\"43\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">냉방기 가동</text>\n      <text x=\"340\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">가동 전</text>\n      <text x=\"464\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">가동 후</text>\n      <path d=\"M300 72 H380 C410 72 470 102 540 106\" fill=\"none\" stroke=\"#e0701f\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M300 82 H380 C408 84 462 130 540 138\" fill=\"none\" stroke=\"#12916a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M300 92 H380 C400 96 440 168 540 176\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <circle cx=\"540\" cy=\"106\" r=\"3.4\" fill=\"#e0701f\"></circle><circle cx=\"540\" cy=\"138\" r=\"3.4\" fill=\"#12916a\"></circle><circle cx=\"540\" cy=\"176\" r=\"3.4\" fill=\"#2f5fd0\"></circle>\n      <text x=\"549\" y=\"110.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#e0701f\">창가</text>\n      <text x=\"549\" y=\"142.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#12916a\">교실 안쪽</text>\n      <text x=\"549\" y=\"180.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#2f5fd0\">냉방기 주변</text>\n    </svg>\n    <p class=\"cap\">위치별 온도 변화(예시)</p>\n  </div>",
+   "blanks": [
+    "시간",
+    "온도",
+    "그래프"
+   ]
+  },
+  {
+   "title": "3. 디지털 기술과 정보 통신",
+   "html": "<ul>\n    <li>과학 기술이 만들어 낸 기계, 전기, 컴퓨터 시스템을 활용하여 정보를 디지털로 변환하는 기술이 발달함에 따라 현대 문명은 <span class=\"blank\">디지털 문명</span>으로 전환되고 있다.</li>\n    <li><b>정보 통신</b>: 컴퓨터와 다양한 통신 수단을 이용하여 정보를 주고받는 것</li>\n    <li><b>재난 문자</b>: 갑작스럽게 발생한 재난 상황에 대비 및 대응할 수 있도록 <span class=\"blank\">공공 기관</span>에서 보내는 문자 메시지</li>\n    <li>대기 환경 정보가 제공되는 과정</li>\n  </ul>\n  <table>\n    <thead><tr><th>순서</th><th>단계</th><th>내용</th></tr></thead>\n    <tbody>\n      <tr><td>1</td><td>측정 및 분석</td><td>전국의 대기 환경 정보 <span class=\"blank\">측정망</span>에서 대기 환경 정보를 측정하고 분석한다.</td></tr>\n      <tr><td>2</td><td>수집 및 관리</td><td><span class=\"blank\">국가 관리 시스템</span>을 활용하여 디지털 정보로 수집 및 관리한다.</td></tr>\n      <tr><td>3</td><td>실시간 정보 공개</td><td>에어코리아 누리집에서 실시간으로 제공한다. (미세 먼지, 초미세 먼지, 오존 농도 등)</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 646 186\" width=\"646\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs>\n        <lineargradient id=\"gL04_3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"1\" stop-color=\"#ffffff\"></stop></lineargradient>\n        <lineargradient id=\"gL04_4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#d3d8e2\"></stop></lineargradient>\n        <lineargradient id=\"gL04_5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"0.4\" stop-color=\"#eef3fd\"></stop><stop offset=\"1\" stop-color=\"#a9c1f2\"></stop></lineargradient>\n      </defs>\n      <rect x=\"8\" y=\"6\" width=\"186\" height=\"174\" rx=\"12\" class=\"f-tint\"></rect>\n      <rect x=\"18\" y=\"16\" width=\"166\" height=\"96\" rx=\"8\" fill=\"#fff\"></rect>\n      <g transform=\"translate(18,16)\"><path d=\"M0 0 H158 Q166 0 166 8 V78 H0 V8 Q0 0 8 0 Z\" fill=\"url(#gL04_3)\"></path>\n      <path d=\"M112 34 Q103 34 103 27 Q103 20 111 20 Q114 12 123 14 Q132 10 137 19 Q146 20 146 27 Q146 34 137 34 Z\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linejoin=\"round\"></path>\n      <circle cx=\"110\" cy=\"48\" r=\"1.7\" fill=\"#9aa3b5\"></circle><circle cx=\"122\" cy=\"44\" r=\"1.4\" fill=\"#e0701f\"></circle><circle cx=\"131\" cy=\"52\" r=\"1.7\" fill=\"#9aa3b5\"></circle><circle cx=\"142\" cy=\"45\" r=\"1.4\" fill=\"#9aa3b5\"></circle><circle cx=\"118\" cy=\"57\" r=\"1.4\" fill=\"#e0701f\"></circle><circle cx=\"150\" cy=\"56\" r=\"1.6\" fill=\"#9aa3b5\"></circle><circle cx=\"138\" cy=\"62\" r=\"1.3\" fill=\"#e0701f\"></circle>\n      <path d=\"M0 76 Q40 68 84 74 T166 72 V88 Q166 96 158 96 H8 Q0 96 0 88 Z\" fill=\"#cfe9dc\"></path>\n      <path d=\"M46 44 V20 M30 20 H62 M72 46 V30 M90 44 V24\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n      <circle cx=\"30\" cy=\"20\" r=\"3\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></circle><circle cx=\"62\" cy=\"20\" r=\"3\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></circle><circle cx=\"46\" cy=\"18.5\" r=\"2.2\" fill=\"#1c1f26\"></circle>\n      <path d=\"M66 30 Q72 22 78 30 Z\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n      <path d=\"M82 24 H99 M99 24 L94 21 M99 24 L94 27 M82 24 L78 20 V28 Z\" fill=\"#d93a3a\" stroke=\"#d93a3a\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <rect x=\"34\" y=\"44\" width=\"68\" height=\"5\" rx=\"1.5\" fill=\"#9aa3b5\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n      <rect x=\"38\" y=\"49\" width=\"60\" height=\"30\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></rect>\n      <rect x=\"44\" y=\"55\" width=\"13\" height=\"11\" rx=\"1\" fill=\"#c9d8f7\" stroke=\"#2f5fd0\" stroke-width=\"0.9\"></rect><rect x=\"61\" y=\"55\" width=\"13\" height=\"11\" rx=\"1\" fill=\"#c9d8f7\" stroke=\"#2f5fd0\" stroke-width=\"0.9\"></rect>\n      <rect x=\"80\" y=\"58\" width=\"11\" height=\"21\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect></g>\n      <circle cx=\"34\" cy=\"134\" r=\"10\" class=\"f-ac\"></circle>\n      <text x=\"34\" y=\"138.6\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1</text>\n      <text x=\"51\" y=\"138.8\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">측정 및 분석</text>\n      <text x=\"101\" y=\"163\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">대기 환경 정보 측정</text>\n      <path d=\"M198 78 H209 V71 L220 86 L209 101 V94 H198 Z\" class=\"f-ac\" stroke-linejoin=\"round\"></path>\n      <rect x=\"230\" y=\"6\" width=\"186\" height=\"174\" rx=\"12\" class=\"f-tint\"></rect>\n      <rect x=\"240\" y=\"16\" width=\"166\" height=\"96\" rx=\"8\" fill=\"#fff\"></rect>\n      <g transform=\"translate(240,16)\"><rect x=\"27\" y=\"13\" width=\"42\" height=\"70\" rx=\"5\" fill=\"url(#gL04_4)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"33\" y=\"20\" width=\"30\" height=\"13\" rx=\"2.5\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect><circle cx=\"38.5\" cy=\"26.5\" r=\"1.8\" fill=\"#12916a\"></circle><path d=\"M45 26.5 H58\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"></path><rect x=\"33\" y=\"39\" width=\"30\" height=\"13\" rx=\"2.5\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect><circle cx=\"38.5\" cy=\"45.5\" r=\"1.8\" fill=\"#12916a\"></circle><path d=\"M45 45.5 H58\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"></path><rect x=\"33\" y=\"58\" width=\"30\" height=\"13\" rx=\"2.5\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect><circle cx=\"38.5\" cy=\"64.5\" r=\"1.8\" fill=\"#12916a\"></circle><path d=\"M45 64.5 H58\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linecap=\"round\" fill=\"none\"></path>\n      <path d=\"M75 48 H93\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"1 4.6\"></path>\n      <path d=\"M98 30 V68 A22 6.5 0 0 0 142 68 V30\" fill=\"url(#gL04_5)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n      <path d=\"M98 43 A22 6.5 0 0 0 142 43 M98 56 A22 6.5 0 0 0 142 56\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\"></path>\n      <ellipse cx=\"120\" cy=\"30\" rx=\"22\" ry=\"6.5\" fill=\"#eef3fd\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></ellipse></g>\n      <circle cx=\"256\" cy=\"134\" r=\"10\" class=\"f-ac\"></circle>\n      <text x=\"256\" y=\"138.6\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">2</text>\n      <text x=\"273\" y=\"138.8\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">수집 및 관리</text>\n      <text x=\"323\" y=\"163\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">디지털 정보로 수집</text>\n      <path d=\"M420 78 H431 V71 L442 86 L431 101 V94 H420 Z\" class=\"f-ac\" stroke-linejoin=\"round\"></path>\n      <rect x=\"452\" y=\"6\" width=\"186\" height=\"174\" rx=\"12\" class=\"f-tint\"></rect>\n      <rect x=\"462\" y=\"16\" width=\"166\" height=\"96\" rx=\"8\" fill=\"#fff\"></rect>\n      <g transform=\"translate(462,16)\"><rect x=\"38\" y=\"12\" width=\"90\" height=\"58\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n      <rect x=\"43\" y=\"17\" width=\"80\" height=\"48\" rx=\"2\" fill=\"#f4f7fd\"></rect>\n      <path d=\"M48 23 H76\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"2\" stroke-linecap=\"round\"></path>\n      <path d=\"M47 56.5 H121\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n      <rect x=\"50\" y=\"44\" width=\"8\" height=\"12\" rx=\"1.2\" fill=\"#2f5fd0\"></rect><rect x=\"62\" y=\"36\" width=\"8\" height=\"20\" rx=\"1.2\" fill=\"#12916a\"></rect><rect x=\"74\" y=\"29\" width=\"8\" height=\"27\" rx=\"1.2\" fill=\"#f2c14e\"></rect><rect x=\"86\" y=\"39\" width=\"8\" height=\"17\" rx=\"1.2\" fill=\"#12916a\"></rect><rect x=\"98\" y=\"25\" width=\"8\" height=\"31\" rx=\"1.2\" fill=\"#e0701f\"></rect><rect x=\"110\" y=\"34\" width=\"8\" height=\"22\" rx=\"1.2\" fill=\"#f2c14e\"></rect>\n      <path d=\"M24 72 H142 L150 81 Q151 84 147 84 H19 Q15 84 16 81 Z\" fill=\"url(#gL04_4)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n      <path d=\"M72 78 H94\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <path d=\"M137 26 A6 6 0 0 1 149 26 M133 22 A11 11 0 0 1 153 22\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><circle cx=\"143\" cy=\"30\" r=\"1.9\" class=\"f-ac\"></circle></g>\n      <circle cx=\"478\" cy=\"134\" r=\"10\" class=\"f-ac\"></circle>\n      <text x=\"478\" y=\"138.6\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">3</text>\n      <text x=\"495\" y=\"138.8\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">실시간 정보 공개</text>\n      <text x=\"545\" y=\"163\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">누리집에서 실시간 제공</text>\n    </svg>\n    <p class=\"cap\">대기 환경 정보 제공 과정</p>\n  </div>\n  <ul>\n    <li>공공 기관은 정보 통신을 활용하여 기상 재해, 감염병, 대형 화재, 실종자 발생 등과 같은 다양한 정보를 제공한다. → 재해·재난에 대비하고 안전에 유의하도록 도움을 준다.</li>\n  </ul>\n  <div class=\"warn\">순서를 묻는다. 측정 및 분석(측정망) → 수집 및 관리(국가 관리 시스템) → 실시간 정보 공개(누리집) → 이용자가 확인. 측정망과 국가 관리 시스템의 역할을 바꾸어 쓴 선지에 주의한다.</div>",
+   "blanks": [
+    "디지털 문명",
+    "공공 기관",
+    "측정망",
+    "국가 관리 시스템"
+   ]
+  },
+  {
+   "title": "4. 디지털 기술이 현대 문명에 미친 영향",
+   "html": "<ul>\n    <li>자연에서 일어나는 변화에 대한 정보 이외에 각종 생활 정보도 디지털 정보로 변환되어 일상생활에서 이용되고 있다.</li>\n    <li>디지털 기술은 사회의 여러 분야에 영향을 미쳐 다양한 방식으로 현대 문명을 변화시키고 있다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>분야</th><th>디지털 기술이 이용된 예</th></tr></thead>\n    <tbody>\n      <tr><td>은행 및 금융</td><td>인터넷 뱅킹, 전자 화폐 등으로 디지털 금융 및 상품 구매 서비스를 제공받는다.</td></tr>\n      <tr><td>교육</td><td>전자책, 교육 앱 등으로 누구나 시간과 장소에 상관없이 원하는 교육을 받는다.</td></tr>\n      <tr><td>운송 및 교통</td><td>무인 드론, <span class=\"blank\">자율 주행</span> 기술 등으로 운전자 없이 운송하거나 배달한다.</td></tr>\n      <tr><td>의료</td><td><span class=\"blank\">원격 진료</span>로 지리적으로 멀리 떨어져 있는 환자에게 실시간으로 맞춤형 처방을 한다.</td></tr>\n      <tr><td>에너지 산업</td><td>재생 에너지 기술, <span class=\"blank\">스마트 그리드</span> 기술로 기후 변화 및 에너지 고갈 문제에 대처한다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L04_drone.jpg\" alt=\"\"><figcaption>무인 드론</figcaption></figure>\n    <figure><img src=\"content/photos/L04_self_driving.jpg\" alt=\"\"><figcaption>자율 주행 기술</figcaption></figure>\n    <figure><img src=\"content/photos/L04_wind_power.jpg\" alt=\"\"><figcaption>재생 에너지 기술</figcaption></figure>\n  </div>\n  <ul>\n    <li>디지털 기술의 예: 무선 통신, 클라우드, 사물 인터넷(IoT), 인공지능(AI), 가상 현실, 누리소통망 및 이메일</li>\n    <li>최근에는 빅데이터, 사물 인터넷(IoT), 인공지능(AI) 등의 기술이 발달하면서 디지털 기술은 현대 문명의 많은 영역에 걸쳐 변화와 혁신을 주도하고, 새로운 형태의 <span class=\"blank\">의사소통</span>, 협업, 문제 해결을 가능하게 하고 있다.</li>\n  </ul>\n  <div class=\"point\">사례와 분야를 짝짓는다. 스마트 그리드는 에너지 산업, 원격 진료는 의료, 자율 주행은 운송 및 교통이다.</div>",
+   "blanks": [
+    "자율 주행",
+    "원격 진료",
+    "스마트 그리드",
+    "의사소통"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "자연의 변화는 신호로 전달되며, 이를 측정하고 분석하여 정보를 산출할 수 있다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "센서를 활용하면 디지털 데이터를 아날로그 형태의 신호로 바꿀 수 있다.",
+   "answer": "×",
+   "explain": "센서를 활용하면 아날로그 형태의 신호를 전기 신호로 바꿔 디지털 데이터를 얻을 수 있다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "대기 환경 정보는 국가 관리 시스템을 활용하여 디지털 정보로 수집 및 관리된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "재난 문자는 공공 기관에서 보내는 문자 메시지이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "원격 진료는 디지털 기술이 운송 및 교통 분야에 이용된 예이다.",
+   "answer": "×",
+   "explain": "원격 진료는 의료 분야에 이용된 예이다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "각종 생활 정보는 디지털 정보로 변환되어 일상생활에서 이용된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "아날로그 형태의 다양한 신호를 전기 신호로 바꾸는 데 활용하는 것은 (　　　)이다.",
+   "answer": "센서",
+   "explain": "",
+   "accept": [
+    [
+     "센서"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "컴퓨터와 다양한 통신 수단을 이용하여 정보를 주고받는 것을 (　　　)(이)라고 한다.",
+   "answer": "정보 통신",
+   "explain": "",
+   "accept": [
+    [
+     "정보 통신"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "대기 환경 정보는 (　　　) 누리집에서 실시간으로 제공된다.",
+   "answer": "에어코리아",
+   "explain": "",
+   "accept": [
+    [
+     "에어코리아"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "재생 에너지 기술, 스마트 그리드 기술로 기후 변화 및 에너지 고갈 문제에 대처하는 분야는 (　　　)이다.",
+   "answer": "에너지 산업",
+   "explain": "",
+   "accept": [
+    [
+     "에너지 산업"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 온도 센서와 스마트 기기를 활용한 탐구이다.",
+   "body": "<div class=\"box\">\n    <p>[과정] 교실의 창가, 교실 안쪽, 냉방기 주변에 온도 센서를 설치하고, 냉방기 가동 전과 가동 20분 후의 온도를 측정한다.</p>\n    <p>[결과]</p>\n    <table>\n      <thead><tr><th>위치</th><th>창가</th><th>교실 안쪽</th><th>냉방기 주변</th></tr></thead>\n      <tbody>\n        <tr><td>가동 전 온도 (℃)</td><td>29</td><td>28</td><td>28</td></tr>\n        <tr><td>가동 20분 후 온도 (℃)</td><td>27</td><td>25</td><td>22</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 냉방기 가동 전후의 온도 변화가 가장 큰 위치는 창가이다.</p><p>ㄴ. 온도 센서는 아날로그 형태의 신호를 전기 신호로 바꾼다.</p><p>ㄷ. 가동 20분 후의 온도는 냉방기 주변이 가장 낮다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>온도 변화: 창가 29 - 27 = 2 ℃, 교실 안쪽 28 - 25 = 3 ℃, 냉방기 주변 28 - 22 = 6 ℃</p>\n    <p>ㄱ. (×) 온도 변화가 가장 큰 위치는 냉방기 주변(6 ℃)이다. 창가(2 ℃)는 변화가 가장 작다.</p>\n    <p>ㄴ. (○) 센서는 아날로그 형태의 신호를 전기 신호로 바꿔 디지털 데이터를 얻게 한다.</p>\n    <p>ㄷ. (○) 가동 20분 후 온도는 창가 27 ℃, 교실 안쪽 25 ℃, 냉방기 주변 22 ℃이다.</p>",
+   "why": "온도가 가장 높은 위치(창가)를 온도 변화가 가장 큰 위치로 착각한다. 변화는 가동 전후의 차로 구한다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 대기 환경 정보가 제공되는 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 측정 및 분석 → (나) 수집 및 관리 → (다) 실시간 정보 공개</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 국가 관리 시스템에서 이루어진다.</p><p>ㄴ. (나)에서 대기 환경 정보는 아날로그 정보로 수집 및 관리된다.</p><p>ㄷ. (다)에서 대기 환경 정보는 에어코리아 누리집에서 실시간으로 제공된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 측정 및 분석은 전국의 대기 환경 정보 측정망에서 이루어진다. 국가 관리 시스템은 (나)에서 활용된다.</p>\n    <p>ㄴ. (×) 대기 환경 정보는 국가 관리 시스템을 활용하여 디지털 정보로 수집 및 관리된다.</p>\n    <p>ㄷ. (○) 대기 환경 정보는 에어코리아 누리집에서 실시간으로 제공된다.</p>",
+   "why": "측정망(측정 및 분석)과 국가 관리 시스템(수집 및 관리)의 역할을 바꾸어 기억한다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 디지털 기술이 사회의 여러 분야에 이용된 예를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>이용된 예</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>원격 진료로 지리적으로 멀리 떨어져 있는 환자에게 실시간으로 맞춤형 처방을 한다.</td></tr>\n        <tr><td>(나)</td><td>무인 드론, 자율 주행 기술 등으로 운전자 없이 운송하거나 배달한다.</td></tr>\n        <tr><td>(다)</td><td>재생 에너지 기술, 스마트 그리드 기술을 이용한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 의료 분야에 이용된 예이다.</p><p>ㄴ. (나)는 운송 및 교통 분야에 이용된 예이다.</p><p>ㄷ. (다)는 기후 변화 및 에너지 고갈 문제에 대처하는 데 이용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 원격 진료는 의료 분야의 예이다.</p>\n    <p>ㄴ. (○) 무인 드론, 자율 주행 기술은 운송 및 교통 분야의 예이다.</p>\n    <p>ㄷ. (○) 에너지 산업에서는 재생 에너지 기술, 스마트 그리드 기술로 기후 변화 및 에너지 고갈 문제에 대처한다.</p>",
+   "why": "무인 드론의 \"배달\"을 은행 및 금융의 상품 구매 서비스와 혼동한다.",
+   "concept": 3
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 어느 학생이 받은 문자 메시지이다.",
+   "body": "<div class=\"box\">\n    <p>[긴급 재난 문자] 오늘 18시 ○○ 지역에 미세 먼지 주의보를 발령합니다. 외출 자제, 마스크 착용 등 건강 관리에 유의하기 바랍니다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 문자는 재난 상황에 대비 및 대응할 수 있도록 공공 기관에서 보내는 문자 메시지이다.</p><p>ㄴ. 이 문자는 정보 통신을 활용하지 않고 전달된다.</p><p>ㄷ. 공공 기관이 정보 통신을 활용하여 제공하는 정보는 대기 환경 정보뿐이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 재난 문자의 뜻이다.</p>\n    <p>ㄴ. (×) 재난 문자는 디지털 기술이 정보 통신에 활용되어 일상생활에 이용된 사례이다.</p>\n    <p>ㄷ. (×) 공공 기관은 기상 재해, 감염병, 대형 화재, 실종자 발생 등과 같은 다양한 정보를 제공한다.</p>",
+   "why": "제시된 문자가 미세 먼지에 관한 것이어서 재난 문자의 내용을 대기 환경 정보로만 한정한다.",
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 자연의 변화를 측정하여 정보를 산출하는 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>자연의 변화 → ( A ) → 전기 신호 → 디지털 데이터 → 분석 → 디지털 정보</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것은?</p>",
+   "choices": [
+    "A는 디지털 데이터를 아날로그 형태의 신호로 바꾼다.",
+    "자연의 변화는 신호로 전달되지 않는다.",
+    "A는 센서이며, 아날로그 형태의 다양한 신호를 전기 신호로 바꾼다.",
+    "이 과정으로 산출한 디지털 정보는 일상생활에 이용할 수 없다.",
+    "각종 생활 정보는 디지털 정보로 변환할 수 없다."
+   ],
+   "answer": 3,
+   "solution": "<p>① A는 센서이며, 아날로그 형태의 신호를 전기 신호로 바꾼다.</p>\n    <p>② 자연의 변화는 신호로 전달된다.</p>\n    <p>③ 센서를 활용하여 아날로그 형태의 다양한 신호를 전기 신호로 바꿔 디지털 데이터를 얻을 수 있다.</p>\n    <p>④ 산출한 디지털 정보는 일상생활에 이용할 수 있다.</p>\n    <p>⑤ 각종 생활 정보도 디지털 정보로 변환되어 일상생활에서 이용되고 있다.</p>",
+   "why": "신호가 바뀌는 방향(아날로그 형태의 신호 → 전기 신호 → 디지털 데이터)을 거꾸로 기억한다.",
+   "concept": 0
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 교실의 두 위치 A, B에 온도 센서를 설치하고 측정하여 스마트 기기에 전송된 온도 그래프를 나타낸 것이다. 측정을 시작하고 5분이 지났을 때 난방기를 켰다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 186\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL04_3\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n<line x1=\"44\" y1=\"134\" x2=\"244\" y2=\"134\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"118\" x2=\"244\" y2=\"118\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"102\" x2=\"244\" y2=\"102\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"86\" x2=\"244\" y2=\"86\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"70\" x2=\"244\" y2=\"70\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"54\" x2=\"244\" y2=\"54\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"38\" x2=\"244\" y2=\"38\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"94\" y1=\"38\" x2=\"94\" y2=\"150\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"144\" y1=\"38\" x2=\"144\" y2=\"150\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"194\" y1=\"38\" x2=\"194\" y2=\"150\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"244\" y1=\"38\" x2=\"244\" y2=\"150\" stroke=\"#9aa3b5\" stroke-width=\"0.8\"></line>\n<line x1=\"44\" y1=\"150\" x2=\"44\" y2=\"24\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL04_3)\"></line>\n<line x1=\"44\" y1=\"150\" x2=\"262\" y2=\"150\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL04_3)\"></line>\n<text x=\"38\" y=\"154\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">12</text>\n<text x=\"38\" y=\"122\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">16</text>\n<text x=\"38\" y=\"90\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">20</text>\n<text x=\"38\" y=\"58\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">24</text>\n<text x=\"44\" y=\"165\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text>\n<text x=\"94\" y=\"165\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text>\n<text x=\"144\" y=\"165\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text>\n<text x=\"194\" y=\"165\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">15</text>\n<text x=\"244\" y=\"165\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text>\n<text x=\"6\" y=\"14\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">온도(℃)</text>\n<text x=\"272\" y=\"181\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(분)</text>\n<line x1=\"94\" y1=\"30\" x2=\"94\" y2=\"150\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></line>\n<text x=\"94\" y=\"22\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">난방기 켬</text>\n<path d=\"M44 118 L94 118 L244 54\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M44 134 L94 134 L244 102\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"250\" y=\"58\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\">A</text>\n<text x=\"250\" y=\"106\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#2f5fd0\">B</text>\n</svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 난방기를 켠 뒤 A와 B의 온도 차는 점점 줄어든다.</p><p>ㄴ. 난방기를 켠 뒤 15분 동안의 온도 변화는 A가 B의 2배이다.</p><p>ㄷ. 이 탐구에서 측정한 과학의 기본량은 온도 한 가지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>그래프에서 A는 16 ℃ → 24 ℃, B는 14 ℃ → 18 ℃로 변하였다.</p>\n    <p>ㄱ. (×) 온도 차는 난방기를 켤 때 16 - 14 = 2 ℃, 20분일 때 24 - 18 = 6 ℃이다. 점점 커진다.</p>\n    <p>ㄴ. (○) 5분부터 20분까지 A는 24 - 16 = 8 ℃, B는 18 - 14 = 4 ℃ 변하였다. 8 ÷ 4 = 2(배)</p>\n    <p>ㄷ. (×) 일정한 시간 동안 온도를 측정하였다. 측정한 기본량은 시간과 온도이다.</p>",
+   "why": "그래프의 가로축(시간)도 측정값이라는 점을 놓친다. 온도 변화는 켜기 전 온도와 20분일 때 온도의 차로 구한다.",
+   "concept": 1
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 어느 학생이 하루 동안 디지털 기술을 이용하여 생활한 내용을 시간대별로 정리한 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>시각</th><th>생활한 내용</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>7시</td><td>날씨 앱으로 우리 지역의 미세 먼지 농도를 확인하였다.</td></tr>\n        <tr><td>(나)</td><td>17시</td><td>교육 앱으로 집에서 원하는 강의를 들었다.</td></tr>\n        <tr><td>(다)</td><td>20시</td><td>인터넷 뱅킹으로 동아리 회비를 보냈다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 확인한 미세 먼지 농도는 자연에서 일어나는 변화를 측정하고 분석하여 산출한 디지털 정보이다.</p><p>ㄴ. (나)는 디지털 기술이 의료 분야에 이용된 예이다.</p><p>ㄷ. (가)~(다)에서 이용한 정보는 모두 자연에서 일어나는 변화에 대한 정보이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 미세 먼지 농도와 같은 대기 환경 정보는 측정망에서 측정하고 분석하여 디지털 정보로 수집 및 관리된다.</p>\n    <p>ㄴ. (×) 교육 앱으로 시간과 장소에 상관없이 원하는 교육을 받는 것은 교육 분야의 예이다.</p>\n    <p>ㄷ. (×) (나)의 강의, (다)의 금융 정보는 생활 정보이다. 자연에서 일어나는 변화에 대한 정보 이외에 각종 생활 정보도 디지털 정보로 변환되어 이용된다.</p>",
+   "why": "디지털 정보를 자연의 변화를 측정한 정보로만 생각한다. 생활 정보도 디지털 정보로 변환된다.",
+   "concept": 3
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 대기 환경과 관련된 재난 문자를 받은 날, 에어코리아 누리집에서 지역 A와 B의 미세 먼지 농도를 찾아 상댓값으로 정리한 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시각</th><th>9시</th><th>12시</th><th>15시</th><th>18시</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>40</td><td>55</td><td>90</td><td>70</td></tr>\n        <tr><td>B</td><td>35</td><td>45</td><td>50</td><td>85</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 9시부터 15시까지 미세 먼지 농도의 증가량은 A가 B보다 크다.</p><p>ㄴ. 표의 미세 먼지 농도는 대기 환경 정보 측정망에서 측정한 것이다.</p><p>ㄷ. 미세 먼지 농도가 가장 높게 나타난 시각은 B가 A보다 늦다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 9시부터 15시까지 A는 90 - 40 = 50, B는 50 - 35 = 15 증가하였다.</p>\n    <p>ㄴ. (○) 대기 환경 정보는 전국의 대기 환경 정보 측정망에서 측정하고 분석한 뒤, 국가 관리 시스템에서 디지털 정보로 수집 및 관리되어 에어코리아 누리집에서 실시간으로 제공된다.</p>\n    <p>ㄷ. (○) 농도가 가장 높은 시각은 A가 15시(90), B가 18시(85)이다.</p>",
+   "why": "누리집에서 찾은 정보이므로 누리집에서 측정한 것으로 생각한다. 측정은 측정망에서 하고, 누리집은 정보를 공개하는 곳이다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "다음은 온도 센서와 스마트 기기를 활용한 탐구이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(가) 교실의 두 위치 P, Q에 온도 센서를 설치하고 측정을 시작한다.</p>\n    <p>(나) 측정을 시작하고 4분이 지났을 때 냉방기를 켠다.</p>\n    <p>(다) 스마트 기기에 전송된 온도를 4분마다 읽어 표로 정리한다.</p>\n    <p>[결과]</p>\n    <table>\n      <thead><tr><th>시간(분)</th><th>0</th><th>4</th><th>8</th><th>12</th></tr></thead>\n      <tbody>\n        <tr><td>P의 온도(℃)</td><td>30</td><td>30</td><td>27</td><td>24</td></tr>\n        <tr><td>Q의 온도(℃)</td><td>29</td><td>29</td><td>28</td><td>27</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 4분부터 12분까지의 온도 변화는 P가 Q의 3배이다.</p><p>ㄴ. 측정하는 동안 P의 온도는 Q의 온도보다 계속 높았다.</p><p>ㄷ. 12분 이후에도 P의 온도가 4분마다 같은 크기로 변한다면, 20분일 때 P의 온도는 18 ℃이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 4분부터 12분까지 P는 30 - 24 = 6 ℃, Q는 29 - 27 = 2 ℃ 낮아졌다. 6 ÷ 2 = 3(배)</p>\n    <p>ㄴ. (×) 0분과 4분에는 P(30 ℃)가 Q(29 ℃)보다 높지만, 8분부터는 P(27 ℃)가 Q(28 ℃)보다 낮다.</p>\n    <p>ㄷ. (○) P의 온도는 4분마다 3 ℃씩 낮아졌다. 12분부터 20분까지는 4분이 2번이므로 3 × 2 = 6 ℃ 낮아진다. 20분일 때 온도는 24 - 6 = 18(℃)이다.</p>",
+   "why": "처음 온도가 높은 P가 끝까지 높다고 생각한다. 표의 값을 시간마다 하나씩 비교해야 한다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 어느 도시에서 오존 농도 정보가 주민에게 전달되는 과정과, 지역 X~Z에서 측정한 오존 농도를 상댓값으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 지역마다 설치한 측정소에서 1시간마다 오존 농도를 측정한다.</p>\n    <p>(나) 측정한 값을 디지털 정보로 수집 및 관리한다.</p>\n    <p>(다) 공공 기관은 오존 농도가 120 이상으로 올라간 지역의 주민에게 주의보 발령 문자를 1통 보내고, 그 뒤 120 미만으로 내려가면 해제 문자를 1통 보낸다.</p>\n    <table>\n      <thead><tr><th>시각</th><th>12시</th><th>13시</th><th>14시</th><th>15시</th></tr></thead>\n      <tbody>\n        <tr><td>X</td><td>80</td><td>90</td><td>125</td><td>110</td></tr>\n        <tr><td>Y</td><td>95</td><td>100</td><td>115</td><td>118</td></tr>\n        <tr><td>Z</td><td>105</td><td>130</td><td>135</td><td>95</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 12시부터 15시까지 주의보 발령 문자를 가장 먼저 받은 지역은 X이다.</p><p>ㄴ. 12시부터 15시까지 X의 주민이 받은 문자는 모두 2통이다.</p><p>ㄷ. 이 과정은 디지털 기술이 정보 통신에 활용되어 재해·재난에 대비하도록 도움을 주는 예이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>발령 문자: X는 14시(125), Z는 13시(130)에 받는다. Y는 120 이상인 때가 없어 받지 않는다. 해제 문자: X는 15시(110), Z는 15시(95)에 받는다.</p>\n    <p>ㄱ. (×) 발령 문자를 가장 먼저 받은 지역은 13시에 받은 Z이다.</p>\n    <p>ㄴ. (○) X의 주민은 14시에 발령 문자 1통, 15시에 해제 문자 1통을 받았다. 1 + 1 = 2(통)</p>\n    <p>ㄷ. (○) 공공 기관은 정보 통신을 활용하여 다양한 정보를 제공함으로써 재해·재난에 대비하고 안전에 유의하도록 도움을 준다.</p>",
+   "why": "13시의 Z(130)를 보지 않고 14시의 X(125)만 찾는다. Y는 농도가 계속 높아졌지만 120에 이르지 않았다.",
+   "concept": 2
+  },
+  {
+   "n": 11,
+   "hard": true,
+   "stem": "그림은 어떤 온도 센서에서 나오는 전기 신호의 세기를 온도에 따라 나타낸 것이고, 표는 이 센서로 어느 날 교실의 온도를 측정할 때 시각에 따른 전기 신호의 세기를 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 194\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x04_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M48 114H264.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"41\" y=\"118.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">1</text><path d=\"M48 72H264.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"41\" y=\"76.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2</text><path d=\"M48 30H264.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"41\" y=\"34.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">3</text><path d=\"M102.0 156V30\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"102.0\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text><path d=\"M156.0 156V30\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"156.0\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text><path d=\"M210.0 156V30\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"210.0\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">30</text><path d=\"M264.0 156V30\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"264.0\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">40</text><text x=\"44\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><path d=\"M48 18V156H286\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x04_11)\" marker-end=\"url(#x04_11)\"></path><path d=\"M48.0 114L264.0 30\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"12\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전기 신호의 세기(상댓값)</text><text x=\"290\" y=\"190\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">온도(℃)</text></svg></div><table><thead><tr><th>시각</th><th>9시</th><th>12시</th><th>15시</th><th>18시</th></tr></thead><tbody><tr><td>전기 신호의 세기(상댓값)</td><td>1.5</td><td>2.0</td><td>2.25</td><td>1.75</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 12시에 교실의 온도는 20 ℃이다.</p><p>ㄴ. 온도 센서는 전기 신호를 아날로그 형태의 신호로 바꾼다.</p><p>ㄷ. 9시부터 15시까지 온도가 높아진 정도는 15시부터 18시까지 온도가 낮아진 정도의 1.5배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>온도는 9시에 10 ℃, 12시에 20 ℃, 15시에 25 ℃, 18시에 15 ℃이다.</p><p>ㄱ. (○) 그래프에서 전기 신호의 세기가 2.0일 때 온도는 20 ℃이다.</p><p>ㄴ. (×) 온도 센서는 온도 변화라는 아날로그 형태의 신호를 전기 신호로 바꾼다.</p><p>ㄷ. (○) 온도가 20 ℃ 높아질 때마다 전기 신호의 세기는 1씩 커진다. 9시는 10 ℃, 15시는 25 ℃, 18시는 15 ℃이므로 높아진 정도는 15 ℃, 낮아진 정도는 10 ℃이다.</p>",
+   "why": "전기 신호의 세기와 온도가 비례한다고 생각한다. 온도가 0 ℃일 때 신호의 세기가 1이므로 그래프에서 온도를 읽어야 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "다음은 자연의 변화를 측정하고 분석하여 일상생활에 이용하는 예이다.",
+   "body": "<div class=\"box\"><p>(가) 시계를 보고 점심 식사 시간이 되었는지 파악한다.</p><p>(나) 현재의 날씨 정보를 토대로 내일의 날씨를 예측한다.</p><p>(다) 빛 센서로 주변의 밝기를 측정하여 어두워지면 가로등을 켠다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 측정한 값으로 정보를 산출한 예에 해당하지 않는다.</p><p>ㄴ. (나)에서 내일의 날씨는 현재의 날씨를 측정하고 분석한 결과로 산출한 정보이다.</p><p>ㄷ. (다)에서 빛 센서는 빛의 밝기 변화를 전기 신호로 바꾼다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 시계로 측정한 시각에서 점심 식사 시간이 되었다는 정보를 산출한 예이다.</p><p>ㄴ. (○) 현재의 날씨를 측정한 자료를 분석하면 내일의 날씨를 예측하는 정보를 산출할 수 있다.</p><p>ㄷ. (○) 센서는 빛과 같은 아날로그 형태의 신호를 전기 신호로 바꾼다.</p>",
+   "why": "컴퓨터로 계산한 결과만 정보라고 생각한다. 시계를 보고 식사 시간을 파악하는 것도 측정하고 분석하여 정보를 산출한 예이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "다음은 온도 센서를 이용하여 환기창을 여닫는 온실에 대한 자료이고, 그림은 어느 날 이 온실의 온도를 시각에 따라 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>• 온실의 온도가 높아져 30 ℃가 되면 닫혀 있던 환기창을 연다.</p><p>• 온실의 온도가 낮아져 24 ℃가 되면 열려 있던 환기창을 닫는다.</p><p>• 6시에 환기창은 닫혀 있다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 300 200\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x04_13\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 141.0H260\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"145.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">18</text><path d=\"M50 122.0H260\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"126.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><path d=\"M50 84.0H260\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"88.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">24</text><path d=\"M50 27.0H260\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"31.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">30</text><path d=\"M80 160V84.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"80\" y=\"177\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">8</text><path d=\"M110 160V27.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"110\" y=\"177\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text><path d=\"M200 160V84.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"200\" y=\"177\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">16</text><path d=\"M260 160V122.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"260\" y=\"177\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text><text x=\"50\" y=\"177\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text><path d=\"M50 18V160H284\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x04_13)\" marker-end=\"url(#x04_13)\"></path><path d=\"M50 141.0L110 27.0L200 84.0L260 122.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"12\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">온도(℃)</text><text x=\"290\" y=\"194\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시각(시)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이날 환기창이 열려 있던 시간은 6시간이다.</p><p>ㄴ. 8시와 16시에 온실의 온도는 같다.</p><p>ㄷ. 온실의 온도 변화는 온도 센서에서 전기 신호로 바뀐다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 온도가 30 ℃가 되는 10시에 환기창이 열리고, 온도가 24 ℃로 낮아지는 16시에 닫힌다. 따라서 열려 있던 시간은 6시간이다.</p><p>ㄴ. (○) 그래프에서 8시와 16시의 온도는 모두 24 ℃이다.</p><p>ㄷ. (○) 온도 센서는 온도 변화라는 아날로그 형태의 신호를 전기 신호로 바꾼다.</p>",
+   "why": "온도가 24 ℃인 8시에도 환기창이 닫히는 동작이 일어난다고 생각한다. 8시에는 온도가 높아지는 중이고 환기창은 이미 닫혀 있다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "다음은 온도 센서와 스마트 기기를 활용하여 교실의 위치별 온도 변화를 알아보는 탐구 과정을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가) 스마트 기기에 전송된 온도 그래프를 저장한다.</p><p>(나) 창가, 교실 안쪽, 냉방기 주변을 온도를 측정할 위치로 정한다.</p><p>(다) 일정한 시간 동안 냉방기 가동 전후의 온도를 측정한다.</p><p>(라) 정한 위치에 온도 센서를 설치한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 탐구 과정을 순서대로 나열하면 (나) → (라) → (다) → (가)이다.</p><p>ㄴ. 이 탐구에서 측정하는 기본량은 시간과 온도이다.</p><p>ㄷ. (다)에서 냉방기 가동 후의 온도만 측정해도 냉방기 가동에 따른 온도 변화를 알 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 위치를 정하고(나) 온도 센서를 설치한 뒤(라) 온도를 측정하고(다) 전송된 그래프를 저장한다(가).</p><p>ㄴ. (○) 시간에 따른 온도 변화를 알아보므로 시간과 온도를 측정한다.</p><p>ㄷ. (×) 온도 변화를 알려면 가동 전의 온도와 가동 후의 온도를 비교해야 한다.</p>",
+   "why": "온도만 측정하는 탐구라고 생각한다. 온도가 시간에 따라 어떻게 변하는지 알아보므로 시간도 측정한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "표는 난방기를 켜기 전과 켜고 20분이 지났을 때 교실의 위치별 온도를 측정한 결과이고, 아래는 이 결과를 본 학생 A의 진술이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>위치</th><th>창가</th><th>교실 안쪽</th><th>난방기 주변</th></tr></thead><tbody><tr><td>켜기 전 온도(℃)</td><td>14</td><td>16</td><td>16</td></tr><tr><td>20분 후 온도(℃)</td><td>17</td><td>20</td><td>24</td></tr></tbody></table><p>학생 A: 창가의 온도 변화가 가장 작은 까닭은 창문이 열려 있었기 때문이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 가장 높은 온도와 가장 낮은 온도의 차이는 난방기를 켜기 전이 20분 후보다 크다.</p><p>ㄴ. 20분 동안의 온도 변화는 난방기 주변이 교실 안쪽의 2배이다.</p><p>ㄷ. A의 진술은 표의 측정값만으로 알 수 있는 내용이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 위치에 따른 온도 차이는 켜기 전이 16 − 14 = 2 ℃, 20분 후가 24 − 17 = 7 ℃이다. 따라서 20분 후가 더 크다.</p><p>ㄴ. (○) 온도 변화는 난방기 주변이 24 − 16 = 8 ℃, 교실 안쪽이 20 − 16 = 4 ℃이다.</p><p>ㄷ. (×) 표에는 창문이 열려 있었는지를 알 수 있는 측정값이 없다. 정보는 측정값을 근거로 산출해야 한다.</p>",
+   "why": "그럴듯한 설명이면 측정 결과에서 알 수 있는 내용이라고 생각한다. 측정하지 않은 내용은 표만으로 판단할 수 없다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "표는 공공 기관에서 보낸 문자 메시지 (가)~(다)의 내용을 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>(가)</td><td>오늘 밤 많은 비가 예상되므로 하천 주변에 가지 마시기 바랍니다.</td></tr><tr><td>(나)</td><td>감염병이 퍼지고 있으니 손 씻기에 유의하시기 바랍니다.</td></tr><tr><td>(다)</td><td>실종된 어린이를 찾고 있으니 보신 분은 연락해 주시기 바랍니다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 재해에 대비하도록 도움을 주는 정보이다.</p><p>ㄴ. (나)와 (다)는 공공 기관이 정보 통신을 활용하여 제공하는 정보에 해당하지 않는다.</p><p>ㄷ. (가)~(다)는 모두 컴퓨터나 통신 수단을 이용하지 않고 전달된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) (가)는 많은 비로 생길 수 있는 피해에 미리 대비하고 안전에 유의하도록 도움을 준다.</p><p>ㄴ. (×) 공공 기관은 기상 재해, 감염병, 대형 화재, 실종자 발생 등과 같은 다양한 정보를 정보 통신을 활용하여 제공한다.</p><p>ㄷ. (×) 정보 통신은 컴퓨터와 다양한 통신 수단을 이용하여 정보를 주고받는 것이다. 문자 메시지는 정보 통신을 이용하여 전달된다.</p>",
+   "why": "공공 기관은 기상 재해에 대한 문자 메시지만 보낸다고 생각한다. 감염병, 대형 화재, 실종자 발생 등에 대한 정보도 제공한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": true,
+   "stem": "다음은 어떤 지역의 미세 먼지 농도가 누리집에 공개되는 과정과 측정 결과이다.",
+   "body": "<div class=\"box\"><p>(가) 측정망에서 매시 정각에 미세 먼지 농도를 측정한다.</p><p>(나) 측정한 값을 국가 관리 시스템에서 디지털 정보로 수집하고 관리한다.</p><p>(다) 측정한 값을 측정 시각에서 20분이 지났을 때 누리집에 표시하고, 다음 측정값이 표시될 때까지 그대로 둔다.</p><table><thead><tr><th>측정 시각</th><th>12시</th><th>13시</th><th>14시</th><th>15시</th><th>16시</th></tr></thead><tbody><tr><td>농도(상댓값)</td><td>60</td><td>75</td><td>90</td><td>85</td><td>70</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 14시 10분에 누리집에 표시된 값은 75이다.</p><p>ㄴ. 누리집에 80 이상인 값이 처음 표시된 시각은 14시이다.</p><p>ㄷ. 12시 20분부터 17시까지 누리집에 80 이상인 값이 표시된 시간은 2시간이다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 14시에 측정한 값은 14시 20분에 표시된다. 14시 10분에는 13시에 측정한 75가 표시되어 있다.</p><p>ㄴ. (×) 80 이상인 값은 14시에 처음 측정되었고, 이 값은 14시 20분에 표시된다.</p><p>ㄷ. (○) 90은 14시 20분부터 15시 20분까지, 85는 15시 20분부터 16시 20분까지 표시된다. 따라서 80 이상인 값이 표시된 시간은 2시간이다.</p>",
+   "why": "측정한 시각과 누리집에 표시된 시각을 같은 것으로 생각한다. 측정한 값은 수집하고 관리하는 과정을 거친 뒤에 공개된다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "다음은 멀리 떨어져 있는 환자가 원격 진료를 받는 과정이다.",
+   "body": "<div class=\"box\"><p>(가) 환자가 착용한 기기의 센서로 환자의 체온 변화를 측정한다.</p><p>(나) 측정한 자료를 통신망을 이용하여 병원에 있는 의사에게 보낸다.</p><p>(다) 의사가 받은 자료를 분석하여 환자에게 실시간으로 맞춤형 처방을 한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 센서는 아날로그 형태의 신호를 전기 신호로 바꾼다.</p><p>ㄴ. (나)에서는 정보 통신이 이용된다.</p><p>ㄷ. 이 과정은 디지털 기술이 의료 분야에 이용된 예이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 체온 변화는 아날로그 형태의 신호이다. 센서는 이 신호를 전기 신호로 바꾼다.</p><p>ㄴ. (○) 컴퓨터와 통신 수단을 이용하여 정보를 주고받는 것은 정보 통신이다.</p><p>ㄷ. (○) 원격 진료는 디지털 기술이 의료 분야에 이용된 예이다.</p>",
+   "why": "센서가 처음부터 디지털 정보를 받아들인다고 생각한다. 센서는 아날로그 형태의 신호를 전기 신호로 바꾸고, 이것으로 디지털 데이터를 얻는다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "그림은 디지털 기술이 사회의 여러 분야에 이용된 예를 나타낸 것이다. ㉠과 ㉡은 교육과 에너지 산업을 순서 없이 나타낸 것이고, ⓐ는 은행 및 금융 분야에 이용된 예이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 224\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M134 75L145 94\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><path d=\"M182 75L171 94\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><path d=\"M134 149L145 130\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><path d=\"M182 149L171 130\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><rect x=\"98\" y=\"95\" width=\"120\" height=\"34\" rx=\"17\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"158\" y=\"116.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">디지털 기술</text><rect x=\"8\" y=\"6\" width=\"126\" height=\"70\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M8 31H134\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"71\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"71\" y=\"50\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전자책,</text><text x=\"71\" y=\"66\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">교육 앱</text><rect x=\"182\" y=\"6\" width=\"126\" height=\"70\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M182 31H308\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"245\" y=\"24\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">은행 및 금융</text><text x=\"245\" y=\"58\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">ⓐ</text><rect x=\"8\" y=\"148\" width=\"126\" height=\"70\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M8 173H134\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"71\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"71\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">재생 에너지 기술,</text><text x=\"71\" y=\"208\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">스마트 그리드 기술</text><rect x=\"182\" y=\"148\" width=\"126\" height=\"70\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M182 173H308\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"245\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">운송 및 교통</text><text x=\"245\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">무인 드론,</text><text x=\"245\" y=\"208\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">자율 주행 기술</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠ 분야에서는 정해진 시간과 장소에서만 원하는 교육을 받을 수 있게 되었다.</p><p>ㄴ. ‘전자 화폐’는 ⓐ에 해당한다.</p><p>ㄷ. ㉡ 분야에 이용된 기술로는 기후 변화 문제에 대처할 수 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>㉠은 교육, ㉡은 에너지 산업이다.</p><p>ㄱ. (×) 전자책, 교육 앱 등을 이용하면 시간과 장소에 상관없이 원하는 교육을 받을 수 있다.</p><p>ㄴ. (○) 인터넷 뱅킹, 전자 화폐 등은 디지털 기술이 은행 및 금융 분야에 이용된 예이다.</p><p>ㄷ. (×) 재생 에너지 기술, 스마트 그리드 기술은 기후 변화 및 에너지 고갈 문제에 대처하는 데 이용된다.</p>",
+   "why": "스마트 그리드를 교통 분야의 기술로 생각한다. 스마트 그리드는 에너지 산업 분야에 이용되는 기술이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "디지털 기술이 현대 문명에 미친 영향에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "디지털 기술은 의사소통 방식에는 영향을 미치지 않았다.",
+    "무선 통신, 클라우드, 가상 현실은 모두 디지털 기술의 예이다.",
+    "각종 생활 정보도 디지털 정보로 변환되어 일상생활에서 이용된다.",
+    "자율 주행 기술을 이용하면 운전자 없이 물건을 운송할 수 있다.",
+    "빅데이터, 사물 인터넷, 인공지능 기술의 발달은 현대 문명의 많은 영역에 변화를 가져왔다."
+   ],
+   "answer": 1,
+   "solution": "<p>① 디지털 기술은 새로운 형태의 의사소통, 협업, 문제 해결을 가능하게 하였다. 누리소통망과 이메일로 소식을 주고받는 것이 그 예이다.</p><p>②, ③, ④, ⑤는 모두 디지털 기술과 그 영향에 대한 옳은 설명이다.</p>",
+   "why": "디지털 기술의 영향을 기계나 산업의 변화로만 생각한다. 디지털 기술은 사람들이 의사소통하고 협업하는 방식도 바꾸었다.",
+   "concept": 3,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 자연의 변화와 신호·정보(10분) → 센서와 디지털 데이터(10분) → 온도 센서 탐구 과정과 그래프 해석(20분) → 개념 확인 1, 2, 7(10분). 2차시: 정보 통신과 재난 문자(5분) → 대기 환경 정보 제공 과정(10분) → 분야별 디지털 기술 표(10분) → 수능형 문제(15분) → 대단원 정리(10분).</li>\n    <li><b>설명 순서</b> 자연의 변화 → 신호 → 측정·분석 → 정보 → 센서(아날로그 형태의 신호 → 전기 신호 → 디지털 데이터) → 온도 센서 탐구 → 정보 통신 → 대기 환경 정보 제공 과정 3단계 → 분야 5가지 → 빅데이터·사물 인터넷·인공지능.</li>\n    <li><b>판서</b> 흐름 한 줄(자연의 변화 → 센서 → 전기 신호 → 디지털 데이터 → 분석 → 디지털 정보). 대기 환경 정보 제공 과정 3칸 화살표. 분야 5가지와 예 표. 시간–온도 그래프(냉방기 가동 전후, 위치 세 곳).</li>\n    <li><b>2015 개정과 달라진 점</b> 2022 개정에서 새로 생긴 단원이라 예전 필기에 해당 장이 없다. 이 교과서는 아날로그·디지털 신호의 정의, 2진수(0과 1), 표본화 같은 내용을 다루지 않는다. \"센서가 아날로그 형태의 신호를 전기 신호로 바꿔 디지털 데이터를 얻는다\"는 한 문장까지만 설명한다.</li>\n    <li><b>수능 포인트</b> ① 센서가 바꾸는 방향(아날로그 형태의 신호 → 전기 신호). ② 표·그래프에서 위치별 온도 변화량 비교. ③ 대기 환경 정보 제공 과정의 순서와 각 단계의 주체(측정망, 국가 관리 시스템, 에어코리아 누리집). ④ 디지털 기술 사례와 분야 짝짓기. ⑤ 공공 기관이 정보 통신으로 제공하는 정보의 종류(기상 재해, 감염병, 대형 화재, 실종자 발생).</li>\n    <li><b>확인 필요</b> 교과서 31쪽 탐구에는 측정 결과 수치와 그래프가 실려 있지 않다(학생이 직접 측정). 개념 정리의 그래프 자리와 수능형 01의 온도 값은 문제용으로 새로 만든 값이다. 34쪽 \"진로와 직업\"(측정 표준 시험 평가 기술 연구원)은 03 소단원의 경기 기록 사례에만 반영하였다. 수능형 06번의 그래프 값, 08번의 미세 먼지 농도(상댓값), 09번의 온도 값, 10번의 오존 농도(상댓값)와 문자 발송 기준(120)은 문제용으로 만든 자료이다.</li>\n  </ul>"
+}

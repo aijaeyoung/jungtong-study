@@ -1,0 +1,539 @@
+{
+ "id": "L02",
+ "book": "통합과학1",
+ "unit": "Ⅰ. 과학의 기초",
+ "chapter": "1. 과학의 기본량",
+ "no": "02",
+ "title": "기본량과 단위",
+ "pages": "비상 통합과학1 20~23쪽",
+ "code": "[10통과1-01-02]",
+ "goals": [
+  "과학 탐구에서 중요한 기본량의 의미를 설명할 수 있다.",
+  "자연 현상을 기술하는 데 단위가 가지는 의미와 적용 사례를 설명할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 기본량의 중요성",
+   "html": "<ul>\n    <li>일상생활에서 사용하는 기본량의 예: 재료의 크기와 질량, 조리 온도와 시간, 인덕션 레인지의 전류의 세기</li>\n    <li>과거에는 기본량과 단위가 혼란스럽게 사용되어 <span class=\"blank\">의사소통</span>의 문제가 자주 발생하였다. 까닭: 자원과 물질의 양에 대해 <span class=\"blank\">약속</span>된 기본량과 단위가 없었기 때문이다.</li>\n    <li>예: \"세금으로 감자를 한 자루씩 납부\" → 감자의 개수로 따지는 사람과 감자의 크기로 따지는 사람의 기준이 다르다.</li>\n    <li>확립된 기본량의 역할 ①: 자연 현상을 설명하거나 예측하는 <span class=\"blank\">탐구 방법</span>을 개발하는 데 기초가 된다.</li>\n    <li>확립된 기본량의 역할 ②: 과학을 탐구할 때 정확하게 측정하고, 그 과정과 결과를 다른 과학자들과 <span class=\"blank\">소통</span>하는 데 활용된다.</li>\n  </ul>",
+   "blanks": [
+    "의사소통",
+    "약속",
+    "탐구 방법",
+    "소통"
+   ]
+  },
+  {
+   "title": "2. 기본량의 확립 과정",
+   "html": "<table>\n    <thead><tr><th>연도</th><th>사건</th><th>내용</th></tr></thead>\n    <tbody>\n      <tr><td>1799년</td><td>프랑스에서 <span class=\"blank\">미터법</span> 제정</td><td>프랑스 왕립과학아카데미가 제안한 길이, 질량에 관한 단위계가 표준으로 제정되었다.</td></tr>\n      <tr><td>1875년</td><td>국제미터협약 체결</td><td>미터협약 이후 시간, 전류, 온도, 광도, 물질량이 추가되어 <span class=\"blank\">7</span> 개의 기본량으로 확립되었다.</td></tr>\n      <tr><td>1960년</td><td><span class=\"blank\">국제단위계</span> 확립</td><td>국제도량형총회에서 7개의 기본량을 바탕으로 국제단위계가 확립되었다.</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>미터법</b>: 길이는 m(미터), 질량은 kg(킬로그램)을 기본 단위로 한 단위법</li>\n    <li><b>국제도량형총회</b>: 미터협약 체결에 따라 국제단위계를 유지하기 위해 만들어진 회의. 4년 또는 6년마다 개최된다.</li>\n  </ul>\n  <div class=\"warn\">미터법(1799년)에서 정한 것은 길이와 질량 두 가지이다. 시간, 전류, 온도, 광도, 물질량은 미터협약 이후에 추가되었다.</div>",
+   "blanks": [
+    "미터법",
+    "7",
+    "국제단위계"
+   ]
+  },
+  {
+   "title": "3. 국제단위계(SI)의 기본량과 단위",
+   "html": "<ul>\n    <li>현재 과학에서 사용하는 기본량의 단위는 국제도량형총회에서 정한 <b>국제단위계(International System of Units, SI)</b>를 따른다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>기본량</th><th>시간</th><th>길이</th><th>질량</th><th>전류</th><th>온도</th><th>물질량</th><th>광도</th></tr></thead>\n    <tbody>\n      <tr><td>단위</td><td>s</td><td>m</td><td><span class=\"blank\">kg</span></td><td>A</td><td><span class=\"blank\">K</span></td><td><span class=\"blank\">mol</span></td><td>cd</td></tr>\n      <tr><td>단위 이름</td><td>초</td><td>미터</td><td>킬로그램</td><td>암페어</td><td>켈빈</td><td>몰</td><td>칸델라</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>기본량의 단위를 정의하는 방법의 변화</li>\n    <li>과거: 자연에서 주기적으로 반복하는 현상을 시간의 단위로, 물체의 크기나 특정 공간 사이의 거리를 길이의 단위로 정하였다.</li>\n    <li>현재: 시간이 지나도 변하지 않는 <span class=\"blank\">기본 상수</span>를 구하는 실험 방법을 사용하여 정의한다. → 기본 상수를 구하는 새로운 방법이 발명되면 기본량의 단위에 대한 정의가 <span class=\"blank\">변경</span>될 수도 있다.</li>\n    <li><b>기본 상수</b>: 자연에서 항상 일정한 양을 가지는 물리량. 물리 상수라고도 한다. 예: 빛의 속력, 기본 전하, 플랑크 상수, 아보가드로 상수</li>\n  </ul>\n  <div class=\"point\">기본량 7개(시간, 길이, 질량, 전류, 온도, 물질량, 광도)에 들어 있지 않은 양(넓이, 부피, 속력, 힘, 압력 등)을 기본량이라고 한 선지는 틀린 선지이다.</div>\n  <div class=\"warn\">온도의 SI 단위는 ℃가 아니라 K(켈빈)이다. 질량의 SI 단위는 g이 아니라 kg이다.</div>",
+   "blanks": [
+    "kg",
+    "K",
+    "mol",
+    "기본 상수",
+    "변경"
+   ]
+  },
+  {
+   "title": "4. 유도량과 단위",
+   "html": "<ul>\n    <li><b>유도량</b>: 넓이, 부피, 속력 등과 같이 <span class=\"blank\">기본량</span>으로부터 유도된 양</li>\n    <li>유도량의 단위는 기본량의 단위를 <span class=\"blank\">조합</span>하여 사용한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>유도량</th><th>단위</th><th>조합된 기본량의 단위</th></tr></thead>\n    <tbody>\n      <tr><td>넓이</td><td>m<sup>2</sup></td><td>길이(m)</td></tr>\n      <tr><td>부피</td><td><span class=\"blank\">m<sup>3</sup></span></td><td>길이(m)</td></tr>\n      <tr><td>속력</td><td><span class=\"blank\">m/s</span></td><td>길이(m), 시간(s)</td></tr>\n      <tr><td>가속도</td><td>m/s<sup>2</sup></td><td>길이(m), 시간(s)</td></tr>\n      <tr><td>힘</td><td>kg·m/s<sup>2</sup></td><td>질량(kg), 길이(m), 시간(s)</td></tr>\n      <tr><td>밀도</td><td>kg/m<sup>3</sup></td><td>질량(kg), 길이(m)</td></tr>\n      <tr><td>압력</td><td><span class=\"blank\">kg/m·s<sup>2</sup></span></td><td>질량(kg), 길이(m), 시간(s)</td></tr>\n      <tr><td>농도</td><td>mol/m<sup>3</sup></td><td>물질량(mol), 길이(m)</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>단위 조합 과정 ①: 넓이 = 가로 × 세로 → m × m = m<sup>2</sup></li>\n    <li>단위 조합 과정 ②: 부피 = 가로 × 세로 × 높이 → m × m × m = m<sup>3</sup></li>\n    <li>단위 조합 과정 ③: 속력 = 이동 거리 ÷ 걸린 시간 → m ÷ s = m/s</li>\n    <li>단위 조합 과정 ④: 밀도 = 질량 ÷ 부피 → kg ÷ m<sup>3</sup> = kg/m<sup>3</sup></li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 660 224\" width=\"660\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs>\n        <marker id=\"arL02_1\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker>\n        <lineargradient id=\"gL02_1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef3fd\"></stop><stop offset=\"1\" stop-color=\"#c3d4f6\"></stop></lineargradient>\n        <lineargradient id=\"gL02_2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#a9c1f2\"></stop><stop offset=\"1\" stop-color=\"#8fadec\"></stop></lineargradient>\n        <lineargradient id=\"gL02_3\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"1\" stop-color=\"#c3d4f6\"></stop></lineargradient>\n      </defs>\n      <rect x=\"10\" y=\"8\" width=\"208\" height=\"210\" rx=\"12\" fill=\"#f5f7fb\"></rect>\n      <rect x=\"226\" y=\"8\" width=\"208\" height=\"210\" rx=\"12\" fill=\"#f5f7fb\"></rect>\n      <rect x=\"442\" y=\"8\" width=\"208\" height=\"210\" rx=\"12\" fill=\"#f5f7fb\"></rect>\n      <text x=\"114\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">넓이</text>\n      <text x=\"330\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">부피</text>\n      <text x=\"546\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">속력</text>\n\n      <rect x=\"92\" y=\"50\" width=\"80\" height=\"80\" rx=\"2\" fill=\"url(#gL02_1)\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></rect>\n      <line x1=\"94\" y1=\"142\" x2=\"170\" y2=\"142\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#arL02_1)\" marker-end=\"url(#arL02_1)\"></line>\n      <line x1=\"80\" y1=\"52\" x2=\"80\" y2=\"128\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#arL02_1)\" marker-end=\"url(#arL02_1)\"></line>\n      <text x=\"132\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">가로 (m)</text>\n      <text x=\"72\" y=\"94\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">세로 (m)</text>\n      <rect x=\"38\" y=\"186\" width=\"152\" height=\"26\" rx=\"13\" fill=\"#fff\" class=\"s-ac\" stroke-width=\"1.1\"></rect><text x=\"114\" y=\"204\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">m × m = m²</text>\n\n      <path d=\"M296 72 L322 50 L384 50 L358 72 Z\" fill=\"url(#gL02_3)\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path>\n      <path d=\"M358 72 L384 50 L384 112 L358 134 Z\" fill=\"url(#gL02_2)\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path>\n      <rect x=\"296\" y=\"72\" width=\"62\" height=\"62\" fill=\"url(#gL02_1)\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></rect>\n      <line x1=\"298\" y1=\"146\" x2=\"356\" y2=\"146\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#arL02_1)\" marker-end=\"url(#arL02_1)\"></line>\n      <line x1=\"284\" y1=\"74\" x2=\"284\" y2=\"132\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#arL02_1)\" marker-end=\"url(#arL02_1)\"></line>\n      <line x1=\"368.5\" y1=\"138.5\" x2=\"391.5\" y2=\"119\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#arL02_1)\" marker-end=\"url(#arL02_1)\"></line>\n      <text x=\"327\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">가로 (m)</text>\n      <text x=\"277\" y=\"107\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">높이 (m)</text>\n      <text x=\"384\" y=\"150\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">세로 (m)</text>\n      <rect x=\"254\" y=\"186\" width=\"152\" height=\"26\" rx=\"13\" fill=\"#fff\" class=\"s-ac\" stroke-width=\"1.1\"></rect><text x=\"330\" y=\"204\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">m × m × m = m³</text>\n\n      <circle cx=\"497\" cy=\"68\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <path d=\"M494 51.5 H500 M497 51.5 V55 M506.5 57 L509 54.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <path d=\"M497 68 V59.5 M497 68 L502.5 71\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path>\n      <text x=\"517\" y=\"72.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">걸린 시간 (s)</text>\n      <line x1=\"454\" y1=\"131\" x2=\"638\" y2=\"131\" stroke=\"#9aa3b5\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line>\n      <g transform=\"translate(456,107)\"><path d=\"M2 17 Q2 11 8 10 L14 9 Q19 1 27 1 H36 Q43 1 48 9 L50 9.5 Q54 10.5 54 15 V17 Q54 19 52 19 H4 Q2 19 2 17 Z\" class=\"f-ac\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M18 9 Q21 3.6 27 3.6 H30 V9 Z M32.5 3.6 H36 Q40.5 3.6 44.5 9 H32.5 Z\" fill=\"#fff\" fill-opacity=\"0.9\"></path><circle cx=\"14\" cy=\"19\" r=\"5.2\" fill=\"#1c1f26\"></circle><circle cx=\"14\" cy=\"19\" r=\"2\" fill=\"#eef0f4\"></circle><circle cx=\"42\" cy=\"19\" r=\"5.2\" fill=\"#1c1f26\"></circle><circle cx=\"42\" cy=\"19\" r=\"2\" fill=\"#eef0f4\"></circle></g>\n      <g transform=\"translate(580,107)\" opacity=\"0.35\"><path d=\"M2 17 Q2 11 8 10 L14 9 Q19 1 27 1 H36 Q43 1 48 9 L50 9.5 Q54 10.5 54 15 V17 Q54 19 52 19 H4 Q2 19 2 17 Z\" class=\"f-ac\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M18 9 Q21 3.6 27 3.6 H30 V9 Z M32.5 3.6 H36 Q40.5 3.6 44.5 9 H32.5 Z\" fill=\"#fff\" fill-opacity=\"0.9\"></path><circle cx=\"14\" cy=\"19\" r=\"5.2\" fill=\"#1c1f26\"></circle><circle cx=\"14\" cy=\"19\" r=\"2\" fill=\"#eef0f4\"></circle><circle cx=\"42\" cy=\"19\" r=\"5.2\" fill=\"#1c1f26\"></circle><circle cx=\"42\" cy=\"19\" r=\"2\" fill=\"#eef0f4\"></circle></g>\n      <line x1=\"518\" y1=\"118\" x2=\"572\" y2=\"118\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-dasharray=\"1 5\"></line>\n      <line x1=\"566\" y1=\"118\" x2=\"574\" y2=\"118\" stroke=\"#1c1f26\" stroke-width=\"1.4\" marker-end=\"url(#arL02_1)\"></line>\n      <path d=\"M484 139 V151 M608 139 V151\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n      <line x1=\"486\" y1=\"145\" x2=\"606\" y2=\"145\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#arL02_1)\" marker-end=\"url(#arL02_1)\"></line>\n      <text x=\"546\" y=\"166\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">이동 거리 (m)</text>\n      <rect x=\"470\" y=\"186\" width=\"152\" height=\"26\" rx=\"13\" fill=\"#fff\" class=\"s-ac\" stroke-width=\"1.1\"></rect><text x=\"546\" y=\"204\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">m ÷ s = m/s</text>\n    </svg>\n    <p class=\"cap\">유도량의 단위 조합</p>\n  </div>\n  <div class=\"deep\">[심화] 교과서는 힘과 압력의 단위만 싣고 조합 과정은 싣지 않았다. 힘 = 질량 × 가속도 → kg × m/s<sup>2</sup> = kg·m/s<sup>2</sup>. 압력 = 힘 ÷ 넓이 → kg·m/s<sup>2</sup> ÷ m<sup>2</sup> = kg/m·s<sup>2</sup> (분모가 m·s<sup>2</sup>)</div>\n  <div class=\"warn\">압력의 단위 kg/m·s<sup>2</sup>에서 m와 s<sup>2</sup>은 모두 분모이다. 힘의 단위 kg·m/s<sup>2</sup>과 모양이 비슷하여 바꾸어 쓴다.</div>",
+   "blanks": [
+    "기본량",
+    "조합",
+    "m3",
+    "m/s",
+    "kg/m·s2"
+   ]
+  },
+  {
+   "title": "5. 자연 현상을 나타내는 단위의 의미",
+   "html": "<ul>\n    <li>같은 기본량이라도 서로 다른 <span class=\"blank\">단위</span>를 사용하면 문제가 생길 수 있다.</li>\n    <li>사례: 1999년 미국항공우주국이 쏘아 올린 화성 기후 관측 위성이 화성 궤도에 진입하는 과정에서 실종되었다. 연구원들이 위성 궤도를 계산할 때 서로 다른 단위를 사용하여 생긴 오류가 누적되어, 위성이 예상한 지점보다 <span class=\"blank\">낮은</span> 위치로 진입하였다.</li>\n  </ul>\n  <div class=\"fig photo tall\"><img src=\"content/photos/L02_mars_climate_orbiter.jpg\" alt=\"\"><p class=\"cap\">화성 기후 관측 위성</p></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 252\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs>\n        <marker id=\"arL02_2\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#2f5fd0\"></path></marker>\n        <marker id=\"arL02_3\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#d93a3a\"></path></marker>\n        <radialgradient id=\"gL02_4\" cx=\"0.36\" cy=\"0.28\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f7c9a4\"></stop><stop offset=\"0.55\" stop-color=\"#e58a4c\"></stop><stop offset=\"1\" stop-color=\"#c45f24\"></stop></radialgradient>\n        <lineargradient id=\"gL02_5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#d3d8e2\"></stop></lineargradient>\n        <lineargradient id=\"gL02_6\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#a9c1f2\"></stop><stop offset=\"1\" stop-color=\"#5f85de\"></stop></lineargradient>\n        <lineargradient id=\"gL02_7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f1f3f8\"></stop><stop offset=\"1\" stop-color=\"#e3e7f0\"></stop></lineargradient>\n        <clippath id=\"clL02_1\"><rect x=\"8\" y=\"6\" width=\"604\" height=\"240\" rx=\"12\"></rect></clippath>\n      </defs>\n      <rect x=\"8\" y=\"6\" width=\"604\" height=\"240\" rx=\"12\" fill=\"url(#gL02_7)\"></rect>\n      <g clip-path=\"url(#clL02_1)\">\n        <circle cx=\"208\" cy=\"49\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"48\" cy=\"197\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"232\" cy=\"29\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"145\" cy=\"35\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"61\" cy=\"36\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"54\" cy=\"140\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"386\" cy=\"144\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"355\" cy=\"103\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"47\" cy=\"205\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"263\" cy=\"135\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"199\" cy=\"196\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"80\" cy=\"142\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"236\" cy=\"137\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"347\" cy=\"152\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"415\" cy=\"110\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"290\" cy=\"219\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"194\" cy=\"191\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"472\" cy=\"34\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"325\" cy=\"209\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"280\" cy=\"150\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"88\" cy=\"108\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"108\" cy=\"124\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"578\" cy=\"33\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"352\" cy=\"209\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"217\" cy=\"93\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"356\" cy=\"116\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"568\" cy=\"120\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"58\" cy=\"177\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"395\" cy=\"234\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"185\" cy=\"101\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"221\" cy=\"223\" r=\"1.1\" fill=\"#b4bccb\"></circle><circle cx=\"117\" cy=\"42\" r=\"0.9\" fill=\"#b4bccb\"></circle><circle cx=\"147\" cy=\"79\" r=\"1.4\" fill=\"#b4bccb\"></circle><circle cx=\"164\" cy=\"102\" r=\"1.1\" fill=\"#b4bccb\"></circle>\n        <circle cx=\"455\" cy=\"200\" r=\"86\" fill=\"#e58a4c\" fill-opacity=\"0.16\"></circle>\n        <circle cx=\"455\" cy=\"200\" r=\"78\" fill=\"url(#gL02_4)\" stroke=\"#b9552a\" stroke-width=\"1.2\"></circle>\n        <path d=\"M399 158 Q419 146 442 154 Q456 162 446 172 Q426 180 406 174 Q394 168 399 158 Z M486 204 Q508 196 524 208 Q530 222 514 228 Q494 230 484 220 Q478 210 486 204 Z M402 218 Q416 212 428 220 Q432 232 418 236 Q404 234 402 218 Z\" fill=\"#b9552a\" fill-opacity=\"0.3\"></path>\n      </g>\n      <path d=\"M90 142 C220 134 330 64 455 64 C525 64 580 112 592 186\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2\" stroke-dasharray=\"7 5\" stroke-linecap=\"round\" marker-end=\"url(#arL02_2)\"></path>\n      <path d=\"M90 148 C220 148 345 100 455 100 C484 100 508 108 524 124\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL02_3)\"></path>\n      <path d=\"M447 121.5 V101.5 M443.5 101.5 H450.5 M443.5 121.5 H450.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <path d=\"M465 121.5 V65.5 M461.5 65.5 H468.5 M461.5 121.5 H468.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <text x=\"440\" y=\"117\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#f1f3f8\" stroke-width=\"3\">57 km</text>\n      <text x=\"472\" y=\"88\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#2f5fd0\" paint-order=\"stroke\" stroke=\"#f1f3f8\" stroke-width=\"3\">150 km</text>\n      <text x=\"455\" y=\"205\" font-size=\"14.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">화성</text>\n      <g transform=\"translate(60,146) rotate(-14) scale(1.12)\">\n        <path d=\"M0 -12 V-17 M0 12 V17\" stroke=\"#1c1f26\" stroke-width=\"1.3\" fill=\"none\"></path>\n        <rect x=\"-9\" y=\"-49\" width=\"18\" height=\"32\" rx=\"1.5\" fill=\"url(#gL02_6)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n        <path d=\"M-9 -41 H9 M-9 -33 H9 M-9 -25 H9 M0 -49 V-17\" stroke=\"#fff\" stroke-width=\"0.8\" fill=\"none\"></path>\n        <rect x=\"-9\" y=\"17\" width=\"18\" height=\"32\" rx=\"1.5\" fill=\"url(#gL02_6)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect>\n        <path d=\"M-9 25 H9 M-9 33 H9 M-9 41 H9 M0 17 V49\" stroke=\"#fff\" stroke-width=\"0.8\" fill=\"none\"></path>\n        <rect x=\"-11\" y=\"-12\" width=\"22\" height=\"24\" rx=\"3.5\" fill=\"url(#gL02_5)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n        <path d=\"M11 -8 Q21 0 11 8 Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n        <path d=\"M-11 0 H-17\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" fill=\"none\"></path>\n        <circle cx=\"-18.5\" cy=\"0\" r=\"1.8\" fill=\"#1c1f26\"></circle>\n        </g>\n      <text x=\"60\" y=\"228\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">위성</text>\n      <text x=\"212\" y=\"74\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">미국항공우주국이 예상한 경로</text>\n      <text x=\"300\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">실제 경로</text>\n    </svg>\n    <p class=\"cap\">측정 단위가 달라 생긴 상황</p>\n  </div>\n  <ul>\n    <li>과학 탐구에서 자연 현상을 나타낼 때에는 탐구 대상을 적절하게 표현할 수 있는 단위를 정해야 한다.</li>\n    <li>미세 먼지 측정 보고서에 쓰인 단위: 미세 먼지 농도 μg/m<sup>3</sup>, 기온 ℃, 습도 %, 풍속 m/s</li>\n    <li>μg(마이크로그램): 1 μg = 10<sup>-6</sup> g = 10<sup>-9</sup> kg. 미세 먼지는 지름이 10 μm 이하, 초미세 먼지는 지름이 2.5 μm 이하인 먼지이다.</li>\n    <li>기본량의 단위와 유도량의 단위는 자연 현상을 설명하거나 비교하는 데 유용하다.</li>\n    <li><span class=\"blank\">일관된</span> 단위로 측정하고 결과를 정리하면 별도의 단위 환산 없이 계산할 수 있다.</li>\n    <li>표준화된 단위계는 과학 기술의 발전에 큰 영향을 미쳤으며, 산업 기술의 표준을 마련하는 데 이용된다.</li>\n    <li>관습적으로 허용되는 단위: 1파운드 ≒ 0.453 kg(질량), 1인치 ≒ 0.0254 m(길이)</li>\n  </ul>",
+   "blanks": [
+    "단위",
+    "낮은",
+    "일관된"
+   ]
+  },
+  {
+   "title": "6. 온도 측정의 역사 (과학사)",
+   "html": "<table>\n    <thead><tr><th>시기</th><th>과학자</th><th>내용</th></tr></thead>\n    <tbody>\n      <tr><td rowspan=\"2\">1500~1600년대</td><td>갈릴레이</td><td>1593년에 기체의 열팽창을 이용한 기체 온도계를 발명</td></tr>\n      <tr><td>산토리오</td><td>눈금을 표시한 최초의 온도계를 만듦</td></tr>\n      <tr><td rowspan=\"2\">1700년대</td><td>파렌하이트</td><td><span class=\"blank\">화씨</span> 단위의 온도계를 만듦</td></tr>\n      <tr><td>셀시우스</td><td>1 기압에서 물의 어는점과 끓는점 사이를 100개의 눈금으로 나눈 <span class=\"blank\">섭씨</span> 단위의 온도계를 만듦</td></tr>\n      <tr><td>1800년대</td><td>켈빈</td><td>기체의 부피가 0이 되는 가장 낮은 온도인 0 K(-273.15 ℃)을 <span class=\"blank\">절대 영도</span>라고 하는 켈빈 온도 체계를 만듦</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo tall\"><img src=\"content/photos/L02_thermoscope.jpg\" alt=\"\"><p class=\"cap\">갈릴레이의 기체 온도계</p></div>\n  <ul>\n    <li>초기의 온도계는 각기 다른 눈금과 기준을 사용하여 사회적으로 통용하기 어려웠다. → 온도 단위와 표준이 필요하였다.</li>\n    <li>과학자들은 주로 온도의 표준으로 켈빈 온도를 사용한다.</li>\n    <li>현대에는 측정 대상과 직접 접촉하지 않고 온도를 측정하기도 한다. 예: 적외선 온도계(적외선 복사 에너지 감지), 전자 온도계(열을 감지하는 센서 이용)</li>\n  </ul>",
+   "blanks": [
+    "화씨",
+    "섭씨",
+    "절대 영도"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "약속된 기본량과 단위가 없으면 의사소통의 문제가 발생할 수 있다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "1799년 프랑스에서 제정된 미터법은 길이와 시간에 관한 단위계이다.",
+   "answer": "×",
+   "explain": "미터법은 길이와 질량에 관한 단위계이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "국제단위계의 기본량은 7개이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "압력은 국제단위계의 기본량이다.",
+   "answer": "×",
+   "explain": "압력은 기본량으로부터 유도된 유도량이다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "국제단위계에서 온도의 단위는 K(켈빈)이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "국제단위계가 확립된 뒤에는 기본량의 단위에 대한 정의가 변경될 수 없다.",
+   "answer": "×",
+   "explain": "기본 상수를 구하는 새로운 방법이 발명되면 기본량의 단위에 대한 정의가 변경될 수도 있다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "넓이, 부피, 속력과 같이 기본량으로부터 유도된 양을 (　　　)(이)라고 한다.",
+   "answer": "유도량",
+   "explain": "",
+   "accept": [
+    [
+     "유도량"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "힘의 단위를 기본량의 단위로 나타내면 (　　　)이다.",
+   "answer": "kg·m/s<sup>2</sup>",
+   "explain": "",
+   "accept": [
+    [
+     "kg·m/s^2"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "현재 기본량의 단위는 시간이 지나도 변하지 않는 (　　　)을/를 구하는 실험 방법을 사용하여 정의한다.",
+   "answer": "기본 상수",
+   "explain": "",
+   "accept": [
+    [
+     "기본 상수"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "국제단위계에서 물질량의 단위는 (　　　), 광도의 단위는 (　　　)이다.",
+   "answer": "mol, cd",
+   "explain": "",
+   "accept": [
+    [
+     "mol"
+    ],
+    [
+     "cd"
+    ]
+   ],
+   "concept": 2
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 과학에서 사용하는 여러 가지 양과 그 단위를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>양</th><th>길이</th><th>가속도</th><th>전류</th><th>밀도</th><th>물질량</th></tr></thead>\n      <tbody><tr><td>단위</td><td>m</td><td>m/s<sup>2</sup></td><td>A</td><td>kg/m<sup>3</sup></td><td>mol</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 표에서 국제단위계의 기본량은 3가지이다.</p><p>ㄴ. 밀도의 단위는 질량의 단위와 길이의 단위를 조합한 것이다.</p><p>ㄷ. 가속도의 단위에는 시간의 단위가 포함되어 있지 않다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 기본량은 길이, 전류, 물질량의 3가지이다. 가속도와 밀도는 유도량이다.</p>\n    <p>ㄴ. (○) kg/m<sup>3</sup>은 질량의 단위 kg과 길이의 단위 m를 조합한 것이다.</p>\n    <p>ㄷ. (×) m/s<sup>2</sup>에는 시간의 단위 s가 포함되어 있다.</p>",
+   "why": "가속도, 밀도처럼 단위가 조합된 양을 기본량으로 세거나 물질량을 기본량에서 빠뜨린다.",
+   "concept": 3
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 기본량이 확립된 과정을 시간 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 1799년: 프랑스에서 미터법이 제정되었다.</p>\n    <p>(나) 1875년: 국제미터협약이 체결되었다.</p>\n    <p>(다) 1960년: 국제도량형총회에서 국제단위계가 확립되었다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 길이와 질량에 관한 단위계가 표준으로 제정되었다.</p><p>ㄴ. (나) 이후에 추가된 기본량에는 시간, 전류, 압력이 있다.</p><p>ㄷ. (다) 이후에는 기본량의 단위에 대한 정의가 변경될 수 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 미터법은 프랑스 왕립과학아카데미가 제안한 길이, 질량에 관한 단위계이다.</p>\n    <p>ㄴ. (×) 미터협약 이후 추가된 기본량은 시간, 전류, 온도, 광도, 물질량이다. 압력은 유도량이다.</p>\n    <p>ㄷ. (×) 기본량의 단위는 기본 상수를 구하는 실험 방법으로 정의하므로, 새로운 방법이 발명되면 정의가 변경될 수도 있다.</p>",
+   "why": "국제단위계가 \"확립\"되었다는 말을 단위의 정의가 영원히 고정되었다는 뜻으로 읽는다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 어느 학생이 운동장에서 미세 먼지 농도에 영향을 주는 요인을 측정한 보고서의 일부이다. 1 μg = 10<sup>-9</sup> kg이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>측정 시각</th><th>미세 먼지 농도 (μg/m<sup>3</sup>)</th><th>기온 (℃)</th><th>습도 (%)</th><th>풍속 (m/s)</th></tr></thead>\n      <tbody>\n        <tr><td>10시</td><td>30</td><td>18</td><td>55</td><td>1.5</td></tr>\n        <tr><td>12시</td><td>20</td><td>21</td><td>48</td><td>4.0</td></tr>\n        <tr><td>14시</td><td>14</td><td>22</td><td>45</td><td>6.0</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 풍속의 단위는 길이의 단위와 시간의 단위를 조합한 유도량의 단위이다.</p><p>ㄴ. 12시에 공기 1 m<sup>3</sup>에 들어 있는 미세 먼지의 질량은 2 × 10<sup>-8</sup> kg이다.</p><p>ㄷ. 세 시각의 측정값을 같은 단위로 정리하였으므로 별도의 단위 환산 없이 비교할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) m/s는 길이의 단위 m와 시간의 단위 s를 조합한 단위이다.</p>\n    <p>ㄴ. (○) 12시의 농도는 20 μg/m<sup>3</sup>이므로 공기 1 m<sup>3</sup>에 미세 먼지 20 μg이 들어 있다. 20 μg = 20 × 10<sup>-9</sup> kg = 2 × 10<sup>-8</sup> kg</p>\n    <p>ㄷ. (○) 일관된 단위로 측정하고 결과를 정리하면 별도의 단위 환산 없이 계산하고 비교할 수 있다.</p>",
+   "why": "20 × 10<sup>-9</sup>을 2 × 10<sup>-10</sup>으로 잘못 고친다. 20 = 2 × 10이므로 지수는 1 커진다.",
+   "concept": 4
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "표는 국제단위계(SI)의 기본량과 단위를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>기본량</th><th>시간</th><th>길이</th><th>질량</th><th>전류</th><th>온도</th><th>물질량</th><th>광도</th></tr></thead>\n      <tbody><tr><td>단위</td><td>s</td><td>m</td><td>kg</td><td>A</td><td>(가)</td><td>(나)</td><td>cd</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 ℃이다.</p><p>ㄴ. (나)는 mol이다.</p><p>ㄷ. 현재 기본량의 단위는 시간이 지나면 변하는 물체의 크기를 기준으로 정의한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 국제단위계에서 온도의 단위는 K(켈빈)이다.</p>\n    <p>ㄴ. (○) 물질량의 단위는 mol(몰)이다.</p>\n    <p>ㄷ. (×) 현재 기본량의 단위는 시간이 지나도 변하지 않는 기본 상수를 구하는 실험 방법을 사용하여 정의한다. 물체의 크기로 길이의 단위를 정한 것은 과거의 방법이다.</p>",
+   "why": "일상에서 쓰는 ℃를 국제단위계의 기본 단위로 착각한다.",
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 직육면체 모양의 물체에 대한 측정값이다.",
+   "body": "<div class=\"box\">\n    <p>• 가로: 200 cm　• 세로: 50 cm　• 높이: 10 cm</p>\n    <p>• 질량: 250 kg</p>\n  </div><p class=\"ask\">이 물체의 밀도를 국제단위계의 기본량의 단위를 조합한 단위(kg/m<sup>3</sup>)로 나타낸 것은? (단, 밀도 = 질량 ÷ 부피이다.)</p>",
+   "choices": [
+    "25 kg/m<sup>3</sup>",
+    "250 kg/m<sup>3</sup>",
+    "1250 kg/m<sup>3</sup>",
+    "2500 kg/m<sup>3</sup>",
+    "25000 kg/m<sup>3</sup>"
+   ],
+   "answer": 4,
+   "solution": "<p>길이를 m로 바꾼다: 200 cm = 2 m, 50 cm = 0.5 m, 10 cm = 0.1 m</p>\n    <p>부피 = 가로 × 세로 × 높이 = 2 m × 0.5 m × 0.1 m = 0.1 m<sup>3</sup></p>\n    <p>밀도 = 질량 ÷ 부피 = 250 kg ÷ 0.1 m<sup>3</sup> = 2500 kg/m<sup>3</sup></p>",
+   "why": "cm를 m로 바꾸지 않고 200 × 50 × 10 = 100000을 그대로 부피(m<sup>3</sup>)로 쓴다. 단위를 먼저 일관되게 맞춘 뒤 계산한다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "다음은 과거에 기본량과 단위가 혼란스럽게 사용되어 생긴 상황이다.",
+   "body": "<div class=\"box\">\n    <p>\"세금으로 감자를 한 자루씩 납부하여 주시기 바랍니다.\"라는 공고문을 보고 두 사람이 감자를 한 자루씩 가져왔다.</p>\n    <p>A: 감자 개수가 많으니까 내가 더 많이 가져온 거야.</p>\n    <p>B: 내 감자가 더 크니까 내가 더 많이 가져온 거야.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A와 B는 감자의 양을 판단하는 기준이 서로 다르다.</p><p>ㄴ. 자원과 물질의 양에 대해 약속된 기본량과 단위가 없어서 생긴 상황이다.</p><p>ㄷ. 확립된 기본량은 과학자들이 탐구 과정과 결과를 다른 과학자들과 소통하는 데 활용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) A는 감자의 개수로, B는 감자의 크기로 양을 판단하였다.</p>\n    <p>ㄴ. (○) 공동체 내에서 서로 믿고 교류할 때 자원과 물질의 양에 대해 약속된 기본량과 단위가 없었기 때문에 의사소통의 문제가 발생하였다.</p>\n    <p>ㄷ. (○) 기본량은 과학을 탐구할 때 정확하게 측정하고, 그 과정과 결과를 다른 과학자들과 소통하는 데 활용된다.</p>",
+   "why": "ㄷ이 자료의 상황과 직접 관련이 없다고 보고 제외한다. 보기는 자료와 별개로 내용이 옳은지 판단한다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림은 1999년에 미국항공우주국에서 쏘아 올린 화성 기후 관측 위성이 화성 궤도에 진입하는 과정에서 실종된 사고를 나타낸 것이다. (가)와 (나)는 각각 미국항공우주국이 예상한 경로와 실제 경로 중 하나이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 140\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><marker id=\"arL02_4\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n  <circle cx=\"215\" cy=\"106\" r=\"30\" fill=\"#e0701f\" fill-opacity=\"0.22\" stroke=\"#e0701f\" stroke-width=\"1.4\"></circle>\n  <text x=\"215\" y=\"111\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">화성</text>\n  <rect x=\"6\" y=\"82\" width=\"10\" height=\"7\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n  <rect x=\"30\" y=\"82\" width=\"10\" height=\"7\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n  <rect x=\"17\" y=\"79\" width=\"12\" height=\"13\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></rect>\n  <text x=\"23\" y=\"108\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">위성</text>\n  <path d=\"M44 85 C100 83 160 14 215 14 C250 14 272 46 276 86\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\" marker-end=\"url(#arL02_4)\"></path>\n  <path d=\"M44 86 C100 86 165 52 215 52 C238 52 252 64 257 82\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL02_4)\"></path>\n  <path d=\"M208 76.5 V52.5 M205 52.5 H211\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n  <path d=\"M222 76.5 V14.5 M219 14.5 H225\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n  <text x=\"203\" y=\"70\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">57 km</text>\n  <text x=\"217\" y=\"37\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">150 km</text>\n  <text x=\"112\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text>\n  <text x=\"112\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 실제 경로는 (나)이다.</p><p>ㄴ. 연구원들이 위성 궤도를 계산할 때 서로 같은 단위를 사용하여 생긴 사고이다.</p><p>ㄷ. 같은 기본량이라도 서로 다른 단위를 사용하면 문제가 생길 수 있음을 보여 주는 사례이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 위성은 예상한 지점보다 낮은 위치로 진입하였다. 화성에 더 가까운 (나)가 실제 경로이고, (가)가 예상한 경로이다.</p>\n    <p>ㄴ. (×) 연구원들이 위성 궤도를 계산할 때 서로 다른 단위를 사용하여 생긴 오류가 누적되어 일어난 사고이다.</p>\n    <p>ㄷ. (○) 같은 기본량을 사용해도 측정 단위가 다르면 문제가 생길 수 있다.</p>",
+   "why": "위성이 예상보다 높은 위치로 진입하였다고 기억하여 (가)를 실제 경로로 고른다.",
+   "concept": 4
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 온도 측정의 역사에서 과학자 (가)~(다)가 한 일을 나타낸 것이다. (가)~(다)는 각각 갈릴레이, 셀시우스, 켈빈 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>과학자</th><th>한 일</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>1 기압에서 물의 어는점과 끓는점 사이를 100개의 눈금으로 나눈 온도계를 만들었다.</td></tr>\n        <tr><td>(나)</td><td>기체의 부피가 0이 되는 가장 낮은 온도를 절대 영도라고 하는 온도 체계를 만들었다.</td></tr>\n        <tr><td>(다)</td><td>기체의 열팽창을 이용한 기체 온도계를 발명하였다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 만든 온도계의 온도 단위는 국제단위계에서 온도의 단위이다.</p><p>ㄴ. (나)의 온도 체계에서 절대 영도는 0 K이다.</p><p>ㄷ. 시기가 이른 것부터 나열하면 (다) → (가) → (나)이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>(가)는 셀시우스(1700년대), (나)는 켈빈(1800년대), (다)는 갈릴레이(1593년)이다.</p>\n    <p>ㄱ. (×) (가)가 만든 것은 섭씨 단위의 온도계이다. 국제단위계에서 온도의 단위는 K(켈빈)이다.</p>\n    <p>ㄴ. (○) 켈빈은 기체의 부피가 0이 되는 가장 낮은 온도인 0 K(-273.15 ℃)을 절대 영도라고 하였다.</p>\n    <p>ㄷ. (○) 갈릴레이(1593년) → 셀시우스(1700년대) → 켈빈(1800년대) 순서이다.</p>",
+   "why": "일상에서 쓰는 섭씨 단위(℃)를 국제단위계의 온도 단위로 착각한다.",
+   "concept": 5
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 일정한 속력으로 운동하는 두 물체 A, B를 서로 다른 단위로 측정한 결과이다. 1파운드 ≒ 0.453 kg, 1인치 ≒ 0.0254 m이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>질량</th><th>이동 거리</th><th>걸린 시간</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>20 파운드</td><td>500 인치</td><td>5 s</td></tr>\n        <tr><td>B</td><td>9 kg</td><td>12 m</td><td>4 s</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은? (단, 속력 = 이동 거리 ÷ 걸린 시간이다.)</p><div class=\"bogi\"><p>ㄱ. 질량은 A가 B보다 작다.</p><p>ㄴ. A의 이동 거리는 약 12.7 m이다.</p><p>ㄷ. 속력은 A가 B보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>A의 질량: 20 파운드 ≒ 20 × 0.453 kg = 9.06 kg</p>\n    <p>A의 이동 거리: 500 인치 ≒ 500 × 0.0254 m = 12.7 m</p>\n    <p>A의 속력 = 12.7 m ÷ 5 s = 2.54 m/s, B의 속력 = 12 m ÷ 4 s = 3 m/s</p>\n    <p>ㄱ. (×) A의 질량은 약 9.06 kg으로 B의 질량 9 kg보다 크다.</p>\n    <p>ㄴ. (○) A의 이동 거리는 약 12.7 m이다.</p>\n    <p>ㄷ. (×) 속력은 A가 2.54 m/s, B가 3 m/s이므로 B가 A보다 크다.</p>",
+   "why": "단위를 맞추지 않고 500 ÷ 5 = 100과 12 ÷ 4 = 3의 수만 비교한다. 같은 단위로 환산한 뒤 비교한다.",
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 유도량 X, Y를 구하는 방법과 어떤 물체에 대한 측정값이다.",
+   "body": "<div class=\"box\">\n    <p>• X = 질량 × 가속도</p>\n    <p>• Y = X ÷ 넓이</p>\n    <p>• 질량: 2 kg　• 가속도: 3 m/s<sup>2</sup>　• 넓이: 0.5 m<sup>2</sup></p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X의 단위는 kg·m/s<sup>2</sup>이다.</p><p>ㄴ. Y의 단위에 조합된 기본량의 단위는 2가지이다.</p><p>ㄷ. Y의 값은 3 kg/m·s<sup>2</sup>이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>X의 단위: kg × m/s<sup>2</sup> = kg·m/s<sup>2</sup></p>\n    <p>Y의 단위: kg·m/s<sup>2</sup> ÷ m<sup>2</sup> = kg/m·s<sup>2</sup></p>\n    <p>X = 2 kg × 3 m/s<sup>2</sup> = 6 kg·m/s<sup>2</sup></p>\n    <p>Y = 6 kg·m/s<sup>2</sup> ÷ 0.5 m<sup>2</sup> = 12 kg/m·s<sup>2</sup></p>\n    <p>ㄱ. (○) X의 단위는 질량의 단위와 가속도의 단위를 곱한 kg·m/s<sup>2</sup>이다.</p>\n    <p>ㄴ. (×) Y의 단위 kg/m·s<sup>2</sup>에는 질량(kg), 길이(m), 시간(s)의 단위 3가지가 조합되어 있다.</p>\n    <p>ㄷ. (×) Y의 값은 12 kg/m·s<sup>2</sup>이다. 0.5로 나누면 값은 2배가 된다.</p>",
+   "why": "6 ÷ 0.5를 6 × 0.5 = 3으로 계산한다. 단위를 나눌 때 m ÷ m<sup>2</sup>에서 m가 모두 없어진다고 보아 kg/s<sup>2</sup>으로 쓴다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "표는 어떤 음식의 조리법에서 사용한 여러 가지 양을 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>양</th><th>값</th></tr></thead><tbody><tr><td>㉠</td><td>재료의 질량</td><td>300 g</td></tr><tr><td>㉡</td><td>물의 부피</td><td>500 mL</td></tr><tr><td>㉢</td><td>조리 시간</td><td>8분</td></tr><tr><td>㉣</td><td>인덕션 레인지에 흐르는 전류의 세기</td><td>6 A</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠~㉣은 모두 국제단위계의 기본량이다.</p><p>ㄴ. ㉠을 국제단위계의 질량 단위로 나타내면 0.3 kg이다.</p><p>ㄷ. ㉣은 국제단위계의 전류 단위로 나타낸 값이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) ㉡의 부피는 길이로부터 유도된 유도량이다. 기본량은 질량(㉠), 시간(㉢), 전류(㉣)이다.</p><p>ㄴ. (○) 국제단위계에서 질량의 단위는 kg이고, 300 g = 0.3 kg이다.</p><p>ㄷ. (○) 국제단위계에서 전류의 단위는 A(암페어)이다.</p>",
+   "why": "일상생활에서 자주 재는 부피를 기본량으로 생각한다. 부피는 길이를 세 번 곱하여 얻는 유도량이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 기본량이 확립되기까지의 과정을 시간 순서대로 나타낸 것이다. ㉠은 국제미터협약이 체결된 이후에 추가된 기본량이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 152\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x02_12\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M8 84H306\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x02_12)\"></path><circle cx=\"56\" cy=\"84\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"56\" y=\"74\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">1799년</text><circle cx=\"156\" cy=\"84\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"156\" y=\"74\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">1875년</text><circle cx=\"256\" cy=\"84\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"256\" y=\"74\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">1960년</text><rect x=\"10\" y=\"98\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"56\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">프랑스에서</text><text x=\"56\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">미터법 제정</text><rect x=\"110\" y=\"98\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"156\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">국제미터협약</text><text x=\"156\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">체결</text><rect x=\"210\" y=\"98\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"256\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">국제단위계</text><text x=\"256\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">확립</text><path d=\"M160 54V46H252V54M206 46V38\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"206\" y=\"31\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">기본량 ㉠이 추가됨</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 미터법에서 질량의 기본 단위는 g이다.</p><p>ㄴ. 광도는 ㉠에 해당한다.</p><p>ㄷ. 국제단위계는 ㉠만을 바탕으로 확립되었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>㉠은 시간, 전류, 온도, 광도, 물질량이다.</p><p>ㄱ. (×) 미터법은 길이의 기본 단위를 m, 질량의 기본 단위를 kg으로 정하였다.</p><p>ㄴ. (○) 미터협약 이후에 시간, 전류, 온도, 광도, 물질량이 추가되었다.</p><p>ㄷ. (×) 국제단위계는 길이, 질량과 ㉠의 5개를 합한 7개의 기본량을 바탕으로 확립되었다.</p>",
+   "why": "7개의 기본량이 한꺼번에 정해졌다고 생각한다. 길이와 질량이 먼저 정해지고, 미터협약 이후에 나머지 5개가 추가되었다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "다음은 기본량의 단위를 정하는 여러 가지 방법이다.",
+   "body": "<div class=\"box\"><p>(가) 낮과 밤이 반복되는 하루의 길이를 기준으로 시간의 단위를 정한다.</p><p>(나) 금속으로 만든 막대의 길이를 기준으로 길이의 단위를 정한다.</p><p>(다) 빛의 속력을 이용하여 길이의 단위를 정의한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 자연에서 주기적으로 반복하는 현상을 이용한 방법이다.</p><p>ㄴ. (나)에서는 막대의 길이가 변하면 길이의 기준도 달라진다.</p><p>ㄷ. (다)에서 이용한 빛의 속력은 시간이 지나면 변하는 양이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)와 (나)는 과거의 방법, (다)는 현재의 방법이다.</p><p>ㄱ. (○) 낮과 밤이 반복되는 것은 자연에서 주기적으로 반복하는 현상이다.</p><p>ㄴ. (○) 물체의 크기를 기준으로 정하면 그 물체의 크기가 변할 때 단위의 기준도 달라진다.</p><p>ㄷ. (×) 빛의 속력은 자연에서 항상 일정한 값을 가지는 기본 상수이다.</p>",
+   "why": "물체의 크기도 변하지 않으므로 기준으로 알맞다고 생각한다. 현재는 시간이 지나도 변하지 않는 기본 상수를 이용하여 단위를 정의한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 어떤 학생이 국제단위계의 기본량 5가지를 단위와 선으로 연결한 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 170\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"7\" width=\"76\" height=\"26\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"58\" y=\"24.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">질량</text><rect x=\"200\" y=\"7\" width=\"70\" height=\"26\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"235\" y=\"24.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">kg</text><rect x=\"20\" y=\"39\" width=\"76\" height=\"26\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"58\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전류</text><rect x=\"200\" y=\"39\" width=\"70\" height=\"26\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"235\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">A</text><rect x=\"20\" y=\"71\" width=\"76\" height=\"26\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"58\" y=\"88.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">온도</text><rect x=\"200\" y=\"71\" width=\"70\" height=\"26\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"235\" y=\"88.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">K</text><rect x=\"20\" y=\"103\" width=\"76\" height=\"26\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"58\" y=\"120.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">물질량</text><rect x=\"200\" y=\"103\" width=\"70\" height=\"26\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"235\" y=\"120.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">mol</text><rect x=\"20\" y=\"135\" width=\"76\" height=\"26\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"58\" y=\"152.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">광도</text><rect x=\"200\" y=\"135\" width=\"70\" height=\"26\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"235\" y=\"152.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">cd</text><path d=\"M96 20L200 20\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"96\" cy=\"20\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"200\" cy=\"20\" r=\"3\" fill=\"#1c1f26\"></circle><path d=\"M96 52L200 52\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"96\" cy=\"52\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"200\" cy=\"52\" r=\"3\" fill=\"#1c1f26\"></circle><path d=\"M96 84L200 84\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"96\" cy=\"84\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"200\" cy=\"84\" r=\"3\" fill=\"#1c1f26\"></circle><path d=\"M96 116L200 148\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"96\" cy=\"116\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"200\" cy=\"148\" r=\"3\" fill=\"#1c1f26\"></circle><path d=\"M96 148L200 116\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"96\" cy=\"148\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"200\" cy=\"116\" r=\"3\" fill=\"#1c1f26\"></circle></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 온도에 연결한 단위는 옳지 않다.</p><p>ㄴ. 물질량과 광도에 연결한 단위를 서로 바꾸면 5가지가 모두 옳게 연결된다.</p><p>ㄷ. 5가지 중 1799년에 제정된 미터법에서 단위를 정한 것은 1가지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 국제단위계에서 온도의 단위는 K(켈빈)이므로 옳게 연결하였다.</p><p>ㄴ. (○) 물질량의 단위는 mol(몰), 광도의 단위는 cd(칸델라)이다. 잘못 연결한 두 단위를 바꾸면 모두 옳게 된다.</p><p>ㄷ. (○) 미터법에서는 길이와 질량의 단위를 정하였다. 5가지 중 여기에 해당하는 것은 질량뿐이다.</p>",
+   "why": "일상생활에서 쓰는 ℃를 온도의 국제단위계 단위로 생각한다. 국제단위계에서 온도의 단위는 K이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 두 물질 A와 B의 부피에 따른 질량을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 200\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x02_15\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M56 18V162H286\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x02_15)\" marker-end=\"url(#x02_15)\"></path><path d=\"M56 97.0H156V162M106 97.0V162M56 32.0H256V162M156 32.0V97.0M206 32.0V162\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M56 162L156 32.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M56 162L256 32.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 3\"></path><text x=\"160\" y=\"25.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"260\" y=\"25.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"49\" y=\"101.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">800</text><text x=\"49\" y=\"36.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">1600</text><text x=\"106\" y=\"179\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><text x=\"156\" y=\"179\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"206\" y=\"179\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><text x=\"256\" y=\"179\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><text x=\"46\" y=\"177\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><text x=\"4\" y=\"12\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">질량(kg)</text><text x=\"290\" y=\"196\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">부피(m<tspan dy=\"-4\" font-size=\"9\">3</tspan><tspan dy=\"4\">)</tspan></text></svg></div><p>(단, 밀도 = 질량 ÷ 부피이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 그래프의 기울기를 나타내는 단위는 kg/m<sup>3</sup>이다.</p><p>ㄴ. 밀도는 B가 A보다 크다.</p><p>ㄷ. 그래프의 기울기가 나타내는 양은 국제단위계의 기본량이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 기울기는 질량(kg)을 부피(m<sup>3</sup>)로 나눈 값이므로 단위는 kg/m<sup>3</sup>이다.</p><p>ㄴ. (×) 밀도는 A가 1600 kg ÷ 2 m<sup>3</sup> = 800 kg/m<sup>3</sup>, B가 1600 kg ÷ 4 m<sup>3</sup> = 400 kg/m<sup>3</sup>이다. 따라서 A가 B보다 크다.</p><p>ㄷ. (×) 기울기가 나타내는 양은 밀도이다. 밀도는 질량과 길이로부터 유도된 유도량이다.</p>",
+   "why": "같은 질량일 때 부피가 큰 물질의 밀도가 더 크다고 생각한다. 질량이 같으면 부피가 작은 물질의 밀도가 더 크다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": true,
+   "stem": "다음은 유도량 X와 Y를 구하는 방법과 어떤 액체를 측정한 값이다.",
+   "body": "<div class=\"box\"><p>• X = 질량 ÷ 부피</p><p>• Y = 이동 거리 ÷ 걸린 시간</p><table><thead><tr><th>질량</th><th>부피</th><th>이동 거리</th><th>걸린 시간</th></tr></thead><tbody><tr><td>4 kg</td><td>0.002 m<sup>3</sup></td><td>300 cm</td><td>2 s</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 밀도, Y는 속력이다.</p><p>ㄴ. X × Y × Y의 단위는 압력의 단위와 같다.</p><p>ㄷ. X × Y × Y의 값은 4500 kg/m·s<sup>2</sup>이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 질량을 부피로 나눈 양은 밀도, 이동 거리를 걸린 시간으로 나눈 양은 속력이다.</p><p>ㄴ. (○) kg/m<sup>3</sup> × m/s × m/s = kg·m<sup>2</sup>/(m<sup>3</sup>·s<sup>2</sup>) = kg/m·s<sup>2</sup>이다. 이것은 압력의 단위와 같다.</p><p>ㄷ. (○) X = 4 kg ÷ 0.002 m<sup>3</sup> = 2000 kg/m<sup>3</sup>이고, Y = 3 m ÷ 2 s = 1.5 m/s이다. 따라서 X × Y × Y = 2000 × 1.5 × 1.5 = 4500 kg/m·s<sup>2</sup>이다.</p>",
+   "why": "이동 거리 300 cm를 m로 바꾸지 않고 계산한다. 단위를 조합하려면 먼저 모든 값을 국제단위계의 단위로 바꾸어야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 먼지의 크기에 대한 자료이고, 표는 먼지 A~C의 지름을 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>• 미세 먼지: 지름이 10 μm 이하인 먼지</p><p>• 초미세 먼지: 지름이 2.5 μm 이하인 먼지</p><table><thead><tr><th>먼지</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>지름</td><td>2 × 10<sup>−6</sup> m</td><td>8 μm</td><td>3 × 10<sup>−5</sup> m</td></tr></tbody></table><p>(단, 1 μm = 10<sup>−6</sup> m이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 초미세 먼지에 해당한다.</p><p>ㄴ. B는 미세 먼지에 해당하지 않는다.</p><p>ㄷ. C의 지름은 A의 1.5배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>A는 2 μm, B는 8 μm, C는 30 μm이다.</p><p>ㄱ. (○) 2 × 10<sup>−6</sup> m = 2 μm이다. 2.5 μm 이하이므로 A는 초미세 먼지에 해당한다.</p><p>ㄴ. (×) 8 μm는 10 μm 이하이므로 B는 미세 먼지에 해당한다.</p><p>ㄷ. (×) 3 × 10<sup>−5</sup> m = 30 μm이다. C의 지름은 A(2 μm)의 15배이다.</p>",
+   "why": "10의 거듭제곱을 살피지 않고 앞의 수만 비교한다. 단위와 거듭제곱을 같게 맞춘 뒤 비교해야 한다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "그림은 두 공장에서 각각 만든 볼트와, 구멍을 뚫은 판을 나타낸 것이다. 1인치 ≒ 0.0254 m이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 158\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x02_18\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"28\" y=\"22\" width=\"16\" height=\"72\" rx=\"3\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><rect x=\"44\" y=\"36\" width=\"76\" height=\"44\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><path d=\"M54 36L60 80\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><path d=\"M64 36L70 80\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><path d=\"M74 36L80 80\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><path d=\"M84 36L90 80\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><path d=\"M94 36L100 80\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><path d=\"M104 36L110 80\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><path d=\"M132 38V78\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#x02_18)\" marker-end=\"url(#x02_18)\"></path><path d=\"M122 36H138M122 80H138\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path><text x=\"82\" y=\"112\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">볼트의 지름: 2인치</text><rect x=\"196\" y=\"12\" width=\"92\" height=\"84\" rx=\"3\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><circle cx=\"242\" cy=\"54\" r=\"21.7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M222.5 54H261.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#x02_18)\" marker-end=\"url(#x02_18)\"></path><text x=\"242\" y=\"112\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">구멍의 지름: 0.05 m</text><text x=\"82\" y=\"142\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가) 볼트</text><text x=\"242\" y=\"142\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나) 판</text></svg></div><p>(단, 볼트와 판은 변형되지 않는다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 볼트는 (나)의 구멍에 들어가지 않는다.</p><p>ㄴ. (가)와 (나)에서 나타낸 지름은 모두 기본량인 길이이다.</p><p>ㄷ. 두 공장이 길이를 모두 m 단위로 나타내면 별도의 단위 환산 없이 두 지름을 비교할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 2인치는 약 2 × 0.0254 m = 0.0508 m로 구멍의 지름인 0.05 m보다 크다. 따라서 볼트는 구멍에 들어가지 않는다.</p><p>ㄴ. (○) 지름은 길이이고, 길이는 기본량이다. 같은 기본량이라도 서로 다른 단위를 사용할 수 있다.</p><p>ㄷ. (○) 일관된 단위로 측정하고 정리하면 별도의 단위 환산 없이 비교하고 계산할 수 있다.</p>",
+   "why": "단위가 다르면 서로 다른 기본량이라고 생각한다. 인치와 m는 모두 길이의 단위이다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "그림은 1 기압에서 섭씨온도와 켈빈 온도의 관계를 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 196\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"105\" y=\"16\" width=\"14\" height=\"160.3\" rx=\"7\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"191\" y=\"16\" width=\"14\" height=\"160.3\" rx=\"7\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M105 34.0H119M191 34.0H205\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><path d=\"M121 34.0H189\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"99\" y=\"38.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">100 ℃</text><text x=\"211\" y=\"38.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">373.15 K</text><path d=\"M105 70.0H119M191 70.0H205\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><path d=\"M121 70.0H189\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"99\" y=\"74.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0 ℃</text><text x=\"211\" y=\"74.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">273.15 K</text><path d=\"M105 168.3H119M191 168.3H205\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><path d=\"M121 168.3H189\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"99\" y=\"172.8\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">−273.15 ℃</text><text x=\"211\" y=\"172.8\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">0 K</text><text x=\"4\" y=\"22\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">물의 끓는점</text><text x=\"4\" y=\"58.0\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">물의 어는점</text><text x=\"4\" y=\"156.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">절대 영도</text><text x=\"112\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">섭씨온도</text><text x=\"198\" y=\"192\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">켈빈 온도</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 물체의 온도가 10 ℃ 높아지면 켈빈 온도는 10 K 높아진다.</p><p>ㄴ. 온도가 27 ℃인 물체는 290 K인 물체보다 온도가 높다.</p><p>ㄷ. 물체의 온도가 20 ℃에서 40 ℃로 변하면 켈빈 온도는 2배가 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 물의 어는점과 끓는점의 차이가 섭씨온도로 100 ℃, 켈빈 온도로 100 K이다. 두 온도는 눈금 하나의 간격이 같다.</p><p>ㄴ. (○) 켈빈 온도는 섭씨온도에 273.15를 더한 값이므로 27 ℃ = 300.15 K이다. 이것은 290 K보다 높다.</p><p>ㄷ. (×) 20 ℃ = 293.15 K, 40 ℃ = 313.15 K이므로 켈빈 온도는 2배가 되지 않는다.</p>",
+   "why": "섭씨온도의 수가 2배이면 켈빈 온도도 2배가 된다고 생각한다. 두 온도는 0이 나타내는 온도가 서로 다르다.",
+   "concept": 5,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "온도 측정의 역사에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "갈릴레이는 눈금을 표시한 최초의 온도계를 만들었다.",
+    "파렌하이트는 화씨 단위의 온도계를 만들었다.",
+    "셀시우스는 기체의 부피가 0이 되는 온도를 0으로 정한 온도 체계를 만들었다.",
+    "초기의 온도계는 모두 같은 눈금과 기준을 사용하여 사회적으로 통용하기 쉬웠다.",
+    "적외선 온도계는 측정 대상과 직접 접촉해야만 온도를 측정할 수 있다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 파렌하이트는 1700년대에 화씨 단위의 온도계를 만들었다.</p><p>① 눈금을 표시한 최초의 온도계를 만든 과학자는 산토리오이다. 갈릴레이는 기체의 열팽창을 이용한 기체 온도계를 발명하였다.</p><p>③ 기체의 부피가 0이 되는 온도를 0 K으로 정한 과학자는 켈빈이다.</p><p>④ 초기의 온도계는 각기 다른 눈금과 기준을 사용하여 사회적으로 통용하기 어려웠다.</p><p>⑤ 적외선 온도계는 적외선 복사 에너지를 감지하므로 측정 대상과 직접 접촉하지 않고 온도를 측정한다.</p>",
+   "why": "갈릴레이와 산토리오가 한 일을 바꾸어 기억한다. 갈릴레이는 기체 온도계를 발명하였고, 산토리오는 눈금을 표시한 최초의 온도계를 만들었다.",
+   "concept": 5,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 기본량의 중요성과 확립 과정(15분) → 국제단위계 기본량 7개와 단위(20분) → 기본 상수와 정의 변경 가능성(5분) → 개념 확인 1~6(10분). 2차시: 유도량과 단위 조합(20분) → 화성 기후 관측 위성 사례와 단위의 의미(10분) → 온도 측정의 역사(5분) → 수능형 문제(15분).</li>\n    <li><b>설명 순서</b> 감자 한 자루 사례(약속된 기본량과 단위가 없을 때) → 1799 → 1875 → 1960 → SI 기본량 7개 → 기본 상수 → 유도량 8개 단위 → 단위가 다를 때의 문제(화성 기후 관측 위성) → 일관된 단위의 장점 → 관습적으로 허용되는 단위.</li>\n    <li><b>판서</b> 기본량 7개와 단위 표(그림 Ⅰ-7을 표로). 유도량 8개 단위 표. 연표 3칸(1799, 1875, 1960). 화성 기후 관측 위성 경로 그림(150 km, 57 km).</li>\n    <li><b>2015 개정과 달라진 점</b> 2022 개정에서 새로 생긴 단원이라 예전 필기에 해당 장이 없다. 이 교과서는 힘을 kg·m/s<sup>2</sup>, 압력을 kg/m·s<sup>2</sup>처럼 기본량의 단위 조합으로만 적는다. N, Pa, J 같은 단위 이름은 이 단원에 나오지 않으므로 여기서는 쓰지 않는다. 접두어 표도 교과서에 없다(본문에 나온 것은 nm, as, μg, μm, pm, kpc뿐).</li>\n    <li><b>수능 포인트</b> ① 기본량 7개와 유도량 구분(압력·힘·속력·넓이는 유도량). ② 유도량의 단위에 어떤 기본량의 단위가 들어 있는지. ③ 미터법은 길이·질량, 나머지 5개는 미터협약 이후 추가. ④ 기본량 단위의 정의는 기본 상수 이용, 변경될 수 있음. ⑤ 같은 기본량이라도 단위가 다르면 문제가 생김(화성 기후 관측 위성).</li>\n    <li><b>확인 필요</b> 24쪽 과학사에서 셀시우스가 \"물의 어는점을 100, 끓는점을 0으로 정한 뒤\"라고 적혀 있다(오늘날 섭씨 눈금과 반대). 교과서 서술 그대로이므로 본문 표에는 숫자를 빼고 \"어는점과 끓는점 사이를 100개의 눈금으로 나눔\"으로만 실었다. 그림 Ⅰ-6의 150 km, 57 km는 본문에 설명이 없고 그림에만 있어 그림 자리 설명에만 넣었다. μm의 크기(m 환산)는 교과서에 없어 싣지 않았다. 수능형 09번의 20 파운드, 500 인치, 5 s, 9 kg, 12 m, 4 s와 10번의 2 kg, 3 m/s<sup>2</sup>, 0.5 m<sup>2</sup>은 문제용으로 만든 수치이다. 10번의 X = 질량 × 가속도, Y = X ÷ 넓이는 교과서 본문에 없는 관계식이라 문제의 조건으로 제시하였고, 결과 단위는 교과서의 힘, 압력 단위와 같다.</li>\n  </ul>"
+}

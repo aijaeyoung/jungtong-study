@@ -1,0 +1,513 @@
+{
+ "id": "L31",
+ "book": "통합과학2",
+ "unit": "Ⅲ. 과학과 미래 사회",
+ "chapter": "2. 과학 기술의 발전과 쟁점",
+ "no": "15",
+ "title": "과학 관련 사회적 쟁점과 과학 윤리",
+ "pages": "비상 통합과학2 132~135쪽",
+ "code": "[10통과2-03-04]",
+ "goals": [
+  "과학 기술의 발전 과정에서 발생하는 과학 관련 사회적 쟁점에 대해 설명할 수 있다.",
+  "과학 기술을 이용하는 과정에서 과학 윤리의 중요성을 논증할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 과학 기술의 발달과 과학 관련 사회적 쟁점",
+   "html": "<ul>\n    <li>과학 기술은 교통, 의료, 정보 통신 등 다양한 분야에 영향을 주어 인류 문명을 크게 변화시켰다. 생활이 편리해지고 물질적으로 풍요로워졌다.</li>\n    <li>과학 기술의 발달에는 <span class=\"blank\">양면성</span>이 존재한다. 과학 기술이 발달하면서 예상하지 못한 문제가 나타나기도 한다.</li>\n    <li><b>과학 관련 사회적 쟁점</b>(Socio-Scientific Issues, <span class=\"blank\">SSI</span>): 현대 사회는 과학, 기술, 사회가 상호작용하고 있어 과학 기술을 이용하는 과정에서 발생한다.</li>\n    <li>과학 관련 사회적 쟁점은 사회 구성원마다 <span class=\"blank\">입장</span>이 다르다.</li>\n    <li>예) 팜유: 기름야자의 열매에서 짜낸 기름으로, 바이오 연료로 이용되거나 생활용품, 과자 등을 만들 때 이용된다. 기름야자를 심기 위해 열대 우림의 산림 지역을 개간한다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L31_palm_fruit.jpg\" alt=\"\"><figcaption>기름야자의 열매</figcaption></figure>\n    <figure><img src=\"content/photos/L31_palm_plantation.jpg\" alt=\"\"><figcaption>기름야자를 심은 지역</figcaption></figure>\n  </div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 540 282\" width=\"540\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL31_1\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"11\" markerheight=\"11\" orient=\"auto-start-reverse\"><path d=\"M1.5 1.6L8.8 5L1.5 8.4z\" class=\"f-ac\"></path></marker><radialgradient id=\"gL31_1\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\"></stop></radialgradient><radialgradient id=\"gL31_2\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3e6ec\"></stop></radialgradient><radialgradient id=\"gL31_3\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#d5efe6\"></stop></radialgradient></defs>\n<path d=\"M230 102L134 182\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL31_1)\" marker-start=\"url(#arL31_1)\"></path>\n<path d=\"M310 102L406 182\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL31_1)\" marker-start=\"url(#arL31_1)\"></path>\n<path d=\"M149 232H391\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL31_1)\" marker-start=\"url(#arL31_1)\"></path>\n<text x=\"144\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">상호작용</text>\n<text x=\"396\" y=\"130\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">상호작용</text>\n<text x=\"270\" y=\"255\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">상호작용</text>\n<rect x=\"198\" y=\"140\" width=\"144\" height=\"52\" rx=\"14\" class=\"f-ac\"></rect>\n<text x=\"270\" y=\"161\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">과학 관련</text>\n<text x=\"270\" y=\"180\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">사회적 쟁점(SSI)</text>\n<text x=\"270\" y=\"213\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">과학 기술을 이용하는 과정에서 발생</text>\n<circle cx=\"270\" cy=\"62\" r=\"48\" fill=\"url(#gL31_1)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle>\n<text x=\"270\" y=\"96\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">과학</text>\n<circle cx=\"92\" cy=\"220\" r=\"48\" fill=\"url(#gL31_2)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle>\n<text x=\"92\" y=\"254\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">기술</text>\n<circle cx=\"448\" cy=\"220\" r=\"48\" fill=\"url(#gL31_3)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle>\n<text x=\"448\" y=\"254\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">사회</text>\n<g transform=\"translate(252 26)\"><path d=\"M13 3H23M14.5 3V16L4 37Q1.5 43 8 43H28Q34.500 43 32 37L21.5 16V3\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M9.8 28H26.2L30.4 37.4Q32 41.4 28 41.4H8Q4 41.4 5.600 37.4Z\" fill=\"#a9c1f2\"></path><circle cx=\"15\" cy=\"35\" r=\"1.8\" fill=\"#fff\"></circle><circle cx=\"21.500\" cy=\"32\" r=\"1.3\" fill=\"#fff\"></circle></g>\n<path d=\"M102.9 204.3L102.9 207.7L98.4 209.8L97.4 212.1L99.1 216.8L96.8 219.1L92.1 217.4L89.8 218.4L87.7 222.9L84.3 222.9L82.2 218.4L79.9 217.4L75.2 219.1L72.9 216.8L74.6 212.1L73.6 209.8L69.1 207.7L69.1 204.3L73.6 202.2L74.6 199.9L72.9 195.2L75.2 192.9L79.9 194.6L82.2 193.6L84.3 189.1L87.7 189.1L89.8 193.6L92.1 194.6L96.8 192.9L99.1 195.2L97.4 199.9L98.4 202.2Z\" fill=\"#c5cbd8\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><circle cx=\"86\" cy=\"206\" r=\"5.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<path d=\"M118.9 217.7L118.9 220.3L116.0 221.9L115.0 223.6L115.1 226.9L112.8 228.2L110.0 226.5L108.0 226.5L105.2 228.2L102.9 226.9L103.0 223.6L102.0 221.9L99.1 220.3L99.1 217.7L102.0 216.1L103.0 214.4L102.9 211.1L105.2 209.8L108.0 211.5L110.0 211.5L112.8 209.8L115.1 211.1L115.0 214.4L116.0 216.1Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><circle cx=\"109\" cy=\"219\" r=\"3.2\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<path d=\"M419.6 220.2Q419.6 206.1 431 206.1Q442.4 206.1 442.4 220.2Z\" fill=\"#d5efe6\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><circle cx=\"431\" cy=\"198\" r=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<path d=\"M453.6 220.2Q453.6 206.1 465 206.1Q476.4 206.1 476.4 220.2Z\" fill=\"#d5efe6\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><circle cx=\"465\" cy=\"198\" r=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<path d=\"M433.8 220.8Q433.8 203.1 448 203.1Q462.2 203.1 462.2 220.8Z\" fill=\"#12916a\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><circle cx=\"448\" cy=\"193\" r=\"7.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n</svg>\n    <p class=\"cap\">과학 관련 사회적 쟁점</p>\n  </div>",
+   "blanks": [
+    "양면성",
+    "SSI",
+    "입장"
+   ]
+  },
+  {
+   "title": "2. 과학 관련 사회적 쟁점 사례",
+   "html": "<table>\n    <thead><tr><th>쟁점</th><th>확대하자는 입장</th><th>제한하자는 입장</th></tr></thead>\n    <tbody>\n      <tr><td>유전자변형 농산물 사용</td><td><span class=\"blank\">식량 부족</span> 문제를 해결하기 위해 현재 사용하고 있는 유전자변형 농산물의 생산 비율을 늘려야 한다.</td><td>유전자변형 농산물의 <span class=\"blank\">부작용</span>을 충분히 검증하지 못했으므로 사용을 제한해야 한다.</td></tr>\n      <tr><td>우주 개발</td><td>새로운 자원이나 터전을 확보할 수 있으므로 우주 개발을 확대해야 한다.</td><td>우주 개발과 관련된 기술이 악용될 수 있고, 지구에는 심해와 같이 자원 개발이 가능한 장소가 남아 있으므로 우주 개발은 시기상조이다.</td></tr>\n      <tr><td>신재생 에너지 사용</td><td>에너지를 변환하는 과정에서 환경 오염 물질이 매우 적게 배출되므로 주력 에너지원으로 확대해야 한다.</td><td>발전 과정에서 주변 환경의 영향을 많이 받아 <span class=\"blank\">안정적</span>으로 전기를 생산하기 어려우므로 주력 에너지원으로 적합하지 않다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo tall\"><img src=\"content/photos/L31_rocket.jpg\" alt=\"\"><p class=\"cap\">우주 개발</p></div>\n  <div class=\"point\">각 입장과 근거를 짝 짓는다. 근거를 다른 쟁점이나 반대 입장의 것으로 바꾼 선지가 나온다.</div>",
+   "blanks": [
+    "식량 부족",
+    "부작용",
+    "안정적"
+   ]
+  },
+  {
+   "title": "3. 과학 윤리",
+   "html": "<ul>\n    <li>과학 기술은 유용하지만 때로는 문제를 일으키기도 한다. 그러므로 과학 기술을 개발하고 이용하는 과정에서 <span class=\"blank\">과학 윤리</span>를 준수해야 한다.</li>\n    <li>예) 의약품을 개발할 때 동물 실험 과정에서 생명 윤리에 위배되는 행동은 하지 않는다. 임상 실험 중에 참가자가 <span class=\"blank\">동의</span>하지 않은 실험은 수행하지 않는다.</li>\n    <li>과학 윤리를 준수하면: 과학 기술을 올바르게 활용할 수 있다. 장기적으로 과학 연구의 <span class=\"blank\">신뢰성</span>을 높이고, 지속가능한 생태계를 유지하는 데 도움을 준다.</li>\n    <li>과학자뿐만 아니라 다양한 분야의 사람들이 과학 윤리를 준수하는 것에 관심을 가지고 준수하도록 노력해야 한다.</li>\n    <li>과학 윤리는 과학 관련 사회적 쟁점을 해결하는 과정에서 중요한 역할을 한다.</li>\n  </ul>\n  <div class=\"warn\">과학 윤리는 과학자만 지키는 것이 아니다. 과학 기술을 \"개발\"할 때와 \"이용\"할 때 모두 준수한다.</div>",
+   "blanks": [
+    "과학 윤리",
+    "동의",
+    "신뢰성"
+   ]
+  },
+  {
+   "title": "4. 유전체 분석 기술 이용과 쟁점의 해결",
+   "html": "<ul>\n    <li>유전체 분석 기술: 생물의 유전정보를 분석 및 해석하여 관련된 정보를 얻는 기술. 개인의 유전정보를 적은 비용으로 확인할 수 있게 되었고, 인공지능 기술을 적용하면서 개인 맞춤형 의료 서비스가 확대되고 있다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>이로운 점</th><th>우려되는 점</th></tr></thead>\n    <tbody>\n      <tr><td>특정 질병을 조기 진단하거나 발병 가능성을 예측하여 예방적 대처가 가능하다.<br>암 환자의 개인별 유전적 특성을 분석하여 개인에게 적합한 항암 치료가 가능하다.</td><td>개인의 유전정보가 무단으로 유출되거나 사용되어 <span class=\"blank\">인권 침해</span> 문제가 발생할 수 있다.<br>회사에서 특정 유전자를 가진 직원의 의료비와 보상금을 줄일 수 있다.<br>보험 회사가 개인별 유전정보를 근거로 보험료를 높이거나 보험 가입 자체를 거절할 수 있다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 244\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL31_2\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"11\" markerheight=\"11\" orient=\"auto-start-reverse\"><path d=\"M1.5 1.6L8.8 5L1.5 8.4z\" class=\"f-ac\"></path></marker><radialgradient id=\"gL31_4\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\"></stop></radialgradient><radialgradient id=\"gL31_5\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#d5efe6\"></stop></radialgradient><radialgradient id=\"gL31_6\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#fbeec8\"></stop></radialgradient></defs>\n<path d=\"M96 22H206M414 22H524\" stroke=\"#c5cbd8\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<text x=\"310\" y=\"27\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">다양한 관점을 고려한다</text>\n<rect x=\"30\" y=\"42\" width=\"170\" height=\"92\" rx=\"16\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<circle cx=\"78\" cy=\"88\" r=\"33\" fill=\"url(#gL31_4)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<text x=\"154\" y=\"92.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">개인적 측면</text>\n<rect x=\"225\" y=\"42\" width=\"170\" height=\"92\" rx=\"16\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<circle cx=\"273\" cy=\"88\" r=\"33\" fill=\"url(#gL31_5)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<text x=\"349\" y=\"92.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">사회적 측면</text>\n<rect x=\"420\" y=\"42\" width=\"170\" height=\"92\" rx=\"16\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<circle cx=\"468\" cy=\"88\" r=\"33\" fill=\"url(#gL31_6)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<text x=\"544\" y=\"92.5\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">윤리적 측면</text>\n<path d=\"M61.9 109.5Q61.9 89.5 78 89.5Q94.2 89.5 94.2 109.5Z\" fill=\"#a9c1f2\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><circle cx=\"78\" cy=\"78\" r=\"8.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<path d=\"M248.4 100.7Q248.4 87.6 259 87.6Q269.6 87.6 269.6 100.7Z\" fill=\"#d5efe6\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><circle cx=\"259\" cy=\"80\" r=\"5.6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<path d=\"M276.4 100.7Q276.4 87.6 287 87.6Q297.6 87.6 297.6 100.7Z\" fill=\"#d5efe6\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><circle cx=\"287\" cy=\"80\" r=\"5.6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<path d=\"M259.7 100.9Q259.7 84.5 273 84.5Q286.3 84.5 286.3 100.9Z\" fill=\"#12916a\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><circle cx=\"273\" cy=\"75\" r=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<path d=\"M468 68V106M457 108H479M448 74H488\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><circle cx=\"468\" cy=\"68\" r=\"2.6\" fill=\"#1c1f26\"></circle><path d=\"M448 74L441 90M448 74L455 90M488 74L481 90M488 74L495 90\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path><path d=\"M440 90H456A8 6 0 0 1 440 90Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M480 90H496A8 6 0 0 1 480 90Z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n<path d=\"M115 138C115 160 190 150 214 176\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL31_2)\"></path>\n<path d=\"M310 138V174\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL31_2)\"></path>\n<path d=\"M505 138C505 160 430 150 406 176\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL31_2)\"></path>\n<rect x=\"92\" y=\"182\" width=\"436\" height=\"48\" rx=\"24\" class=\"f-ac\"></rect>\n<circle cx=\"122\" cy=\"206\" r=\"13\" fill=\"#fff\"></circle><path d=\"M115.500 206.500L120.500 211.500L129 201.500\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"326\" y=\"211\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">합리적이고 사회적으로 책임감 있는 의사결정</text>\n</svg>\n    <p class=\"cap\">쟁점 해결의 의사결정</p>\n  </div>\n  <ul>\n    <li>쟁점을 해결할 때의 태도: 자신의 입장을 <span class=\"blank\">논리적</span>으로 설명한다. 상대방의 입장과 근거 사이의 논리성과 타당성을 검토하면서 상대방의 의견을 경청한다.</li>\n    <li>개인적 측면, 사회적 측면, <span class=\"blank\">윤리적</span> 측면 등 다양한 관점을 고려하여 합리적이고 사회적으로 책임감 있는 의사결정을 한다.</li>\n    <li>입장의 타당성 평가 항목: 입장과 근거가 논리적인가? 근거가 과학적으로 타당하며 출처가 명확한가? 과학 윤리를 고려하여 입장을 제시하였는가?</li>\n  </ul>",
+   "blanks": [
+    "인권 침해",
+    "논리적",
+    "윤리적"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "과학 기술이 발달하여 우리 삶의 모든 면이 나아졌다.",
+   "answer": "×",
+   "explain": "과학 기술이 발달하여 우리 삶의 모든 면이 나아진 것만은 아니다. 예상하지 못한 문제가 나타나기도 한다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "과학 관련 사회적 쟁점은 사회 구성원마다 입장이 다르다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "유전자변형 농산물의 사용을 제한해야 한다는 입장은 부작용을 충분히 검증하지 못했다는 점을 근거로 든다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "신재생 에너지는 발전 과정에서 주변 환경의 영향을 받지 않아 안정적으로 전기를 생산할 수 있다.",
+   "answer": "×",
+   "explain": "발전 과정에서 주변 환경의 영향을 많이 받아 안정적으로 전기를 생산하기 어렵다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "임상 실험 중에 참가자가 동의하지 않은 실험은 수행하지 않아야 한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "과학 윤리는 과학자만 준수하면 된다.",
+   "answer": "×",
+   "explain": "과학자뿐만 아니라 다양한 분야의 사람들이 과학 윤리를 준수하는 것에 관심을 가지고 준수하도록 노력해야 한다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "과학 기술을 개발하고 이용하는 과정에서 과학 (　　　)을/를 준수해야 한다.",
+   "answer": "윤리",
+   "explain": "",
+   "accept": [
+    [
+     "윤리"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "생물의 유전정보를 분석 및 해석하여 관련된 정보를 얻는 기술은 (　　　) 기술이다.",
+   "answer": "유전체 분석",
+   "explain": "",
+   "accept": [
+    [
+     "유전체 분석"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "과학 윤리를 준수하면 장기적으로 과학 연구의 (　　　)을/를 높이고, 지속가능한 생태계를 유지하는 데 도움을 준다.",
+   "answer": "신뢰성",
+   "explain": "",
+   "accept": [
+    [
+     "신뢰성"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "과학 관련 사회적 쟁점을 해결할 때에는 개인적 측면, 사회적 측면, (　　　) 측면 등 다양한 관점을 고려한다.",
+   "answer": "윤리적",
+   "explain": "",
+   "accept": [
+    [
+     "윤리적"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 유전자변형 농산물 사용에 대한 두 입장 (가)와 (나)이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 식량 부족 문제를 해결하기 위해 현재 사용하고 있는 유전자변형 농산물의 생산 비율을 늘려야 한다.</p>\n    <p>(나) 유전자변형 농산물의 부작용을 충분히 검증하지 못했으므로 이에 대한 사용을 제한해야 한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 유전자변형 농산물 사용은 과학 관련 사회적 쟁점 사례이다.</p><p>ㄴ. (가)는 식량 부족 문제의 해결을 근거로 든다.</p><p>ㄷ. (가)와 (나)처럼 과학 관련 사회적 쟁점은 사회 구성원마다 입장이 다르다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 유전자변형 농산물 사용, 우주 개발, 신재생 에너지 사용은 과학 관련 사회적 쟁점 사례이다.</p>\n    <p>ㄴ. (○) (가)는 식량 부족 문제를 해결하기 위해 생산 비율을 늘려야 한다는 입장이다.</p>\n    <p>ㄷ. (○) 과학 관련 사회적 쟁점은 사회 구성원마다 입장이 다르다.</p>",
+   "why": "쟁점에는 옳은 입장이 하나만 있다고 보고 ㄷ을 지운다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 과학 관련 사회적 쟁점 두 가지에 대한 입장을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>쟁점</th><th>입장 A</th><th>입장 B</th></tr></thead>\n      <tbody>\n        <tr><td>우주 개발</td><td>새로운 자원이나 터전을 확보할 수 있으므로 우주 개발을 확대해야 한다.</td><td>( ㉠ ) 우주 개발은 시기상조이다.</td></tr>\n        <tr><td>신재생 에너지 사용</td><td>( ㉡ ) 주력 에너지원으로 확대해야 한다.</td><td>발전 과정에서 주변 환경의 영향을 많이 받아 안정적으로 전기를 생산하기 어려우므로 주력 에너지원으로 적합하지 않다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. '에너지를 변환하는 과정에서 환경 오염 물질이 많이 배출되므로'는 ㉡에 해당한다.</p><p>ㄴ. '우주 개발과 관련된 기술이 악용될 수 있으므로'는 ㉠에 해당한다.</p><p>ㄷ. 신재생 에너지 사용에 대한 입장 B는 전기를 안정적으로 생산하기 어렵다는 점을 근거로 든다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) ㉡은 '에너지를 변환하는 과정에서 환경 오염 물질이 매우 적게 배출되므로'이다.</p>\n    <p>ㄴ. (○) 입장 B는 우주 개발과 관련된 기술이 악용될 수 있고, 지구에는 심해와 같이 자원 개발이 가능한 장소가 남아 있다는 점을 근거로 든다.</p>\n    <p>ㄷ. (○) 주변 환경의 영향을 많이 받아 안정적으로 전기를 생산하기 어렵다는 것이 근거이다.</p>",
+   "why": "ㄱ의 \"많이\"와 \"매우 적게\"를 구별하지 않고 읽는다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "다음은 과학 윤리에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>과학 기술은 우리에게 유용하지만 때로는 문제를 일으키기도 한다. 그러므로 과학 기술을 개발하고 이용하는 과정에서 과학 윤리를 준수해야 한다. 예를 들어 의약품을 개발할 때 ㉠ 동물 실험 과정과 ㉡ 임상 실험 과정에서 지켜야 할 것이 있다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠에서 생명 윤리에 위배되는 행동은 하지 않아야 한다.</p><p>ㄴ. ㉡에서 참가자가 동의하지 않은 실험도 의약품 개발에 필요하면 수행할 수 있다.</p><p>ㄷ. 과학 윤리는 과학자만 준수하면 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 동물 실험 과정에서 생명 윤리에 위배되는 행동은 하지 않아야 한다.</p>\n    <p>ㄴ. (×) 임상 실험 중에 참가자가 동의하지 않은 실험은 수행하지 않아야 한다.</p>\n    <p>ㄷ. (×) 과학자뿐만 아니라 다양한 분야의 사람들이 과학 윤리를 준수하도록 노력해야 한다.</p>",
+   "why": "과학 윤리를 연구하는 사람만의 문제로 본다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 유전체 분석 기술 이용에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 유전체 분석 기술의 발전으로 개인의 유전정보를 적은 비용으로 확인할 수 있게 되었다. 유전체 분석 기술에 인공지능 기술을 적용하면서 개인 맞춤형 의료 서비스가 점차 확대되고 있다.</p>\n    <p>(나) 유전체 분석 기술로 수집한 개인의 유전정보가 무단으로 유출되거나 사용될 수 있다. 보험 회사가 개인별 유전정보를 근거로 하여 보험에 가입할 때 보험료를 높이거나 보험 가입 자체를 거절할 수도 있다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 유전체 분석 기술은 생물의 유전정보를 분석 및 해석하여 관련된 정보를 얻는 기술이다.</p><p>ㄴ. 특정 질병의 발병 가능성을 예측하여 예방적 대처를 하는 것은 (가)의 개인 맞춤형 의료 서비스의 예이다.</p><p>ㄷ. (나)는 유전체 분석 기술 이용의 이로운 점이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 유전체 분석 기술의 뜻이다.</p>\n    <p>ㄴ. (○) 개인 맞춤형 의료 서비스의 예로, 특정 질병을 조기 진단하거나 발병 가능성을 예측하여 예방적 대처가 가능하다.</p>\n    <p>ㄷ. (×) (나)는 유전정보의 무단 유출·사용에 따른 인권 침해 등 우려되는 점이다.</p>",
+   "why": "(가)와 (나)를 이로운 점과 우려되는 점으로 나누지 않고 읽는다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 과학 관련 사회적 쟁점을 해결할 때의 태도에 대한 학생 A~C의 대화이다.",
+   "body": "<div class=\"box\">\n    <p>학생 A: 자신의 입장을 논리적으로 설명해야 해.</p>\n    <p>학생 B: 상대방의 입장과 근거 사이의 논리성과 타당성을 검토하면서 상대방의 의견을 경청해야 해.</p>\n    <p>학생 C: 윤리적 측면은 빼고 개인적 측면만 고려하여 의사결정을 해야 해.</p>\n  </div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "A, B",
+    "A, C",
+    "B, C",
+    "A, B, C"
+   ],
+   "answer": 2,
+   "solution": "<p>A. (○) 자신의 입장을 논리적으로 설명해야 한다.</p>\n    <p>B. (○) 상대방의 입장과 근거 사이의 논리성과 타당성을 검토하면서 경청해야 한다.</p>\n    <p>C. (×) 개인적 측면, 사회적 측면, 윤리적 측면 등 다양한 관점을 고려하여 합리적이고 사회적으로 책임감 있는 의사결정을 해야 한다.</p>",
+   "why": "합리적인 의사결정을 자신에게 이로운 결정으로 좁게 본다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "다음은 팜유 사용에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>팜유는 기름야자의 열매에서 짜낸 기름으로, 바이오 연료로 이용되거나 생활용품, 과자 등을 만들 때 이용된다. 기름야자를 심기 위해 열대 우림의 산림 지역을 개간하기도 한다.</p>\n    <p>학생 A: 팜유는 여러 제품을 만드는 데 이용되므로 계속 사용해야 한다.</p>\n    <p>학생 B: 기름야자를 심으려고 열대 우림을 개간하므로 팜유 사용을 줄여야 한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 팜유 사용에는 이로운 면과 문제가 되는 면이 함께 있다.</p><p>ㄴ. 현대 사회는 과학, 기술, 사회가 상호작용하고 있어 과학 기술을 이용하는 과정에서 이와 같은 쟁점이 발생한다.</p><p>ㄷ. 과학 기술이 발달하면 우리 삶의 모든 면이 나아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 팜유는 바이오 연료, 생활용품, 과자 등에 이용되지만, 기름야자를 심기 위해 열대 우림의 산림 지역을 개간한다. 과학 기술의 발달에는 양면성이 존재한다.</p>\n    <p>ㄴ. (○) 현대 사회는 과학, 기술, 사회가 상호작용하고 있어 과학 기술을 이용하는 과정에서 과학 관련 사회적 쟁점이 발생한다.</p>\n    <p>ㄷ. (×) 과학 기술이 발달하여 우리 삶의 모든 면이 나아진 것만은 아니다. 예상하지 못한 문제가 나타나기도 한다.</p>",
+   "why": "학생 A의 의견만 보고 과학 기술의 이로운 면만 생각한다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 과학 기술을 개발하거나 이용하는 과정의 사례 (가)와 (나)이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 의약품을 개발하는 연구자 A는 임상 실험 참가자에게 실험 내용을 알리고, 참가자가 동의한 실험만 수행하였다.</p>\n    <p>(나) 회사 B는 유전체 분석 기술로 수집한 고객의 유전정보를 고객의 동의 없이 다른 회사에 넘겼다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)는 모두 과학 윤리를 준수한 사례이다.</p><p>ㄴ. (나)로 인해 인권 침해 문제가 발생할 수 있다.</p><p>ㄷ. (가)와 같은 행동은 장기적으로 과학 연구의 신뢰성을 낮춘다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 참가자가 동의한 실험만 수행하였으므로 과학 윤리를 준수한 사례이다. (나)는 유전정보를 무단으로 사용하였으므로 과학 윤리를 준수하지 않은 사례이다.</p>\n    <p>ㄴ. (○) 개인의 유전정보가 무단으로 유출되거나 사용되면 인권 침해 문제가 발생할 수 있다.</p>\n    <p>ㄷ. (×) 과학 윤리를 준수하면 장기적으로 과학 연구의 신뢰성을 높인다.</p>",
+   "why": "과학 윤리를 개발 과정의 일로만 보고, (나)처럼 이용하는 과정의 사례를 과학 윤리와 관계없다고 본다.",
+   "concept": 3
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 유전체 분석 기술 이용에 대한 모둠 (가)와 (나)의 발표 내용을, 자료는 발표를 평가하는 항목 ㉠~㉢을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>모둠</th><th>입장</th><th>근거</th><th>근거의 출처</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>이용을 확대한다.</td><td>질병의 발병 가능성을 예측하여 예방적 대처가 가능하다.</td><td>밝히지 않음</td></tr>\n        <tr><td>(나)</td><td>본인이 동의한 경우에만 이용한다.</td><td>유전정보가 무단으로 사용되면 인권 침해 문제가 발생할 수 있다.</td><td>밝힘</td></tr>\n      </tbody>\n    </table>\n    <p>㉠ 입장과 근거가 논리적인가?</p>\n    <p>㉡ 근거가 과학적으로 타당하며 출처가 명확한가?</p>\n    <p>㉢ 과학 윤리를 고려하여 입장을 제시하였는가?</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 근거는 유전체 분석 기술 이용의 우려되는 점이다.</p><p>ㄴ. 근거의 출처만 비교하면 ㉡에서 (나)가 (가)보다 높은 평가를 받는다.</p><p>ㄷ. (나)는 ㉢을 충족한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 발병 가능성을 예측하여 예방적 대처가 가능한 것은 유전체 분석 기술 이용의 이로운 점이다.</p>\n    <p>ㄴ. (○) (가)는 근거의 출처를 밝히지 않았고, (나)는 밝혔다. 출처가 명확한 쪽은 (나)이다.</p>\n    <p>ㄷ. (○) (나)는 유전정보의 무단 사용에 따른 인권 침해 문제를 근거로 들어 본인이 동의한 경우에만 이용하자고 하였으므로 과학 윤리를 고려하여 입장을 제시하였다.</p>",
+   "why": "㉡에서 근거의 내용만 보고 출처를 밝혔는지는 확인하지 않는다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "다음은 신재생 에너지 사용에 대한 두 입장 (가)와 (나)이고, 그림은 어느 태양광 발전소에서 맑은 날과 흐린 날의 시각에 따른 발전량을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 에너지를 변환하는 과정에서 환경 오염 물질이 매우 적게 배출되므로 주력 에너지원으로 확대해야 한다.</p>\n    <p>(나) 발전 과정에서 주변 환경의 영향을 많이 받아 안정적으로 전기를 생산하기 어려우므로 주력 에너지원으로 적합하지 않다.</p>\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 284 200\" width=\"284\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"10\" y=\"14\" font-size=\"11\" fill=\"#1c1f26\">발전량(상댓값)</text>\n<path d=\"M50 54H260M50 78H260M50 102H260M50 126H260\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M50 24V150H268\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M46 30H50M46 54H50M46 78H50M46 102H50M46 126H50M102.5 150V154M155 150V154M207.5 150V154M260 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n<text x=\"42\" y=\"154\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"42\" y=\"130\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><text x=\"42\" y=\"106\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">40</text><text x=\"42\" y=\"82\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">60</text><text x=\"42\" y=\"58\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">80</text><text x=\"42\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">100</text>\n<text x=\"50\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text><text x=\"102.5\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">9</text><text x=\"155\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">12</text><text x=\"207.5\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">15</text><text x=\"260\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">18</text>\n<text x=\"155\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">시각(시)</text>\n<path d=\"M50 150L102.5 90L155 54L207.5 90L260 150\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M50 150L102.5 138L155 126L207.5 138L260 150\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path>\n<circle cx=\"102.5\" cy=\"90\" r=\"2.6\" fill=\"#d93a3a\"></circle><circle cx=\"155\" cy=\"54\" r=\"2.6\" fill=\"#d93a3a\"></circle><circle cx=\"207.5\" cy=\"90\" r=\"2.6\" fill=\"#d93a3a\"></circle>\n<circle cx=\"102.5\" cy=\"138\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"155\" cy=\"126\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"207.5\" cy=\"138\" r=\"2.6\" fill=\"#2f5fd0\"></circle>\n<text x=\"155\" y=\"44\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">맑은 날</text>\n<text x=\"155\" y=\"117\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">흐린 날</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 그림은 (나)의 근거 자료로 쓸 수 있다.</p><p>ㄴ. 그림으로부터 태양광 발전 과정에서 환경 오염 물질이 매우 적게 배출됨을 알 수 있다.</p><p>ㄷ. 이 발전소는 날씨와 관계없이 12시에 같은 양의 전기를 생산한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 12시의 발전량은 맑은 날 80, 흐린 날 20이다. 같은 시각에도 날씨에 따라 발전량이 달라지므로, 주변 환경의 영향을 많이 받아 안정적으로 전기를 생산하기 어렵다는 (나)의 근거 자료가 된다.</p>\n    <p>ㄴ. (×) 그림은 시각에 따른 발전량만 나타낸다. 환경 오염 물질의 배출량은 이 그림으로 알 수 없다.</p>\n    <p>ㄷ. (×) 12시의 발전량은 맑은 날 80, 흐린 날 20으로 서로 다르다.</p>",
+   "why": "ㄴ이 교과서에 나오는 옳은 문장이라고 해서, 주어진 그림에서 알 수 있는 내용인지 따지지 않고 고른다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 유전체 분석 기술을 이용하는 사례 A와 B를, 자료는 어느 모둠이 세운 유전체 분석 기술 이용 원칙 ㉠을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>사례</th><th>내용</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>암 환자의 유전적 특성을 분석하여 그 환자에게 적합한 항암 치료를 한다.</td></tr>\n        <tr><td>B</td><td>회사가 특정 유전자를 가진 직원의 의료비와 보상금을 줄인다.</td></tr>\n      </tbody>\n    </table>\n    <p>㉠ 회사는 직원의 유전정보를 본인의 동의 없이 수집하거나 사용하지 않는다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 개인 맞춤형 의료 서비스에 해당한다.</p><p>ㄴ. A와 B로부터 과학 기술의 발달에는 양면성이 존재함을 알 수 있다.</p><p>ㄷ. ㉠은 B와 같은 문제를 줄이기 위해 과학 윤리를 고려하여 세운 원칙이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 암 환자의 개인별 유전적 특성을 분석하여 개인에게 적합한 항암 치료를 하는 것은 개인 맞춤형 의료 서비스의 예이다.</p>\n    <p>ㄴ. (○) A는 유전체 분석 기술 이용의 이로운 점, B는 우려되는 점이다. 같은 기술에 두 면이 함께 있다.</p>\n    <p>ㄷ. (○) ㉠은 유전정보가 무단으로 수집·사용되어 B와 같은 문제가 생기는 것을 줄이려는 원칙으로, 과학 윤리를 고려한 것이다.</p>",
+   "why": "A와 B를 서로 다른 기술의 사례로 보고 ㄴ을 지운다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 현대 사회에서 과학, 기술, 사회의 관계를 나타낸 것이다. ⓐ는 과학 기술을 이용하는 과정에서 발생하며, 사회 구성원마다 입장이 다른 문제이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 178\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x31_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"118\" y=\"6\" width=\"64\" height=\"32\" rx=\"16\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><text x=\"150\" y=\"27\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#1c1f26\">과학</text><rect x=\"14\" y=\"134\" width=\"64\" height=\"32\" rx=\"16\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><text x=\"46\" y=\"155\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#1c1f26\">기술</text><rect x=\"222\" y=\"134\" width=\"64\" height=\"32\" rx=\"16\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><text x=\"254\" y=\"155\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#1c1f26\">사회</text><path d=\"M128 42L62 130\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x31_11)\" marker-end=\"url(#x31_11)\"></path><path d=\"M172 42L238 130\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x31_11)\" marker-end=\"url(#x31_11)\"></path><path d=\"M82 150H218\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x31_11)\" marker-end=\"url(#x31_11)\"></path><circle cx=\"150\" cy=\"104\" r=\"21\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"150\" y=\"109\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">ⓐ</text><text x=\"76\" y=\"80\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">상호작용</text><text x=\"224\" y=\"80\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">상호작용</text><text x=\"150\" y=\"170\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">상호작용</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 지하철역에 얼굴을 인식하는 카메라를 설치하는 것을 두고 주민들의 의견이 나뉘는 것은 ⓐ의 예이다.</p><p>ㄴ. 과학 기술이 발달하여 생활이 편리해지면 ⓐ는 더 이상 발생하지 않는다.</p><p>ㄷ. ⓐ는 과학 지식만으로 발생하며, 사회와는 관계가 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) ⓐ는 과학 관련 사회적 쟁점(SSI)이다. 얼굴을 인식하는 기술을 이용하는 과정에서 주민들의 입장이 서로 다르므로 ⓐ의 예이다.</p><p>ㄴ. (×) 과학 기술의 발달에는 양면성이 존재한다. 생활이 편리해져도 예상하지 못한 문제가 나타나 쟁점이 발생할 수 있다.</p><p>ㄷ. (×) ⓐ는 과학, 기술, 사회가 상호작용하는 현대 사회에서 과학 기술을 이용하는 과정에서 발생한다.</p>",
+   "why": "과학 기술이 더 발달하면 쟁점이 저절로 사라진다고 생각한다. 새로운 과학 기술을 이용하는 과정에서 새로운 쟁점이 발생하기도 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 어느 지역에서 열대 우림의 넓이와 기름야자를 심은 넓이를 연도별로 나타낸 것이다. 이 지역에서는 팜유를 얻으려고 열대 우림을 개간하여 기름야자를 심었다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 204\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M52 128H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"132.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><path d=\"M52 104H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"108.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">40</text><path d=\"M52 80H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"84.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">60</text><path d=\"M52 56H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"60.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">80</text><path d=\"M52 32H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"36.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">100</text><text x=\"45\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><path d=\"M52 32V152\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"52.0\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2000</text><path d=\"M104.5 32V152\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"104.5\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2005</text><path d=\"M157 32V152\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"157.0\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2010</text><path d=\"M209.5 32V152\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"209.5\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2015</text><path d=\"M262 32V152\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"262.0\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2020</text><path d=\"M52 24V152H278\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M52 32L104.5 44L157 68L209.5 80L262 92\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"52\" cy=\"32\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"104.5\" cy=\"44\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"157\" cy=\"68\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"209.5\" cy=\"80\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"262\" cy=\"92\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><path d=\"M52 140L104.5 128L157 104L209.5 92L262 80\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><circle cx=\"52\" cy=\"140\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"104.5\" cy=\"128\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"157\" cy=\"104\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"209.5\" cy=\"92\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"262\" cy=\"80\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">넓이(상댓값)</text><text x=\"308\" y=\"168\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">(년)</text><path d=\"M44 193H72\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"58\" cy=\"193\" r=\"3.4\" fill=\"#1c1f26\"></circle><text x=\"79\" y=\"197\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">열대 우림</text><path d=\"M166 193H194\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><circle cx=\"180\" cy=\"193\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"201\" y=\"197\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">기름야자를 심은 곳</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 5년마다 비교할 때 열대 우림이 가장 많이 줄어든 기간은 2005년~2010년이다.</p><p>ㄴ. 2015년에는 기름야자를 심은 곳이 열대 우림보다 넓다.</p><p>ㄷ. 이 자료는 팜유 사용을 줄여야 한다는 입장의 근거로 쓸 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 열대 우림은 100 → 90 → 70 → 60 → 50으로 줄었다. 2005년~2010년에 20만큼, 나머지 기간에는 10만큼씩 줄었다.</p><p>ㄴ. (×) 2015년에 기름야자를 심은 곳은 50, 열대 우림은 60이다. 기름야자를 심은 곳이 더 넓은 해는 2020년이다.</p><p>ㄷ. (○) 팜유를 얻으려고 기름야자를 심는 동안 열대 우림이 줄었으므로 팜유 사용을 줄여야 한다는 입장의 근거가 된다.</p>",
+   "why": "두 선이 만나는 때를 정확히 읽지 않고 2015년에 이미 순서가 바뀌었다고 본다. 두 값은 2015년과 2020년 사이에 같아진다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": true,
+   "stem": "다음은 어느 지역에서 유전자변형 농산물의 사용을 두고 토론하기 위해 준비한 자료이다. Q는 유전자변형 농산물이고, P는 유전자변형 농산물이 아니다.",
+   "body": "<div class=\"box\"><p>○ 이 지역의 농지 넓이는 100이고, 한 해 동안 필요한 농산물의 양은 5000이다.</p><table><thead><tr><th>농산물</th><th>P</th><th>Q</th></tr></thead><tbody><tr><td>농지 넓이 1에서 한 해 동안 얻는 양</td><td>40</td><td>60</td></tr></tbody></table><p>○ Q의 부작용을 검증하는 항목 20개 중 12개의 검증이 끝났다.</p><p>(단, 농지에는 P와 Q만 심고, 값은 모두 상댓값이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 농지 전체에 P만 심으면 얻는 양이 필요한 양보다 1000만큼 적다.</p><p>ㄴ. 필요한 양을 모두 얻으려면 농지의 절반 이상에 Q를 심어야 한다.</p><p>ㄷ. Q의 부작용 검증 자료는 유전자변형 농산물의 사용을 제한해야 한다는 입장의 근거로 쓸 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) P만 심으면 40 × 100 = 4000을 얻으므로 5000보다 1000만큼 적다.</p><p>ㄴ. (○) 농지 넓이 1에 P 대신 Q를 심을 때마다 얻는 양이 20씩 늘어난다. 모자란 1000을 채우려면 1000 ÷ 20 = 50 이상의 넓이에 Q를 심어야 한다.</p><p>ㄷ. (○) 아직 검증이 끝나지 않은 항목이 8개 있다. 이는 부작용을 충분히 검증하지 못했으므로 사용을 제한해야 한다는 입장의 근거가 된다.</p>",
+   "why": "Q만 심을 때 얻는 양인 6000만 계산하고 P와 Q를 나누어 심는 경우를 생각하지 않는다. 모자란 양을 P 대신 Q를 심을 때 늘어나는 양으로 나누어 구한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 우주 개발에 대한 토론을 하기 전과 한 뒤에 학생 30명의 입장을 조사한 결과이다. 입장 A는 ‘우주 개발을 확대해야 한다.’이고, 입장 B는 ‘우주 개발은 시기상조이다.’이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>토론 뒤 A</th><th>토론 뒤 B</th></tr></thead><tbody><tr><td>토론 전 A</td><td>12명</td><td>6명</td></tr><tr><td>토론 전 B</td><td>4명</td><td>8명</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A인 학생 수는 토론 전보다 토론 뒤에 많다.</p><p>ㄴ. 토론을 하면서 입장을 바꾼 학생은 2명이다.</p><p>ㄷ. ‘지구에는 심해와 같이 자원 개발이 가능한 장소가 남아 있다.’는 B의 근거로 알맞다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) A인 학생은 토론 전 12 + 6 = 18명, 토론 뒤 12 + 4 = 16명이다.</p><p>ㄴ. (×) A에서 B로 바꾼 학생이 6명, B에서 A로 바꾼 학생이 4명이므로 모두 10명이다.</p><p>ㄷ. (○) 지구에 자원 개발이 가능한 장소가 남아 있으므로 우주 개발은 아직 이르다는 입장의 근거이다.</p>",
+   "why": "A인 학생 수가 18명에서 16명으로 줄었으므로 2명만 입장을 바꾸었다고 생각한다. 양쪽에서 서로 바꾼 학생을 각각 세어 더해야 한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 어느 풍력 발전소에서 1월부터 6월까지 월별로 생산한 전기의 양을 나타낸 것이다. 이 발전소의 전기를 사용하는 마을에서는 매달 60만큼의 전기가 필요하다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 190\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M46 140H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><path d=\"M46 128H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"39\" y=\"132.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><path d=\"M46 116H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><path d=\"M46 104H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"39\" y=\"108.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">40</text><path d=\"M46 92H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><path d=\"M46 80H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"39\" y=\"84.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">60</text><path d=\"M46 68H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><path d=\"M46 56H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"39\" y=\"60.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">80</text><path d=\"M46 44H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><path d=\"M46 32H272\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"39\" y=\"36.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">100</text><text x=\"39\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><rect x=\"57\" y=\"44\" width=\"22\" height=\"108\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"68\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><rect x=\"93\" y=\"68\" width=\"22\" height=\"84\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"104\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><rect x=\"129\" y=\"104\" width=\"22\" height=\"48\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"140\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><rect x=\"165\" y=\"116\" width=\"22\" height=\"36\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"176\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><rect x=\"201\" y=\"92\" width=\"22\" height=\"60\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"212\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text><rect x=\"237\" y=\"56\" width=\"22\" height=\"96\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"248\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text><path d=\"M46 24V152H276\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M46 80H272\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-dasharray=\"6 3\" fill=\"none\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전기의 양(상댓값)</text><text x=\"276\" y=\"186\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시기(월)</text><text x=\"277\" y=\"78.0\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">필요한</text><text x=\"277\" y=\"93.0\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">양</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 필요한 양보다 적은 양의 전기를 생산한 달은 2개월이다.</p><p>ㄴ. 6개월 동안 생산한 양의 합은 필요한 양의 합과 같다.</p><p>ㄷ. 이 발전소는 매달 필요한 만큼의 전기를 생산하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 60보다 적게 생산한 달은 3월(40), 4월(30), 5월(50)로 3개월이다.</p><p>ㄴ. (○) 생산한 양의 합은 90 + 70 + 40 + 30 + 50 + 80 = 360, 필요한 양의 합은 60 × 6 = 360이다.</p><p>ㄷ. (×) 합은 같지만 3월~5월에는 생산한 양이 필요한 양보다 적다. 신재생 에너지는 발전 과정에서 주변 환경의 영향을 많이 받아 안정적으로 전기를 생산하기 어렵다.</p>",
+   "why": "6개월 동안의 합이 같으므로 매달 필요한 전기를 얻었다고 생각한다. 안정적으로 생산하였는지는 달마다 비교해야 한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "표는 의약품을 개발하는 연구 A~C의 임상 실험에 대한 기록이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>연구</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>참가를 신청한 사람 수(명)</td><td>40</td><td>50</td><td>30</td></tr><tr><td>신청한 사람 중 실험에 동의한 사람 수(명)</td><td>36</td><td>45</td><td>30</td></tr><tr><td>실험을 수행한 사람 수(명)</td><td>36</td><td>50</td><td>30</td></tr></tbody></table><p>(단, 실험은 참가를 신청한 사람에게만 수행하였고, 실험에 동의한 사람에게는 모두 실험을 수행하였다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A~C 중 동의하지 않은 사람에게 실험을 수행한 연구는 B뿐이다.</p><p>ㄴ. A는 신청한 사람 중 일부에게 실험을 수행하지 않았으므로 과학 윤리를 준수하지 않았다.</p><p>ㄷ. B와 같은 방식의 연구가 늘어나면 과학 연구의 신뢰성이 높아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) B에서는 동의한 사람이 45명인데 50명에게 실험을 수행하였으므로 동의하지 않은 5명에게도 실험을 수행하였다. A와 C에서는 두 값이 같다.</p><p>ㄴ. (×) A에서 실험을 수행하지 않은 4명은 동의하지 않은 사람이다. 동의하지 않은 실험을 수행하지 않는 것은 과학 윤리를 준수한 것이다.</p><p>ㄷ. (×) 과학 윤리를 준수할 때 장기적으로 과학 연구의 신뢰성이 높아진다. B는 과학 윤리를 준수하지 않았다.</p>",
+   "why": "참가를 신청하면 실험에 동의한 것과 같다고 생각한다. 신청한 사람이라도 동의하지 않은 실험은 수행하지 않아야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 과학 기술을 개발하거나 이용하는 사례 (가)~(다)와, 사례를 두 기준에 따라 나누는 표이다.",
+   "body": "<div class=\"box\"><p>(가) 새로운 의약품을 개발하는 연구팀이 임상 실험에서 참가자가 동의한 실험만 수행하였다.</p><p>(나) 새로운 의약품을 개발하는 연구팀이 동물 실험 과정에서 생명 윤리에 위배되는 행동을 하였다.</p><p>(다) 어느 회사가 유전체 분석 기술로 얻은 고객의 유전정보를 고객의 동의 없이 광고에 이용하였다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 304 136\" width=\"304\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"2\" y=\"4\" width=\"100\" height=\"34\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"52.0\" y=\"25.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">과학 윤리</text><rect x=\"102\" y=\"4\" width=\"100\" height=\"34\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"152.0\" y=\"25.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">개발하는 과정</text><rect x=\"202\" y=\"4\" width=\"100\" height=\"34\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"252.0\" y=\"25.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">이용하는 과정</text><rect x=\"2\" y=\"38\" width=\"100\" height=\"46\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"52.0\" y=\"65.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">준수함</text><rect x=\"2\" y=\"84\" width=\"100\" height=\"46\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"52.0\" y=\"111.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">준수하지 않음</text><rect x=\"102\" y=\"38\" width=\"100\" height=\"46\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"152\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><rect x=\"202\" y=\"38\" width=\"100\" height=\"46\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"252\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><rect x=\"102\" y=\"84\" width=\"100\" height=\"46\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"152\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text><rect x=\"202\" y=\"84\" width=\"100\" height=\"46\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"252\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉣</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 ㉠에 해당한다.</p><p>ㄴ. (나)는 ㉢에, (다)는 ㉣에 해당한다.</p><p>ㄷ. ㉡에 해당하는 사례가 늘어나려면 과학자가 아닌 사람들도 과학 윤리에 관심을 가져야 한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 의약품을 개발하는 과정에서 참가자가 동의한 실험만 수행하였으므로 과학 윤리를 준수한 사례이다.</p><p>ㄴ. (○) (나)는 의약품을 개발하는 과정에서, (다)는 유전체 분석 기술을 이용하는 과정에서 과학 윤리를 준수하지 않은 사례이다.</p><p>ㄷ. (○) 과학 기술은 과학자가 아닌 사람들도 이용한다. 다양한 분야의 사람들이 과학 윤리에 관심을 가지고 준수하도록 노력해야 한다.</p>",
+   "why": "과학 윤리는 과학 기술을 개발하는 과정에서만 필요하다고 생각한다. 개발된 과학 기술을 이용하는 과정에서도 준수해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 어느 보험 회사가 유전정보를 이용하기 전과 후에 세 사람에게 정한 한 달 보험료를 나타낸 것이다. 세 사람은 모두 질병 X에 걸리지 않았고, 유전정보로 예측한 X의 발병 가능성만 서로 다르다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>사람</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead><tbody><tr><td>X의 발병 가능성(예측)</td><td>높음</td><td>보통</td><td>낮음</td></tr><tr><td>유전정보를 이용하기 전 보험료(만 원)</td><td>10</td><td>10</td><td>10</td></tr><tr><td>유전정보를 이용한 후 보험료(만 원)</td><td>18</td><td>10</td><td>7</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 보험료가 오른 까닭은 (가)가 X에 걸렸기 때문이다.</p><p>ㄴ. 세 사람의 보험료의 합은 유전정보를 이용한 후가 이용하기 전보다 5만 원 많다.</p><p>ㄷ. (가)의 사례는 유전체 분석 기술 이용의 우려되는 점에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) (가)는 X에 걸리지 않았다. 발병 가능성이 높을 것으로 예측되었다는 까닭만으로 보험료가 올랐다.</p><p>ㄴ. (○) 이용하기 전에는 10 + 10 + 10 = 30만 원, 이용한 후에는 18 + 10 + 7 = 35만 원이다.</p><p>ㄷ. (○) 보험 회사가 개인별 유전정보를 근거로 보험료를 높이거나 보험 가입을 거절할 수 있다는 것은 유전체 분석 기술 이용의 우려되는 점이다.</p>",
+   "why": "발병 가능성이 높다는 것을 이미 질병에 걸린 것으로 생각한다. 유전체 분석은 발병 가능성을 예측하는 것이며, 질병에 걸렸다는 뜻이 아니다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "그림은 어느 모둠이 유전체 분석 기술의 이용 방법에 대한 대안 P~R를 세 측면에서 각각 평가한 점수를 나타낸 것이다. 점수가 높을수록 그 측면에서 좋은 평가를 받은 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 306 200\" width=\"306\" xmlns=\"http://www.w3.org/2000/svg\"><defs><pattern id=\"h31_19\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"6\" height=\"6\" fill=\"#c9daff\"></rect><path d=\"M0 0V6\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path></pattern></defs><path d=\"M40 124H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"33\" y=\"128\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">1</text><path d=\"M40 102H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"33\" y=\"106\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2</text><path d=\"M40 80H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"33\" y=\"84\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">3</text><path d=\"M40 58H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"33\" y=\"62\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">4</text><path d=\"M40 36H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"33\" y=\"40\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">5</text><text x=\"33\" y=\"150\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><rect x=\"56\" y=\"36\" width=\"18\" height=\"110\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"74\" y=\"58\" width=\"18\" height=\"88\" fill=\"url(#h31_19)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"92\" y=\"124\" width=\"18\" height=\"22\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"136\" y=\"80\" width=\"18\" height=\"66\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"154\" y=\"58\" width=\"18\" height=\"88\" fill=\"url(#h31_19)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"172\" y=\"80\" width=\"18\" height=\"66\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"216\" y=\"58\" width=\"18\" height=\"88\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"234\" y=\"124\" width=\"18\" height=\"22\" fill=\"url(#h31_19)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"252\" y=\"80\" width=\"18\" height=\"66\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"83\" y=\"163\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"163\" y=\"163\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"243\" y=\"163\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">R</text><path d=\"M40 24V146H290\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">점수(점)</text><rect x=\"14\" y=\"180\" width=\"14\" height=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"34\" y=\"191\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">개인적 측면</text><rect x=\"112\" y=\"180\" width=\"14\" height=\"13\" fill=\"url(#h31_19)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"132\" y=\"191\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">사회적 측면</text><rect x=\"210\" y=\"180\" width=\"14\" height=\"13\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"230\" y=\"191\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">윤리적 측면</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 세 측면의 점수의 합은 P와 Q가 같다.</p><p>ㄴ. 세 측면의 점수가 모두 2점 이상인 대안만 고르기로 하면 Q를 고르게 된다.</p><p>ㄷ. 개인적 측면만 고려하여 점수가 가장 높은 대안을 고르기로 하면 R를 고르게 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) P는 5 + 4 + 1 = 10점, Q는 3 + 4 + 3 = 10점이다. R는 4 + 1 + 3 = 8점이다.</p><p>ㄴ. (○) P는 윤리적 측면이 1점, R는 사회적 측면이 1점이므로 조건을 만족하는 대안은 Q뿐이다.</p><p>ㄷ. (×) 개인적 측면의 점수는 P가 5점으로 가장 높다. 한 측면만 고려하면 다른 측면의 문제를 놓칠 수 있으므로 다양한 관점을 고려하여 의사결정을 해야 한다.</p>",
+   "why": "점수의 합이 같으면 어느 대안을 골라도 같다고 생각한다. 합이 같아도 P는 윤리적 측면에서 낮은 평가를 받았으므로 측면별 점수를 함께 살펴야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "다음은 유전자변형 농산물 사용에 대한 두 학생의 토론이다. ㉠~㉤에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "<div class=\"box\"><p>학생 A: 나는 ㉠ <u>유전자변형 농산물의 생산 비율을 늘려야 한다</u>고 생각해. ㉡ <u>식량 부족 문제를 해결하는 데 도움이 되기 때문이야.</u></p><p>학생 B: 나는 사용을 제한해야 한다고 생각해. ㉢ <u>부작용을 충분히 검증하지 못했기 때문이야.</u></p><p>학생 A: ㉣ <u>너는 나와 입장이 다르니까 네가 말한 근거는 더 들을 필요가 없어.</u></p><p>학생 B: ㉤ <u>우리가 말한 근거가 과학적으로 타당한지, 출처가 명확한지 함께 확인해 보자.</u></p></div>",
+   "choices": [
+    "㉠은 학생 A의 입장이다.",
+    "㉡은 ㉠을 뒷받침하는 근거이다.",
+    "㉢은 ㉠과 다른 입장을 뒷받침하는 근거이다.",
+    "㉣은 상대방의 입장과 근거 사이의 논리성을 검토하는 태도이다.",
+    "㉤은 입장의 타당성을 평가하려는 태도이다."
+   ],
+   "answer": 4,
+   "solution": "<p>④ ㉣은 입장이 다르다는 까닭만으로 상대방의 의견을 듣지 않으려는 태도이다. 상대방의 입장과 근거 사이의 논리성과 타당성을 검토하면서 의견을 경청해야 한다.</p><p>①, ② 학생 A는 생산 비율을 늘려야 한다는 입장(㉠)과 그 근거(㉡)를 말하였다.</p><p>③ ㉢은 사용을 제한해야 한다는 학생 B의 입장을 뒷받침하는 근거이다.</p><p>⑤ 근거가 과학적으로 타당하며 출처가 명확한지는 입장의 타당성을 평가하는 항목이다.</p>",
+   "why": "입장과 근거를 구별하지 못한다. 무엇을 해야 한다는 주장이 입장이고, 그렇게 생각하는 까닭이 근거이다.",
+   "concept": 3,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시에 끝낸다. 양면성과 과학 관련 사회적 쟁점 10분, 쟁점 사례 3개 10분, 과학 윤리와 유전체 분석 기술 15분, 문제 풀이 15분. 남는 차시는 대단원 마무리(138~139쪽)에 쓴다.</li>\n    <li><b>설명 순서</b> 과학 기술 발달의 양면성 → 과학 관련 사회적 쟁점의 뜻 → 사례 3개(입장과 근거) → 과학 윤리(동물 실험, 임상 실험) → 유전체 분석 기술의 이로운 점과 우려되는 점 → 쟁점을 해결할 때의 태도.</li>\n    <li><b>판서</b> 쟁점 사례 표(쟁점 / 확대 입장 / 제한 입장), 유전체 분석 기술의 이로운 점·우려되는 점 2칸 표.</li>\n    <li><b>2015 개정과 달라진 점</b> 2022 개정에서 새로 생긴 단원이라 예전 필기가 없다. 신재생 에너지는 여기서 발전 원리가 아니라 찬반 근거(환경 오염 물질 배출이 매우 적음 / 안정적인 전기 생산이 어려움)만 묻는다. 유전자변형 농산물도 만드는 방법은 다루지 않고 입장과 근거만 다룬다.</li>\n    <li><b>수능 포인트</b> ① 쟁점별 입장과 근거의 짝. ② 과학 윤리는 개발과 이용 과정 모두에서, 과학자뿐 아니라 다양한 분야의 사람들이 준수한다. ③ 과학 윤리를 준수하면 과학 연구의 신뢰성이 높아진다. ④ 유전체 분석 기술의 이로운 점과 우려되는 점의 구분. ⑤ 쟁점 해결에서는 다양한 관점(개인적·사회적·윤리적 측면)을 고려한다.</li>\n    <li><b>확인 필요</b> 쟁점 사례 표의 \"확대하자는 입장 / 제한하자는 입장\"이라는 칸 이름은 교과서에 없고 정리하려고 붙인 것이다(교과서는 말풍선 두 개로만 제시). 137쪽 중단원 마무리와 138쪽 대단원 정리는 본문과 같은 내용이라 따로 넣지 않았다. 139쪽 바이오 플라스틱 문항은 조사 활동이라 넣지 않았다. 06~10번의 문제용 설정: 06번 학생 A·B의 의견, 07번 연구자 A·회사 B 사례, 08번 모둠 발표 표, 10번 이용 원칙 ㉠은 교과서 문장을 바탕으로 새로 만든 것이다. 09번 그래프의 발전량(상댓값. 12시 맑은 날 80·흐린 날 20, 9시·15시 맑은 날 50·흐린 날 10, 6시·18시 0)은 문제용으로 만든 수치이고 교과서에는 없다.</li>\n  </ul>"
+}

@@ -1,0 +1,518 @@
+{
+ "id": "L17",
+ "book": "통합과학2",
+ "unit": "Ⅰ. 변화와 다양성",
+ "chapter": "1. 지구 환경 변화와 생물다양성",
+ "no": "01",
+ "title": "지구 환경 변화",
+ "pages": "비상 통합과학2 16~21쪽",
+ "code": "[10통과2-01-01]",
+ "goals": [
+  "지질 시대를 통해 지구 환경이 끊임없이 변화해 왔음을 설명할 수 있다.",
+  "지구 환경 변화가 생물다양성에 미치는 영향을 추론할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 화석",
+   "html": "<ul>\n    <li><b>화석</b>: 과거에 살았던 생물의 <span class=\"blank\">유해</span>나 <span class=\"blank\">흔적</span>이 지층에 남아 있는 것.</li>\n    <li>일반적으로 생물의 뼈나 껍질 같은 단단한 부분이 남아 만들어진다. 공룡이나 새의 발자국, 생물이 뚫은 구멍, 알, 배설물도 화석이 될 수 있다.</li>\n    <li>화석으로 알 수 있는 것: 과거에 살았던 생물의 구조와 특징, 생물의 <span class=\"blank\">진화 과정</span>, 생물이 살았던 당시의 <span class=\"blank\">지구 환경</span>.</li>\n  </ul>\n  <table>\n    <thead><tr><th>화석</th><th>알 수 있는 과거의 환경</th></tr></thead>\n    <tbody>\n      <tr><td>삼엽충 화석</td><td>퇴적 환경이나 생김새 등으로 볼 때 삼엽충은 바다에 살았다.</td></tr>\n      <tr><td>산호 화석</td><td>현재 산호의 서식 환경으로 볼 때 화석이 나온 지역은 과거에 수온이 높고 수심이 얕은 바다였다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L17_trilobite.jpg\" alt=\"\"><figcaption>삼엽충 화석</figcaption></figure>\n    <figure><img src=\"content/photos/L17_coral_fossil.jpg\" alt=\"\"><figcaption>산호 화석</figcaption></figure>\n    <figure><img src=\"content/photos/L17_footprint.jpg\" alt=\"\"><figcaption>공룡 발자국 화석</figcaption></figure>\n  </div>\n  <div class=\"warn\">발자국·알·배설물처럼 생물의 몸이 아닌 흔적도 화석이다.</div>",
+   "blanks": [
+    "유해",
+    "흔적",
+    "진화 과정",
+    "지구 환경"
+   ]
+  },
+  {
+   "title": "2. 지질 시대",
+   "html": "<ul>\n    <li><b>지질 시대</b>: 지구가 탄생한 후부터 <span class=\"blank\">현재</span>까지 지질학적 활동이 일어나고 있는 시대.</li>\n    <li>구분: <span class=\"blank\">선캄브리아시대</span> → 고생대 → 중생대 → 신생대.</li>\n    <li>선캄브리아시대가 지질 시대의 대부분을 차지한다.</li>\n    <li>선캄브리아시대 이후에는 생물이 번성하여 화석이 많이 발견된다. 화석에 나타나는 <span class=\"blank\">생물계의 큰 변화</span>를 기준으로 고생대, 중생대, 신생대로 구분한다.</li>\n    <li>선캄브리아시대는 화석이 거의 발견되지 않는 시대, 곧 캄브리아기(고생대의 시작) 이전의 시대라는 뜻이다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 140\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><lineargradient id=\"gL17_1a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\"0.55\"></stop><stop offset=\"0.5\" stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\"1\" stop-color=\"#1c1f26\" stop-opacity=\"0.08\"></stop></lineargradient><lineargradient id=\"gL17_1b\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#e3e7ef\"></stop><stop offset=\"1\" stop-color=\"#cdd3e0\"></stop></lineargradient></defs>\n      <path d=\"M32 40H300V90H32a8 8 0 0 1 -8 -8V48a8 8 0 0 1 8 -8z\" fill=\"url(#gL17_1b)\"></path>\n      <rect x=\"300\" y=\"40\" width=\"144\" height=\"50\" class=\"f-tint\"></rect>\n      <rect x=\"444\" y=\"40\" width=\"92\" height=\"50\" class=\"f-mid\"></rect>\n      <path d=\"M536 40H568a8 8 0 0 1 8 8V82a8 8 0 0 1 -8 8H536z\" class=\"f-ac\"></path>\n      <rect x=\"24\" y=\"40\" width=\"552\" height=\"50\" rx=\"8\" fill=\"url(#gL17_1a)\"></rect>\n      <path d=\"M64 35C73 48 55 57 64 65.0S55 82 64 95H73C64 82 82 73.0 73 65.0S82 48 73 35z\" fill=\"#fff\"></path>\n      <path d=\"M64 35C73 48 55 57 64 65.0S55 82 64 95M73 35C82 48 64 57 73 65.0S64 82 73 95\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n      <rect x=\"24\" y=\"40\" width=\"552\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n      <path d=\"M64.5 39h8M64.5 91h8\" stroke=\"#fff\" stroke-width=\"3.4\"></path>\n      <path d=\"M300 40V90M444 40V90M536 40V90\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path>\n      <text x=\"190\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">선캄브리아시대</text>\n      <text x=\"190\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(88.2 %)</text>\n      <text x=\"372\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">고생대</text>\n      <text x=\"372\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(6.3 %)</text>\n      <text x=\"490\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">중생대</text>\n      <text x=\"490\" y=\"79\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(4.1 %)</text>\n      <text x=\"576\" y=\"20\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">신생대 (1.4 %)</text>\n      <path d=\"M556 25L556 54\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"556\" cy=\"54\" r=\"1.9\" fill=\"#fff\"></circle>\n      <path d=\"M24 90v7\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n      <text x=\"30\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">45.67</text>\n      <path d=\"M300 90v7\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n      <text x=\"300\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">5.39</text>\n      <path d=\"M444 90v7\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n      <text x=\"444\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2.52</text>\n      <path d=\"M536 90v7\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n      <text x=\"536\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">0.66</text>\n      <text x=\"576\" y=\"128\" font-size=\"12\" text-anchor=\"end\" fill=\"#6b7384\">(억 년 전)</text>\n      </svg>\n    <p class=\"cap\">지질 시대의 구분</p>\n  </div>\n  <table>\n    <thead><tr><th>구분</th><th>선캄브리아시대</th><th>고생대</th><th>중생대</th><th>신생대</th></tr></thead>\n    <tbody>\n      <tr><td>시작(억 년 전)</td><td>45.67</td><td>5.39</td><td>2.52</td><td>0.66</td></tr>\n      <tr><td>차지하는 비율</td><td>88.2 %</td><td>6.3 %</td><td>4.1 %</td><td>1.4 %</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">지속 기간: 선캄브리아시대 &gt; 고생대 &gt; 중생대 &gt; 신생대. 고생대는 5.39 − 2.52 = 2.87억 년, 중생대는 2.52 − 0.66 = 1.86억 년이다.</div>",
+   "blanks": [
+    "현재",
+    "선캄브리아시대",
+    "생물계의 큰 변화"
+   ]
+  },
+  {
+   "title": "3. 지질 시대의 지구 환경과 생물",
+   "html": "<ul>\n    <li>지질 시대 동안 지구 환경은 끊임없이 변화해 왔고, 이에 따라 생물도 다양하게 번성하고 진화하였다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>시대</th><th>지구 환경</th><th>생물</th></tr></thead>\n    <tbody>\n      <tr><td>선캄브리아시대</td>\n        <td>강하게 내리쬐는 자외선 때문에 생물이 주로 바다에서 생활하였을 것으로 추정된다.</td>\n        <td>약 35억 년 전 <span class=\"blank\">남세균</span>이 출현하여 바다에 산소를 방출하기 시작하였고, 이후 대기에도 산소가 축적되었다. 말기에 최초의 다세포생물이 출현하였다.</td></tr>\n      <tr><td>고생대</td>\n        <td><span class=\"blank\">오존층</span>이 형성되어 생물에 유해한 자외선이 차단되었다. 말기에 여러 대륙이 모여 초대륙인 <span class=\"blank\">판게아</span>를 이루었다.</td>\n        <td>생물이 육상으로 진출하였다. 바다: 삼엽충, 어류. 육지: 양서류, 대형 곤충, 양치식물. 생물의 종류가 다양해지고 수가 크게 증가하였다.</td></tr>\n      <tr><td>중생대</td>\n        <td>전반적으로 기후가 온난하였다. 판게아가 분리되면서 수륙 분포가 변하였다.</td>\n        <td>바다: <span class=\"blank\">암모나이트</span>. 육지: 공룡, 겉씨식물(은행나무).</td></tr>\n      <tr><td>신생대</td>\n        <td>초기부터 중기까지 대체로 온난하였지만 말기에는 빙하기와 간빙기가 반복되었다. 오늘날과 비슷한 수륙 분포를 이루었다.</td>\n        <td>바다: <span class=\"blank\">화폐석</span>. 육지: 포유류(매머드), 속씨식물(참나무). 말기에 인류의 조상이 출현하였다.</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>남세균: 최초의 광합성 생물. 스트로마톨라이트는 남세균의 점액질에 모래나 진흙 같은 부유물이 달라붙어 만들어진 퇴적 구조이다.</li>\n    <li>고생대 말기: 판게아 형성으로 서식지가 축소되고 기후가 급격히 변화하여 생물의 종과 개체수가 크게 감소하였다.</li>\n    <li>중생대: 고생대 말기의 급격한 환경 변화에서 살아남은 생물이 새로운 환경에서 번성하기 시작하였다.</li>\n    <li>빙하기: 기후가 한랭하여 고위도 지역이나 산악 지대에 빙하가 발달한 시기. 간빙기: 빙하기와 빙하기 사이의 기후가 온난한 시기.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L17_stromatolite.jpg\" alt=\"\"><figcaption>스트로마톨라이트</figcaption></figure>\n    <figure><img src=\"content/photos/L17_ammonite.jpg\" alt=\"\"><figcaption>암모나이트 화석</figcaption></figure>\n    <figure><img src=\"content/photos/L17_mammoth.jpg\" alt=\"\"><figcaption>매머드 화석</figcaption></figure>\n  </div>\n  <div class=\"point\">식물은 양치식물(고생대) → 겉씨식물(중생대) → 속씨식물(신생대), 바다 생물은 삼엽충(고생대) → 암모나이트(중생대) → 화폐석(신생대) 순서로 묻는다.</div>\n  <div class=\"warn\">판게아가 형성된 때는 고생대 말기, 분리된 때는 중생대이다. 오존층이 형성된 때는 고생대이고, 산소를 방출하기 시작한 남세균은 선캄브리아시대에 출현하였다.</div>",
+   "blanks": [
+    "남세균",
+    "오존층",
+    "판게아",
+    "암모나이트",
+    "화폐석"
+   ]
+  },
+  {
+   "title": "4. 대멸종과 생물다양성",
+   "html": "<ul>\n    <li>멸종: 생물이 환경의 변화에 적응하지 못하거나 다른 집단과의 경쟁에서 도태되면 멸종에 이를 수 있다. 예) 중생대에 가장 번성하였던 공룡.</li>\n    <li><b>대멸종</b>: 지구 환경이 갑작스럽게 변화하여 많은 생물이 <span class=\"blank\">짧은 기간</span> 동안 <span class=\"blank\">광범위한 지역</span>에서 멸종하는 것.</li>\n    <li>지질 시대 동안 대멸종은 <span class=\"blank\">다섯</span> 번 일어난 것으로 알려져 있다.</li>\n    <li>대멸종의 원인을 설명하는 가설: 기후 변화설, 해양 무산소설, 화산 폭발설, 소행성 충돌설. 가설은 과학적인 증거가 있는지, 다른 과학적 사실에 어긋나지 않는지, 전 지구적인 환경 변화를 초래하였는지, 생물을 멸종할 만큼 위력적이었는지를 기준으로 평가한다. 주요 원인을 알아내기는 쉽지 않지만 지구 환경의 급격한 변화가 대멸종을 초래하였다는 점은 확실하다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 292\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs><lineargradient id=\"gL17_2a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2f5fd0\" stop-opacity=\"0.26\"></stop><stop offset=\"1\" stop-color=\"#2f5fd0\" stop-opacity=\"0.03\"></stop></lineargradient><lineargradient id=\"gL17_2b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\"0.5\"></stop><stop offset=\"0.6\" stop-color=\"#fff\" stop-opacity=\"0\"></stop></lineargradient></defs>\n      <path d=\"M84 173H560\" stroke=\"#c5cad6\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n      <path d=\"M84 128H560\" stroke=\"#c5cad6\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n      <path d=\"M84 83H560\" stroke=\"#c5cad6\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n      <path d=\"M84 38H560\" stroke=\"#c5cad6\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n      <path d=\"M84 209L111 195.5L138.1 186.5L154.3 188.8L179.2 141.5L187.9 123.5L195.4 141.5L203 119L219.2 121.2L230 114.5L244.1 116.8L251.2 130.2L259.3 123.5L278.7 119L295 123.5L316.6 116.8L330.7 121.2L337.5 175.2L343.6 150.5L352.3 159.5L358.8 146L365.3 168.5L373.9 157.2L386.9 150.5L403.1 152.8L424.8 132.5L441 119L462.6 121.2L478.9 101L489.7 96.5L497.3 78.5L501.7 105.5L508.1 69.5L522.1 60.5L538.4 51.5L560 42.5V218H84z\" fill=\"url(#gL17_2a)\"></path>\n      <path d=\"M79 218h5\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path>\n      <text x=\"74\" y=\"222.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">0</text>\n      <path d=\"M79 173h5\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path>\n      <text x=\"74\" y=\"177.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">2</text>\n      <path d=\"M79 128h5\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path>\n      <text x=\"74\" y=\"132.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">4</text>\n      <path d=\"M79 83h5\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path>\n      <text x=\"74\" y=\"87.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">6</text>\n      <path d=\"M79 38h5\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path>\n      <text x=\"74\" y=\"42.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">8</text>\n      <text x=\"30\" y=\"128\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\" transform=\"rotate(-90 30 128)\">해양 생물 과의 수(×10<tspan dy=\"-4.5\" font-size=\"8.8\">2</tspan><tspan dy=\"4.5\">)</tspan></text>\n      <rect x=\"84\" y=\"218\" width=\"253.5\" height=\"24\" class=\"f-tint\"></rect>\n      <rect x=\"337.5\" y=\"218\" width=\"164.2\" height=\"24\" class=\"f-mid\"></rect>\n      <rect x=\"501.7\" y=\"218\" width=\"58.3\" height=\"24\" class=\"f-ac\"></rect>\n      <rect x=\"84\" y=\"218\" width=\"476\" height=\"24\" fill=\"url(#gL17_2b)\"></rect>\n      <path d=\"M84 242H560V218M337.5 218v24M501.7 218v24\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path>\n      <text x=\"210.7\" y=\"234.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">고생대</text>\n      <text x=\"419.6\" y=\"234.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">중생대</text>\n      <text x=\"530.8\" y=\"234.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">신생대</text>\n      <path d=\"M84 26V218H560\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M84 209L111 195.5L138.1 186.5L154.3 188.8L179.2 141.5L187.9 123.5L195.4 141.5L203 119L219.2 121.2L230 114.5L244.1 116.8L251.2 130.2L259.3 123.5L278.7 119L295 123.5L316.6 116.8L330.7 121.2L337.5 175.2L343.6 150.5L352.3 159.5L358.8 146L365.3 168.5L373.9 157.2L386.9 150.5L403.1 152.8L424.8 132.5L441 119L462.6 121.2L478.9 101L489.7 96.5L497.3 78.5L501.7 105.5L508.1 69.5L522.1 60.5L538.4 51.5L560 42.5\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path>\n      <circle cx=\"195.4\" cy=\"141.5\" r=\"6.4\" fill=\"#d93a3a\" fill-opacity=\"0.2\"></circle><circle cx=\"195.4\" cy=\"141.5\" r=\"3.8\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"207.4\" y=\"167.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">대멸종 1</text>\n      <circle cx=\"251.2\" cy=\"130.2\" r=\"6.4\" fill=\"#d93a3a\" fill-opacity=\"0.2\"></circle><circle cx=\"251.2\" cy=\"130.2\" r=\"3.8\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"265.2\" y=\"152.2\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">대멸종 2</text>\n      <circle cx=\"337.5\" cy=\"175.2\" r=\"6.4\" fill=\"#d93a3a\" fill-opacity=\"0.2\"></circle><circle cx=\"337.5\" cy=\"175.2\" r=\"3.8\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"327.5\" y=\"199.2\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">대멸종 3</text>\n      <circle cx=\"365.3\" cy=\"168.5\" r=\"6.4\" fill=\"#d93a3a\" fill-opacity=\"0.2\"></circle><circle cx=\"365.3\" cy=\"168.5\" r=\"3.8\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"377.3\" y=\"192.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">대멸종 4</text>\n      <circle cx=\"501.7\" cy=\"105.5\" r=\"6.4\" fill=\"#d93a3a\" fill-opacity=\"0.2\"></circle><circle cx=\"501.7\" cy=\"105.5\" r=\"3.8\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"1.2\"></circle>\n      <text x=\"514.7\" y=\"119.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">대멸종 5</text>\n      <path d=\"M84 242v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n      <text x=\"84\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">5.39</text>\n      <path d=\"M337.5 242v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n      <text x=\"337.5\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2.52</text>\n      <path d=\"M501.7 242v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n      <text x=\"501.7\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">0.66</text>\n      <text x=\"560\" y=\"280\" font-size=\"12\" text-anchor=\"end\" fill=\"#6b7384\">시간(억 년 전)</text>\n      </svg>\n    <p class=\"cap\">해양 생물 과의 수 변화와 대멸종</p>\n  </div>\n  <ul>\n    <li>대멸종이 일어난 뒤에는 생물의 수가 줄어들고, 생물의 종이 크게 달라졌다.</li>\n    <li>대멸종에서 살아남아 새로운 환경에 <span class=\"blank\">적응</span>한 생물은 오랜 시간에 걸쳐 다양한 종으로 <span class=\"blank\">진화</span>하였다.</li>\n    <li>이러한 과정이 지질 시대 동안 끊임없이 반복되면서 오늘날의 생물다양성을 형성하였다.</li>\n  </ul>\n  <div class=\"point\">그래프에서 대멸종 직후 과의 수는 급감하지만 이후 다시 증가한다. 대멸종은 생물다양성을 줄이는 사건이면서 새로운 생물이 다양해지는 계기이다.</div>\n  <div class=\"warn\">대멸종은 생물이 조금씩 사라지는 것이 아니다. \"짧은 기간\", \"광범위한 지역\", \"많은 생물\" 세 조건을 모두 갖춘다.</div>",
+   "blanks": [
+    "짧은 기간",
+    "광범위한 지역",
+    "다섯",
+    "적응",
+    "진화"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "공룡 발자국이나 배설물은 생물의 몸이 아니므로 화석이 될 수 없다.",
+   "answer": "×",
+   "explain": "공룡이나 새의 발자국, 생물이 뚫은 구멍, 알, 배설물도 화석이 될 수 있다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "산호 화석이 나온 지역은 과거에 수온이 높고 수심이 얕은 바다였다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "지질 시대 중 가장 긴 시대는 고생대이다.",
+   "answer": "×",
+   "explain": "지질 시대의 대부분을 차지하는 시대는 선캄브리아시대이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "고생대, 중생대, 신생대는 화석에 나타나는 생물계의 큰 변화를 기준으로 구분한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "중생대에는 판게아가 분리되면서 수륙 분포가 변하였다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "대멸종이 일어난 뒤 생물의 종은 대멸종 이전과 달라지지 않았다.",
+   "answer": "×",
+   "explain": "대멸종이 일어난 뒤에는 생물의 수가 줄어들고, 생물의 종이 크게 달라졌다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "약 35억 년 전에 출현하여 바다에 산소를 방출하기 시작한 생물은 (　　　)이다.",
+   "answer": "남세균",
+   "explain": "",
+   "accept": [
+    [
+     "남세균"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "고생대에는 (　　　)이/가 형성되어 생물에 유해한 자외선이 차단되면서 생물이 육상으로 진출할 수 있게 되었다.",
+   "answer": "오존층",
+   "explain": "",
+   "accept": [
+    [
+     "오존층"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "신생대의 바다에서 번성한 생물은 (　　　)이다.",
+   "answer": "화폐석",
+   "explain": "",
+   "accept": [
+    [
+     "화폐석"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "지구 환경이 갑작스럽게 변화하여 많은 생물이 짧은 기간 동안 광범위한 지역에서 멸종하는 것을 (　　　)(이)라고 한다.",
+   "answer": "대멸종",
+   "explain": "",
+   "accept": [
+    [
+     "대멸종"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 어느 지역의 지층에서 발견된 화석 (가)~(다)를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead>\n      <tbody><tr><td>삼엽충 화석</td><td>산호 화석</td><td>공룡 발자국 화석</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 생물은 바다에 살았다.</p><p>ㄴ. (나)가 나온 지역은 과거에 수온이 낮고 수심이 깊은 바다였다.</p><p>ㄷ. (다)는 생물의 유해가 아니므로 과거 생물에 대한 정보를 얻을 수 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 퇴적 환경이나 생김새 등으로 볼 때 삼엽충은 바다에 살았다.</p>\n    <p>ㄴ. (×) 현재 산호의 서식 환경으로 볼 때 수온이 높고 수심이 얕은 바다였다.</p>\n    <p>ㄷ. (×) 발자국도 화석이며, 화석을 조사하면 과거에 살았던 생물의 구조와 특징 등을 알 수 있다.</p>",
+   "why": "뼈나 껍질처럼 몸이 남은 것만 화석이라고 생각한다.",
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 지질 시대 A~D가 시작된 시기를 나타낸 것이다. A~D는 고생대, 선캄브리아시대, 신생대, 중생대를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>지질 시대</th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>\n      <tbody><tr><td>시작된 시기(억 년 전)</td><td>0.66</td><td>2.52</td><td>5.39</td><td>45.67</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. D 시대의 지층에서는 C 시대의 지층보다 화석이 많이 발견된다.</p><p>ㄴ. 지속 기간은 C가 B보다 길다.</p><p>ㄷ. A, B, C는 화석에 나타나는 생물계의 큰 변화를 기준으로 구분한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 신생대, B는 중생대, C는 고생대, D는 선캄브리아시대이다.</p>\n    <p>ㄱ. (×) 선캄브리아시대(D) 이후에 생물이 번성하여 화석이 많이 발견된다. D는 화석이 거의 발견되지 않는 시대이다.</p>\n    <p>ㄴ. (○) C(고생대)는 5.39 − 2.52 = 2.87억 년, B(중생대)는 2.52 − 0.66 = 1.86억 년이다.</p>\n    <p>ㄷ. (○) 고생대, 중생대, 신생대는 화석에 나타나는 생물계의 큰 변화를 기준으로 구분한다.</p>",
+   "why": "가장 긴 시대인 선캄브리아시대에 화석도 가장 많을 것이라고 생각한다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 지질 시대 (가)~(다)에 번성한 생물을 나타낸 것이다. (가)~(다)는 고생대, 중생대, 신생대를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시대</th><th>바다</th><th>육지</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>암모나이트</td><td>공룡, 겉씨식물</td></tr>\n        <tr><td>(나)</td><td>화폐석</td><td>포유류, 속씨식물</td></tr>\n        <tr><td>(다)</td><td>삼엽충, 어류</td><td>양서류, 양치식물</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 오래된 시대부터 나열하면 (다) → (가) → (나)이다.</p><p>ㄴ. (다) 시대에 오존층이 형성되어 생물이 육상으로 진출할 수 있게 되었다.</p><p>ㄷ. (나) 시대 말기에는 빙하기와 간빙기가 반복되었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>(가)는 중생대, (나)는 신생대, (다)는 고생대이다.</p>\n    <p>ㄱ. (○) 고생대(다) → 중생대(가) → 신생대(나) 순이다.</p>\n    <p>ㄴ. (○) 고생대에 오존층이 형성되어 자외선이 차단되면서 생물이 육상으로 진출할 수 있게 되었다.</p>\n    <p>ㄷ. (○) 신생대는 초기부터 중기까지 대체로 온난하였지만 말기에는 빙하기와 간빙기가 반복되었다.</p>",
+   "why": "겉씨식물(중생대)과 속씨식물(신생대)이 번성한 시대를 바꾸어 기억한다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "그림은 지질 시대 동안 해양 생물 과의 수 변화와 대멸종 시기 1~5를 나타낸 것이다. 대멸종 3은 고생대 말기에, 대멸종 5는 중생대 말기에 일어났다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\">\n    <svg viewbox=\"0 0 290 174\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\">\n      <text x=\"4\" y=\"12\" font-size=\"11\" fill=\"#1c1f26\">해양 생물 과의 수(×10<tspan dy=\"-4\" font-size=\"8\">2</tspan><tspan dy=\"4\">)</tspan></text>\n      <line x1=\"36\" y1=\"124\" x2=\"40\" y2=\"124\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n      <text x=\"32\" y=\"128\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">0</text>\n      <line x1=\"36\" y1=\"100\" x2=\"40\" y2=\"100\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n      <text x=\"32\" y=\"104\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">2</text>\n      <line x1=\"36\" y1=\"76\" x2=\"40\" y2=\"76\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n      <text x=\"32\" y=\"80\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">4</text>\n      <line x1=\"36\" y1=\"52\" x2=\"40\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n      <text x=\"32\" y=\"56\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">6</text>\n      <line x1=\"36\" y1=\"28\" x2=\"40\" y2=\"28\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></line>\n      <text x=\"32\" y=\"32\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">8</text>\n      <rect x=\"40\" y=\"124\" width=\"120\" height=\"17\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n      <text x=\"100.0\" y=\"136.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">고생대</text>\n      <rect x=\"160\" y=\"124\" width=\"75\" height=\"17\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n      <text x=\"197.5\" y=\"136.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">중생대</text>\n      <rect x=\"235\" y=\"124\" width=\"40\" height=\"17\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n      <text x=\"255.0\" y=\"136.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">신생대</text>\n      <path d=\"M40 22 L40 124 L275 124\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <polyline points=\"40.0,119.2 52.8,112.0 65.6,107.2 73.3,108.4 85.1,83.2 89.2,73.6 92.8,83.2 96.3,71.2 104.0,72.4 109.1,68.8 115.8,70.0 119.2,77.2 123.0,73.6 132.2,71.2 139.9,73.6 150.1,70.0 156.8,72.4 160.0,101.2 162.8,88.0 166.8,92.8 169.7,85.6 172.7,97.6 176.7,91.6 182.6,88.0 190.0,89.2 199.9,78.4 207.3,71.2 217.2,72.4 224.6,61.6 229.5,59.2 233.0,49.6 235.0,64.0 239.4,44.8 249.0,40.0 260.2,35.2 275.0,30.4\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></polyline>\n      <circle cx=\"92.8\" cy=\"83.2\" r=\"3\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"119.2\" cy=\"77.2\" r=\"3\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"160.0\" cy=\"101.2\" r=\"3\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"172.7\" cy=\"97.6\" r=\"3\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"0.8\"></circle>\n      <circle cx=\"235.0\" cy=\"64.0\" r=\"3\" fill=\"#d93a3a\" stroke=\"#fff\" stroke-width=\"0.8\"></circle>\n      <text x=\"90.8\" y=\"99.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">1</text>\n      <text x=\"121.2\" y=\"93.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">2</text>\n      <text x=\"151.0\" y=\"111.2\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">3</text>\n      <text x=\"182.7\" y=\"109.6\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">4</text>\n      <text x=\"245.0\" y=\"74.0\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">5</text>\n      <text x=\"40\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">5.39</text>\n      <text x=\"160\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">2.52</text>\n      <text x=\"235\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">0.66</text>\n      <text x=\"275\" y=\"169\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">시간(억 년 전)</text>\n      <circle cx=\"52\" cy=\"32\" r=\"3\" fill=\"#d93a3a\"></circle>\n      <text x=\"59\" y=\"36\" font-size=\"11\" text-anchor=\"start\" fill=\"#1c1f26\">대멸종 시기</text>\n    </svg>\n  </div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 대멸종은 중생대보다 고생대에 더 많이 일어났다.</p><p>ㄴ. 대멸종이 일어난 뒤 해양 생물 과의 수는 다시 증가하지 않았다.</p><p>ㄷ. 대멸종 3이 일어난 시기에는 초대륙이 형성되어 생물의 서식지가 축소되었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 고생대에는 대멸종 1, 2, 3으로 3번, 중생대에는 대멸종 4, 5로 2번 일어났다.</p>\n    <p>ㄴ. (×) 그래프에서 대멸종 직후 급감한 과의 수는 이후 다시 증가한다. 살아남은 생물이 새로운 환경에 적응하여 다양한 종으로 진화하였다.</p>\n    <p>ㄷ. (○) 대멸종 3은 2.52억 년 전인 고생대 말기에 일어났다. 고생대 말기에는 판게아가 형성되어 서식지가 축소되고 기후가 급격히 변화하였다.</p>",
+   "why": "판게아가 형성된 시기를 중생대로 착각하여 ㄷ을 틀렸다고 판단한다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "표는 지질 시대 A~D의 지구 환경을 나타낸 것이다. A~D는 선캄브리아시대, 고생대, 중생대, 신생대를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시대</th><th>지구 환경</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>말기에 여러 대륙이 모여 판게아를 이루었다.</td></tr>\n        <tr><td>B</td><td>강하게 내리쬐는 자외선 때문에 생물이 주로 바다에서 생활하였다.</td></tr>\n        <tr><td>C</td><td>대륙의 이동과 분리가 진행되어 오늘날과 비슷한 수륙 분포를 이루었다.</td></tr>\n        <tr><td>D</td><td>전반적으로 기후가 온난하였고, 판게아가 분리되었다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것은?</p>",
+   "choices": [
+    "A 시대의 육지에는 공룡과 겉씨식물이 번성하였다.",
+    "B 시대에 남세균이 출현하여 바다에 산소를 방출하기 시작하였다.",
+    "C 시대의 바다에는 암모나이트가 번성하였다.",
+    "D 시대 말기에 인류의 조상이 출현하였다.",
+    "최초의 다세포생물은 A 시대 말기에 출현하였다."
+   ],
+   "answer": 2,
+   "solution": "<p>A는 고생대, B는 선캄브리아시대, C는 신생대, D는 중생대이다.</p>\n    <p>① (×) 공룡과 겉씨식물은 중생대(D)에 번성하였다.</p>\n    <p>② (○) 선캄브리아시대인 약 35억 년 전 남세균이 출현하여 바다에 산소를 방출하기 시작하였다.</p>\n    <p>③ (×) 신생대(C)의 바다에는 화폐석이 번성하였다. 암모나이트는 중생대(D)이다.</p>\n    <p>④ (×) 인류의 조상은 신생대(C) 말기에 출현하였다.</p>\n    <p>⑤ (×) 최초의 다세포생물은 선캄브리아시대(B) 말기에 출현하였다.</p>",
+   "why": "판게아의 형성(고생대 말기)과 분리(중생대)를 구분하지 못해 A와 D를 바꾼다.",
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 어느 지역의 지층 (가)~(다)와 각 지층에서 발견된 화석을 나타낸 것이다. 각 지층에서는 그 지층이 퇴적된 지질 시대에 번성한 생물의 화석이 발견되었다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 124\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"30\" y=\"10\" width=\"180\" height=\"34\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"30\" y=\"44\" width=\"180\" height=\"34\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"30\" y=\"78\" width=\"180\" height=\"34\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <text x=\"120\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">화폐석 화석</text>\n      <text x=\"120\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">암모나이트 화석</text>\n      <text x=\"120\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">삼엽충 화석</text>\n      <text x=\"234\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(다)</text>\n      <text x=\"234\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text>\n      <text x=\"234\" y=\"99\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text>\n    </svg>\n  </div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 퇴적될 당시 이 지역은 육지였다.</p><p>ㄴ. (나)가 퇴적된 지질 시대에 판게아가 분리되었다.</p><p>ㄷ. (가)~(다) 중 지속 기간이 가장 긴 지질 시대에 퇴적된 지층은 (가)이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>삼엽충은 고생대, 암모나이트는 중생대, 화폐석은 신생대에 번성하였다. (가)는 고생대, (나)는 중생대, (다)는 신생대의 지층이다.</p>\n    <p>ㄱ. (×) 삼엽충은 바다에 살았으므로 (가)가 퇴적될 당시 이 지역은 바다였다.</p>\n    <p>ㄴ. (○) 중생대에는 판게아가 분리되면서 수륙 분포가 변하였다.</p>\n    <p>ㄷ. (○) 지속 기간은 고생대(2.87억 년) &gt; 중생대(1.86억 년) &gt; 신생대(0.66억 년)이다.</p>",
+   "why": "지금 육지에서 발견된 지층이므로 퇴적될 때에도 육지였다고 생각한다. 화석 속 생물이 살던 곳으로 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 지질 시대에 일어난 사건 (가)~(라)를 시간 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 남세균이 출현하여 바다에 산소를 방출하기 시작하였다.</p>\n    <p>(나) 최초의 다세포생물이 출현하였다.</p>\n    <p>(다) 오존층이 형성되어 생물에 유해한 자외선이 차단되었다.</p>\n    <p>(라) 여러 대륙이 모여 초대륙을 이루었다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)는 같은 지질 시대에 일어났다.</p><p>ㄴ. (다)는 선캄브리아시대에 일어났다.</p><p>ㄷ. (라)가 일어난 시기에 생물의 종과 개체수가 크게 증가하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 남세균은 약 35억 년 전에, 최초의 다세포생물은 선캄브리아시대 말기에 출현하였다. 둘 다 선캄브리아시대이다.</p>\n    <p>ㄴ. (×) 오존층은 고생대에 형성되었고, 이후 생물이 육상으로 진출할 수 있게 되었다.</p>\n    <p>ㄷ. (×) 고생대 말기에 판게아가 형성되면서 서식지가 축소되고 기후가 급격히 변화하여 생물의 종과 개체수가 크게 감소하였다.</p>",
+   "why": "산소를 방출한 남세균과 오존층 형성을 같은 시대의 일로 묶는다. 남세균은 선캄브리아시대, 오존층은 고생대이다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 어느 모둠이 대멸종의 원인을 설명하는 가설 P를 조사하여 평가한 결과이고, 아래는 이에 대한 학생 A~C의 대화이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>평가 기준</th><th>결과</th></tr></thead>\n      <tbody>\n        <tr><td>가설을 뒷받침하는 과학적인 증거가 있는가?</td><td>○</td></tr>\n        <tr><td>다른 과학적 사실에 어긋나지 않는가?</td><td>○</td></tr>\n        <tr><td>전 지구적인 환경 변화를 초래하였는가?</td><td>×</td></tr>\n        <tr><td>생물을 멸종할 만큼 위력적이었는가?</td><td>○</td></tr>\n      </tbody>\n    </table>\n    <p>(○: 그렇다, ×: 아니다)</p>\n    <p>A: P는 네 가지 기준을 모두 충족하였어.</p>\n    <p>B: P가 말하는 사건이 일부 지역의 환경만 바꾸었다면, 광범위한 지역에서 많은 생물이 멸종한 대멸종을 설명하기 어려워.</p>\n    <p>C: 다섯 번의 대멸종은 주요 원인이 이미 모두 밝혀졌으니 가설을 평가할 필요가 없어.</p>\n  </div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "B",
+    "A, C",
+    "B, C",
+    "A, B, C"
+   ],
+   "answer": 2,
+   "solution": "<p>A. (×) 표에서 \"전 지구적인 환경 변화를 초래하였는가?\"의 결과가 ×이므로 세 가지 기준만 충족하였다.</p>\n    <p>B. (○) 대멸종은 많은 생물이 짧은 기간 동안 광범위한 지역에서 멸종하는 것이다. 일부 지역의 환경 변화만으로는 설명하기 어렵다.</p>\n    <p>C. (×) 대멸종이 발생한 이후 오랜 시간이 흘러 주요 원인을 알아내기가 쉽지 않다. 그래서 여러 가설의 타당성을 평가한다.</p>",
+   "why": "○가 많다는 것만 보고 표의 × 하나를 놓친다. 기준을 한 줄씩 확인한다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "그림은 지구가 탄생한 45.67억 년 전부터 현재까지를 길이 100 cm의 종이띠에 나타낸 것이다. ㉠~㉣은 지질 시대를 시간 순서대로 나타낸 것이고, 띠 아래의 값은 각 시대에 해당하는 길이이다. 그림에서 구간의 길이는 실제 비율과 다르게 그렸다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\">\n    <svg viewbox=\"0 0 290 80\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"14\" y=\"28\" width=\"110\" height=\"26\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"124\" y=\"28\" width=\"60\" height=\"26\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"184\" y=\"28\" width=\"52\" height=\"26\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"236\" y=\"28\" width=\"40\" height=\"26\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <rect x=\"36\" y=\"24\" width=\"8\" height=\"34\" fill=\"#fff\"></rect>\n      <path d=\"M36 23q4 5 0 9t0 9t0 9t0 9M44 23q4 5 0 9t0 9t0 9t0 9\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n      <text x=\"80\" y=\"45.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text>\n      <text x=\"154\" y=\"45.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text>\n      <text x=\"210\" y=\"45.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text>\n      <text x=\"256\" y=\"45.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉣</text>\n      <text x=\"80\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">88.2 cm</text>\n      <text x=\"154\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">6.3 cm</text>\n      <text x=\"210\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">4.1 cm</text>\n      <text x=\"256\" y=\"71\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">1.4 cm</text>\n      <text x=\"14\" y=\"18\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">지구 탄생</text>\n      <text x=\"276\" y=\"18\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">현재</text>\n    </svg>\n  </div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉡ 시대의 지속 기간은 약 2.9억 년이다.</p><p>ㄴ. 판게아가 형성된 시기는 띠의 '현재' 쪽 끝에서 약 5.5 cm 떨어진 곳 부근에 해당한다.</p><p>ㄷ. 남세균이 출현한 시기는 띠의 '현재' 쪽 끝에서 50 cm보다 가까운 곳에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>㉠은 선캄브리아시대, ㉡은 고생대, ㉢은 중생대, ㉣은 신생대이다. 100 cm가 45.67억 년이므로 1 cm는 약 0.457억 년이다.</p>\n    <p>ㄱ. (○) 45.67억 년 × <span class=\"frac\"><span>6.3</span><span>100</span></span> ≒ 2.88억 년이다. (5.39 − 2.52 = 2.87억 년과 같다.)</p>\n    <p>ㄴ. (○) 판게아는 고생대(㉡) 말기에 형성되었다. ㉡과 ㉢의 경계는 '현재' 쪽 끝에서 4.1 + 1.4 = 5.5 cm 떨어진 곳이다.</p>\n    <p>ㄷ. (×) 남세균은 약 35억 년 전에 출현하였다. <span class=\"frac\"><span>35</span><span>45.67</span></span> × 100 cm ≒ 76.6 cm이므로 '현재' 쪽 끝에서 50 cm보다 먼 곳이다.</p>",
+   "why": "그림에 그려진 구간의 길이로 어림한다. 그림은 실제 비율이 아니므로 띠 아래의 값으로 계산한다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 지질 시대에 일어난 두 번의 대멸종 X와 Y에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>대멸종</th><th>직전</th><th>직후</th></tr></thead>\n      <tbody>\n        <tr><td>X</td><td>100</td><td>48</td></tr>\n        <tr><td>Y</td><td>100</td><td>84</td></tr>\n      </tbody>\n    </table>\n    <p>(해양 생물 과의 수, 각 대멸종 직전의 값을 100으로 한 상댓값)</p>\n    <p>○ X가 일어난 뒤의 지질 시대에는 바다에서 암모나이트가 번성하였다.</p>\n    <p>○ Y가 일어난 뒤의 지질 시대에는 바다에서 화폐석이 번성하였다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 대멸종 직후 해양 생물 과의 수가 감소한 비율은 X가 Y보다 크다.</p><p>ㄴ. X와 Y 사이의 지질 시대에 육지에서는 겉씨식물이 번성하였다.</p><p>ㄷ. Y에서 살아남아 새로운 환경에 적응한 생물은 이후 다양한 종으로 진화하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>암모나이트는 중생대, 화폐석은 신생대의 바다에서 번성하였다. X는 고생대 말기, Y는 중생대 말기에 일어난 대멸종이다.</p>\n    <p>ㄱ. (○) X는 100 → 48로 52 % 감소하였고, Y는 100 → 84로 16 % 감소하였다.</p>\n    <p>ㄴ. (○) X와 Y 사이는 중생대이다. 중생대의 육지에는 공룡과 겉씨식물이 번성하였다.</p>\n    <p>ㄷ. (○) 대멸종에서 살아남아 새로운 환경에 적응한 생물은 오랜 시간에 걸쳐 다양한 종으로 진화하였다.</p>",
+   "why": "직후의 값이 큰 Y(84)를 더 크게 감소한 것으로 읽는다. 감소한 비율은 100에서 뺀 값이다.",
+   "concept": 2
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 어느 지역의 지층 A와 B에서 발견된 화석을 나타낸 것이다. A가 퇴적된 뒤 B가 퇴적되었고, 각 화석은 그 지층이 퇴적될 당시 이 지역에 살았던 생물의 화석이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 146\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M30 14C90 8 150 20 270 12V70C190 78 110 62 30 70Z\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></path><path d=\"M30 70C110 62 190 78 270 70V134H30Z\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></path><path d=\"M86 56C81 53 80 49 74 43C80 44 82 46 84 47C83 42 84 38 86 34C88 38 89 42 88 47C90 46 92 44 98 43C92 49 91 53 86 56Z\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M112 46C107 43 106 39 100 33C106 34 108 36 110 37C109 32 110 28 112 24C114 28 115 32 114 37C116 36 118 34 124 33C118 39 117 43 112 46Z\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M138 58C133 55 132 51 126 45C132 46 134 48 136 49C135 44 136 40 138 36C140 40 141 44 140 49C142 48 144 46 150 45C144 51 143 55 138 58Z\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><text x=\"172\" y=\"48\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">공룡 발자국 화석</text><path d=\"M90 122V108M90 113L81 104V97M90 108L98 101V94M90 108L88 94M81 104L75 101M98 101L104 99\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M132 122V108M132 113L123 104V97M132 108L140 101V94M132 108L130 94M123 104L117 101M140 101L146 99\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"172\" y=\"112\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">산호 화석</text><text x=\"48\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"48\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A가 퇴적될 당시 이 지역은 수온이 높고 수심이 얕은 바다였다.</p><p>ㄴ. B에서 발견된 화석은 생물의 흔적이 남은 것이다.</p><p>ㄷ. B가 퇴적된 지질 시대에 육지에서는 겉씨식물이 번성하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 현재 산호의 서식 환경으로 볼 때 산호 화석이 나온 지역은 과거에 수온이 높고 수심이 얕은 바다였다.</p><p>ㄴ. (○) 발자국은 생물의 몸이 아니라 생물이 남긴 흔적이다. 이러한 흔적이 지층에 남은 것도 화석이다.</p><p>ㄷ. (○) 공룡은 중생대에 번성하였다. 중생대의 육지에서는 공룡과 함께 겉씨식물이 번성하였다.</p>",
+   "why": "한 지역은 항상 바다이거나 항상 육지였다고 생각한다. 산호 화석과 공룡 발자국 화석이 차례로 나온 것은 이 지역의 환경이 바다에서 육지로 변하였다는 뜻이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 지질 시대 A~C의 지속 기간을 나타낸 것이다. A~C는 고생대, 신생대, 중생대를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 186\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x17_12\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><text x=\"43\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><path d=\"M50 112H262\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"116\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">1</text><path d=\"M50 72H262\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"76\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2</text><path d=\"M50 32H262\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"36\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">3</text><rect x=\"74\" y=\"77.6\" width=\"34\" height=\"74.4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"91\" y=\"119.3\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1.86</text><text x=\"91\" y=\"170\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><rect x=\"140\" y=\"125.6\" width=\"34\" height=\"26.4\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"157\" y=\"143.3\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0.66</text><text x=\"157\" y=\"170\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><rect x=\"206\" y=\"37.2\" width=\"34\" height=\"114.8\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"223\" y=\"99.1\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2.87</text><text x=\"223\" y=\"170\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><path d=\"M50 152V22\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x17_12)\"></path><path d=\"M50 152H262\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">지속 기간(억 년)</text></svg></div><p>(단, 지구는 45.67억 년 전에 탄생하였다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A~C 중 가장 먼저 시작된 시대는 C이다.</p><p>ㄴ. B는 약 2.52억 년 전에 시작되었다.</p><p>ㄷ. 선캄브리아시대의 지속 기간은 A~C의 지속 기간을 모두 더한 값의 7배보다 길다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>지속 기간은 고생대 &gt; 중생대 &gt; 신생대이므로 A는 중생대, B는 신생대, C는 고생대이다.</p><p>ㄱ. (○) 지속 기간이 가장 긴 C는 고생대이다. 고생대, 중생대, 신생대 중 고생대가 가장 먼저 시작되었다.</p><p>ㄴ. (×) B는 신생대이며, 지속 기간이 0.66억 년이므로 약 0.66억 년 전에 시작되었다. 약 2.52억 년 전에 시작된 시대는 중생대(A)이다.</p><p>ㄷ. (○) A~C의 지속 기간을 모두 더하면 1.86 + 0.66 + 2.87 = 5.39억 년이다. 선캄브리아시대의 지속 기간은 45.67 − 5.39 = 40.28억 년이고, 5.39억 년의 7배는 37.73억 년이다.</p>",
+   "why": "고생대, 중생대, 신생대가 지질 시대의 대부분을 차지한다고 생각한다. 세 시대를 모두 더해도 지질 시대의 약 12 %이고, 나머지는 선캄브리아시대이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": true,
+   "stem": "그림은 어느 지역의 지층 1층~6층에서 생물 화석이 발견되는 범위를 막대로 나타낸 것이다. 이 지층은 1층부터 6층까지 차례대로 퇴적되었으며, 고생대 지층과 중생대 지층으로만 이루어져 있다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 176\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M36 144H308\" stroke=\"#8790a0\" stroke-width=\"1\"></path><text x=\"20\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">1층</text><path d=\"M36 120H308\" stroke=\"#8790a0\" stroke-width=\"1\"></path><text x=\"20\" y=\"136\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2층</text><path d=\"M36 96H308\" stroke=\"#8790a0\" stroke-width=\"1\"></path><text x=\"20\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">3층</text><path d=\"M36 72H308\" stroke=\"#8790a0\" stroke-width=\"1\"></path><text x=\"20\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">4층</text><path d=\"M36 48H308\" stroke=\"#8790a0\" stroke-width=\"1\"></path><text x=\"20\" y=\"64\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">5층</text><path d=\"M36 24H308\" stroke=\"#8790a0\" stroke-width=\"1\"></path><text x=\"20\" y=\"40\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">6층</text><rect x=\"36\" y=\"24\" width=\"272\" height=\"144\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"73\" y=\"97\" width=\"10\" height=\"70\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"78\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">삼엽충</text><rect x=\"107\" y=\"97\" width=\"10\" height=\"70\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"112\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">a</text><rect x=\"133\" y=\"73\" width=\"10\" height=\"94\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"138\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">b</text><rect x=\"159\" y=\"97\" width=\"10\" height=\"46\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"164\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">c</text><rect x=\"199\" y=\"25\" width=\"10\" height=\"70\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"204\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">암모나이트</text><rect x=\"239\" y=\"25\" width=\"10\" height=\"70\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"244\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">d</text><rect x=\"263\" y=\"25\" width=\"10\" height=\"46\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"268\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">e</text><rect x=\"287\" y=\"25\" width=\"10\" height=\"142\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"292\" y=\"16\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">f</text></svg></div><p>(단, 고생대와 중생대의 경계는 두 층 사이에 있고, 화석이 발견되는 범위는 그 생물이 살았던 기간과 같다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 고생대와 중생대의 경계는 3층과 4층 사이에 있다.</p><p>ㄴ. 고생대와 중생대의 경계에 해당하는 시기에 판게아가 형성되면서 생물의 서식지가 확대되었다.</p><p>ㄷ. b는 고생대 말기의 급격한 환경 변화에서 살아남은 생물이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>지질 시대는 화석에 나타나는 생물계의 큰 변화를 기준으로 구분한다. 삼엽충이 번성한 1층~3층은 고생대, 암모나이트가 번성한 4층~6층은 중생대의 지층이다.</p><p>ㄱ. (○) 3층과 4층 사이에서 삼엽충, a, c의 화석이 더 이상 나오지 않고 암모나이트, d의 화석이 나오기 시작하여 생물의 종류가 가장 크게 변하였다.</p><p>ㄴ. (×) 고생대 말기에 판게아가 형성되면서 생물의 서식지가 축소되고 기후가 급격히 변화하여 생물의 종과 개체수가 크게 감소하였다.</p><p>ㄷ. (○) b는 고생대 지층인 1층~3층뿐만 아니라 중생대 지층인 4층에서도 발견되므로 고생대 말기의 환경 변화에서 살아남았다.</p>",
+   "why": "한 종류의 화석만 보고 시대의 경계를 정한다. 지질 시대는 여러 생물이 함께 사라지거나 나타나는 생물계의 큰 변화를 기준으로 구분한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "다음은 스트로마톨라이트에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>스트로마톨라이트는 생물 ( ㉠ )의 점액질에 모래나 진흙 같은 부유물이 달라붙어 만들어진 퇴적 구조이다. ㉠은 약 35억 년 전에 출현하여 산소를 방출하기 시작하였다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 최초의 광합성 생물이다.</p><p>ㄴ. ㉠이 출현할 당시 육지에는 양치식물이 번성하였다.</p><p>ㄷ. ㉠이 방출한 산소는 바다보다 대기에 먼저 축적되었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) ㉠은 남세균이다. 남세균은 최초의 광합성 생물이다.</p><p>ㄴ. (×) 남세균은 선캄브리아시대에 출현하였다. 양치식물은 고생대에 생물이 육상으로 진출한 뒤 번성하였다.</p><p>ㄷ. (×) 남세균은 바다에 산소를 방출하기 시작하였고, 이후 대기에도 산소가 축적되었다.</p>",
+   "why": "최초의 광합성 생물을 육지의 식물이라고 생각한다. 최초의 광합성 생물은 바다에 살았던 남세균이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림 (가)와 (나)는 고생대 말기와 신생대의 수륙 분포를 순서 없이 간단히 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 308 120\" width=\"308\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"8\" y=\"12\" width=\"140\" height=\"84\" rx=\"4\" fill=\"#eaf1fd\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M53.9 25.1L64.4 21.3L78.0 20.4L93.6 23.2L105.2 28.3L107.6 36.3L100.6 40.9L91.6 41.9L84.2 45.6L83.4 51.2L89.7 54.9L99.4 54.9L109.1 62.4L112.2 71.7L106.0 80.1L93.6 86.7L78.0 87.6L67.1 82.9L63.2 72.7L57.8 62.4L52.3 52.1L47.7 42.8L48.4 32.5Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><rect x=\"160\" y=\"12\" width=\"140\" height=\"84\" rx=\"4\" fill=\"#eaf1fd\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M165.8 23.7L181.4 20.4L196.9 20.4L206.7 28.3L198.9 40.9L192.3 45.1L198.1 49.8L189.2 44.7L182.6 36.7L177.5 26.9Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M199.3 50.3L210.6 53.1L216.4 57.7L210.6 67.1L203.6 79.2L201.2 70.3L198.9 56.3Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M208.6 16.7L220.3 16.7L213.7 25.5Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M224.2 40.0L233.9 37.2L242.8 39.5L249.4 48.9L245.6 61.0L239.7 69.9L235.8 68.0L233.9 52.6L224.2 49.3Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M226.5 36.3L228.1 31.6L233.9 27.9L233.1 25.1L241.7 21.3L268.9 18.5L298.1 22.3L284.4 29.7L277.4 36.3L276.7 42.3L270.8 49.3L268.1 44.7L261.1 50.3L257.2 43.7L249.4 47.0L246.7 47.5L244.0 38.6L240.5 36.3Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M274.7 64.3L282.5 59.6L286.4 61.0L289.1 67.1L284.4 71.7L275.1 69.9Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M165.8 92.3L206.7 87.6L230.0 86.7L265.0 85.3L292.2 86.7L296.9 92.3Z\" fill=\"#dcc9a0\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><text x=\"78\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"230\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 대륙이 형성된 시기에 생물의 종과 개체수가 크게 감소하였다.</p><p>ㄴ. (가)의 대륙이 분리된 지질 시대에 육지에서는 공룡이 번성하였다.</p><p>ㄷ. (나)와 같은 수륙 분포를 이룬 지질 시대에 바다에서는 삼엽충이 번성하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)는 고생대 말기, (나)는 신생대의 수륙 분포이다.</p><p>ㄱ. (○) (가)의 대륙은 고생대 말기에 형성된 판게아이다. 판게아가 형성되면서 서식지가 축소되고 기후가 급격히 변화하여 생물의 종과 개체수가 크게 감소하였다.</p><p>ㄴ. (○) 판게아는 중생대에 분리되었다. 중생대의 육지에서는 공룡이 번성하였다.</p><p>ㄷ. (×) (나)는 신생대의 수륙 분포이다. 신생대의 바다에서는 화폐석이 번성하였고, 삼엽충은 고생대의 바다에서 번성하였다.</p>",
+   "why": "판게아가 형성된 시대와 분리된 시대를 같은 시대로 생각한다. 판게아는 고생대 말기에 형성되었고 중생대에 분리되었다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "다음은 매머드 화석이 발견되는 지질 시대의 기후에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>이 지질 시대의 말기에는 기후가 한랭한 시기 ㉠과, ㉠과 ㉠ 사이의 기후가 온난한 시기 ㉡이 반복되었다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 지질 시대에는 초기부터 중기까지 기후가 대체로 한랭하였다.</p><p>ㄴ. 고위도 지역에서 빙하로 덮인 면적은 ㉠일 때가 ㉡일 때보다 넓었다.</p><p>ㄷ. 이 지질 시대의 육지에서는 겉씨식물이 속씨식물보다 번성하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>매머드는 신생대에 번성한 포유류이므로 이 지질 시대는 신생대이다. ㉠은 빙하기, ㉡은 간빙기이다.</p><p>ㄱ. (×) 신생대는 초기부터 중기까지 대체로 온난하였고, 말기에 빙하기와 간빙기가 반복되었다.</p><p>ㄴ. (○) 빙하기(㉠)는 기후가 한랭하여 고위도 지역이나 산악 지대에 빙하가 발달한 시기이다.</p><p>ㄷ. (×) 신생대의 육지에서는 속씨식물이 번성하였다. 겉씨식물은 중생대에 번성하였다.</p>",
+   "why": "신생대 전체가 추웠다고 생각한다. 신생대는 중기까지 대체로 온난하였고 빙하기와 간빙기가 반복된 것은 말기이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": true,
+   "stem": "그림은 어느 지질 시대를 같은 길이의 구간 Ⅰ~Ⅳ로 나누어 각 구간에서 새로 출현한 해양 생물 과의 수와 멸종한 해양 생물 과의 수를 나타낸 가상의 자료이다. Ⅰ~Ⅳ는 시간 순서이고, Ⅰ이 시작될 때 해양 생물 과의 수는 400이다. 대멸종은 Ⅰ~Ⅳ 중 한 구간에서만 일어났다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 196\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x17_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><text x=\"43\" y=\"154.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><path d=\"M50 129.0H300\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"133.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">50</text><path d=\"M50 108.0H300\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"112.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">100</text><path d=\"M50 87.0H300\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"91.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">150</text><path d=\"M50 66.0H300\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"70.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">200</text><path d=\"M50 45.0H300\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"43\" y=\"49.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">250</text><rect x=\"62\" y=\"108.0\" width=\"20\" height=\"42.0\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"82\" y=\"129.0\" width=\"20\" height=\"21.0\" fill=\"#6f87b8\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"82\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ⅰ</text><rect x=\"121\" y=\"129.0\" width=\"20\" height=\"21.0\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"141\" y=\"45.0\" width=\"20\" height=\"105.0\" fill=\"#6f87b8\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"141\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ⅱ</text><rect x=\"180\" y=\"87.0\" width=\"20\" height=\"63.0\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"200\" y=\"129.0\" width=\"20\" height=\"21.0\" fill=\"#6f87b8\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"200\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ⅲ</text><rect x=\"239\" y=\"87.0\" width=\"20\" height=\"63.0\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"259\" y=\"129.0\" width=\"20\" height=\"21.0\" fill=\"#6f87b8\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"259\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ⅳ</text><path d=\"M50 150V26\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x17_17)\"></path><path d=\"M50 150H300\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"14\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">과의 수</text><rect x=\"84\" y=\"178\" width=\"12\" height=\"12\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"188\" y=\"178\" width=\"12\" height=\"12\" fill=\"#6f87b8\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"101\" y=\"188.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">새로 출현한 과</text><text x=\"205\" y=\"188.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">멸종한 과</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 대멸종이 일어난 구간은 Ⅱ이다.</p><p>ㄴ. 해양 생물 과의 수는 Ⅱ가 끝날 때가 Ⅰ이 끝날 때보다 200만큼 적다.</p><p>ㄷ. 해양 생물 과의 수는 Ⅳ가 끝날 때가 Ⅰ이 시작될 때보다 적다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>과의 수는 Ⅰ이 시작될 때 400이고, Ⅰ, Ⅱ, Ⅲ, Ⅳ가 끝날 때 각각 450, 250, 350, 450이다.</p><p>ㄱ. (○) 멸종한 과의 수가 250으로 다른 구간의 5배이고, 과의 수가 크게 감소한 구간은 Ⅱ뿐이다.</p><p>ㄴ. (○) Ⅰ이 끝날 때는 400 + 100 − 50 = 450, Ⅱ가 끝날 때는 450 + 50 − 250 = 250이다. 450 − 250 = 200이다.</p><p>ㄷ. (×) Ⅲ이 끝날 때는 250 + 150 − 50 = 350, Ⅳ가 끝날 때는 350 + 150 − 50 = 450이다. 따라서 Ⅰ이 시작될 때의 400보다 많다.</p>",
+   "why": "새로 출현한 과의 수만 보고 전체 과의 수를 판단한다. 전체 과의 수는 새로 출현한 과의 수를 더하고 멸종한 과의 수를 빼서 구해야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 생물이 멸종한 가상의 사건 (가)~(다)를 비교한 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>사건</th><th>기간</th><th>지역</th><th>내용</th></tr></thead><tbody><tr><td>(가)</td><td>짧은 기간</td><td>지구 전역</td><td>지구 환경이 갑자기 변하여 많은 종류의 생물이 멸종하였다.</td></tr><tr><td>(나)</td><td>매우 긴 기간</td><td>지구 전역</td><td>여러 종류의 생물이 조금씩 차례대로 멸종하였다.</td></tr><tr><td>(다)</td><td>짧은 기간</td><td>섬 한 곳</td><td>다른 집단과의 경쟁에서 도태된 생물 한 종이 멸종하였다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)~(다) 중 대멸종에 해당하는 것은 (가)뿐이다.</p><p>ㄴ. (다)는 환경의 변화가 없으면 생물이 멸종하지 않는다는 것을 보여 준다.</p><p>ㄷ. 지질 시대 동안 (가)와 같은 사건은 한 번만 일어난 것으로 알려져 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 대멸종은 많은 생물이 짧은 기간 동안 광범위한 지역에서 멸종하는 것이다. (나)는 기간이 길고, (다)는 지역이 좁고 멸종한 생물이 한 종뿐이다.</p><p>ㄴ. (×) (다)의 생물은 다른 집단과의 경쟁에서 도태되어 멸종하였다. 생물은 환경의 변화에 적응하지 못할 때뿐만 아니라 경쟁에서 도태될 때에도 멸종할 수 있다.</p><p>ㄷ. (×) 지질 시대 동안 대멸종은 다섯 번 일어난 것으로 알려져 있다.</p>",
+   "why": "생물이 멸종하면 모두 대멸종이라고 생각한다. 짧은 기간, 광범위한 지역, 많은 생물의 세 조건을 모두 갖추어야 대멸종이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "다음은 지질 시대 동안 생물다양성이 변화한 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가) 지구 환경이 급격하게 변화하여 ( ㉠ )이 일어났다.</p><p>(나) ㉠에서 살아남은 생물이 새로운 환경에 적응하였다.</p><p>(다) 적응한 생물이 오랜 시간에 걸쳐 진화하였다.</p><p>(라) (가)~(다)의 과정이 반복되었다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 해양 무산소설은 ㉠의 원인을 설명하는 가설 중 하나이다.</p><p>ㄴ. (다)에서 생물의 종이 다양해졌다.</p><p>ㄷ. 고생대와 중생대에는 모두 ㉠이 일어났다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) ㉠은 대멸종이다. 대멸종의 원인을 설명하는 가설에는 기후 변화설, 해양 무산소설, 화산 폭발설, 소행성 충돌설이 있다.</p><p>ㄴ. (○) 살아남아 새로운 환경에 적응한 생물은 오랜 시간에 걸쳐 다양한 종으로 진화하였다.</p><p>ㄷ. (○) 다섯 번의 대멸종은 고생대와 중생대에 일어났다. 고생대 말기와 중생대 말기에도 대멸종이 일어났다.</p>",
+   "why": "대멸종이 생물다양성을 줄이기만 한다고 생각한다. 대멸종 뒤에는 살아남은 생물이 새로운 환경에 적응하여 다양한 종으로 진화한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "화석에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "생물의 뼈나 껍질처럼 단단한 부분만 화석이 될 수 있다.",
+    "공룡의 알과 배설물이 지층에 남아 있는 것도 화석이다.",
+    "화석으로 생물의 생김새는 알 수 있지만 생물이 살았던 환경은 알 수 없다.",
+    "삼엽충 화석이 높은 산의 지층에서 발견되면 삼엽충이 육지에 살았다고 판단할 수 있다.",
+    "지질 시대 중 선캄브리아시대의 지층에서 화석이 가장 많이 발견된다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 화석은 과거에 살았던 생물의 유해나 흔적이 지층에 남아 있는 것이므로 알과 배설물도 화석이 될 수 있다.</p><p>① 발자국, 생물이 뚫은 구멍 등 생물의 흔적도 화석이 될 수 있다.</p><p>③ 화석을 조사하면 생물이 살았던 당시의 지구 환경도 알 수 있다.</p><p>④ 퇴적 환경이나 생김새 등으로 볼 때 삼엽충은 바다에 살았다. 산에서 화석이 발견된 것은 과거에 바다였던 곳이 현재 육지가 되었기 때문이다.</p><p>⑤ 선캄브리아시대의 지층에서는 화석이 거의 발견되지 않고, 생물이 번성한 고생대 이후의 지층에서 많이 발견된다.</p>",
+   "why": "화석이 발견된 곳의 현재 환경이 생물이 살았던 환경이라고 생각한다. 화석은 지층이 퇴적될 당시의 환경을 알려 준다.",
+   "concept": 0,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 화석과 지질 시대 구분(15분) → 시대별 환경·생물 표 채우기(35분). 2차시: 대멸종 그래프 해석과 생물다양성(20분) → 개념 확인(10분) → 수능형 문제 풀이와 해설(20분).</li>\n    <li><b>설명 순서</b> 화석의 뜻과 화석으로 알 수 있는 것 → 지질 시대의 뜻과 구분 기준 → 선캄브리아시대·고생대·중생대·신생대 순으로 환경 먼저, 생물 나중 → 고생대 말기 판게아와 생물 감소를 대멸종 3과 연결 → 대멸종 뒤 살아남은 생물의 진화 → 생물다양성(다음 소단원 진화로 연결).</li>\n    <li><b>판서</b> ① 지질 시대 막대(45.67 / 5.39 / 2.52 / 0.66억 년 전). ② 시대별 표(환경 / 바다 생물 / 육지 생물·식물). ③ 해양 생물 과의 수 그래프에 대멸종 1~5 위치.</li>\n    <li><b>2015 개정과 달라진 점</b> 표준 화석·시상 화석이라는 용어, 화석의 종류(생흔·몸체·생체 화석)와 생성 조건, 부정합, 에디아카라 동물군은 교과서에 없다. 고생대 시작은 5.41이 아니라 5.39억 년 전, 지구 탄생은 45.67억 년 전으로 표기한다. 갑주어·방추충·필석·시조새·파충류·침엽수, 히말라야·알프스 산맥, 시대별 빙하기 세부(선캄브리아시대 말기, 고생대 말기)는 없다. 대멸종의 원인은 특정 원인으로 단정하지 않고 가설 4개(기후 변화설, 해양 무산소설, 화산 폭발설, 소행성 충돌설)의 타당성을 평가하는 탐구로 다룬다. 지질 시대 구분 기준도 \"생물계의 큰 변화\" 하나만 나온다(대규모 지각 변동 없음).</li>\n    <li><b>수능 포인트</b> ① 지질 시대의 길이 비교(선캄브리아시대가 대부분, 고생대 &gt; 중생대 &gt; 신생대). ② 오존층 형성 = 고생대 = 육상 진출, 남세균 출현 = 선캄브리아시대. ③ 판게아 형성(고생대 말기)과 분리(중생대). ④ 시대별 번성 생물 짝짓기. ⑤ 대멸종 뒤 과의 수가 다시 증가한다는 그래프 해석.</li>\n    <li><b>확인 필요</b> 교과서 본문은 다섯 번의 대멸종 각각의 원인과 규모를 서술하지 않는다. \"가장 큰 대멸종은 대멸종 3\"이라는 판단은 20쪽 그래프와 30쪽 마무리 문제 03에서만 읽을 수 있어 개념 정리에는 넣지 않았다. 수능형 08번 가설 P의 평가 결과와 10번 과의 수 상댓값(X 100 → 48, Y 100 → 84)은 문제용으로 만든 값이다(교과서 20쪽 그래프의 모양에 맞춤). 09번 띠의 길이는 교과서 17쪽의 비율(88.2 %, 6.3 %, 4.1 %, 1.4 %)을 100 cm로 바꾼 것이다.</li>\n  </ul>"
+}

@@ -1,0 +1,527 @@
+{
+ "id": "L01",
+ "book": "통합과학1",
+ "unit": "Ⅰ. 과학의 기초",
+ "chapter": "1. 과학의 기본량",
+ "no": "01",
+ "title": "자연 세계의 시간과 공간",
+ "pages": "비상 통합과학1 16~19쪽",
+ "code": "[10통과1-01-01]",
+ "goals": [
+  "자연을 시간과 공간으로 나타낼 수 있다.",
+  "길이와 시간 측정의 현대적 방법과 다양한 규모의 측정 사례를 조사할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 시간과 공간으로 나타내는 자연 세계",
+   "html": "<ul>\n    <li>자연 세계는 <b>시간</b>과 <b>공간</b>으로 나타낼 수 있다.</li>\n    <li>자연 세계는 큰 물체나 현상을 다루는 <span class=\"blank\">거시</span> 세계와 아주 작은 물체나 현상을 다루는 <span class=\"blank\">미시</span> 세계로 이루어져 있다.</li>\n    <li><b>규모(scale)</b>: 시간과 공간의 범위를 구분 짓는 것. 다양한 범위의 자연 세계는 <span class=\"blank\">규모</span>로 표현된다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>미시 세계</th><th>거시 세계</th></tr></thead>\n    <tbody>\n      <tr><td>다루는 대상</td><td>아주 작은 물체나 현상</td><td>큰 물체나 현상</td></tr>\n      <tr><td>예</td><td>원자, 분자, 이온<br>(수소 원자, 물 분자, 나트륨 이온)</td><td>사과나무, 태풍, 지진<br>(공변세포, 나무, 암석, 동물, 천체)</td></tr>\n      <tr><td>시간 규모</td><td><span class=\"blank\">나노초</span> 이하 단위</td><td>초, 분 등의 단위</td></tr>\n      <tr><td>공간 규모</td><td><span class=\"blank\">나노미터</span> 이하 단위</td><td>미터, 천문단위 등의 단위</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">미시·거시 판단: 원자·분자·이온이면 미시 세계, 나무·동물·천체처럼 그보다 큰 대상이면 거시 세계이다. 시간 규모와 공간 규모를 나누어 묻는다.</div>\n  <div class=\"warn\">공변세포는 교과서에서 거시 세계로 분류한다(25쪽). 눈에 보이지 않는다고 모두 미시 세계가 아니다.</div>",
+   "blanks": [
+    "거시",
+    "미시",
+    "규모",
+    "나노초",
+    "나노미터"
+   ]
+  },
+  {
+   "title": "2. 미시 세계와 거시 세계의 단위 비교 (탐구)",
+   "html": "<table>\n    <thead><tr><th>구분</th><th>수소 원자 (미시 세계)</th><th>태양 – 지구 (거시 세계)</th></tr></thead>\n    <tbody>\n      <tr><td>공간</td><td>수소 원자의 지름: 약 0.1 nm</td><td>지구와 태양 사이의 거리: 1 AU</td></tr>\n      <tr><td>시간</td><td>전자가 원자핵 주위를 도는 데 걸리는 시간: 약 150 as</td><td>지구가 공전하는 데 걸리는 시간: 365일</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 244\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs>\n        <marker id=\"arL01_1\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"4.6\" markerheight=\"4.6\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#6b7384\"></path></marker>\n        <radialgradient id=\"gL01_1\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#a9c1f2\" stop-opacity=\"0.8\"></stop><stop offset=\"0.65\" stop-color=\"#c9d8f7\" stop-opacity=\"0.55\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\" stop-opacity=\"0\"></stop></radialgradient>\n        <radialgradient id=\"gL01_2\" cx=\"0.35\" cy=\"0.3\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#f7a9a9\"></stop><stop offset=\"0.55\" stop-color=\"#d93a3a\"></stop><stop offset=\"1\" stop-color=\"#a82222\"></stop></radialgradient>\n        <radialgradient id=\"gL01_3\" cx=\"0.35\" cy=\"0.3\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#a9c1f2\"></stop><stop offset=\"0.55\" stop-color=\"#2f5fd0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient>\n        <radialgradient id=\"gL01_4\" cx=\"0.4\" cy=\"0.35\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#fff1bd\"></stop><stop offset=\"0.55\" stop-color=\"#f2c14e\"></stop><stop offset=\"1\" stop-color=\"#e0701f\"></stop></radialgradient>\n        <radialgradient id=\"gL01_5\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0.35\" stop-color=\"#f2c14e\" stop-opacity=\"0.5\"></stop><stop offset=\"1\" stop-color=\"#f2c14e\" stop-opacity=\"0\"></stop></radialgradient>\n      </defs>\n      <rect x=\"8\" y=\"6\" width=\"298\" height=\"232\" rx=\"12\" fill=\"#f4f7fd\"></rect>\n      <rect x=\"314\" y=\"6\" width=\"298\" height=\"232\" rx=\"12\" fill=\"#fdf8ea\"></rect>\n      <text x=\"157\" y=\"30\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">수소 원자 (미시 세계)</text>\n      <text x=\"463\" y=\"30\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">태양 – 지구 (거시 세계)</text>\n\n      <circle cx=\"100\" cy=\"126\" r=\"76\" fill=\"url(#gL01_1)\"></circle>\n      <circle cx=\"100\" cy=\"126\" r=\"56\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle>\n      <path d=\"M44 126 V208 M156 126 V208\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"></path>\n      <circle cx=\"100\" cy=\"126\" r=\"10\" fill=\"url(#gL01_2)\"></circle>\n      <text x=\"100\" y=\"153\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">원자핵</text>\n      <circle cx=\"132.1\" cy=\"80.1\" r=\"6.5\" fill=\"url(#gL01_3)\"></circle>\n      <text x=\"144\" y=\"73\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전자</text>\n      <path d=\"M150.6 168.4 A66 66 0 0 0 164.6 112.3\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"2\" stroke-linecap=\"round\" marker-end=\"url(#arL01_1)\"></path>\n      <text x=\"182\" y=\"128\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전자가 한 바퀴 도는 데</text>\n      <text x=\"182\" y=\"148\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">약 150 as</text>\n      <path d=\"M44 208 H156 M44 202 V214 M156 202 V214\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <text x=\"100\" y=\"230\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">지름 약 0.1 nm</text>\n\n      <circle cx=\"411\" cy=\"126\" r=\"62\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle>\n      <circle cx=\"411\" cy=\"126\" r=\"40\" fill=\"url(#gL01_5)\"></circle>\n      <circle cx=\"411\" cy=\"126\" r=\"19\" fill=\"url(#gL01_4)\"></circle>\n      <text x=\"411\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">태양</text>\n      <path d=\"M432 126 H463 M432 120.5 V131.5 M463 120.5 V131.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <text x=\"447.5\" y=\"113\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">1 AU</text>\n      <circle cx=\"473\" cy=\"126\" r=\"8.5\" fill=\"url(#gL01_3)\"></circle>\n      <path d=\"M468.5 122.5 Q471 119.5 474.5 121 Q476 123.5 473.5 125.5 Q471.5 128.5 469 126.5 Z M475 128 Q478 127 478.5 130 Q476.5 132.5 474.5 131 Z\" fill=\"#12916a\" fill-opacity=\"0.85\"></path>\n      <text x=\"487\" y=\"122\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">지구</text>\n      <path d=\"M444.8 189.6 A72 72 0 0 0 477.8 153\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"2\" stroke-linecap=\"round\" marker-end=\"url(#arL01_1)\"></path>\n      <text x=\"498\" y=\"172\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">지구가 공전하는 데</text>\n      <text x=\"498\" y=\"192\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">365일</text>\n    </svg>\n    <p class=\"cap\">수소 원자와 태양–지구의 규모</p>\n  </div>\n  <ul>\n    <li>단위: 나노미터 1 nm = <span class=\"blank\">10<sup>-9</sup></span> m, 아토초 1 as = <span class=\"blank\">10<sup>-18</sup></span> s, 천문단위 1 AU ≒ <span class=\"blank\">1억 5천만</span> km</li>\n    <li>미터(m)로 바꾸기 ①: 0.1 nm = 0.1 × 10<sup>-9</sup> m = 10<sup>-10</sup> m</li>\n    <li>미터(m)로 바꾸기 ②: 1 AU ≒ 1억 5천만 km = 1.5 × 10<sup>8</sup> km = 1.5 × 10<sup>8</sup> × 10<sup>3</sup> m = 1.5 × 10<sup>11</sup> m</li>\n    <li>초(s)로 바꾸기 ①: 150 as = 150 × 10<sup>-18</sup> s = 1.5 × 10<sup>-16</sup> s</li>\n    <li>초(s)로 바꾸기 ②: 365일 = 365 × 24시간 × 60분 × 60초 = 31536000 s ≒ 3.15 × 10<sup>7</sup> s</li>\n    <li>미시 세계와 거시 세계는 규모가 크게 달라 같은 단위(m, s)로 쓰면 수가 지나치게 작거나 커진다. 그래서 대상의 <span class=\"blank\">규모</span>에 맞는 단위를 사용한다.</li>\n  </ul>\n  <div class=\"warn\">km를 m로 바꿀 때 10<sup>3</sup>을 곱하는 것을 빠뜨린다. 1.5 × 10<sup>8</sup>은 km 단위의 값이고, m 단위로는 1.5 × 10<sup>11</sup>이다.</div>",
+   "blanks": [
+    "10-9",
+    "10-18",
+    "1억 5천만",
+    "규모"
+   ]
+  },
+  {
+   "title": "3. 공간(길이)의 측정",
+   "html": "<ul>\n    <li>사람들은 자연 세계를 자신이 경험한 범위에서 설명하기 시작하였다. 예: 사막 지역에서는 낙타 걸음으로 길이를 측정하였다.</li>\n    <li>현대적인 공간 측정 기술이 없던 시대: 눈으로 보이는 움직임이나 물체의 크기만 측정할 수 있었다.</li>\n    <li>현대: 눈으로 볼 수 없는 움직임이나 물체의 크기까지 측정할 수 있다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>측정 방법</th><th>특징</th></tr></thead>\n    <tbody>\n      <tr><td>과거</td><td>에라토스테네스의 지구 크기 측정</td><td><span class=\"blank\">원</span>의 성질을 이용하여 지구의 크기를 측정</td></tr>\n      <tr><td rowspan=\"3\">현대</td><td>인공위성</td><td>지구의 크기와 지구가 자전하는 데 걸리는 시간을 측정</td></tr>\n      <tr><td><span class=\"blank\">위성 위치 확인 시스템(GPS)</span></td><td>위성 신호를 이용하여 위치를 측정. 넓은 영역에서 사용할 수 있고 미세한 이동 거리도 측정</td></tr>\n      <tr><td><span class=\"blank\">전자 현미경</span></td><td>광학 현미경보다 높은 확대율로 나노 단위로 물체를 관찰하고 분석</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L01_gps.jpg\" alt=\"\"><figcaption>GPS 위성</figcaption></figure>\n    <figure><img src=\"content/photos/L01_electron_microscope.jpg\" alt=\"\"><figcaption>전자 현미경</figcaption></figure>\n  </div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 572 290\" width=\"572\" xmlns=\"http://www.w3.org/2000/svg\">\n      <defs>\n        <marker id=\"arL01_2\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"5.5\" markerheight=\"5.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#e0701f\"></path></marker>\n        <radialgradient id=\"gL01_6\" cx=\"0.38\" cy=\"0.22\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f1f6fe\"></stop><stop offset=\"1\" stop-color=\"#b9cdf3\"></stop></radialgradient>\n        <lineargradient id=\"gL01_7\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\"0\"></stop><stop offset=\"0.85\" stop-color=\"#fff\" stop-opacity=\"1\"></stop></lineargradient>\n        <lineargradient id=\"gL01_8\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef4fe\"></stop><stop offset=\"1\" stop-color=\"#b9cdf3\"></stop></lineargradient>\n        <clippath id=\"clL01_1\"><circle cx=\"462\" cy=\"150\" r=\"99.2\"></circle></clippath>\n      </defs>\n      <circle cx=\"200\" cy=\"225\" r=\"150\" fill=\"url(#gL01_6)\" stroke=\"#2f5fd0\" stroke-width=\"1.4\"></circle>\n      <path d=\"M200 225 L200 75 A150 150 0 0 1 275 95.1 Z\" fill=\"#fff\" fill-opacity=\"0.6\"></path>\n      <path d=\"M200 76 V225 L275 95.1\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\" stroke-linejoin=\"round\"></path>\n      <rect x=\"40\" y=\"238\" width=\"322\" height=\"52\" fill=\"url(#gL01_7)\"></rect>\n      <path d=\"M200 75 A150 150 0 0 1 275 95.1\" fill=\"none\" class=\"s-ac\" stroke-width=\"3.6\" stroke-linecap=\"round\"></path>\n      <path d=\"M275 95.1 A150 150 0 0 1 294 108.1\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"4.5\" stroke-linecap=\"round\"></path>\n      <line x1=\"110\" y1=\"14\" x2=\"110\" y2=\"102\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL01_2)\"></line>\n      <line x1=\"200\" y1=\"14\" x2=\"200\" y2=\"71\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL01_2)\"></line>\n      <line x1=\"294\" y1=\"14\" x2=\"294\" y2=\"59\" stroke=\"#e0701f\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL01_2)\"></line>\n      <line x1=\"294\" y1=\"63\" x2=\"294\" y2=\"107\" stroke=\"#e0701f\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></line>\n      <line x1=\"275\" y1=\"95.1\" x2=\"294\" y2=\"62.2\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linecap=\"round\"></line>\n      <circle cx=\"200\" cy=\"75\" r=\"3.6\" fill=\"#1c1f26\"></circle>\n      <circle cx=\"275\" cy=\"95.1\" r=\"3.6\" fill=\"#1c1f26\"></circle>\n      <circle cx=\"200\" cy=\"225\" r=\"3.2\" fill=\"#1c1f26\"></circle>\n      <text x=\"155\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#e0701f\">햇빛</text>\n      <text x=\"191\" y=\"66\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">시에네</text>\n      <text x=\"243\" y=\"58\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">925 km</text>\n      <path d=\"M200 179 A46 46 0 0 1 223 185.2\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n      <text x=\"219\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">7.2°</text>\n      <text x=\"191\" y=\"230\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">지구 중심</text>\n      <line x1=\"276\" y1=\"101\" x2=\"281\" y2=\"156\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <text x=\"284\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">알렉산드리아</text>\n\n      <circle cx=\"287\" cy=\"86\" r=\"30\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.2\"></circle>\n      <path d=\"M266.9 108.2 L394.9 224.1 M286.0 56.0 L458.5 50.1\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path>\n      <circle cx=\"462\" cy=\"150\" r=\"100\" fill=\"#fffdf6\"></circle>\n      <g clip-path=\"url(#clL01_1)\">\n        <circle cx=\"237\" cy=\"533.7\" r=\"390\" fill=\"url(#gL01_8)\" stroke=\"#2f5fd0\" stroke-width=\"1.4\"></circle>\n        <path d=\"M432 196 A390 390 0 0 1 481.4 229.8\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"6.5\" stroke-linecap=\"round\"></path>\n        <line x1=\"481.4\" y1=\"40\" x2=\"481.4\" y2=\"103\" stroke=\"#e0701f\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL01_2)\"></line>\n        <line x1=\"481.4\" y1=\"112\" x2=\"481.4\" y2=\"228\" stroke=\"#e0701f\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"432\" y1=\"196\" x2=\"481.4\" y2=\"110.5\" stroke=\"#1c1f26\" stroke-width=\"5\" stroke-linecap=\"round\"></line>\n        <path d=\"M481.4 152.5 A42 42 0 0 1 460.4 146.9\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path>\n        <line x1=\"472\" y1=\"151.5\" x2=\"491\" y2=\"160\" stroke=\"#d93a3a\" stroke-width=\"0.9\"></line>\n        <text x=\"494\" y=\"167\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#d93a3a\">7.2°</text>\n        <text x=\"446\" y=\"150\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">막대</text>\n        <text x=\"492\" y=\"223\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">그림자</text>\n        <text x=\"491\" y=\"84\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#e0701f\">햇빛</text>\n      </g>\n      <circle cx=\"462\" cy=\"150\" r=\"100\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.6\"></circle>\n    </svg>\n    <p class=\"cap\">에라토스테네스의 측정</p>\n  </div>\n  <div class=\"deep\">[심화] 교과서는 \"원의 성질을 이용\"이라고만 쓰고 계산은 싣지 않았다. 원에서 호의 길이는 중심각에 비례하므로, 지구 둘레 : 925 km = 360° : 7.2° → 지구 둘레 = 925 km × <span class=\"frac\"><span>360°</span><span>7.2°</span></span> = 925 km × 50 = 46250 km</div>",
+   "blanks": [
+    "원",
+    "위성 위치 확인 시스템(GPS)",
+    "전자 현미경"
+   ]
+  },
+  {
+   "title": "4. 시간의 측정",
+   "html": "<ul>\n    <li>고대: 천문학적 현상을 이용하여 시간을 측정하였다.</li>\n    <li>과거의 시간 측정은 주로 <span class=\"blank\">거시</span> 세계에 머물러 있었다. 해, 달 등 천체의 주기적인 현상을 이용하여 앙부일구와 같은 도구로 하루, 한 달, 일 년 등을 측정하였다.</li>\n    <li>현대에는 미시 세계의 시간 측정까지 가능하다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>현대의 측정 도구</th><th>측정할 수 있는 범위</th></tr></thead>\n    <tbody>\n      <tr><td><span class=\"blank\">세슘 원자 시계</span></td><td>몇백만 분의 1초 단위까지 정밀하게 시간을 측정</td></tr>\n      <tr><td>초고속 투과 전자 현미경</td><td>원자나 분자 내부의 움직임을 <span class=\"blank\">나노초</span> 이하 단위까지 측정<br>(초고속 레이저 분광 기술과 전자 현미경을 결합한 것으로, 펨토초 단위로 전자빔을 쏠 수 있다.)</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>초고속 투과 전자 현미경의 활용 분야: 재료 공학, 나노 공학, 전자 공학, 생명과학 등</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L01_angbuilgu.jpg\" alt=\"\"><figcaption>앙부일구</figcaption></figure>\n    <figure><img src=\"content/photos/L01_cesium_clock.jpg\" alt=\"\"><figcaption>세슘 원자 시계</figcaption></figure>\n  </div>\n  <div class=\"warn\">GPS·전자 현미경은 공간 측정, 세슘 원자 시계는 시간 측정이다. 앙부일구(천체의 주기적인 현상)와 세슘 원자 시계를 바꾸어 묻는다.</div>",
+   "blanks": [
+    "거시",
+    "세슘 원자 시계",
+    "나노초"
+   ]
+  },
+  {
+   "title": "5. 시간 규모와 공간 규모의 예, 측정의 의의",
+   "html": "<table>\n    <thead><tr><th>대상</th><th>시간 규모</th><th>공간 규모</th></tr></thead>\n    <tbody>\n      <tr><td>안드로메다은하</td><td>나이 100억 년</td><td>지름 62 kpc(킬로파섹)</td></tr>\n      <tr><td>고양이</td><td>평균 수명 15년</td><td>평균 몸길이 0.6 m</td></tr>\n      <tr><td>적혈구</td><td>평균 수명 120일</td><td>지름 7 × 10<sup>-6</sup> m</td></tr>\n      <tr><td>세슘</td><td>1회 진동 <span class=\"frac\"><span>1</span><span>9192631770</span></span> 초</td><td>원자 반지름 260 pm(피코미터)</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L01_andromeda.jpg\" alt=\"\"><p class=\"cap\">안드로메다은하</p></div>\n  <ul>\n    <li>세슘의 1회 진동에 걸리는 시간이 <span class=\"frac\"><span>1</span><span>9192631770</span></span> 초이므로, 세슘은 1초 동안 9192631770회 진동한다.</li>\n    <li>과학자들은 미시 세계와 거시 세계를 대상으로 시간과 공간을 측정하려는 노력을 기울여 왔다.</li>\n    <li>그 결과 눈에 보이지 않는 <span class=\"blank\">바이러스</span>를 발견하고, 직접 가 보지 않은 <span class=\"blank\">외부 은하</span>에 대해 이야기하는 등 인간의 <span class=\"blank\">경험</span> 범위가 확장되었다.</li>\n  </ul>\n  <div class=\"point\">\"측정 기술의 발전 → 측정할 수 있는 시간·공간 규모 확대 → 인간의 경험 범위 확장\" 순서로 판단한다.</div>",
+   "blanks": [
+    "바이러스",
+    "외부 은하",
+    "경험"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "자연 세계는 시간과 공간으로 나타낼 수 있다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "원자, 분자, 이온은 거시 세계에 해당한다.",
+   "answer": "×",
+   "explain": "원자, 분자, 이온은 미시 세계에 해당한다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "미시 세계는 공간 규모로 나노미터 이하 단위를 사용한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "거시 세계는 시간 규모로 나노초 이하 단위를 사용한다.",
+   "answer": "×",
+   "explain": "거시 세계는 시간 규모로 초, 분 등의 단위를 사용한다. 나노초 이하 단위는 미시 세계에서 사용한다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "과거의 시간 측정은 주로 거시 세계에 머물러 있었다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "전자 현미경은 광학 현미경보다 확대율이 낮다.",
+   "answer": "×",
+   "explain": "전자 현미경은 광학 현미경보다 확대율이 높다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "다양한 범위의 자연 세계는 시간과 공간의 범위를 구분 짓는 (　　　)(으)로 표현된다.",
+   "answer": "규모",
+   "explain": "",
+   "accept": [
+    [
+     "규모"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "1 nm = (　　　) m이다.",
+   "answer": "10<sup>-9</sup>",
+   "explain": "",
+   "accept": [
+    [
+     "10^-9"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "위성 신호를 이용하여 위치를 측정하는 기술을 (　　　)(이)라고 한다.",
+   "answer": "위성 위치 확인 시스템(GPS)",
+   "explain": "",
+   "accept": [
+    [
+     "GPS",
+     "위성 위치 확인 시스템",
+     "위성 위치 확인 시스템(GPS)"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "몇백만 분의 1초 단위까지 정밀하게 시간을 측정할 수 있는 도구는 (　　　)이다.",
+   "answer": "세슘 원자 시계",
+   "explain": "",
+   "accept": [
+    [
+     "세슘 원자 시계"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 수소 원자와 태양계 일부를 시간과 공간으로 나타낸 것이다. 1 nm = 10<sup>-9</sup> m, 1 as = 10<sup>-18</sup> s, 1 AU ≒ 1.5 × 10<sup>8</sup> km이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>수소 원자</th><th>태양 – 지구</th></tr></thead>\n      <tbody>\n        <tr><td>공간</td><td>수소 원자의 지름: 약 0.1 nm</td><td>지구와 태양 사이의 거리: 1 AU</td></tr>\n        <tr><td>시간</td><td>전자가 원자핵 주위를 도는 데 걸리는 시간: 약 150 as</td><td>지구가 공전하는 데 걸리는 시간: 365일</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 수소 원자의 지름은 약 10<sup>-10</sup> m이다.</p><p>ㄴ. 전자가 원자핵 주위를 도는 데 걸리는 시간은 약 1.5 × 10<sup>-16</sup> s이다.</p><p>ㄷ. 지구와 태양 사이의 거리는 약 1.5 × 10<sup>8</sup> m이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 0.1 nm = 0.1 × 10<sup>-9</sup> m = 10<sup>-10</sup> m</p>\n    <p>ㄴ. (○) 150 as = 150 × 10<sup>-18</sup> s = 1.5 × 10<sup>-16</sup> s</p>\n    <p>ㄷ. (×) 1 AU ≒ 1.5 × 10<sup>8</sup> km = 1.5 × 10<sup>8</sup> × 10<sup>3</sup> m = 1.5 × 10<sup>11</sup> m</p>",
+   "why": "1.5 × 10<sup>8</sup>이 km 단위의 값인 것을 놓치고 m 단위로 그대로 읽는다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 자연 세계의 여러 대상을 시간 규모와 공간 규모로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>대상</th><th>시간 규모</th><th>공간 규모</th></tr></thead>\n      <tbody>\n        <tr><td>세슘</td><td>1회 진동 <span class=\"frac\"><span>1</span><span>9192631770</span></span> 초</td><td>원자 반지름 260 pm</td></tr>\n        <tr><td>적혈구</td><td>평균 수명 120일</td><td>지름 7 × 10<sup>-6</sup> m</td></tr>\n        <tr><td>고양이</td><td>평균 수명 15년</td><td>평균 몸길이 0.6 m</td></tr>\n        <tr><td>안드로메다은하</td><td>나이 100억 년</td><td>지름 62 kpc</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 세슘 원자는 미시 세계에, 고양이는 거시 세계에 해당한다.</p><p>ㄴ. 표에 나타낸 시간 규모는 고양이가 적혈구보다 작다.</p><p>ㄷ. 세슘은 1초 동안 9192631770회 진동한다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 원자는 미시 세계, 동물은 거시 세계에 해당한다.</p>\n    <p>ㄴ. (×) 고양이의 평균 수명은 15년, 적혈구의 평균 수명은 120일이다. 120일은 1년(365일)보다 짧으므로 시간 규모는 고양이가 적혈구보다 크다.</p>\n    <p>ㄷ. (○) 1회 진동에 <span class=\"frac\"><span>1</span><span>9192631770</span></span> 초가 걸리므로 1초 동안 9192631770회 진동한다.</p>",
+   "why": "숫자 15와 120만 비교하고 단위(년, 일)를 보지 않는다.",
+   "concept": 4
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 현대의 측정 도구 (가)~(다)의 특징을 나타낸 것이다. (가)~(다)는 각각 세슘 원자 시계, 전자 현미경, 위성 위치 확인 시스템(GPS) 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>도구</th><th>특징</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>위성 신호를 이용하여 위치를 측정한다.</td></tr>\n        <tr><td>(나)</td><td>광학 현미경보다 높은 확대율로 물체를 관찰하고 분석한다.</td></tr>\n        <tr><td>(다)</td><td>몇백만 분의 1초 단위까지 측정할 수 있다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 넓은 영역에서만 사용할 수 있어 미세한 이동 거리는 측정할 수 없다.</p><p>ㄴ. (나)를 이용하면 나노 단위로 물체를 관찰할 수 있다.</p><p>ㄷ. (다)는 천체의 주기적인 현상을 이용하여 시간을 측정한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>(가)는 위성 위치 확인 시스템(GPS), (나)는 전자 현미경, (다)는 세슘 원자 시계이다.</p>\n    <p>ㄱ. (×) GPS는 넓은 영역에서 사용할 수 있을 뿐만 아니라 미세한 이동 거리도 측정할 수 있다.</p>\n    <p>ㄴ. (○) 전자 현미경은 나노 단위로 물체를 관찰하고 분석할 수 있다.</p>\n    <p>ㄷ. (×) 천체의 주기적인 현상을 이용한 도구는 앙부일구와 같은 과거의 도구이다.</p>",
+   "why": "GPS를 넓은 영역 전용으로만 기억하고, 과거의 시간 측정(천체의 주기)과 현대의 시간 측정(세슘 원자 시계)을 섞는다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 지구의 크기를 측정한 두 가지 방법이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 고대에 에라토스테네스는 알렉산드리아와 시에네 사이의 거리, 알렉산드리아에 세운 막대와 햇빛이 이루는 각을 이용하여 지구의 크기를 측정하였다.</p>\n    <p>(나) 현대에는 인공위성을 이용하여 지구의 크기를 측정한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 원의 성질을 이용한 방법이다.</p><p>ㄴ. (나)의 방법으로는 지구가 자전하는 데 걸리는 시간을 측정할 수 없다.</p><p>ㄷ. (가)는 미시 세계, (나)는 거시 세계의 공간 규모를 측정한 사례이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 에라토스테네스는 원의 성질을 이용하여 지구의 크기를 측정하였다.</p>\n    <p>ㄴ. (×) 현대에는 인공위성을 이용하여 지구의 크기와 지구가 자전하는 데 걸리는 시간을 측정한다.</p>\n    <p>ㄷ. (×) (가)와 (나)는 모두 지구의 크기를 측정하였다. 지구는 천체이므로 둘 다 거시 세계의 공간 규모를 측정한 사례이다.</p>",
+   "why": "과거 방법은 미시, 현대 방법은 거시(또는 그 반대)로 시대와 규모를 짝짓는다. 규모는 측정 대상으로 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 수소 원자와 태양계의 공간 규모에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>• 수소 원자의 지름: 약 0.1 nm (1 nm = 10<sup>-9</sup> m)</p>\n    <p>• 지구와 태양 사이의 거리: 1 AU (1 AU ≒ 1.5 × 10<sup>8</sup> km)</p>\n  </div><p class=\"ask\">지구와 태양 사이의 거리는 수소 원자 지름의 약 몇 배인가?</p>",
+   "choices": [
+    "1.5 × 10<sup>17</sup> 배",
+    "1.5 × 10<sup>18</sup> 배",
+    "1.5 × 10<sup>19</sup> 배",
+    "1.5 × 10<sup>20</sup> 배",
+    "1.5 × 10<sup>21</sup> 배"
+   ],
+   "answer": 5,
+   "solution": "<p>수소 원자의 지름: 0.1 nm = 0.1 × 10<sup>-9</sup> m = 10<sup>-10</sup> m</p>\n    <p>지구와 태양 사이의 거리: 1.5 × 10<sup>8</sup> km = 1.5 × 10<sup>8</sup> × 10<sup>3</sup> m = 1.5 × 10<sup>11</sup> m</p>\n    <p><span class=\"frac\"><span>1.5 × 10<sup>11</sup> m</span><span>10<sup>-10</sup> m</span></span> = 1.5 × 10<sup>11-(-10)</sup> = 1.5 × 10<sup>21</sup> (배)</p>",
+   "why": "두 값을 같은 단위(m)로 맞추지 않고 나누거나, 0.1 nm를 10<sup>-9</sup> m로 잘못 바꾼다.",
+   "concept": 1
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 현대의 시간 측정 도구 (가)와 (나)의 특징을 나타낸 것이다. (가)와 (나)는 각각 세슘 원자 시계와 초고속 투과 전자 현미경 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>도구</th><th>특징</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>몇백만 분의 1초 단위까지 정밀하게 시간을 측정한다.</td></tr>\n        <tr><td>(나)</td><td>초고속 레이저 분광 기술과 전자 현미경을 결합한 것으로, 펨토초 단위로 전자빔을 쏠 수 있다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 세슘 원자 시계이다.</p><p>ㄴ. (나)를 이용하면 원자나 분자 내부의 움직임을 나노초 이하 단위까지 측정할 수 있다.</p><p>ㄷ. (나)는 생명과학 분야에서는 활용되지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)는 세슘 원자 시계, (나)는 초고속 투과 전자 현미경이다.</p>\n    <p>ㄱ. (○) 세슘 원자 시계를 이용하여 몇백만 분의 1초 단위까지 정밀하게 시간을 측정할 수 있다.</p>\n    <p>ㄴ. (○) 초고속 투과 전자 현미경을 이용하여 원자나 분자 내부의 움직임을 나노초 이하 단위까지 측정할 수 있다.</p>\n    <p>ㄷ. (×) 초고속 투과 전자 현미경은 재료 공학, 나노 공학, 전자 공학, 생명과학 등 다양한 분야에서 활용된다.</p>",
+   "why": "이름에 '현미경'이 있어 (나)를 공간 측정 도구로만 생각하고, 시간 측정에 쓰인다는 것을 놓친다.",
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 자연 세계를 (가)와 (나)로 구분하여 나타낸 것이다. (가)와 (나)는 각각 미시 세계와 거시 세계 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>(가)</th><th>(나)</th></tr></thead>\n      <tbody>\n        <tr><td>대상</td><td>물 분자, 나트륨 이온</td><td>나무, 암석, 천체</td></tr>\n        <tr><td>시간 규모</td><td>( ㉠ ) 이하 단위</td><td>초, 분 등의 단위</td></tr>\n        <tr><td>공간 규모</td><td>나노미터 이하 단위</td><td>미터, ( ㉡ ) 등의 단위</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. '나노초'는 ㉠에 해당한다.</p><p>ㄴ. 태풍과 지진은 (가)에서 다루는 현상이다.</p><p>ㄷ. 수소 원자의 지름(약 0.1 nm)은 ㉡ 단위로 나타내기에 알맞다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>분자, 이온을 다루는 (가)는 미시 세계, 나무, 암석, 천체를 다루는 (나)는 거시 세계이다. ㉠은 나노초, ㉡은 천문단위이다.</p>\n    <p>ㄱ. (○) 미시 세계는 시간 규모로 나노초 이하 단위를 사용한다.</p>\n    <p>ㄴ. (×) 태풍과 지진은 큰 물체나 현상을 다루는 거시 세계 (나)에서 다룬다.</p>\n    <p>ㄷ. (×) 수소 원자는 미시 세계에 속하므로 지름은 나노미터 이하 단위로 나타내기에 알맞다. 천문단위(㉡)는 거시 세계의 공간 규모에 사용한다.</p>",
+   "why": "(가)와 (나)를 대상으로 판단하지 않고 표의 순서만 보고 거시 세계, 미시 세계 순서로 짝짓는다.",
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "다음은 길이와 시간을 측정한 사례 (가)~(다)이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 사막 지역에서 낙타 걸음으로 길이를 측정하였다.</p>\n    <p>(나) 해의 주기적인 현상을 이용하는 앙부일구로 하루의 시간을 측정하였다.</p>\n    <p>(다) 위성 신호를 이용하여 위치를 측정하고, 미세한 이동 거리를 측정한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)는 모두 공간을 측정한 사례이다.</p><p>ㄴ. (나)는 미시 세계의 시간을 측정한 사례이다.</p><p>ㄷ. (다)에 이용된 기술은 넓은 영역에서 사용할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 길이(공간)를, (나)는 시간을 측정한 사례이다.</p>\n    <p>ㄴ. (×) 앙부일구는 천체의 주기적인 현상을 이용하여 하루 등의 시간을 측정한다. 과거의 시간 측정은 주로 거시 세계에 머물러 있었다.</p>\n    <p>ㄷ. (○) (다)는 위성 위치 확인 시스템(GPS)이다. GPS는 넓은 영역에서 사용할 수 있을 뿐만 아니라 미세한 이동 거리도 측정할 수 있다.</p>",
+   "why": "과거의 사례를 모두 공간 측정으로 묶거나, 미세한 이동 거리를 측정한다는 내용 때문에 GPS를 좁은 영역에서만 쓰는 기술로 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 자연 세계의 여러 대상을 공간 규모로 나타낸 것이다. 1 nm = 10<sup>-9</sup> m, 1 AU ≒ 1.5 × 10<sup>8</sup> km이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>대상</th><th>공간 규모</th></tr></thead>\n      <tbody>\n        <tr><td>수소 원자</td><td>지름 약 0.1 nm</td></tr>\n        <tr><td>적혈구</td><td>지름 7 × 10<sup>-6</sup> m</td></tr>\n        <tr><td>고양이</td><td>평균 몸길이 0.6 m</td></tr>\n        <tr><td>태양 – 지구</td><td>지구와 태양 사이의 거리 1 AU</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 적혈구의 지름을 nm 단위로 나타내면 7 × 10<sup>-15</sup> nm이다.</p><p>ㄴ. 적혈구의 지름은 수소 원자 지름의 약 7 × 10<sup>4</sup> 배이다.</p><p>ㄷ. 지구와 태양 사이의 거리는 고양이 평균 몸길이의 약 2.5 × 10<sup>11</sup> 배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 1 nm = 10<sup>-9</sup> m이므로 1 m = 10<sup>9</sup> nm이다. 7 × 10<sup>-6</sup> m = 7 × 10<sup>-6</sup> × 10<sup>9</sup> nm = 7 × 10<sup>3</sup> nm</p>\n    <p>ㄴ. (○) 수소 원자의 지름: 0.1 nm = 0.1 × 10<sup>-9</sup> m = 10<sup>-10</sup> m. <span class=\"frac\"><span>7 × 10<sup>-6</sup> m</span><span>10<sup>-10</sup> m</span></span> = 7 × 10<sup>-6-(-10)</sup> = 7 × 10<sup>4</sup> (배)</p>\n    <p>ㄷ. (○) 1 AU ≒ 1.5 × 10<sup>8</sup> km = 1.5 × 10<sup>8</sup> × 10<sup>3</sup> m = 1.5 × 10<sup>11</sup> m. <span class=\"frac\"><span>1.5 × 10<sup>11</sup> m</span><span>0.6 m</span></span> = 2.5 × 10<sup>11</sup> (배)</p>",
+   "why": "m를 nm로 바꿀 때 10<sup>9</sup>을 곱해야 하는데 10<sup>-9</sup>을 곱한다. 큰 단위를 작은 단위로 바꾸면 수는 커진다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 세 가지 현상 (가)~(다)에 걸리는 시간이고, 그림은 이 시간을 초(s) 단위로 바꾸어 A~C로 나타낸 것이다. A~C는 각각 (가)~(다) 중 하나이고, 1 as = 10<sup>-18</sup> s이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 지구가 공전하는 데 걸리는 시간: 365일</p>\n    <p>(나) 수소 원자에서 전자가 원자핵 주위를 도는 데 걸리는 시간: 약 150 as</p>\n    <p>(다) 세슘이 1회 진동하는 데 걸리는 시간: <span class=\"frac\"><span>1</span><span>9192631770</span></span> 초</p>\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 82\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\">\n  <defs><marker id=\"arL01_3\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n  <line x1=\"12\" y1=\"42\" x2=\"282\" y2=\"42\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL01_3)\"></line>\n  <path d=\"M22 36 V48 M76.7 36 V48 M131.3 36 V48 M186 36 V48 M240.7 36 V48\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n  <path d=\"M49.3 38.5 V45.5 M104 38.5 V45.5 M158.7 38.5 V45.5 M213.3 38.5 V45.5 M268 38.5 V45.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n  <text x=\"22\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-4.5\" font-size=\"8\">-18</tspan></text>\n  <text x=\"76.7\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-4.5\" font-size=\"8\">-12</tspan></text>\n  <text x=\"131.3\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-4.5\" font-size=\"8\">-6</tspan></text>\n  <text x=\"186\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text>\n  <text x=\"240.7\" y=\"64\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-4.5\" font-size=\"8\">6</tspan></text>\n  <text x=\"284\" y=\"79\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">시간(s)</text>\n  <circle cx=\"41.9\" cy=\"42\" r=\"3.6\" fill=\"#d93a3a\"></circle>\n  <circle cx=\"95.2\" cy=\"42\" r=\"3.6\" fill=\"#d93a3a\"></circle>\n  <circle cx=\"254.3\" cy=\"42\" r=\"3.6\" fill=\"#d93a3a\"></circle>\n  <text x=\"41.9\" y=\"27\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n  <text x=\"95.2\" y=\"27\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n  <text x=\"254.3\" y=\"27\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은? (단, 그림에서 이웃한 눈금 사이의 간격은 10<sup>3</sup> 배를 나타낸다.)</p><div class=\"bogi\"><p>ㄱ. A는 (나)이다.</p><p>ㄴ. B는 10<sup>-10</sup> s보다 짧다.</p><p>ㄷ. C는 A의 약 2.1 × 10<sup>23</sup> 배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>(가) 365일 = 365 × 24 × 60 × 60 s = 31536000 s ≒ 3.15 × 10<sup>7</sup> s</p>\n    <p>(나) 150 as = 150 × 10<sup>-18</sup> s = 1.5 × 10<sup>-16</sup> s</p>\n    <p>(다) 9192631770은 10<sup>9</sup>보다 크고 10<sup>10</sup>보다 작으므로 <span class=\"frac\"><span>1</span><span>9192631770</span></span> 초는 10<sup>-10</sup> s보다 길고 10<sup>-9</sup> s보다 짧다.</p>\n    <p>시간이 짧은 것부터 (나), (다), (가)이므로 A는 (나), B는 (다), C는 (가)이다.</p>\n    <p>ㄱ. (○) A는 10<sup>-18</sup> s와 10<sup>-15</sup> s 사이에 있으므로 1.5 × 10<sup>-16</sup> s인 (나)이다.</p>\n    <p>ㄴ. (×) B는 (다)이고, 10<sup>-10</sup> s보다 길다.</p>\n    <p>ㄷ. (○) <span class=\"frac\"><span>3.15 × 10<sup>7</sup> s</span><span>1.5 × 10<sup>-16</sup> s</span></span> = 2.1 × 10<sup>7-(-16)</sup> = 2.1 × 10<sup>23</sup> (배)</p>",
+   "why": "분모 9192631770이 10<sup>10</sup>보다 작다는 것을 확인하지 않고 자릿수(10자리)만 세어 10<sup>-10</sup> s보다 짧다고 판단한다.",
+   "concept": 1
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 물 분자, 공변세포, 태풍을 기준에 따라 분류하는 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 206\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x01_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"50\" y=\"4\" width=\"200\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"150.0\" y=\"22.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">물 분자, 공변세포, 태풍</text><path d=\"M150 32V50\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_11)\"></path><rect x=\"45\" y=\"52\" width=\"210\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"150.0\" y=\"70.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">원자, 분자, 이온 중 하나인가?</text><path d=\"M75 80V166\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_11)\"></path><path d=\"M205 80V108\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_11)\"></path><text x=\"69\" y=\"126\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예</text><text x=\"212\" y=\"98\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><rect x=\"140\" y=\"110\" width=\"130\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"205.0\" y=\"128.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">세포인가?</text><path d=\"M165 138V166\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_11)\"></path><path d=\"M245 138V166\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_11)\"></path><text x=\"159\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예</text><text x=\"239\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">아니요</text><rect x=\"50\" y=\"168\" width=\"50\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"75.0\" y=\"186.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><rect x=\"140\" y=\"168\" width=\"50\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"165.0\" y=\"186.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text><rect x=\"220\" y=\"168\" width=\"50\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"245.0\" y=\"186.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(다)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 크기는 나노미터 이하 단위로 나타내기에 알맞다.</p><p>ㄴ. (나)는 미시 세계에 해당한다.</p><p>ㄷ. (다)의 시간 규모는 초, 분 등의 단위로 나타낸다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)는 물 분자, (나)는 공변세포, (다)는 태풍이다.</p><p>ㄱ. (○) (가)는 물 분자이다. 미시 세계의 공간 규모는 나노미터 이하 단위로 나타낸다.</p><p>ㄴ. (×) (나)는 공변세포이다. 공변세포는 원자, 분자, 이온보다 큰 대상으로 거시 세계에 해당한다.</p><p>ㄷ. (○) (다)는 태풍이다. 태풍은 거시 세계에 해당하므로 시간 규모는 초, 분 등의 단위로 나타낸다.</p>",
+   "why": "맨눈으로 보기 어려운 대상은 모두 미시 세계에 해당한다고 생각한다. 공변세포는 원자, 분자, 이온보다 크므로 거시 세계에 해당한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "표는 자연 세계의 시간과 공간을 측정한 값을 나타낸 것이다. ㉠~㉢은 각각 nm, as, AU 중 하나이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>측정값</th></tr></thead><tbody><tr><td>수소 원자의 지름</td><td>약 0.1 ㉠</td></tr><tr><td>수소 원자에서 전자가 원자핵 주위를 도는 데 걸리는 시간</td><td>약 150 ㉡</td></tr><tr><td>지구와 태양 사이의 거리</td><td>1 ㉢</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 시간의 단위이다.</p><p>ㄴ. 1 ㉡은 10<sup>−18</sup> s이다.</p><p>ㄷ. ㉠과 ㉢ 중 거시 세계의 공간 규모를 나타내기에 알맞은 단위는 ㉢이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>㉠은 nm, ㉡은 as, ㉢은 AU이다.</p><p>ㄱ. (×) ㉠은 수소 원자의 지름을 나타내는 데 쓰인 nm(나노미터)이므로 길이의 단위이다.</p><p>ㄴ. (○) ㉡은 as(아토초)이다. 1 as = 10<sup>−18</sup> s이다.</p><p>ㄷ. (○) ㉢은 AU(천문단위)이다. 1 AU는 지구와 태양 사이의 거리로, 거시 세계의 공간 규모를 나타내기에 알맞다.</p>",
+   "why": "나노미터(nm)와 아토초(as)를 모두 길이의 단위로 생각한다. 끝이 ‘미터’이면 길이, ‘초’이면 시간의 단위이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "다음은 작은 대상의 크기를 비교하기 위해 만든 확대 모형에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>• 수소 원자를 지름이 10 cm인 공으로 나타내었다.</p><p>• 다른 대상도 수소 원자와 같은 배율로 확대하여 나타낸다.</p><table><thead><tr><th>대상</th><th>실제 크기</th></tr></thead><tbody><tr><td>수소 원자</td><td>지름 0.1 nm</td></tr><tr><td>세슘 원자</td><td>반지름 260 pm</td></tr><tr><td>적혈구</td><td>지름 7 × 10<sup>−6</sup> m</td></tr></tbody></table><p>(단, 1 nm = 10<sup>−9</sup> m, 1 pm = 10<sup>−12</sup> m이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 모형의 배율은 10<sup>9</sup> 배이다.</p><p>ㄴ. 모형에서 세슘 원자의 반지름은 2.6 m이다.</p><p>ㄷ. 모형에서 적혈구의 지름은 7 m이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 수소 원자의 지름은 0.1 nm = 10<sup>−10</sup> m이고, 10 cm = 10<sup>−1</sup> m이다. 따라서 배율은 10<sup>−1</sup> ÷ 10<sup>−10</sup> = 10<sup>9</sup> 배이다.</p><p>ㄴ. (×) 260 pm = 2.6 × 10<sup>−10</sup> m이므로 10<sup>9</sup> 배로 확대하면 2.6 × 10<sup>−1</sup> m = 26 cm이다.</p><p>ㄷ. (×) 7 × 10<sup>−6</sup> m × 10<sup>9</sup> = 7 × 10<sup>3</sup> m이므로 7 km이다.</p>",
+   "why": "단위를 m로 통일하지 않고 수만 비교한다. cm, nm, pm를 모두 m로 바꾼 뒤 배율을 구해야 한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": true,
+   "stem": "그림은 에라토스테네스가 지구의 크기를 측정한 방법으로 가상의 행성 X의 크기를 측정하는 모습을 나타낸 것이다. P에서는 햇빛이 지면에 수직으로 비치고, 같은 시각 Q에 수직으로 세운 막대와 햇빛이 이루는 각은 24°이다. P와 Q 사이의 거리는 800 km이고, ㉠은 P와 Q가 X의 중심에서 이루는 각이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 222\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x01_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M30 184L61.2 37.3A150 150 0 0 1 177.7 210.0Z\" fill=\"#f4f7fb\" stroke=\"none\"></path><path d=\"M61.2 37.3A150 150 0 0 1 177.7 210.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M30 184L180.0 184.0M30 184L167.0 123.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M167.0 123.0L243.8 88.8\" stroke=\"#1c1f26\" stroke-width=\"4\"></path><path d=\"M306 88.8H145.9\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M306 184H180.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M306 88.8H268\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_14)\"></path><path d=\"M306 184H268\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x01_14)\"></path><path d=\"M211.8 88.8A32 32 0 0 0 214.5 101.8\" stroke=\"#1c1f26\" stroke-width=\"1.1\" fill=\"none\"></path><text x=\"192.9\" y=\"104.1\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">24°</text><path d=\"M64.0 184.0A34 34 0 0 0 61.1 170.2\" stroke=\"#1c1f26\" stroke-width=\"1.1\" fill=\"none\"></path><text x=\"77.0\" y=\"178.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><path d=\"M188.9 179.8A159 159 0 0 0 177.4 124.4\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\" marker-start=\"url(#x01_14)\" marker-end=\"url(#x01_14)\"></path><text x=\"193.9\" y=\"156.1\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">800 km</text><circle cx=\"30\" cy=\"184\" r=\"2.6\" fill=\"#1c1f26\"></circle><circle cx=\"180.0\" cy=\"184\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"167.0\" cy=\"123.0\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"186.0\" y=\"202\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"158.0\" y=\"124.0\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"30\" y=\"204\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">X의 중심</text><text x=\"282\" y=\"80.8\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">햇빛</text><text x=\"282\" y=\"202\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">햇빛</text><text x=\"241.8\" y=\"106.8\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">막대</text></svg></div><p>(단, X는 완전한 구형이고, 햇빛은 X에 평행하게 들어온다. 원에서 호의 길이는 중심각의 크기에 비례한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 24°이다.</p><p>ㄴ. X의 둘레는 12000 km이다.</p><p>ㄷ. 같은 시각 P에서 Q 방향으로 1600 km 떨어진 곳에 수직으로 세운 막대와 햇빛이 이루는 각은 48°이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 햇빛이 평행하므로 막대와 햇빛이 이루는 각은 P와 Q가 중심에서 이루는 각과 엇각으로 같다.</p><p>ㄴ. (○) 호의 길이는 중심각의 크기에 비례하므로 둘레 : 800 km = 360° : 24°이다. 따라서 둘레는 800 km × 15 = 12000 km이다.</p><p>ㄷ. (○) 1600 km는 800 km의 2배이므로 중심각도 24°의 2배인 48°이다. 막대와 햇빛이 이루는 각은 이 중심각과 같다.</p>",
+   "why": "막대와 햇빛이 이루는 각이 중심각과 같은 까닭을 놓친다. 햇빛이 평행하게 들어오므로 두 각은 엇각으로 같다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "표 (가)는 측정 방법 A~C에서 특징 ㉠~㉢의 유무를, (나)는 ㉠~㉢을 순서 없이 나타낸 것이다. A~C는 에라토스테네스의 방법, 인공위성을 이용한 방법, 전자 현미경을 이용한 방법을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가)</p><table><thead><tr><th>구분</th><th>㉠</th><th>㉡</th><th>㉢</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>×</td><td>×</td></tr><tr><td>B</td><td>○</td><td>○</td><td>×</td></tr><tr><td>C</td><td>×</td><td>○</td><td>○</td></tr></tbody></table><p>(○: 있음, ×: 없음)</p><p>(나) 특징 ㉠~㉢</p><p>• 현대의 측정 방법이다.</p><p>• 지구의 크기를 측정하는 데 이용된다.</p><p>• 물체를 나노 단위로 관찰하는 데 이용된다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 ‘지구의 크기를 측정하는 데 이용된다.’이다.</p><p>ㄴ. B를 이용하면 지구가 자전하는 데 걸리는 시간을 측정할 수 있다.</p><p>ㄷ. C에 이용되는 도구는 광학 현미경보다 확대율이 낮다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>나노 단위로 관찰하는 특징은 전자 현미경을 이용한 방법에만 있으므로 ㉢이고, C는 전자 현미경을 이용한 방법이다. C에 있는 또 다른 특징 ㉡은 현대의 측정 방법이라는 것이고, ㉠은 지구의 크기 측정이다. 따라서 A는 에라토스테네스의 방법, B는 인공위성을 이용한 방법이다.</p><p>ㄱ. (○) ㉠은 에라토스테네스의 방법(A)과 인공위성을 이용한 방법(B)에 있는 특징이므로 지구의 크기를 측정하는 데 이용된다는 것이다.</p><p>ㄴ. (○) B는 인공위성을 이용한 방법이다. 인공위성으로 지구의 크기와 지구가 자전하는 데 걸리는 시간을 측정한다.</p><p>ㄷ. (×) C에 이용되는 전자 현미경은 광학 현미경보다 확대율이 높다.</p>",
+   "why": "지구의 크기는 현대에 와서야 측정하였다고 생각한다. 에라토스테네스는 원의 성질을 이용하여 과거에 지구의 크기를 측정하였다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "그림은 앙부일구와 세슘 원자 시계의 공통점과 차이점을 나타낸 것이다. ㉠은 앙부일구에만 해당하는 특징, ㉡은 두 도구에 모두 해당하는 특징, ㉢은 세슘 원자 시계에만 해당하는 특징이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 150\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"108\" cy=\"86\" r=\"58\" fill=\"#c9daff\" fill-opacity=\"0.55\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"182\" cy=\"86\" r=\"58\" fill=\"#f2c14e\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"84\" y=\"19\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">앙부일구</text><text x=\"206\" y=\"19\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">세슘 원자 시계</text><text x=\"82\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"145\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"208\" y=\"91\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ‘천체의 주기적인 현상을 이용한다.’는 ㉢에 해당한다.</p><p>ㄴ. ‘시간을 측정하는 도구이다.’는 ㉡에 해당한다.</p><p>ㄷ. ‘몇백만 분의 1초 단위까지 정밀하게 측정할 수 있다.’는 ㉠에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 해와 같은 천체의 주기적인 현상을 이용하는 것은 앙부일구이므로 ㉠에 해당한다.</p><p>ㄴ. (○) 앙부일구와 세슘 원자 시계는 모두 시간을 측정하는 도구이다.</p><p>ㄷ. (×) 몇백만 분의 1초 단위까지 정밀하게 시간을 측정할 수 있는 것은 세슘 원자 시계이므로 ㉢에 해당한다.</p>",
+   "why": "세슘 원자 시계도 천체의 움직임을 이용한다고 생각한다. 천체의 주기적인 현상을 이용한 도구는 앙부일구이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "표는 두 가지 현상 (가)와 (나)가 일어나는 데 걸린 시간을 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>현상</th><th>걸린 시간</th></tr></thead><tbody><tr><td>(가)</td><td>어떤 분자 내부에서 원자가 움직인다.</td><td>600 fs</td></tr><tr><td>(나)</td><td>지진으로 땅이 흔들린다.</td><td>40 s</td></tr></tbody></table><p>(단, 1 fs(펨토초) = 10<sup>−15</sup> s, 1 ns(나노초) = 10<sup>−9</sup> s이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 미시 세계에서 일어나는 현상이다.</p><p>ㄴ. (가)가 일어나는 데 걸린 시간은 1 ns보다 짧다.</p><p>ㄷ. (나)의 시간 규모는 초, 분 등의 단위로 나타내기에 알맞다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 원자와 분자의 움직임은 미시 세계에서 다루는 현상이다.</p><p>ㄴ. (○) 600 fs = 600 × 10<sup>−15</sup> s = 6 × 10<sup>−13</sup> s이므로 1 ns(10<sup>−9</sup> s)보다 짧다.</p><p>ㄷ. (○) 지진은 거시 세계의 현상이므로 시간 규모를 초, 분 등의 단위로 나타낸다.</p>",
+   "why": "600이 1보다 크므로 600 fs가 1 ns보다 길다고 판단한다. 단위가 다르면 같은 단위로 바꾼 뒤 비교해야 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "세슘은 1초 동안 9192631770회 진동한다. 표는 현상 P와 Q가 일어나는 동안 세슘이 진동한 횟수를 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>현상</th><th>세슘이 진동한 횟수</th></tr></thead><tbody><tr><td>P</td><td>4596315885회</td></tr><tr><td>Q</td><td>18385263540회</td></tr></tbody></table><p>(단, 1 ns = 10<sup>−9</sup> s이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. P가 일어나는 데 걸린 시간은 0.5초이다.</p><p>ㄴ. 일어나는 데 걸린 시간은 Q가 P의 2배이다.</p><p>ㄷ. 세슘이 1회 진동하는 데 걸리는 시간은 1 ns보다 길다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 4596315885는 9192631770의 절반이므로 걸린 시간은 0.5초이다.</p><p>ㄴ. (×) 18385263540은 9192631770의 2배이므로 Q가 일어나는 데 걸린 시간은 2초이다. 따라서 Q는 P의 4배이다.</p><p>ㄷ. (×) 세슘은 1초 동안 약 9.2 × 10<sup>9</sup> 회 진동하므로 1 ns 동안 약 9.2회 진동한다. 따라서 1회 진동하는 데 걸리는 시간은 1 ns보다 짧다.</p>",
+   "why": "1초 동안 진동한 횟수가 크면 1회 진동하는 데 걸리는 시간도 길다고 생각한다. 1초 동안 많이 진동할수록 1회 진동에 걸리는 시간은 짧다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "표는 자연 세계의 네 가지 대상을 시간 규모와 공간 규모로 나타낸 것이고, 그림은 이 대상을 각각 A~D로 나타낸 것이다. A~D는 표의 네 대상을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>대상</th><th>시간 규모</th><th>공간 규모</th></tr></thead><tbody><tr><td>수소 원자</td><td>전자가 원자핵 주위를 도는 데 걸리는 시간 1.5 × 10<sup>−16</sup> s</td><td>지름 10<sup>−10</sup> m</td></tr><tr><td>적혈구</td><td>평균 수명 120일</td><td>지름 7 × 10<sup>−6</sup> m</td></tr><tr><td>고양이</td><td>평균 수명 15년</td><td>평균 몸길이 0.6 m</td></tr><tr><td>태양 – 지구</td><td>지구가 공전하는 데 걸리는 시간 365일</td><td>지구와 태양 사이의 거리 1.5 × 10<sup>11</sup> m</td></tr></tbody></table><div class=\"fig svg\"><svg viewBox=\"0 0 310 226\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x01_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M62 26.0V182\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"62\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">−12</tspan></text><path d=\"M116 26.0V182\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"116\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">−6</tspan></text><path d=\"M170 26.0V182\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"170\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><path d=\"M224 26.0V182\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"224\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">6</tspan></text><path d=\"M278 26.0V182\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"278\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">12</tspan></text><path d=\"M62 182.0H278\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"55\" y=\"186.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">−18</tspan></text><path d=\"M62 150.8H278\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"55\" y=\"155.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">−12</tspan></text><path d=\"M62 119.6H278\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"55\" y=\"124.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">−6</tspan></text><path d=\"M62 88.4H278\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"55\" y=\"92.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">1</text><path d=\"M62 57.2H278\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"55\" y=\"61.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">6</tspan></text><path d=\"M62 26.0H278\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"55\" y=\"30.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">10<tspan dy=\"-5\" font-size=\"9\">12</tspan></text><path d=\"M62 18V182H298\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x01_19)\" marker-end=\"url(#x01_19)\"></path><circle cx=\"80.0\" cy=\"170.7\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"80.0\" y=\"162.7\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><circle cx=\"123.6\" cy=\"51.9\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"123.6\" y=\"43.9\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"168.0\" cy=\"43.3\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"179.0\" y=\"35.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"270.6\" cy=\"49.4\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"270.6\" y=\"41.4\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"4\" y=\"12\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">시간 규모(s)</text><text x=\"300\" y=\"220\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">공간 규모(m)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A~D 중 공간 규모가 큰 대상일수록 시간 규모도 크다.</p><p>ㄴ. B는 적혈구이다.</p><p>ㄷ. A의 시간 규모는 B의 40배보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>공간 규모가 작은 것부터 D, B, A, C이므로 D는 수소 원자, B는 적혈구, A는 고양이, C는 태양 – 지구이다.</p><p>ㄱ. (×) A~D 중 공간 규모가 가장 큰 것은 C이지만 시간 규모가 가장 큰 것은 A이다.</p><p>ㄴ. (○) B의 공간 규모는 10<sup>−6</sup> m와 10<sup>−5</sup> m 사이이므로 지름이 7 × 10<sup>−6</sup> m인 적혈구이다.</p><p>ㄷ. (○) A는 고양이, B는 적혈구이다. 15년 = 15 × 365일 = 5475일이고, 5475일은 120일의 약 46배이다.</p>",
+   "why": "그래프에서 A와 B의 높이가 비슷하므로 시간도 거의 같다고 판단한다. 이 그래프의 축은 한 눈금마다 10<sup>6</sup> 배씩 커지므로 높이가 조금만 달라도 값의 차이가 크다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "시간과 공간의 측정에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "과거에는 해, 달 등 천체의 주기적인 현상을 이용하여 하루, 한 달, 일 년 등을 측정하였다.",
+    "현대적인 공간 측정 기술이 없던 시대에도 눈으로 볼 수 없는 물체의 크기를 측정할 수 있었다.",
+    "측정 기술이 발전하면서 측정할 수 있는 시간과 공간의 규모가 확대되었다.",
+    "눈에 보이지 않는 바이러스를 발견한 것은 인간의 경험 범위가 확장된 예이다.",
+    "측정 기술이 발전하면서 직접 가 보지 않은 외부 은하에 대해서도 이야기할 수 있게 되었다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 현대적인 공간 측정 기술이 없던 시대에는 눈으로 보이는 움직임이나 물체의 크기만 측정할 수 있었다. 눈으로 볼 수 없는 물체의 크기는 현대에 와서 측정할 수 있게 되었다.</p><p>①, ③, ④, ⑤ 측정할 수 있는 시간과 공간의 규모가 확대되면서 인간의 경험 범위가 바이러스에서 외부 은하까지 확장되었다.</p>",
+   "why": "과거의 측정과 현대의 측정이 다룰 수 있는 범위를 구별하지 않는다. 눈으로 볼 수 없는 세계까지 측정하게 된 것은 현대의 일이다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 미시 세계·거시 세계와 규모(15분) → 탐구 단위 바꾸기 계산(25분) → 개념 확인 1~4, 7, 8(10분). 2차시: 공간 측정·시간 측정의 과거와 현대(20분) → 그림 Ⅰ-3 표 읽기와 경험 범위 확장(10분) → 수능형 문제(20분).</li>\n    <li><b>설명 순서</b> 거시 세계·미시 세계 구분 → 규모(scale) 정의 → 수소 원자와 태양–지구 단위 바꾸기 → 공간 측정(에라토스테네스 → 인공위성·GPS·전자 현미경) → 시간 측정(앙부일구 → 세슘 원자 시계·초고속 투과 전자 현미경) → 인간의 경험 범위 확장.</li>\n    <li><b>판서</b> 미시 세계·거시 세계 비교 표(예, 시간 규모, 공간 규모). 단위 바꾸기 네 줄(0.1 nm, 1 AU, 150 as, 365일). 에라토스테네스 그림(7.2°, 925 km). 과거·현대 측정 도구 표.</li>\n    <li><b>2015 개정과 달라진 점</b> 대단원 \"과학의 기초\"는 2022 개정에서 새로 생긴 단원이라 예전 필기에 해당 장이 없다. 에라토스테네스의 지구 크기 계산식은 이 교과서 본문에 없고 \"원의 성질을 이용\"이라는 서술과 그림의 수치(7.2°, 925 km)만 있다. 계산은 [심화]로만 다룬다.</li>\n    <li><b>수능 포인트</b> ① 대상이 미시 세계인지 거시 세계인지(원자·분자·이온이면 미시). ② nm, as, AU를 m, s로 바꾼 값의 지수. ③ GPS·전자 현미경은 공간, 세슘 원자 시계·초고속 투과 전자 현미경은 시간. ④ 과거의 시간 측정은 거시 세계(천체의 주기)에 머물렀다는 것. ⑤ 측정 기술 발전의 결과는 인간의 경험 범위 확장.</li>\n    <li><b>확인 필요</b> 적혈구가 미시 세계인지 거시 세계인지는 교과서가 직접 밝히지 않았다. 25쪽에서 공변세포를 거시 세계로 분류하였으므로 같은 기준이면 거시 세계이지만, 문제에서는 판단 대상으로 쓰지 않았다. pm(피코미터), kpc(킬로파섹), 펨토초의 크기는 교과서에 값이 없어 싣지 않았다. 1 km = 10<sup>3</sup> m, 하루 = 24시간 환산은 교과서 탐구의 과정 1·2를 풀기 위해 사용하였다. 수능형 06~10번에 새로 만든 수치는 없다. 09·10번의 7 × 10<sup>3</sup> nm, 7 × 10<sup>4</sup> 배, 2.5 × 10<sup>11</sup> 배, 2.1 × 10<sup>23</sup> 배는 교과서 수치를 환산·계산한 값이다.</li>\n  </ul>"
+}

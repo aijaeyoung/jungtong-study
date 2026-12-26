@@ -1,0 +1,527 @@
+{
+ "id": "L08",
+ "book": "통합과학1",
+ "unit": "Ⅱ. 물질과 규칙성",
+ "chapter": "2. 물질의 규칙성과 성질",
+ "no": "08",
+ "title": "화학 결합과 물질의 성질",
+ "pages": "비상 통합과학1 68~71쪽",
+ "code": "[10통과1-02-04]",
+ "goals": [
+  "인류의 생존에 필수적인 산소, 물, 소금 등이 만들어지는 결합의 차이를 설명할 수 있다.",
+  "이온 결합 물질과 공유 결합 물질의 성질을 비교할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 생존에 필수적인 물질",
+   "html": "<table>\n    <thead><tr><th>물질</th><th>하는 일</th><th>만들어지는 결합</th></tr></thead>\n    <tbody>\n      <tr><td>산소</td><td>생명 유지. 부족하면 호흡이 빨라지고 심하면 의식을 잃는다.</td><td>산소 원자 2개가 <span class=\"blank\">공유</span> 결합</td></tr>\n      <tr><td>물</td><td>체온 조절, 영양분 운반</td><td>산소 원자 1개와 수소 원자 2개가 <span class=\"blank\">공유</span> 결합</td></tr>\n      <tr><td>소금(주성분: 염화 나트륨)</td><td>체액의 삼투압 유지</td><td>나트륨 이온과 염화 이온이 1 : 1의 개수비로 <span class=\"blank\">이온</span> 결합</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>공유 결합 물질</b>: 공유 결합으로 생성된 물질. 일정한 수의 원자가 공유 결합을 하여 독립적인 <span class=\"blank\">분자</span>를 이룬다. 예) 산소, 물, 설탕, 포도당, 에탄올(소독), 아스피린</li>\n    <li><b>이온 결합 물질</b>: 이온 결합으로 생성된 물질. 연속적으로 결합한 양이온과 음이온이 교대로 반복하여 규칙적인 모양의 <span class=\"blank\">입체 구조</span>를 이룬다. 예) 염화 나트륨, 염화 칼슘(제설제), 제빵 소다</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L08_sodium_chloride.jpg\" alt=\"\"><figcaption>염화 나트륨</figcaption></figure>\n    <figure><img src=\"content/photos/L08_sugar.jpg\" alt=\"\"><figcaption>설탕</figcaption></figure>\n  </div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 212\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialgradient id=\"gL08_1o\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fbc4be\"></stop><stop offset=\"1\" stop-color=\"#d5403c\"></stop></radialgradient><radialgradient id=\"gL08_1h\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#c9d0dc\"></stop></radialgradient><radialgradient id=\"gL08_1c\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#d4f1e4\"></stop><stop offset=\"1\" stop-color=\"#3fa884\"></stop></radialgradient><radialgradient id=\"gL08_1n\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fdeab0\"></stop><stop offset=\"1\" stop-color=\"#e2a52a\"></stop></radialgradient></defs><rect x=\"8\" y=\"8\" width=\"322\" height=\"196\" rx=\"12\" class=\"f-tint\"></rect><rect x=\"338\" y=\"8\" width=\"274\" height=\"196\" rx=\"12\" class=\"f-tint\"></rect><rect x=\"20\" y=\"18\" width=\"104\" height=\"22\" rx=\"11\" class=\"f-ac\"></rect><text x=\"72\" y=\"33.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">공유 결합 물질</text><rect x=\"350\" y=\"18\" width=\"104\" height=\"22\" rx=\"11\" class=\"f-ac\"></rect><text x=\"402\" y=\"33.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">이온 결합 물질</text><circle cx=\"79\" cy=\"104\" r=\"29\" fill=\"url(#gL08_1o)\" stroke=\"#a82b28\" stroke-width=\"1\"></circle><circle cx=\"117\" cy=\"104\" r=\"29\" fill=\"url(#gL08_1o)\" stroke=\"#a82b28\" stroke-width=\"1\"></circle><text x=\"74\" y=\"109\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text><text x=\"122\" y=\"109\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text><text x=\"98\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">산소 분자</text><text x=\"98\" y=\"187\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">O₂</text><circle cx=\"214\" cy=\"121\" r=\"17\" fill=\"url(#gL08_1h)\" stroke=\"#8791a3\" stroke-width=\"1\"></circle><circle cx=\"266\" cy=\"121\" r=\"17\" fill=\"url(#gL08_1h)\" stroke=\"#8791a3\" stroke-width=\"1\"></circle><circle cx=\"240\" cy=\"96\" r=\"29\" fill=\"url(#gL08_1o)\" stroke=\"#a82b28\" stroke-width=\"1\"></circle><text x=\"240\" y=\"99\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">O</text><text x=\"213\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H</text><text x=\"267\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H</text><text x=\"240\" y=\"168\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">물 분자</text><text x=\"240\" y=\"187\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">H₂O</text><circle cx=\"416.7\" cy=\"115.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"450.7\" cy=\"115.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"399.7\" cy=\"98.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"433.7\" cy=\"98.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"416.7\" cy=\"81.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"450.7\" cy=\"81.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"399.7\" cy=\"64.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"433.7\" cy=\"64.5\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"399.7\" cy=\"115.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"433.7\" cy=\"115.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"416.7\" cy=\"98.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"450.7\" cy=\"98.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"399.7\" cy=\"81.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"433.7\" cy=\"81.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"416.7\" cy=\"64.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"450.7\" cy=\"64.5\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"388.4\" cy=\"124.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"422.4\" cy=\"124.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"405.4\" cy=\"107.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"439.4\" cy=\"107.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"388.4\" cy=\"90.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"422.4\" cy=\"90.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"405.4\" cy=\"73.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"439.4\" cy=\"73.3\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"405.4\" cy=\"124.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"439.4\" cy=\"124.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"388.4\" cy=\"107.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"422.4\" cy=\"107.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"405.4\" cy=\"90.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"439.4\" cy=\"90.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"388.4\" cy=\"73.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"422.4\" cy=\"73.3\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"394.2\" cy=\"133.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"428.2\" cy=\"133.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"377.2\" cy=\"116.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"411.2\" cy=\"116.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"394.2\" cy=\"99.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"428.2\" cy=\"99.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"377.2\" cy=\"82.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"411.2\" cy=\"82.2\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"377.2\" cy=\"133.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"411.2\" cy=\"133.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"394.2\" cy=\"116.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"428.2\" cy=\"116.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"377.2\" cy=\"99.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"411.2\" cy=\"99.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"394.2\" cy=\"82.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"428.2\" cy=\"82.2\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"366\" cy=\"142\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"400\" cy=\"142\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"383\" cy=\"125\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"417\" cy=\"125\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"366\" cy=\"108\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"400\" cy=\"108\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"383\" cy=\"91\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"417\" cy=\"91\" r=\"11.2\" fill=\"url(#gL08_1c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"383\" cy=\"142\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"417\" cy=\"142\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"366\" cy=\"125\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"400\" cy=\"125\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"383\" cy=\"108\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"417\" cy=\"108\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"366\" cy=\"91\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"400\" cy=\"91\" r=\"7.1\" fill=\"url(#gL08_1n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><path d=\"M420 89 L498 72\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"420\" cy=\"89\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"502\" y=\"76\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">염화 이온(Cl⁻)</text><path d=\"M419 108 L498 112\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"419\" cy=\"108\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"502\" y=\"116\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">나트륨 이온(Na⁺)</text><text x=\"412\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">염화 나트륨</text><text x=\"412\" y=\"191\" font-size=\"13\" text-anchor=\"middle\" fill=\"#1c1f26\">NaCl</text></svg>\n    <p class=\"cap\">분자 모형과 염화 나트륨 모형</p>\n  </div>\n  <div class=\"point\">분자로 존재 → 공유 결합 물질. 양이온과 음이온이 교대로 반복된 입체 구조 → 이온 결합 물질.</div>",
+   "blanks": [
+    "공유",
+    "공유",
+    "이온",
+    "분자",
+    "입체 구조"
+   ]
+  },
+  {
+   "title": "2. 화학식",
+   "html": "<ul>\n    <li><b>화학식</b>: 물질을 구성하는 원자의 종류와 개수를 <span class=\"blank\">원소 기호</span>로 나타낸 것.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>공유 결합 물질</th><th>이온 결합 물질</th></tr></thead>\n    <tbody>\n      <tr><td>예</td><td>산소 O<sub>2</sub>, 물 H<sub>2</sub>O</td><td>염화 나트륨 NaCl</td></tr>\n      <tr><td>아래 첨자의 뜻</td><td>분자 1개를 이루는 <span class=\"blank\">원자의 수</span> (1은 생략)</td><td>양이온과 음이온의 <span class=\"blank\">개수비</span> (1은 생략)</td></tr>\n      <tr><td>읽는 법</td><td>H<sub>2</sub>O: 수소 원자 2개, 산소 원자 1개로 된 분자</td><td>NaCl: Na<sup>+</sup>과 Cl<sup>−</sup>이 1 : 1</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>이온 결합 물질은 양이온과 음이온이 결합할 때 전기적으로 <span class=\"blank\">중성</span>이 되어야 한다.</li>\n    <li>이온 결합 물질의 화학식은 양이온과 음이온의 개수비를 가장 간단한 정수비로 나타낸다.</li>\n  </ul>\n  <div class=\"warn\">NaCl은 분자 1개를 나타낸 식이 아니다. 염화 나트륨은 분자를 이루지 않으며, NaCl은 이온의 개수비 1 : 1을 나타낸다.</div>",
+   "blanks": [
+    "원소 기호",
+    "원자의 수",
+    "개수비",
+    "중성"
+   ]
+  },
+  {
+   "title": "3. 탐구 — 이온 결합 물질과 공유 결합 물질의 성질 비교",
+   "html": "<ul>\n    <li>과정 1: 6 홈판의 첫 번째 가로줄에 염화 나트륨, 염화 칼슘을, 두 번째 가로줄에 설탕, 포도당을 한 숟가락씩 넣는다.</li>\n    <li>과정 2: 각 물질(고체)에 전기 전도성 측정기를 꽂아 전류가 흐르는지 관찰한다.</li>\n    <li>과정 3: 증류수에 전기 전도성 측정기를 담가 전류가 흐르는지 관찰한다.</li>\n    <li>과정 4: 과정 1의 물질에 증류수를 조금씩 넣어 녹인 뒤 전류가 흐르는지 관찰한다.</li>\n    <li>측정하는 물질을 바꿀 때마다 전극을 <span class=\"blank\">증류수</span>로 깨끗이 씻는다.</li>\n  </ul>\n  <table>\n    <thead><tr><th rowspan=\"2\">구분</th><th colspan=\"2\">이온 결합 물질</th><th colspan=\"2\">공유 결합 물질</th></tr>\n    <tr><th>염화 나트륨</th><th>염화 칼슘</th><th>설탕</th><th>포도당</th></tr></thead>\n    <tbody>\n      <tr><td>고체</td><td><span class=\"blank\">×</span></td><td><span class=\"blank\">×</span></td><td>×</td><td>×</td></tr>\n      <tr><td>수용액</td><td><span class=\"blank\">○</span></td><td><span class=\"blank\">○</span></td><td>×</td><td>×</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">고체 상태의 결과만으로는 두 물질을 구분할 수 없다. 수용액 상태의 전기 전도성으로 구분한다.</div>",
+   "blanks": [
+    "증류수",
+    "×",
+    "×",
+    "○",
+    "○"
+   ]
+  },
+  {
+   "title": "4. 화학 결합의 종류에 따른 전기 전도성",
+   "html": "<table>\n    <thead><tr><th>구분</th><th>이온 결합 물질 (염화 나트륨)</th><th>공유 결합 물질 (설탕)</th></tr></thead>\n    <tbody>\n      <tr><td>고체 상태</td><td>양이온과 음이온이 <span class=\"blank\">정전기적 인력</span>으로 결합하고 있어 이온들이 이동할 수 없다 → 전류가 흐르지 않는다.</td><td>전기적으로 <span class=\"blank\">중성</span>인 분자로 이루어져 있다 → 전류가 흐르지 않는다.</td></tr>\n      <tr><td>물에 녹였을 때</td><td>양이온과 음이온으로 나누어져 이온들이 자유롭게 이동할 수 있다.</td><td>대부분 이온으로 나누어지지 않고 분자로 존재한다.</td></tr>\n      <tr><td>수용액에 전원 연결</td><td>양이온은 <span class=\"blank\">(−)</span>극 쪽으로, 음이온은 <span class=\"blank\">(+)</span>극 쪽으로 이동 → 전류가 흐른다.</td><td>분자들이 어느 극으로도 이동하지 않는다 → 전류가 흐르지 않는다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 238\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialgradient id=\"gL08_2c\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#d4f1e4\"></stop><stop offset=\"1\" stop-color=\"#4fb391\"></stop></radialgradient><radialgradient id=\"gL08_2n\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fdeab0\"></stop><stop offset=\"1\" stop-color=\"#e8ae36\"></stop></radialgradient><lineargradient id=\"gL08_2w\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef5fe\"></stop><stop offset=\"1\" stop-color=\"#cfe0f8\"></stop></lineargradient><lineargradient id=\"gL08_2m\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#aab2c2\"></stop><stop offset=\"1\" stop-color=\"#596173\"></stop></lineargradient><marker id=\"mL08_2a\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M1 1.2 L9 5 L1 8.8 Z\" fill=\"#1c1f26\"></path></marker><marker id=\"mL08_2b\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"5.5\" markerheight=\"5.5\" orient=\"auto-start-reverse\"><path d=\"M1 1.2 L9 5 L1 8.8 Z\" fill=\"#d93a3a\"></path></marker></defs><circle cx=\"76.7\" cy=\"139.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"110.7\" cy=\"139.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"59.7\" cy=\"122.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"93.7\" cy=\"122.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"76.7\" cy=\"105.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"110.7\" cy=\"105.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"59.7\" cy=\"88.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"93.7\" cy=\"88.5\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"59.7\" cy=\"139.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"93.7\" cy=\"139.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"76.7\" cy=\"122.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"110.7\" cy=\"122.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"59.7\" cy=\"105.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"93.7\" cy=\"105.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"76.7\" cy=\"88.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"110.7\" cy=\"88.5\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"48.4\" cy=\"148.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"82.4\" cy=\"148.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"65.4\" cy=\"131.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"99.4\" cy=\"131.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"48.4\" cy=\"114.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"82.4\" cy=\"114.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"65.4\" cy=\"97.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"99.4\" cy=\"97.3\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"65.4\" cy=\"148.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"99.4\" cy=\"148.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"48.4\" cy=\"131.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"82.4\" cy=\"131.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"65.4\" cy=\"114.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"99.4\" cy=\"114.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"48.4\" cy=\"97.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"82.4\" cy=\"97.3\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"54.2\" cy=\"157.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"88.2\" cy=\"157.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"37.2\" cy=\"140.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"71.2\" cy=\"140.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"54.2\" cy=\"123.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"88.2\" cy=\"123.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"37.2\" cy=\"106.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"71.2\" cy=\"106.2\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"37.2\" cy=\"157.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"71.2\" cy=\"157.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"54.2\" cy=\"140.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"88.2\" cy=\"140.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"37.2\" cy=\"123.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"71.2\" cy=\"123.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"54.2\" cy=\"106.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"88.2\" cy=\"106.2\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"26\" cy=\"166\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"60\" cy=\"166\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"43\" cy=\"149\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"77\" cy=\"149\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"26\" cy=\"132\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"60\" cy=\"132\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"43\" cy=\"115\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"77\" cy=\"115\" r=\"11.2\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"0.8\"></circle><circle cx=\"43\" cy=\"166\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"77\" cy=\"166\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"26\" cy=\"149\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"60\" cy=\"149\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"43\" cy=\"132\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"77\" cy=\"132\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"26\" cy=\"115\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><circle cx=\"60\" cy=\"115\" r=\"7.1\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"0.8\"></circle><text x=\"74\" y=\"222\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">① 고체 염화 나트륨</text><text x=\"159\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">물에</text><text x=\"159\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">녹인다</text><path d=\"M138 132 L178 132\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" fill=\"none\" marker-end=\"url(#mL08_2a)\"></path><path d=\"M196 98 H346 V183 Q346 196 333 196 H209 Q196 196 196 183 Z\" fill=\"url(#gL08_2w)\"></path><path d=\"M197 98 H345\" stroke=\"#7fa3e6\" stroke-width=\"1.2\"></path><circle cx=\"226\" cy=\"126\" r=\"14\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"1\"></circle><text x=\"226.5\" y=\"130\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl⁻</text><circle cx=\"272\" cy=\"138\" r=\"12\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"1\"></circle><text x=\"272.5\" y=\"142\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na⁺</text><circle cx=\"316\" cy=\"122\" r=\"14\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"1\"></circle><text x=\"316.5\" y=\"126\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl⁻</text><circle cx=\"222\" cy=\"168\" r=\"12\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"1\"></circle><text x=\"222.5\" y=\"172\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na⁺</text><circle cx=\"268\" cy=\"176\" r=\"14\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"1\"></circle><text x=\"268.5\" y=\"180\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl⁻</text><circle cx=\"318\" cy=\"164\" r=\"12\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"1\"></circle><text x=\"318.5\" y=\"168\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na⁺</text><path d=\"M191 66 Q196 66 196 73 V183 Q196 196 209 196 H333 Q346 196 346 183 V73 Q346 66 351 66\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M202 82 V90\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path><text x=\"271\" y=\"222\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">② 염화 나트륨 수용액</text><text x=\"389\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">전원을</text><text x=\"389\" y=\"119\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">연결한다</text><path d=\"M368 132 L410 132\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" fill=\"none\" marker-end=\"url(#mL08_2a)\"></path><path d=\"M436 98 H616 V183 Q616 196 603 196 H449 Q436 196 436 183 Z\" fill=\"url(#gL08_2w)\"></path><path d=\"M437 98 H615\" stroke=\"#7fa3e6\" stroke-width=\"1.2\"></path><rect x=\"453\" y=\"50\" width=\"10\" height=\"134\" rx=\"2.5\" fill=\"url(#gL08_2m)\" stroke=\"#474e5d\" stroke-width=\"0.9\"></rect><rect x=\"589\" y=\"50\" width=\"10\" height=\"134\" rx=\"2.5\" fill=\"url(#gL08_2m)\" stroke=\"#474e5d\" stroke-width=\"0.9\"></rect><path d=\"M458 50 V26 H502\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><path d=\"M594 50 V26 H550\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><rect x=\"502\" y=\"14\" width=\"48\" height=\"24\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"526\" y=\"30.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전원</text><text x=\"468\" y=\"45\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#2f5fd0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(−)극</text><text x=\"584\" y=\"45\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">(+)극</text><circle cx=\"498\" cy=\"122\" r=\"12\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"1\"></circle><text x=\"498.5\" y=\"126\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na⁺</text><path d=\"M483 122 H471\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#mL08_2b)\"></path><circle cx=\"552\" cy=\"120\" r=\"14\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"1\"></circle><text x=\"552.5\" y=\"124\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl⁻</text><path d=\"M569 120 H581\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#mL08_2b)\"></path><circle cx=\"508\" cy=\"151\" r=\"12\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"1\"></circle><text x=\"508.5\" y=\"155\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na⁺</text><path d=\"M493 151 H481\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#mL08_2b)\"></path><circle cx=\"550\" cy=\"150\" r=\"14\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"1\"></circle><text x=\"550.5\" y=\"154\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl⁻</text><path d=\"M567 150 H579\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#mL08_2b)\"></path><circle cx=\"496\" cy=\"178\" r=\"12\" fill=\"url(#gL08_2n)\" stroke=\"#b98614\" stroke-width=\"1\"></circle><text x=\"496.5\" y=\"182\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na⁺</text><path d=\"M481 178 H469\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#mL08_2b)\"></path><circle cx=\"540\" cy=\"179\" r=\"14\" fill=\"url(#gL08_2c)\" stroke=\"#2f8a6c\" stroke-width=\"1\"></circle><text x=\"540.5\" y=\"183\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl⁻</text><path d=\"M557 179 H569\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#mL08_2b)\"></path><path d=\"M431 66 Q436 66 436 73 V183 Q436 196 449 196 H603 Q616 196 616 183 V73 Q616 66 621 66\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M442 82 V90\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path><text x=\"526\" y=\"222\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">③ 전원을 연결한 수용액</text></svg>\n    <p class=\"cap\">염화 나트륨 수용액의 전기 전도성</p>\n  </div>\n  <ul>\n    <li>이온 결합 물질의 용해: 물에 녹으면 양이온과 음이온이 각각 물 분자에 둘러싸이기 때문에 쉽게 나누어진다.</li>\n    <li>예외: 공유 결합 물질 중에는 물에 녹아 이온으로 나누어지는 것도 있다. 염화 수소는 공유 결합 물질이지만 물에 녹아 수소 이온과 염화 이온으로 나누어지므로 수용액에서 전류가 흐른다.</li>\n  </ul>\n  <div class=\"point\">수용액에서 전류가 흐른다 = 수용액 속에 자유롭게 이동하는 이온이 있다. 이온이 \"있다\"가 아니라 \"이동할 수 있다\"가 판단 기준이다.</div>\n  <div class=\"warn\">고체 염화 나트륨에도 이온은 있다. 이동할 수 없어서 전류가 흐르지 않는 것이다. \"이온이 없어서\"라고 쓰면 틀린다.</div>",
+   "blanks": [
+    "정전기적 인력",
+    "중성",
+    "(−)",
+    "(+)"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "산소는 산소 원자 2개가 이온 결합을 하여 생성된다.",
+   "answer": "×",
+   "explain": "산소는 산소 원자 2개가 공유 결합을 하여 생성된다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "공유 결합 물질은 일정한 수의 원자가 공유 결합을 하여 독립적인 분자를 이룬다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "염화 나트륨은 나트륨 이온과 염화 이온이 1 : 1의 개수비로 결합하여 생성된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "이온 결합 물질은 고체 상태에서 전류가 흐른다.",
+   "answer": "×",
+   "explain": "고체 상태에서는 이온들이 이동할 수 없어 전류가 흐르지 않는다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "설탕 수용액에 전원을 연결하면 설탕 분자가 (−)극 쪽으로 이동한다.",
+   "answer": "×",
+   "explain": "설탕 분자는 전기적으로 중성이어서 어느 극으로도 이동하지 않는다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "염화 수소는 공유 결합 물질이지만 수용액에서 전류가 흐른다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "물질을 구성하는 원자의 종류와 개수를 원소 기호로 나타낸 것을 (　　　)이라고 한다.",
+   "answer": "화학식",
+   "explain": "",
+   "accept": [
+    [
+     "화학식"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "이온 결합 물질의 화학식을 쓸 때에는 양이온과 음이온의 개수비를 가장 간단한 (　　　)로 나타낸다.",
+   "answer": "정수비",
+   "explain": "",
+   "accept": [
+    [
+     "정수비"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "염화 나트륨 수용액에 전원을 연결하면 나트륨 이온은 (　　　)극 쪽으로, 염화 이온은 (　　　)극 쪽으로 이동한다.",
+   "answer": "(−), (+)",
+   "explain": "",
+   "accept": [
+    [
+     "(−)",
+     "−"
+    ],
+    [
+     "(+)",
+     "+"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "소독에 이용되는 에탄올은 (　　　) 결합 물질이고, 제설제로 이용되는 염화 칼슘은 (　　　) 결합 물질이다.",
+   "answer": "공유, 이온",
+   "explain": "",
+   "accept": [
+    [
+     "공유"
+    ],
+    [
+     "이온"
+    ]
+   ],
+   "concept": 0
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 물질 X와 Y의 전기 전도성을 알아보는 실험이다. X와 Y는 각각 설탕과 염화 칼슘 중 하나이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 홈판에 고체 X와 Y를 각각 넣고 전기 전도성 측정기를 꽂아 전류가 흐르는지 관찰한다.</p>\n    <p>(나) 증류수에 전기 전도성 측정기를 담가 전류가 흐르는지 관찰한다.</p>\n    <p>(다) (가)의 X와 Y에 증류수를 넣어 녹인 뒤 전류가 흐르는지 관찰한다.</p>\n    <table>\n      <thead><tr><th>과정</th><th>(가) 고체 X</th><th>(가) 고체 Y</th><th>(나) 증류수</th><th>(다) X 수용액</th><th>(다) Y 수용액</th></tr></thead>\n      <tbody><tr><td>전류</td><td>흐르지 않음</td><td>흐르지 않음</td><td>흐르지 않음</td><td>흐름</td><td>흐르지 않음</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 염화 칼슘이다.</p><p>ㄴ. (나)의 결과로 보아 (다)에서 X 수용액에 전류가 흐르는 것은 증류수 때문이 아니다.</p><p>ㄷ. Y 수용액에는 자유롭게 이동하는 이온이 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 수용액에서 전류가 흐르는 X가 이온 결합 물질인 염화 칼슘이고, Y는 설탕이다.</p>\n    <p>ㄴ. (○) 증류수만으로는 전류가 흐르지 않으므로 X 수용액의 전류는 X가 녹아 생긴 이온 때문이다.</p>\n    <p>ㄷ. (×) 설탕은 물에 녹아도 이온으로 나누어지지 않고 분자로 존재한다.</p>",
+   "why": "(나) 과정을 왜 하는지 생각하지 않고 지나쳐 ㄴ을 판단하지 못한다.",
+   "concept": 2
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "그림은 염화 나트륨을 물에 녹인 뒤 전원을 연결하는 과정을 모형으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 152\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL08_3\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M1 1.5L9 5L1 8.5z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"16\" cy=\"48\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"16\" cy=\"48\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"29\" cy=\"48\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"29\" cy=\"48\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"42\" cy=\"48\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"42\" cy=\"48\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"55\" cy=\"48\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"55\" cy=\"48\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"16\" cy=\"61\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"16\" cy=\"61\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"29\" cy=\"61\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"29\" cy=\"61\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"42\" cy=\"61\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"42\" cy=\"61\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"55\" cy=\"61\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"55\" cy=\"61\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"16\" cy=\"74\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"16\" cy=\"74\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"29\" cy=\"74\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"29\" cy=\"74\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"42\" cy=\"74\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"42\" cy=\"74\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"55\" cy=\"74\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"55\" cy=\"74\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"16\" cy=\"87\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"16\" cy=\"87\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"29\" cy=\"87\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"29\" cy=\"87\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"42\" cy=\"87\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"42\" cy=\"87\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"55\" cy=\"87\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"55\" cy=\"87\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"35.5\" y=\"122\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><line x1=\"68\" y1=\"68\" x2=\"82\" y2=\"68\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL08_3)\"></line><path d=\"M96 46H162V96Q162 102 156 102H102Q96 102 96 96z\" class=\"f-tint\"></path><path d=\"M89 30L94 35V96Q94 104 102 104H156Q164 104 164 96V35L169 30\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"95\" y1=\"46\" x2=\"163\" y2=\"46\" stroke=\"#2f5fd0\" stroke-width=\"1\"></line><circle cx=\"108\" cy=\"62\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"108\" cy=\"62\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"146\" cy=\"58\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"146\" cy=\"58\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"128\" cy=\"90\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"128\" cy=\"90\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"128\" cy=\"70\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"128\" cy=\"70\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"110\" cy=\"86\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"110\" cy=\"86\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"150\" cy=\"84\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"150\" cy=\"84\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"129\" y=\"122\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><line x1=\"176\" y1=\"68\" x2=\"190\" y2=\"68\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL08_3)\"></line><path d=\"M204 46H278V96Q278 102 272 102H210Q204 102 204 96z\" class=\"f-tint\"></path><path d=\"M197 30L202 35V96Q202 104 210 104H272Q280 104 280 96V35L285 30\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"203\" y1=\"46\" x2=\"279\" y2=\"46\" stroke=\"#2f5fd0\" stroke-width=\"1\"></line><rect x=\"211\" y=\"18\" width=\"6\" height=\"78\" rx=\"1.5\" fill=\"#6b7384\"></rect><text x=\"214\" y=\"12\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(−)극</text><rect x=\"265\" y=\"18\" width=\"6\" height=\"78\" rx=\"1.5\" fill=\"#6b7384\"></rect><text x=\"268\" y=\"12\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(+)극</text><circle cx=\"230\" cy=\"60\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"230\" cy=\"60\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"252\" cy=\"56\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"252\" cy=\"56\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"240\" cy=\"88\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"240\" cy=\"88\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"254\" cy=\"76\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"254\" cy=\"76\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"228\" cy=\"76\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"228\" cy=\"76\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"256\" cy=\"92\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"256\" cy=\"92\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"241\" y=\"122\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다)</text><circle cx=\"92\" cy=\"140\" r=\"4\" fill=\"#fff\"></circle><circle cx=\"92\" cy=\"140\" r=\"4\" fill=\"#f2c14e\" fill-opacity=\"0.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"100\" y=\"144\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">Na⁺</text><circle cx=\"160\" cy=\"140\" r=\"6.5\" fill=\"#fff\"></circle><circle cx=\"160\" cy=\"140\" r=\"6.5\" fill=\"#12916a\" fill-opacity=\"0.45\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><text x=\"171\" y=\"144\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">Cl⁻</text></svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에 전원을 연결하면 전류가 흐른다.</p><p>ㄴ. (나)에서 나트륨 이온과 염화 이온은 자유롭게 이동할 수 있다.</p><p>ㄷ. (다)에서 염화 이온은 (+)극 쪽으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 고체 상태에서는 이온들이 정전기적 인력으로 결합하고 있어 이동할 수 없으므로 전류가 흐르지 않는다.</p>\n    <p>ㄴ. (○) 물에 녹으면 양이온과 음이온으로 나누어져 자유롭게 이동할 수 있다.</p>\n    <p>ㄷ. (○) 음이온인 염화 이온은 (+)극 쪽으로, 양이온인 나트륨 이온은 (−)극 쪽으로 이동한다.</p>",
+   "why": "고체에도 이온이 있으니 전류가 흐른다고 생각한다. 이온이 이동할 수 있어야 전류가 흐른다.",
+   "concept": 3
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 생존에 필수적인 물질 (가)~(다)의 화학식과 구성 입자를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물질</th><th>(가) 산소</th><th>(나) 물</th><th>(다) 염화 나트륨</th></tr></thead>\n      <tbody>\n        <tr><td>화학식</td><td>O<sub>2</sub></td><td>H<sub>2</sub>O</td><td>NaCl</td></tr>\n        <tr><td>구성 입자</td><td>산소 원자</td><td>수소 원자, 산소 원자</td><td>나트륨 이온, 염화 이온</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)~(다)는 모두 독립적인 분자를 이룬다.</p><p>ㄴ. (나)의 분자 1개를 이루는 원자는 3개이다.</p><p>ㄷ. (다)의 화학식은 분자 1개를 이루는 원자의 수를 나타낸 것이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가), (나)는 공유 결합 물질로 분자를 이루지만, (다)는 이온 결합 물질로 양이온과 음이온이 교대로 반복된 입체 구조를 이룬다.</p>\n    <p>ㄴ. (○) H<sub>2</sub>O는 수소 원자 2개와 산소 원자 1개, 모두 3개의 원자로 이루어진다.</p>\n    <p>ㄷ. (×) NaCl은 나트륨 이온과 염화 이온의 개수비가 1 : 1임을 나타낸다.</p>",
+   "why": "NaCl을 O<sub>2</sub>, H<sub>2</sub>O처럼 분자 1개의 식으로 읽는다.",
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 염화 수소에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>공유 결합 물질은 대부분 물에 녹여도 이온으로 나누어지지 않고 분자로 존재한다. 그러나 염화 수소는 공유 결합 물질이지만 물에 녹아 수소 이온과 염화 이온으로 나누어진다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 염화 수소 수용액에 전원을 연결하면 전류가 흐른다.</p><p>ㄴ. 수용액에서 전류가 흐르는 물질이 모두 이온 결합 물질인 것은 아니다.</p><p>ㄷ. 염화 수소 수용액에 전원을 연결하면 염화 이온은 (+)극 쪽으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 물에 녹아 수소 이온과 염화 이온으로 나누어지므로 수용액에서 전류가 흐른다.</p>\n    <p>ㄴ. (○) 염화 수소는 공유 결합 물질인데도 수용액에서 전류가 흐른다.</p>\n    <p>ㄷ. (○) 음이온은 (+)극 쪽으로 이동한다.</p>",
+   "why": "\"수용액에서 전류가 흐르면 이온 결합 물질\"이라고 외워 ㄴ을 틀린다. 공유 결합 물질은 \"대부분\" 전류가 흐르지 않는다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "표는 생활에서 사용하는 물질과 그 물질의 화학 결합의 종류를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물질</th><th>쓰임</th><th>화학 결합의 종류</th></tr></thead>\n      <tbody>\n        <tr><td>설탕</td><td>빵에 뿌림</td><td>공유 결합</td></tr>\n        <tr><td>아스피린</td><td>머리가 아플 때 먹는 약</td><td>공유 결합</td></tr>\n        <tr><td>제빵 소다</td><td>달고나를 만들 때 넣음</td><td>이온 결합</td></tr>\n        <tr><td>염화 칼슘</td><td>제설제</td><td>이온 결합</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 제빵 소다와 염화 칼슘은 모두 양이온과 음이온으로 이루어져 있다.</p><p>ㄴ. 고체 상태의 염화 칼슘에 전원을 연결하면 전류가 흐른다.</p><p>ㄷ. 아스피린은 양이온과 음이온이 교대로 반복된 입체 구조를 이룬다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 두 물질 모두 이온 결합 물질이므로 양이온과 음이온으로 이루어져 있다.</p>\n    <p>ㄴ. (×) 이온 결합 물질은 고체 상태에서 이온들이 이동할 수 없어 전류가 흐르지 않는다.</p>\n    <p>ㄷ. (×) 아스피린은 공유 결합 물질로 분자를 이룬다. 양이온과 음이온이 교대로 반복된 입체 구조는 이온 결합 물질의 특징이다.</p>",
+   "why": "이온 결합 물질이면 상태와 관계없이 전류가 흐른다고 생각한다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 물질 A와 B를 이루는 입자를 모형으로 나타낸 것이다. A와 B는 각각 물과 염화 나트륨 중 하나이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 132\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"31\" cy=\"42\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"53\" cy=\"42\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"42\" cy=\"34\" r=\"11\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"87\" cy=\"70\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"109\" cy=\"70\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"98\" cy=\"62\" r=\"11\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"35\" cy=\"100\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"57\" cy=\"100\" r=\"6.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"46\" cy=\"92\" r=\"11\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"186\" cy=\"24\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"186\" cy=\"43\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"186\" cy=\"62\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"186\" cy=\"81\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"205\" cy=\"24\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"205\" cy=\"43\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"205\" cy=\"62\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"205\" cy=\"81\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"224\" cy=\"24\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"224\" cy=\"43\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"224\" cy=\"62\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"224\" cy=\"81\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"243\" cy=\"24\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"243\" cy=\"43\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"243\" cy=\"62\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"243\" cy=\"81\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"70\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"214.5\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text></svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 이온 결합 물질이다.</p><p>ㄴ. B를 이루는 양이온과 음이온의 개수비는 1 : 1이다.</p><p>ㄷ. B를 물에 녹이면 B는 수용액에서 분자로 존재한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>A는 원자 3개가 결합한 독립적인 분자로 이루어진 물, B는 두 종류의 이온이 교대로 반복하여 배열된 염화 나트륨이다.</p>\n    <p>ㄱ. (×) A(물)는 산소 원자 1개와 수소 원자 2개가 공유 결합을 하여 생성된 공유 결합 물질이다.</p>\n    <p>ㄴ. (○) 염화 나트륨은 나트륨 이온과 염화 이온이 1 : 1의 개수비로 결합한다. 그림에서도 두 종류의 입자가 8개씩이다.</p>\n    <p>ㄷ. (×) 이온 결합 물질이 물에 녹으면 양이온과 음이온으로 나누어진다.</p>",
+   "why": "분자 모형과 이온이 교대로 배열된 모형을 구분하지 못한다. 독립적인 입자로 떨어져 있으면 분자, 두 종류의 입자가 연속적으로 반복되면 이온 결합 물질이다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 전기 전도성 측정기를 이용한 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(가) 염화 나트륨 수용액에 전기 전도성 측정기의 전극을 담가 전류가 흐르는지 관찰한다.</p>\n    <p>(나) (가)의 전극을 씻지 않고 설탕 수용액에 담가 전류가 흐르는지 관찰한다.</p>\n    <p>(다) 전극을 증류수로 깨끗이 씻은 뒤 새로 만든 설탕 수용액에 담가 전류가 흐르는지 관찰한다.</p>\n    <p>[결과]</p>\n    <table>\n      <thead><tr><th>과정</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead>\n      <tbody><tr><td>전류</td><td>흐름</td><td>흐름</td><td>㉠</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)의 결과로 보아 설탕은 물에 녹아 양이온과 음이온으로 나누어진다.</p><p>ㄴ. (나)에서 전류가 흐른 것은 전극에 묻어 있던 염화 나트륨 수용액 때문이다.</p><p>ㄷ. ㉠은 ‘흐르지 않음’이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 설탕은 공유 결합 물질로, 물에 녹아도 이온으로 나누어지지 않고 분자로 존재한다. (나)의 결과는 전극을 씻지 않았기 때문에 나타난 것이다.</p>\n    <p>ㄴ. (○) 씻지 않은 전극에 묻어 있던 염화 나트륨 수용액의 이온이 설탕 수용액에 섞여 전류가 흐른다. 그래서 측정하는 물질을 바꿀 때마다 전극을 증류수로 깨끗이 씻는다.</p>\n    <p>ㄷ. (○) 전극을 씻고 새 설탕 수용액으로 측정하면 수용액에 이온이 없으므로 전류가 흐르지 않는다.</p>",
+   "why": "결과 표만 보고 설탕 수용액에서도 전류가 흐른다고 판단한다. (나)는 전극을 씻지 않은 잘못된 과정이다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 생존에 필수적인 물질 (가)~(다)에 대한 자료이다. (가)~(다)는 각각 산소, 물, 염화 나트륨 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물질</th><th>하는 일</th><th>결합의 종류</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>체액의 삼투압을 유지하는 데 관여한다.</td><td>㉠</td></tr>\n        <tr><td>(나)</td><td>몸의 체온을 조절하고 영양분을 운반하는 데 관여한다.</td><td>공유 결합</td></tr>\n        <tr><td>(다)</td><td>부족하면 호흡이 빨라지고, 심하면 의식을 잃을 수 있다.</td><td>㉡</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 이온 결합이다.</p><p>ㄴ. (나)와 (다)는 분자 1개를 이루는 원자의 수가 같다.</p><p>ㄷ. (다)는 양이온과 음이온이 교대로 반복된 입체 구조를 이룬다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>(가)는 염화 나트륨, (나)는 물, (다)는 산소이다.</p>\n    <p>ㄱ. (○) 염화 나트륨은 나트륨 이온과 염화 이온이 이온 결합을 하여 생성된다. ㉡은 공유 결합이다.</p>\n    <p>ㄴ. (×) 물 분자는 산소 원자 1개와 수소 원자 2개로 원자가 3개이고, 산소 분자는 산소 원자 2개로 원자가 2개이다.</p>\n    <p>ㄷ. (×) 산소는 공유 결합 물질로 독립적인 분자를 이룬다. 양이온과 음이온이 교대로 반복된 입체 구조는 (가)이다.</p>",
+   "why": "하는 일과 물질을 잘못 짝짓는다. 삼투압 유지 — 염화 나트륨, 체온 조절·영양분 운반 — 물, 호흡 — 산소이다.",
+   "concept": 0
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "그림은 염화 나트륨 수용액에 전원을 연결했을 때 이온 ㉠과 ㉡이 이동하는 방향을 화살표로 나타낸 것이다. 전극 A와 B는 각각 (+)극과 (−)극 중 하나이고, ㉠의 전자 배치는 네온과 같다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 148\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL08_9\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M1 1.5L9 5L1 8.5z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"52\" y=\"52\" width=\"166\" height=\"88\" class=\"f-tint\"></rect><path d=\"M52 30V140H218V30\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"52\" y1=\"52\" x2=\"218\" y2=\"52\" stroke=\"#9aa3b5\" stroke-width=\"1\"></line><rect x=\"72\" y=\"20\" width=\"6\" height=\"106\" fill=\"#6b7384\"></rect><text x=\"75\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><rect x=\"192\" y=\"20\" width=\"6\" height=\"106\" fill=\"#6b7384\"></rect><text x=\"195\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"140\" cy=\"68\" r=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"130\" y1=\"68\" x2=\"116\" y2=\"68\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL08_9)\"></line><circle cx=\"106\" cy=\"104\" r=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"96\" y1=\"104\" x2=\"82\" y2=\"104\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL08_9)\"></line><circle cx=\"162\" cy=\"114\" r=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"152\" y1=\"114\" x2=\"138\" y2=\"114\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL08_9)\"></line><circle cx=\"114\" cy=\"82\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"126.5\" y1=\"82\" x2=\"141\" y2=\"82\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL08_9)\"></line><circle cx=\"154\" cy=\"91\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"166.5\" y1=\"91\" x2=\"181\" y2=\"91\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL08_9)\"></line><circle cx=\"116\" cy=\"126\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"128.5\" y1=\"126\" x2=\"143\" y2=\"126\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL08_9)\"></line><circle cx=\"240\" cy=\"74\" r=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"254\" y=\"78.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">㉠</text><circle cx=\"240\" cy=\"104\" r=\"9.5\" fill=\"#12916a\" fill-opacity=\"0.35\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"254\" y=\"108.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">㉡</text></svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 (−)극이다.</p><p>ㄴ. 이 수용액에 들어 있는 ㉠의 수와 ㉡의 수는 같다.</p><p>ㄷ. 전원의 (+)극과 (−)극을 서로 바꾸어 연결하면 ㉡은 A 쪽으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>나트륨 이온(Na<sup>+</sup>)의 전자 배치는 네온과 같고, 염화 이온(Cl<sup>−</sup>)의 전자 배치는 아르곤과 같다. ㉠은 나트륨 이온, ㉡은 염화 이온이다.</p>\n    <p>ㄱ. (○) 양이온은 (−)극 쪽으로 이동한다. 양이온인 ㉠이 A 쪽으로 이동하므로 A는 (−)극, B는 (+)극이다.</p>\n    <p>ㄴ. (○) 염화 나트륨은 나트륨 이온과 염화 이온이 1 : 1의 개수비로 결합한 물질이므로, 물에 녹아 나누어진 두 이온의 수는 같다.</p>\n    <p>ㄷ. (○) 전원을 바꾸어 연결하면 A가 (+)극, B가 (−)극이 된다. 음이온인 ㉡은 (+)극 쪽으로 이동하므로 A 쪽으로 이동한다.</p>",
+   "why": "양이온이 (+)극 쪽으로 이동한다고 생각한다. 양이온은 (−)극 쪽으로, 음이온은 (+)극 쪽으로 이동한다. 나트륨 이온의 전자 배치를 아르곤과 같다고 착각해 ㉠과 ㉡을 바꾸기도 한다.",
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 이온 결합 물질 (가)와 (나)를 이루는 이온과 화학식을 나타낸 것이다. A~C는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물질</th><th>양이온</th><th>음이온</th><th>화학식</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>A<sup>+</sup></td><td>B<sup>−</sup></td><td>AB</td></tr>\n        <tr><td>(나)</td><td>C<sup>2+</sup></td><td>B<sup>−</sup></td><td>㉠</td></tr>\n      </tbody>\n    </table>\n    <p>이온 결합 물질은 양이온과 음이온이 결합할 때 전기적으로 중성이 되어야 하고, 화학식은 양이온과 음이온의 개수비를 가장 간단한 정수비로 나타낸다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 CB<sub>2</sub>이다.</p><p>ㄴ. (가)와 (나)의 수용액에 각각 전원을 연결하면 B<sup>−</sup>은 모두 (+)극 쪽으로 이동한다.</p><p>ㄷ. (가)와 (나)를 각각 물에 녹여 양이온의 수가 같은 두 수용액을 만들면, 두 수용액에 들어 있는 음이온의 수는 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) C<sup>2+</sup> 1개의 전하는 +2, B<sup>−</sup> 1개의 전하는 −1이다. 전기적으로 중성이 되려면 C<sup>2+</sup> 1개에 B<sup>−</sup> 2개가 결합해야 한다. (+2) + (−1) × 2 = 0. 개수비가 1 : 2이므로 화학식은 CB<sub>2</sub>이다.</p>\n    <p>ㄴ. (○) 이온 결합 물질은 물에 녹아 양이온과 음이온으로 나누어지고, 음이온은 (+)극 쪽으로 이동한다.</p>\n    <p>ㄷ. (×) 양이온의 수가 N개일 때 (가)의 수용액에는 B<sup>−</sup>이 N개, (나)의 수용액에는 B<sup>−</sup>이 2N개 들어 있다. 음이온의 수는 (나)의 수용액이 (가)의 수용액의 2배이다.</p>",
+   "why": "화학식의 아래 첨자를 이온의 전하와 같은 쪽에 붙여 C<sub>2</sub>B로 쓴다. 전하의 합이 0이 되도록 개수를 맞춘다.",
+   "concept": 1
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 물질 (가)~(다)의 분자를 모형으로 나타낸 것이다. A~C는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 124\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"32.0\" cy=\"52.0\" r=\"19\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"32\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"64.0\" cy=\"52.0\" r=\"19\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"64\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"130.0\" cy=\"59.5\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"130.0\" y=\"64.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"170.0\" cy=\"59.5\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"170.0\" y=\"64.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"150.0\" cy=\"44.0\" r=\"19\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"150\" y=\"48.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"227.8\" cy=\"31.8\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"227.75\" y=\"36.25\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"268.2\" cy=\"31.8\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"268.25\" y=\"36.25\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"227.8\" cy=\"72.2\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"227.75\" y=\"76.75\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"268.2\" cy=\"72.2\" r=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"268.25\" y=\"76.75\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"248.0\" cy=\"52.0\" r=\"19\" fill=\"#e3e6ec\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"248\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"48\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"150\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><text x=\"248\" y=\"116\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 화학식은 A<sub>2</sub>이다.</p><p>ㄴ. 분자 1개를 이루는 원자의 수는 (다)가 (나)의 2배이다.</p><p>ㄷ. (가)의 분자 1개와 (나)의 분자 2개에 들어 있는 A 원자의 수는 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>(나)의 분자는 A 원자 1개와 B 원자 2개, (다)의 분자는 C 원자 1개와 B 원자 4개로 이루어져 있다.</p><p>ㄱ. (○) (가)는 A 원자 2개로 이루어진 분자이므로 화학식은 A<sub>2</sub>이다.</p><p>ㄴ. (×) 분자 1개를 이루는 원자의 수는 (나)가 3, (다)가 5이다.</p><p>ㄷ. (○) A 원자는 (가)의 분자 1개에 2개, (나)의 분자 1개에 1개 들어 있다. (나)의 분자가 2개이면 A 원자는 2개이므로 서로 같다.</p>",
+   "why": "분자의 개수와 분자 1개를 이루는 원자의 수를 구분하지 못한다. 화학식의 아래 첨자는 분자 1개를 이루는 원자의 수를 나타낸다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": true,
+   "stem": "그림은 이온 결합 물질 (가)와 (나)를 각각 물에 녹인 수용액에 들어 있는 이온을 모형으로 나타낸 것이다. (가)는 A 이온과 B<sup>−</sup>으로, (나)는 C 이온과 B<sup>−</sup>으로 이루어져 있다. (단, 물 분자는 나타내지 않았고, A~C는 임의의 원소 기호이다.)",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 174\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 14V112Q16 120 24 120H128Q136 120 136 112V14\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M16 28H136\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><path d=\"M164 14V112Q164 120 172 120H276Q284 120 284 112V14\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M164 28H284\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"40\" cy=\"48\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"100\" cy=\"70\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"60\" cy=\"100\" r=\"8\" fill=\"#1c1f26\"></circle><circle cx=\"70.0\" cy=\"46.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"114.0\" cy=\"44.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"44.0\" cy=\"74.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"72.0\" cy=\"72.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"92.0\" cy=\"102.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"120.0\" cy=\"98.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><rect x=\"182\" y=\"40\" width=\"16\" height=\"16\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"246\" y=\"42\" width=\"16\" height=\"16\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"208\" y=\"68\" width=\"16\" height=\"16\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"242\" y=\"94\" width=\"16\" height=\"16\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><circle cx=\"222.0\" cy=\"46.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"188.0\" cy=\"82.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"254.0\" cy=\"76.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"214.0\" cy=\"104.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"76\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가) 수용액</text><text x=\"224\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나) 수용액</text><circle cx=\"54\" cy=\"160\" r=\"8\" fill=\"#1c1f26\"></circle><text x=\"68\" y=\"164.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">A 이온</text><rect x=\"122\" y=\"152\" width=\"16\" height=\"16\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"144\" y=\"164.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">C 이온</text><circle cx=\"206.0\" cy=\"160.0\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"220\" y=\"164.5\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">B<tspan dy=\"-4\" font-size=\"9\">−</tspan></text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 화학식은 A<sub>3</sub>B<sub>6</sub>이다.</p><p>ㄴ. A 이온 1개의 전하의 크기는 C 이온 1개의 전하의 크기의 2배이다.</p><p>ㄷ. (가) 수용액은 음이온의 수가 양이온의 수보다 많으므로 전체적으로 (−)전하를 띤다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>이온의 개수비는 (가)에서 A 이온 : B<sup>−</sup> = 3 : 6 = 1 : 2이고, (나)에서 C 이온 : B<sup>−</sup> = 4 : 4 = 1 : 1이다.</p><p>ㄱ. (×) 화학식은 양이온과 음이온의 개수비를 가장 간단한 정수비로 나타낸다. A 이온과 B<sup>−</sup>의 개수비는 3 : 6 = 1 : 2이므로 화학식은 AB<sub>2</sub>이다.</p><p>ㄴ. (○) 양이온과 음이온의 전하의 합은 0이 되어야 한다. A 이온 1개는 B<sup>−</sup> 2개와 결합하므로 A<sup>2+</sup>이고, C 이온 1개는 B<sup>−</sup> 1개와 결합하므로 C<sup>+</sup>이다.</p><p>ㄷ. (×) (가) 수용액에서 전하의 합은 (+2) × 3 + (−1) × 6 = 0이다. 음이온의 수가 더 많아도 수용액은 전기적으로 중성이다.</p>",
+   "why": "전기적으로 중성이려면 양이온과 음이온의 수가 같아야 한다고 생각한다. 같아야 하는 것은 이온의 수가 아니라 (+)전하와 (−)전하의 총량이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "다음은 산소의 화학식 O<sub>2</sub>와 염화 칼슘의 화학식 CaCl<sub>2</sub>에 대한 학생 A~C의 대화이다.",
+   "body": "<div class=\"box\"><p>A: O<sub>2</sub>에서 아래 첨자 2는 산소 분자가 2개 있다는 뜻이야.</p><p>B: CaCl<sub>2</sub>는 원자 3개로 이루어진 염화 칼슘 분자 1개를 나타내.</p><p>C: 염화 칼슘에서 칼슘 이온 1개와 염화 이온 2개의 전하를 모두 더하면 0이 돼.</p></div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "C",
+    "A, B",
+    "B, C",
+    "A, B, C"
+   ],
+   "answer": 2,
+   "solution": "<p>A. (×) O<sub>2</sub>의 아래 첨자 2는 산소 분자 1개를 이루는 산소 원자의 수를 나타낸다.</p><p>B. (×) 염화 칼슘은 이온 결합 물질이므로 분자를 이루지 않는다. CaCl<sub>2</sub>는 칼슘 이온과 염화 이온의 개수비가 1 : 2임을 나타낸다.</p><p>C. (○) 이온 결합 물질은 전기적으로 중성이다. 칼슘 이온(Ca<sup>2+</sup>) 1개와 염화 이온(Cl<sup>−</sup>) 2개의 전하의 합은 (+2) + (−1) × 2 = 0이다.</p>",
+   "why": "아래 첨자의 뜻이 모든 물질에서 같다고 생각한다. 공유 결합 물질에서는 분자 1개를 이루는 원자의 수를, 이온 결합 물질에서는 양이온과 음이온의 개수비를 나타낸다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 산소, 에탄올, 염화 칼슘을 기준에 따라 분류하는 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 212\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x08_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"75\" y=\"4\" width=\"170\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"160.0\" y=\"22.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">산소, 에탄올, 염화 칼슘</text><path d=\"M160 32V48\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x08_14)\"></path><rect x=\"70\" y=\"50\" width=\"180\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"160.0\" y=\"68.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">독립적인 분자를 이루는가?</text><path d=\"M250 64H280V174\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x08_14)\"></path><text x=\"274\" y=\"130\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">아니요</text><path d=\"M120 78V104\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x08_14)\"></path><text x=\"127\" y=\"96\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예</text><rect x=\"14\" y=\"106\" width=\"212\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"120.0\" y=\"124.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">한 종류의 원소로만 이루어졌는가?</text><path d=\"M62 134V174\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x08_14)\"></path><path d=\"M172 134V174\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x08_14)\"></path><text x=\"69\" y=\"158\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예</text><text x=\"179\" y=\"158\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><rect x=\"38\" y=\"176\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"62.0\" y=\"194.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><rect x=\"148\" y=\"176\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"172.0\" y=\"194.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text><rect x=\"256\" y=\"176\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"280.0\" y=\"194.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(다)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 분자 1개는 원자 2개로 이루어져 있다.</p><p>ㄴ. (나)는 원자들이 전자쌍을 공유하여 생성된 물질이다.</p><p>ㄷ. (다)는 제설제로 이용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>분자를 이루는 공유 결합 물질은 산소와 에탄올이고, 이 중 한 종류의 원소로만 이루어진 것은 산소이다.</p><p>ㄱ. (○) (가)는 산소이다. 산소 분자(O<sub>2</sub>)는 산소 원자 2개가 공유 결합을 하여 이루어진다.</p><p>ㄴ. (○) (나)는 에탄올이다. 에탄올은 분자를 이루는 공유 결합 물질이므로 원자들이 전자쌍을 공유하고 있다.</p><p>ㄷ. (○) (다)는 염화 칼슘이다. 염화 칼슘은 이온 결합 물질이며 제설제로 이용된다.</p>",
+   "why": "에탄올을 이온 결합 물질로 생각한다. 산소, 물, 설탕, 포도당, 에탄올은 모두 분자를 이루는 공유 결합 물질이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림 (가)는 물을, (나)는 염화 나트륨을 이루는 입자를 모형으로 나타낸 것이다. ⓐ는 산소 원자와 수소 원자 사이의 결합이고, ⓑ는 나트륨 이온과 염화 이온 사이의 결합이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 160\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"34.8\" cy=\"81.1\" r=\"17\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"34.8\" y=\"85.58\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H</text><circle cx=\"89.2\" cy=\"81.1\" r=\"17\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"89.2\" y=\"85.58\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H</text><circle cx=\"62.0\" cy=\"60.0\" r=\"24\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"62\" y=\"64.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">O</text><circle cx=\"164.0\" cy=\"40.0\" r=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"164\" y=\"44.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4\" font-size=\"9\">+</tspan></text><circle cx=\"197.0\" cy=\"40.0\" r=\"18.5\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"197\" y=\"44.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4\" font-size=\"9\">−</tspan></text><circle cx=\"230.0\" cy=\"40.0\" r=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"230\" y=\"44.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4\" font-size=\"9\">+</tspan></text><circle cx=\"263.0\" cy=\"40.0\" r=\"18.5\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"263\" y=\"44.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4\" font-size=\"9\">−</tspan></text><circle cx=\"164.0\" cy=\"73.0\" r=\"18.5\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"164\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4\" font-size=\"9\">−</tspan></text><circle cx=\"197.0\" cy=\"73.0\" r=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"197\" y=\"77.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4\" font-size=\"9\">+</tspan></text><circle cx=\"230.0\" cy=\"73.0\" r=\"18.5\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"230\" y=\"77.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4\" font-size=\"9\">−</tspan></text><circle cx=\"263.0\" cy=\"73.0\" r=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"263\" y=\"77.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4\" font-size=\"9\">+</tspan></text><circle cx=\"164.0\" cy=\"106.0\" r=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"164\" y=\"110.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4\" font-size=\"9\">+</tspan></text><circle cx=\"197.0\" cy=\"106.0\" r=\"18.5\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"197\" y=\"110.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4\" font-size=\"9\">−</tspan></text><circle cx=\"230.0\" cy=\"106.0\" r=\"14\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"230\" y=\"110.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na<tspan dy=\"-4\" font-size=\"9\">+</tspan></text><circle cx=\"263.0\" cy=\"106.0\" r=\"18.5\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"263\" y=\"110.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl<tspan dy=\"-4\" font-size=\"9\">−</tspan></text><path d=\"M80 73L108 46\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><path d=\"M178 40V14\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><text x=\"115\" y=\"45\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">ⓐ</text><text x=\"178\" y=\"11\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">ⓑ</text><text x=\"62\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"213\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ⓐ는 두 원자가 전자쌍을 공유하여 형성된다.</p><p>ㄴ. ⓑ는 양이온과 음이온 사이의 정전기적 인력으로 형성된다.</p><p>ㄷ. (나)를 물에 녹이면 나트륨 이온과 염화 이온은 ⓑ를 유지한 채 물속에 퍼진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ⓐ는 공유 결합, ⓑ는 이온 결합이다.</p><p>ㄱ. (○) 물은 산소 원자와 수소 원자가 전자쌍을 공유하여 생성된 공유 결합 물질이다.</p><p>ㄴ. (○) 염화 나트륨은 나트륨 이온과 염화 이온이 정전기적 인력으로 결합한 이온 결합 물질이다.</p><p>ㄷ. (×) 염화 나트륨이 물에 녹으면 나트륨 이온과 염화 이온이 각각 물 분자에 둘러싸여 나누어진다.</p>",
+   "why": "염화 나트륨이 물에 녹으면 NaCl 단위로 흩어진다고 생각한다. 양이온과 음이온이 따로 나누어져 물 분자에 둘러싸인다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "생활에서 이용하는 물질에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "물은 산소 원자와 수소 원자가 1 : 1의 개수비로 결합한 물질이다.",
+    "고체 염화 나트륨에서는 양이온과 음이온이 교대로 반복하여 배열되어 있다.",
+    "산소는 산소 이온들이 정전기적 인력으로 결합한 물질이다.",
+    "소독에 이용하는 에탄올은 이온 결합 물질이다.",
+    "제빵 소다는 일정한 수의 원자가 공유 결합을 하여 독립적인 분자를 이루는 물질이다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 염화 나트륨은 나트륨 이온과 염화 이온이 연속적으로 결합하여 규칙적인 모양의 입체 구조를 이룬다.</p><p>① 물 분자는 산소 원자 1개와 수소 원자 2개로 이루어지므로 개수비는 1 : 2이다.</p><p>③ 산소는 산소 원자 2개가 공유 결합을 하여 생성된 물질이다.</p><p>④ 에탄올은 공유 결합 물질이다.</p><p>⑤ 제빵 소다는 이온 결합 물질이므로 독립적인 분자를 이루지 않는다.</p>",
+   "why": "제빵 소다와 설탕을 모두 공유 결합 물질로 생각한다. 설탕은 공유 결합 물질이지만 제빵 소다는 이온 결합 물질이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 어떤 학생이 수행한 탐구이다. A와 B는 염화 나트륨과 포도당을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>[과정]</p><p>홈판에 고체 A와 고체 B를 각각 한 숟가락씩 넣고, 전기 전도성 측정기를 꽂아 전류가 흐르는지 관찰한다.</p><p>[결과]</p><p>고체 A와 고체 B에서 모두 전류가 흐르지 않았다.</p><p>[학생의 결론]</p><p>A와 B는 모두 공유 결합 물질이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 결과는 학생의 결론을 이끌어 내기에 충분하다.</p><p>ㄴ. A와 B를 각각 증류수에 녹여 전류가 흐르는지 관찰하면 A와 B를 구분할 수 있다.</p><p>ㄷ. 고체 염화 나트륨에서 전류가 흐르지 않은 것은 이온이 이동할 수 없기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 고체 상태에서는 이온 결합 물질과 공유 결합 물질에서 모두 전류가 흐르지 않는다. 따라서 이 결과만으로는 A와 B의 결합 종류를 알 수 없다.</p><p>ㄴ. (○) 염화 나트륨 수용액에서는 전류가 흐르고 포도당 수용액에서는 전류가 흐르지 않으므로 두 물질을 구분할 수 있다.</p><p>ㄷ. (○) 고체 염화 나트륨에서는 양이온과 음이온이 정전기적 인력으로 결합하고 있어 이온이 이동할 수 없다.</p>",
+   "why": "고체에서 전류가 흐르지 않으면 공유 결합 물질이라고 판단한다. 두 물질은 수용액 상태의 전기 전도성으로 구분해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 물질 A~C의 고체 상태와 수용액 상태에서 전류의 세기(상댓값)를 측정하여 나타낸 것이다. A~C는 설탕, 염화 나트륨, 염화 칼슘을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>물질</th><th>고체</th><th>수용액</th></tr></thead><tbody><tr><td>A</td><td>0</td><td>0</td></tr><tr><td>B</td><td>0</td><td>8</td></tr><tr><td>C</td><td>0</td><td>5</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 설탕이다.</p><p>ㄴ. B와 C는 모두 양이온과 음이온으로 이루어진 물질이다.</p><p>ㄷ. C가 물에 녹으면 전기적으로 중성인 분자가 되어 자유롭게 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 고체와 수용액에서 모두 전류가 흐르지 않는 A는 공유 결합 물질인 설탕이다.</p><p>ㄴ. (○) 수용액에서만 전류가 흐르는 B와 C는 염화 나트륨과 염화 칼슘 중 하나로, 모두 이온 결합 물질이다.</p><p>ㄷ. (×) C는 이온 결합 물질이므로 물에 녹으면 양이온과 음이온으로 나누어진다. 자유롭게 이동하는 이온이 있어 수용액에서 전류가 흐른다.</p>",
+   "why": "수용액에서 자유롭게 이동하는 입자라면 무엇이든 전류를 흐르게 한다고 생각한다. 전류가 흐르려면 전하를 띤 이온이 이동해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "그림은 물질 X와 Y를 각각 물에 녹였을 때 수용액에 들어 있는 입자를 모형으로 나타낸 것이다. X와 Y는 각각 염화 나트륨과 포도당 중 하나이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 196\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"4\" y=\"4\" width=\"146\" height=\"140\" rx=\"6\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"160\" y=\"4\" width=\"146\" height=\"140\" rx=\"6\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><circle cx=\"70.2\" cy=\"48.3\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"66.5\" cy=\"59.5\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"64.0\" cy=\"52.5\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"49.9\" cy=\"71.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"38.1\" cy=\"71.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"44.0\" cy=\"67.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"21.5\" cy=\"59.5\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"17.8\" cy=\"48.3\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"24.0\" cy=\"52.5\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"24.2\" cy=\"28.7\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"33.7\" cy=\"21.8\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"31.7\" cy=\"29.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"54.3\" cy=\"21.8\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"63.8\" cy=\"28.7\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"56.3\" cy=\"29.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"44.0\" cy=\"46.0\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"44\" y=\"50.5\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">+</text><circle cx=\"131.1\" cy=\"98.7\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"127.5\" cy=\"87.5\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"133.7\" cy=\"91.7\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"116.4\" cy=\"121.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"125.9\" cy=\"114.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"123.9\" cy=\"121.8\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"90.1\" cy=\"114.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"99.6\" cy=\"121.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"92.1\" cy=\"121.8\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"88.5\" cy=\"87.5\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"84.9\" cy=\"98.7\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"82.3\" cy=\"91.7\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"113.9\" cy=\"77.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"102.1\" cy=\"77.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"108.0\" cy=\"73.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"108.0\" cy=\"100.0\" r=\"14\" fill=\"#e3e6ec\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"108\" y=\"104.5\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">−</text><circle cx=\"235.8\" cy=\"51.1\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"232.1\" cy=\"62.4\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"229.6\" cy=\"55.3\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"207.9\" cy=\"78.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"196.1\" cy=\"78.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"202.0\" cy=\"74.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"171.9\" cy=\"62.4\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"168.2\" cy=\"51.1\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"174.4\" cy=\"55.3\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"177.5\" cy=\"24.9\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"187.0\" cy=\"17.9\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"185.0\" cy=\"25.2\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"217.0\" cy=\"17.9\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"226.5\" cy=\"24.9\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"219.0\" cy=\"25.2\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M185 47L193 32H211L219 47L211 62H193Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><text x=\"202\" y=\"51.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Y</text><circle cx=\"294.1\" cy=\"85.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"297.8\" cy=\"96.9\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"291.6\" cy=\"92.7\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"288.5\" cy=\"123.1\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"279.0\" cy=\"130.1\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"281.0\" cy=\"122.8\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"249.0\" cy=\"130.1\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"239.5\" cy=\"123.1\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"247.0\" cy=\"122.8\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"230.2\" cy=\"96.9\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"233.9\" cy=\"85.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"236.4\" cy=\"92.7\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"258.1\" cy=\"69.4\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"269.9\" cy=\"69.4\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"264.0\" cy=\"74.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M247 101L255 86H273L281 101L273 116H255Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><text x=\"264\" y=\"105.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Y</text><text x=\"77\" y=\"163\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">X 수용액</text><text x=\"233\" y=\"163\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">Y 수용액</text><circle cx=\"129.9\" cy=\"184.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"118.1\" cy=\"184.6\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"124.0\" cy=\"180.0\" r=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"138\" y=\"186\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">물 분자</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Y는 포도당이다.</p><p>ㄴ. 고체 X에서는 양이온과 음이온이 전자쌍을 공유하며 결합하고 있다.</p><p>ㄷ. Y 수용액에 전원을 연결하면 Y 분자는 (−)극 쪽으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>X는 염화 나트륨, Y는 포도당이다.</p><p>ㄱ. (○) Y는 물에 녹아도 이온으로 나누어지지 않고 분자로 존재하므로 공유 결합 물질인 포도당이다.</p><p>ㄴ. (×) X는 이온 결합 물질인 염화 나트륨이다. 고체 상태에서 양이온과 음이온은 정전기적 인력으로 결합하고 있다.</p><p>ㄷ. (×) 포도당 분자는 전기적으로 중성이므로 전원을 연결해도 어느 극으로도 이동하지 않는다.</p>",
+   "why": "물에 녹으면 모든 물질이 이온으로 나누어진다고 생각한다. 공유 결합 물질은 대부분 물에 녹아도 분자로 존재한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": true,
+   "stem": "표 (가)는 물질 A~C에서 특징 ㉠~㉢의 유무를, (나)는 ㉠~㉢을 순서 없이 나타낸 것이다. A~C는 설탕, 염화 수소, 염화 칼슘(CaCl<sub>2</sub>)을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가)</p><table><thead><tr><th>구분</th><th>㉠</th><th>㉡</th><th>㉢</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>×</td><td>○</td></tr><tr><td>B</td><td>×</td><td>×</td><td>○</td></tr><tr><td>C</td><td>○</td><td>○</td><td>×</td></tr></tbody></table><p>(○: 있음, ×: 없음)</p><p>(나) 특징 ㉠~㉢</p><p>• 공유 결합 물질이다.</p><p>• 이온 결합 물질이다.</p><p>• 수용액에서 전류가 흐른다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 ‘수용액에서 전류가 흐른다.’이다.</p><p>ㄴ. A를 이루는 입자는 양이온과 음이온이 교대로 반복된 입체 구조를 이룬다.</p><p>ㄷ. C의 수용액에 들어 있는 이온의 수는 음이온이 양이온보다 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>이온 결합 물질은 염화 칼슘뿐이므로 ○가 1개인 ㉡이 ‘이온 결합 물질이다.’이고, C가 염화 칼슘이다. C에 있는 또 다른 특징 ㉠은 ‘수용액에서 전류가 흐른다.’, 나머지 ㉢은 ‘공유 결합 물질이다.’이다. 따라서 A는 염화 수소, B는 설탕이다.</p><p>ㄱ. (○) ㉠은 이온 결합 물질인 C와 공유 결합 물질인 A에 모두 있는 특징이므로 ‘수용액에서 전류가 흐른다.’이다.</p><p>ㄴ. (×) A는 염화 수소이다. 염화 수소는 공유 결합 물질이므로 분자를 이룬다.</p><p>ㄷ. (○) C는 염화 칼슘(CaCl<sub>2</sub>)이다. 칼슘 이온과 염화 이온의 개수비가 1 : 2이므로 수용액에는 음이온이 양이온보다 많이 들어 있다.</p>",
+   "why": "수용액에서 전류가 흐르는 물질은 모두 이온 결합 물질이라고 생각한다. 염화 수소는 공유 결합 물질이지만 물에 녹아 수소 이온과 염화 이온으로 나누어진다.",
+   "concept": 3,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 교과서 4쪽 분량이라 1차시로 충분하다. 개념 정리 25분(1·2번 10분, 3·4번 15분) + 개념 확인 5분 + 수능형 문제 20분. 2차시로 잡을 때는 앞 소단원(이온 결합·공유 결합의 형성) 복습과 묶는다.</li>\n    <li><b>설명 순서</b> 산소·물·소금의 결합 종류 → 분자와 입체 구조의 차이 → 화학식 읽는 법(원자의 수와 이온의 개수비) → 탐구 결과 표를 먼저 채우게 한 뒤 → 이온의 이동으로 까닭 설명 → 염화 수소 예외.</li>\n    <li><b>판서</b> ① 고체 → 수용액 → 전원 연결 세 칸 그림(염화 나트륨, 설탕을 위아래로 나란히). ② 고체·수용액 전기 전도성 2×2 표.</li>\n    <li><b>2015 개정과 달라진 점</b> 교과서는 고체와 수용액 상태만 다룬다. 예전 필기의 액체(용융) 상태 전기 전도성, 녹는점(염화 나트륨 801 ℃), 힘을 가하면 부서지는 성질, 금속 결합 물질, 공유 결합 모양(단일·이중·삼중 결합), 암모니아·이산화 탄소 수용액 반응식은 이 쪽에 없다. 예외는 염화 수소 하나만 나온다. 물질 예도 교과서에 나온 것(염화 칼슘, 에탄올, 설탕, 포도당, 아스피린, 제빵 소다)으로 한정한다.</li>\n    <li><b>수능 포인트</b> ① 고체에서 전류가 흐르지 않는 까닭: 이온 결합 물질은 이온이 이동할 수 없어서, 공유 결합 물질은 중성 분자라서. ② 수용액에서 양이온 → (−)극, 음이온 → (+)극. ③ NaCl은 분자식이 아니라 이온의 개수비. ④ 공유 결합 물질은 \"대부분\" 수용액에서 전류가 흐르지 않는다(염화 수소 예외). ⑤ 실험에서 증류수만 따로 측정하는 까닭.</li>\n    <li><b>확인 필요</b> 염화 칼슘의 화학식은 68~71쪽에 나오지 않아 쓰지 않았다. 탐구 결과 표는 교과서에 빈칸으로 실려 있어, 본문 설명(71쪽)에 따라 채웠다. 수능형 07번의 (나) 결과(씻지 않은 전극으로 잰 설탕 수용액에서 전류가 흐름)는 교과서의 “전극을 증류수로 깨끗이 씻어서 사용한다”(70쪽)를 바탕으로 문제용으로 만든 상황이다. 09번은 앞 소단원의 내용(나트륨 이온의 전자 배치는 네온과 같다, 67쪽)을 함께 쓴다. 10번의 이온 A<sup>+</sup>, B<sup>−</sup>, C<sup>2+</sup>과 화학식 CB<sub>2</sub>는 문제용으로 만든 것이다. 교과서에는 전하가 2+인 이온의 화학식 예가 없고, 69쪽 옆 글의 원칙(전기적으로 중성, 가장 간단한 정수비)만으로 풀게 하였다.</li>\n  </ul>"
+}
