@@ -1,0 +1,535 @@
+{
+ "id": "L11",
+ "book": "통합과학1",
+ "unit": "Ⅲ. 시스템과 상호작용",
+ "chapter": "1. 지구시스템",
+ "no": "11",
+ "title": "지구시스템의 구성과 상호작용",
+ "pages": "비상 통합과학1 96~101쪽",
+ "code": "[10통과1-03-01]",
+ "goals": [
+  "지구시스템은 태양계라는 시스템의 구성 요소임을 설명할 수 있다.",
+  "지구시스템을 구성하는 권역 간의 물질 순환과 에너지 흐름의 결과로 나타나는 현상을 논증할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 시스템과 지구시스템",
+   "html": "<ul>\n    <li><b>시스템</b>: 여러 구성 요소가 모여 <span class=\"blank\">상호작용</span> 하면서 균형을 유지하는 체계.</li>\n    <li><b>태양계</b>: 태양을 중심으로 행성, 위성, 소행성, 혜성 등으로 구성되어 상호작용하는 시스템.</li>\n    <li>지구는 <span class=\"blank\">태양계</span>의 구성 요소이면서, 지구 자체로도 하나의 시스템이다.</li>\n    <li><b>지구시스템의 구성 요소</b>: 지권, 기권, 수권, <span class=\"blank\">생물권</span>, 외권. 서로 상호작용 한다.</li>\n  </ul>\n  <div class=\"fig photo tall\"><img src=\"content/photos/L11_earth.jpg\" alt=\"\"><p class=\"cap\">지구</p></div>\n  <div class=\"point\">\"지구는 태양계의 구성 요소이다\"와 \"지구는 하나의 시스템이다\"는 둘 다 옳다. 하나만 옳다고 한 선지는 틀린 선지이다.</div>",
+   "blanks": [
+    "상호작용",
+    "태양계",
+    "생물권"
+   ]
+  },
+  {
+   "title": "2. 지구시스템의 구성 요소와 성층 구조",
+   "html": "<ul>\n    <li>구성 요소 중 <span class=\"blank\">지권, 기권, 수권</span>은 성층 구조를 이룬다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구성 요소</th><th>뜻</th><th>성층 구조와 특징</th></tr></thead>\n    <tbody>\n      <tr><td>지권</td><td>지구의 겉 부분과 지구 내부를 포함한 영역</td><td>4개의 층: 지각 → 맨틀 → 외핵 → 내핵<br>각 층이 끝나는 깊이: 지각 5~35 km, 맨틀 2900 km, 외핵 5100 km, 내핵 6400 km<br><span class=\"blank\">외핵</span>은 액체 상태</td></tr>\n      <tr><td>기권</td><td>지구를 둘러싸고 있는 대기가 분포하는 영역</td><td>4개의 층: 대류권 → 성층권 → 중간권 → 열권<br><span class=\"blank\">성층권</span>에 오존층이 존재</td></tr>\n      <tr><td>수권</td><td>빙하를 포함하여 지구에 물이 분포하는 영역</td><td>해수는 3개의 층: 혼합층 → <span class=\"blank\">수온 약층</span> → 심해층</td></tr>\n      <tr><td>생물권</td><td>지구에 살고 있는 모든 생명체</td><td>지권, 기권, 수권에 걸쳐 분포</td></tr>\n      <tr><td>외권</td><td>지구를 둘러싸고 있는 기권의 바깥 영역</td><td>태양 에너지는 외권을 통해 지구로 들어온다</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 560 300\" width=\"560\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<radialgradient id=\"gL11_1a\" cx=\"280\" cy=\"246\" r=\"215\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0.55\" stop-color=\"#ee9458\"></stop><stop offset=\"1\" stop-color=\"#f8d2ad\"></stop></radialgradient>\n<radialgradient id=\"gL11_1b\" cx=\"280\" cy=\"246\" r=\"120.3\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0.2\" stop-color=\"#fbe391\"></stop><stop offset=\"1\" stop-color=\"#f3b63c\"></stop></radialgradient>\n<radialgradient id=\"gL11_1c\" cx=\"280\" cy=\"246\" r=\"44.7\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#fffdf0\"></stop><stop offset=\"1\" stop-color=\"#fde382\"></stop></radialgradient>\n</defs>\n<path d=\"M60,246 A220,220 0 0 1 500,246 Z\" fill=\"#7d8494\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path>\n<path d=\"M65,246 A215,215 0 0 1 495,246 Z\" fill=\"url(#gL11_1a)\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></path>\n<path d=\"M159.7,246 A120.3,120.3 0 0 1 400.3,246 Z\" fill=\"url(#gL11_1b)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path>\n<path d=\"M235.3,246 A44.7,44.7 0 0 1 324.7,246 Z\" fill=\"url(#gL11_1c)\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path>\n<line x1=\"60\" y1=\"246\" x2=\"500\" y2=\"246\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line>\n<text x=\"280\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">맨틀</text>\n<text x=\"280\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">외핵</text><text x=\"280\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(액체 상태)</text>\n<text x=\"280\" y=\"234\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">내핵</text>\n<line x1=\"146.1\" y1=\"74.6\" x2=\"96\" y2=\"50\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><circle cx=\"146.1\" cy=\"74.6\" r=\"2\" fill=\"#6b7384\"></circle>\n<text x=\"90\" y=\"46\" font-size=\"14\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">지각</text>\n<line x1=\"500.0\" y1=\"246\" x2=\"500.0\" y2=\"253\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line><text x=\"504.0\" y=\"267\" font-size=\"12\" fill=\"#1c1f26\">0</text><line x1=\"495.0\" y1=\"246\" x2=\"495.0\" y2=\"253\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line><text x=\"488\" y=\"267\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">5~35</text><line x1=\"400.3\" y1=\"246\" x2=\"400.3\" y2=\"253\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line><text x=\"400.3\" y=\"267\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2900</text><line x1=\"324.7\" y1=\"246\" x2=\"324.7\" y2=\"253\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line><text x=\"324.7\" y=\"267\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">5100</text><line x1=\"280.0\" y1=\"246\" x2=\"280.0\" y2=\"253\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line><text x=\"280.0\" y=\"267\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">6400</text><text x=\"280\" y=\"284\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">지구 중심</text><text x=\"430\" y=\"286\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">깊이(km)</text></svg>\n    <p class=\"cap\">지권의 층상 구조</p>\n  </div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 520 300\" width=\"520\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<lineargradient id=\"gL11_2a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9db8ee\"></stop><stop offset=\"0.55\" stop-color=\"#cfdef9\"></stop><stop offset=\"1\" stop-color=\"#f4f8fe\"></stop></lineargradient>\n</defs>\n<rect x=\"84\" y=\"22\" width=\"400\" height=\"236\" fill=\"url(#gL11_2a)\"></rect>\n<rect x=\"84\" y=\"209.1\" width=\"400\" height=\"16.3\" fill=\"#f2c14e\" fill-opacity=\"0.45\"></rect>\n<line x1=\"84\" y1=\"241.7\" x2=\"484\" y2=\"241.7\" stroke=\"#fff\" stroke-width=\"1.6\"></line><line x1=\"84\" y1=\"241.7\" x2=\"484\" y2=\"241.7\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></line><line x1=\"84\" y1=\"176.6\" x2=\"484\" y2=\"176.6\" stroke=\"#fff\" stroke-width=\"1.6\"></line><line x1=\"84\" y1=\"176.6\" x2=\"484\" y2=\"176.6\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></line><line x1=\"84\" y1=\"127.7\" x2=\"484\" y2=\"127.7\" stroke=\"#fff\" stroke-width=\"1.6\"></line><line x1=\"84\" y1=\"127.7\" x2=\"484\" y2=\"127.7\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></line><path d=\"M399.0,258.0 L214.4,241.7 L214.4,225.4 L360.0,176.6 L126.0,127.7 L126.0,114.7 L464.0,30.0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M84,22 V258 H484\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"80\" y1=\"258.0\" x2=\"84\" y2=\"258.0\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"262.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><line x1=\"80\" y1=\"241.7\" x2=\"84\" y2=\"241.7\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"245.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">10</text><line x1=\"80\" y1=\"176.6\" x2=\"84\" y2=\"176.6\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"180.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">50</text><line x1=\"80\" y1=\"127.7\" x2=\"84\" y2=\"127.7\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"131.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">80</text><line x1=\"80\" y1=\"30.0\" x2=\"84\" y2=\"30.0\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"34.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">140</text><line x1=\"100.0\" y1=\"258\" x2=\"100.0\" y2=\"262\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"100.0\" y=\"276\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">−100</text><line x1=\"230.0\" y1=\"258\" x2=\"230.0\" y2=\"262\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"230.0\" y=\"276\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">−50</text><line x1=\"360.0\" y1=\"258\" x2=\"360.0\" y2=\"262\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"360.0\" y=\"276\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><line x1=\"412.0\" y1=\"258\" x2=\"412.0\" y2=\"262\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"412.0\" y=\"276\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text><text x=\"84\" y=\"14\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">높이(km)</text><text x=\"484\" y=\"294\" font-size=\"12\" text-anchor=\"end\" fill=\"#6b7384\">기온(℃)</text><text x=\"472\" y=\"254.8\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">대류권</text><text x=\"472\" y=\"200.4\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">성층권</text><text x=\"472\" y=\"154.8\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">중간권</text><text x=\"472\" y=\"76.6\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">열권</text><text x=\"94\" y=\"221.6\" font-size=\"12.5\" font-weight=\"700\" fill=\"#a8480f\">오존층</text></svg>\n    <p class=\"cap\">기권의 층상 구조</p>\n  </div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 520 284\" width=\"520\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<lineargradient id=\"gL11_3a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e3eeff\"></stop><stop offset=\"0.3\" stop-color=\"#c3d7f8\"></stop><stop offset=\"1\" stop-color=\"#7f9fe0\"></stop></lineargradient>\n</defs>\n<rect x=\"84\" y=\"44\" width=\"400\" height=\"220\" fill=\"url(#gL11_3a)\"></rect>\n<path d=\"M84,50 q10,-5 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"1.4\"></path>\n<line x1=\"84\" y1=\"72.2\" x2=\"484\" y2=\"72.2\" stroke=\"#fff\" stroke-width=\"1.6\"></line><line x1=\"84\" y1=\"72.2\" x2=\"484\" y2=\"72.2\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></line><line x1=\"84\" y1=\"132.0\" x2=\"484\" y2=\"132.0\" stroke=\"#fff\" stroke-width=\"1.6\"></line><line x1=\"84\" y1=\"132.0\" x2=\"484\" y2=\"132.0\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></line><path d=\"M416.5,44 L416.5,66 Q416.5,73 378.5,79.2 L207.5,125.8 Q179,132 179,140.8 L179,264\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M484,44 H84 V264\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><line x1=\"179\" y1=\"40\" x2=\"179\" y2=\"44\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"179\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text><line x1=\"274\" y1=\"40\" x2=\"274\" y2=\"44\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"274\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text><line x1=\"369\" y1=\"40\" x2=\"369\" y2=\"44\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"369\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">15</text><line x1=\"464\" y1=\"40\" x2=\"464\" y2=\"44\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"464\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text><line x1=\"80\" y1=\"44.0\" x2=\"84\" y2=\"44.0\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"48.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><line x1=\"80\" y1=\"132.0\" x2=\"84\" y2=\"132.0\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"136.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">1000</text><line x1=\"80\" y1=\"220.0\" x2=\"84\" y2=\"220.0\" stroke=\"#1c1f26\" stroke-width=\"1\"></line><text x=\"76\" y=\"224.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">2000</text><text x=\"484\" y=\"14\" font-size=\"12\" text-anchor=\"end\" fill=\"#6b7384\">수온(℃)</text><text x=\"76\" y=\"268\" font-size=\"12\" text-anchor=\"end\" fill=\"#6b7384\">깊이(m)</text><text x=\"472\" y=\"63\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">혼합층</text><text x=\"472\" y=\"107\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">수온 약층</text><text x=\"472\" y=\"204\" font-size=\"13.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">심해층</text></svg>\n    <p class=\"cap\">해수의 층상 구조</p>\n  </div>\n  <ul>\n    <li>기권(위 그래프): 높이 올라갈수록 기온이 대류권에서 낮아지고, 성층권에서 높아지고, 중간권에서 낮아지고, 열권에서 높아진다.</li>\n    <li>해수(아래 그래프): 수온은 혼합층에서 가장 높고, 수온 약층에서 깊어질수록 낮아지며, 심해층에서 낮은 상태로 거의 일정하다.</li>\n  </ul>\n  <div class=\"point\">층 개수: 지권 4개, 기권 4개, 해수 3개. 액체 상태는 외핵, 오존층은 성층권, 빙하는 수권.</div>\n  <div class=\"warn\">생물권과 외권은 성층 구조로 나누지 않는다. 생물권은 한 곳에 따로 있는 영역이 아니라 지권·기권·수권에 걸쳐 분포한다.</div>",
+   "blanks": [
+    "지권, 기권, 수권",
+    "외핵",
+    "성층권",
+    "수온 약층"
+   ]
+  },
+  {
+   "title": "3. 지구시스템의 상호작용",
+   "html": "<ul>\n    <li>지권, 기권, 수권, 생물권, 외권은 서로 영향을 주고받으며, 이 과정에서 다양한 <span class=\"blank\">자연 현상</span>이 일어난다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>자연 현상</th><th>상호작용하는 권역</th></tr></thead>\n    <tbody>\n      <tr><td>화산이 폭발하여 화산재가 대기로 분출된다. 화산재는 지구의 기온을 변하게 한다.</td><td><span class=\"blank\">지권</span> → 기권</td></tr>\n      <tr><td>화산재가 오랜 기간에 걸쳐 수질을 변화시킨다.</td><td>지권 → 수권</td></tr>\n      <tr><td>수온이 높은 바다에서 태풍이 발생한다. 증발한 수증기가 구름을 만든다.</td><td><span class=\"blank\">수권</span> → 기권</td></tr>\n      <tr><td>지표에서 흐르는 물이 지형을 변화시킨다.</td><td>수권 → 지권</td></tr>\n      <tr><td>식물은 이산화 탄소를 흡수하여 광합성을 한다.</td><td>기권 → <span class=\"blank\">생물권</span></td></tr>\n      <tr><td>바람이 해류나 파도를 발생시킨다.</td><td>기권 → 수권</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L11_volcanic_ash.jpg\" alt=\"\"><p class=\"cap\">화산재 분출</p></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 520 306\" width=\"520\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<marker id=\"arL11_3\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"10\" markerheight=\"10\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" class=\"f-ac\"></path></marker><marker id=\"arL11_3o\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"10\" markerheight=\"10\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" fill=\"#e0701f\"></path></marker>\n<lineargradient id=\"gL11_4a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bcd3f7\"></stop><stop offset=\"1\" stop-color=\"#f1f6fe\"></stop></lineargradient><lineargradient id=\"gL11_4b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e3eeff\"></stop><stop offset=\"1\" stop-color=\"#7f9fe0\"></stop></lineargradient>\n<lineargradient id=\"gL11_4c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eaf3fb\"></stop><stop offset=\"1\" stop-color=\"#f8f4ea\"></stop></lineargradient><lineargradient id=\"gL11_4d\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e8f4ee\"></stop><stop offset=\"1\" stop-color=\"#f7fbf2\"></stop></lineargradient>\n<radialgradient id=\"gL11_4e\" cx=\"40%\" cy=\"38%\" r=\"65%\"><stop offset=\"0\" stop-color=\"#fde58f\"></stop><stop offset=\"1\" stop-color=\"#f2b33a\"></stop></radialgradient>\n<clippath id=\"cL11_4a\"><circle cx=\"215\" cy=\"62\" r=\"40\"></circle></clippath><clippath id=\"cL11_4b\"><circle cx=\"215\" cy=\"180\" r=\"40\"></circle></clippath>\n<clippath id=\"cL11_4c\"><circle cx=\"70\" cy=\"254\" r=\"40\"></circle></clippath><clippath id=\"cL11_4d\"><circle cx=\"360\" cy=\"254\" r=\"40\"></circle></clippath>\n</defs>\n<path d=\"M186.7,99.5 Q128.1,147.1 98.3,216.5\" class=\"s-ac\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL11_3)\" marker-start=\"url(#arL11_3)\"></path>\n<path d=\"M243.3,99.5 Q301.9,147.1 331.7,216.5\" class=\"s-ac\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL11_3)\" marker-start=\"url(#arL11_3)\"></path>\n<path d=\"M118,268 Q215,296 312,268\" class=\"s-ac\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL11_3)\" marker-start=\"url(#arL11_3)\"></path>\n<line x1=\"215\" y1=\"111\" x2=\"215\" y2=\"131\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL11_3)\" marker-start=\"url(#arL11_3)\"></line>\n<line x1=\"170.5\" y1=\"202.7\" x2=\"114.5\" y2=\"231.3\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL11_3)\" marker-start=\"url(#arL11_3)\"></line>\n<line x1=\"259.5\" y1=\"202.7\" x2=\"315.5\" y2=\"231.3\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL11_3)\" marker-start=\"url(#arL11_3)\"></line>\n<g clip-path=\"url(#cL11_4a)\"><rect x=\"175\" y=\"22\" width=\"80\" height=\"80\" fill=\"url(#gL11_4a)\"></rect><path d=\"M190,60 a8.6,8.6 0 0 1 11.4,-10.0 a12.1,12.1 0 0 1 22.8,-3.6 a9.3,9.3 0 0 1 15.7,9.3 a7.1,7.1 0 0 1 -1.4,14.3 h-47.1 a7.4,7.4 0 0 1 -1.4,-10.0 z\" fill=\"#fff\" stroke=\"#a9c1f2\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M186,76 q8,-5 16,0 t16,0 M214,84 q8,-5 16,0 t16,0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path></g>\n<g clip-path=\"url(#cL11_4b)\"><rect x=\"175\" y=\"140\" width=\"80\" height=\"80\" fill=\"url(#gL11_4d)\"></rect><path d=\"M175,196 C195,186 235,186 255,196 V222 H175 Z\" fill=\"#a9dcc4\"></path><path d=\"M201.0,191 L201.6,178.5 L204.4,178.5 L205.0,191 z\" fill=\"#8a6a4a\"></path><circle cx=\"196.8\" cy=\"174.8\" r=\"7.8\" fill=\"#12916a\"></circle><circle cx=\"209.2\" cy=\"174.8\" r=\"7.8\" fill=\"#12916a\"></circle><circle cx=\"203\" cy=\"167.2\" r=\"9.2\" fill=\"#12916a\"></circle><circle cx=\"200.0\" cy=\"164.8\" r=\"4.5\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M226.6,189 L227.1,180.5 L228.9,180.5 L229.4,189 z\" fill=\"#8a6a4a\"></path><circle cx=\"223.8\" cy=\"177.9\" r=\"5.3\" fill=\"#12916a\"></circle><circle cx=\"232.2\" cy=\"177.9\" r=\"5.3\" fill=\"#12916a\"></circle><circle cx=\"228\" cy=\"172.8\" r=\"6.3\" fill=\"#12916a\"></circle><circle cx=\"226.0\" cy=\"171.2\" r=\"3.1\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle></g>\n<g clip-path=\"url(#cL11_4c)\"><rect x=\"30\" y=\"214\" width=\"80\" height=\"80\" fill=\"url(#gL11_4c)\"></rect><path d=\"M26,274 C40,268 50,246 60,230 C63,225 67,225 70,229 C74,236 78,244 84,246 C88,240 91,236 95,236 C102,244 108,262 116,274 V296 H26 Z\" fill=\"#b9a58c\" stroke=\"#6b5a45\" stroke-width=\"1\" stroke-linejoin=\"round\"></path><path d=\"M60,230 C63,225 67,225 70,229 C72,233 70,240 66,244 C63,240 60,236 60,230Z\" fill=\"#fff\" fill-opacity=\"0.75\"></path><path d=\"M26,280 C50,272 90,272 116,280 V296 H26 Z\" fill=\"#8f7b62\" fill-opacity=\"0.55\"></path></g>\n<g clip-path=\"url(#cL11_4d)\"><rect x=\"320\" y=\"214\" width=\"80\" height=\"80\" fill=\"url(#gL11_4b)\"></rect><path d=\"M318,246 q7,-7 14,0 t14,0 t14,0 t14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M318,258 q7,-7 14,0 t14,0 t14,0 t14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M318,236 q7,-7 14,0 t14,0 t14,0 t14,0 t14,0 t14,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.7\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path></g>\n<circle cx=\"215\" cy=\"62\" r=\"40\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.8\"></circle><circle cx=\"215\" cy=\"180\" r=\"40\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.8\"></circle><circle cx=\"70\" cy=\"254\" r=\"40\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.8\"></circle><circle cx=\"360\" cy=\"254\" r=\"40\" fill=\"none\" class=\"s-ac\" stroke-width=\"1.8\"></circle><text x=\"215\" y=\"91\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">기권</text><text x=\"215\" y=\"211\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">생물권</text><text x=\"70\" y=\"285\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지권</text><text x=\"360\" y=\"285\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">수권</text><circle cx=\"458\" cy=\"58\" r=\"26\" fill=\"#f2c14e\" fill-opacity=\"0.3\"></circle><line x1=\"486.0\" y1=\"58.0\" x2=\"492.0\" y2=\"58.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"482.2\" y1=\"72.0\" x2=\"487.4\" y2=\"75.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"472.0\" y1=\"82.2\" x2=\"475.0\" y2=\"87.4\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"458.0\" y1=\"86.0\" x2=\"458.0\" y2=\"92.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"444.0\" y1=\"82.2\" x2=\"441.0\" y2=\"87.4\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"433.8\" y1=\"72.0\" x2=\"428.6\" y2=\"75.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"430.0\" y1=\"58.0\" x2=\"424.0\" y2=\"58.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"433.8\" y1=\"44.0\" x2=\"428.6\" y2=\"41.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"444.0\" y1=\"33.8\" x2=\"441.0\" y2=\"28.6\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"458.0\" y1=\"30.0\" x2=\"458.0\" y2=\"24.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"472.0\" y1=\"33.8\" x2=\"475.0\" y2=\"28.6\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"482.2\" y1=\"44.0\" x2=\"487.4\" y2=\"41.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><circle cx=\"458\" cy=\"58\" r=\"23\" fill=\"url(#gL11_4e)\" stroke=\"#e0701f\" stroke-width=\"1.2\"></circle><path d=\"M420,52 q-9,-9 -18,0 t-18,0 t-18,0 t-18,0 t-18,0 t-18,0 t-18,0 l-13,5\" stroke=\"#e0701f\" fill=\"none\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL11_3o)\"></path>\n<path d=\"M420,70 q-9,-9 -18,0 t-18,0 t-18,0 t-18,0 t-18,0 t-18,0 t-18,0 l-13,5\" stroke=\"#e0701f\" fill=\"none\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL11_3o)\"></path>\n<text x=\"352\" y=\"32\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#e0701f\">태양 에너지</text><text x=\"458\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">태양(외권)</text></svg>\n    <p class=\"cap\">지구시스템의 상호작용</p>\n  </div>\n  <div class=\"point\">현상을 주면 \"어느 권역이 어느 권역에 영향을 주었는가\"를 화살표 방향으로 판단한다. 영향을 준 쪽이 화살표의 출발점이다.</div>\n  <div class=\"warn\">화산재 분출은 지권 → 기권이다. 기권 → 지권으로 방향을 거꾸로 쓴 선지가 자주 나온다.</div>",
+   "blanks": [
+    "자연 현상",
+    "지권",
+    "수권",
+    "생물권"
+   ]
+  },
+  {
+   "title": "4. 지구시스템의 에너지원",
+   "html": "<ul>\n    <li>권역 간의 상호작용으로 자연 현상이 일어나는 과정에는 에너지가 필요하다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>에너지원</th><th>특징</th><th>일으키는 현상</th></tr></thead>\n    <tbody>\n      <tr><td><span class=\"blank\">태양 에너지</span></td><td>에너지원 중 가장 많은 양을 차지. 지구시스템의 모든 권역에 영향</td><td>날씨 변화, 다양한 생명활동에 관여, 물의 순환</td></tr>\n      <tr><td><span class=\"blank\">지구 내부 에너지</span></td><td>화산이 폭발할 때 방출된다</td><td>맨틀 대류, 지진과 화산 활동, 외핵의 운동(지구 자기장 형성)</td></tr>\n      <tr><td><span class=\"blank\">조력 에너지</span></td><td>달과 태양이 지구에 작용하는 힘으로 생기는 에너지</td><td>밀물과 썰물(해수면 높이 변화), 해안 지형 변화, 해안 주변 생태계에 영향</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">현상 → 에너지원 짝짓기: 태풍·비·증발은 태양 에너지, 지진·화산·지구 자기장은 지구 내부 에너지, 밀물·썰물은 조력 에너지.</div>",
+   "blanks": [
+    "태양 에너지",
+    "지구 내부 에너지",
+    "조력 에너지"
+   ]
+  },
+  {
+   "title": "5. 물의 순환",
+   "html": "<ul>\n    <li>물의 순환은 <span class=\"blank\">태양 에너지</span>의 흐름과 함께 일어난다.</li>\n    <li>증발: 수권의 물이 태양 에너지를 <span class=\"blank\">흡수</span>하여 기권의 수증기가 된다.</li>\n    <li>응결: 수증기가 구름을 만드는 과정에서 에너지를 <span class=\"blank\">방출</span>한다.</li>\n    <li>강수: 비나 눈의 형태로 지권과 수권으로 이동한다.</li>\n    <li>지표로 이동한 물: 생물의 생명 유지에 이용되고, 풍화와 침식을 일으켜 지형을 변화시킨다. 일부는 지하로 침투하고 바다로 이동한다.</li>\n    <li>물의 일부는 증발하여 다시 기권으로 이동한다. 식물에 흡수된 물은 <span class=\"blank\">증산 작용</span>으로 다시 기권으로 이동한다.</li>\n    <li>물이 순환하고 에너지가 흐르는 과정에서 지표의 변화, 날씨의 변화가 일어난다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 322\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<marker id=\"arL11_4\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"11\" markerheight=\"11\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" fill=\"#2f5fd0\"></path></marker>\n<lineargradient id=\"gL11_5a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d5e5fb\"></stop><stop offset=\"1\" stop-color=\"#f6f9fe\"></stop></lineargradient><lineargradient id=\"gL11_5b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bcd3f7\"></stop><stop offset=\"1\" stop-color=\"#7f9fe0\"></stop></lineargradient>\n<lineargradient id=\"gL11_5c\" x1=\"0\" y1=\"100\" x2=\"0\" y2=\"312\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#9fc7a6\"></stop><stop offset=\"0.45\" stop-color=\"#cfe3c4\"></stop><stop offset=\"0.58\" stop-color=\"#ead9bb\"></stop><stop offset=\"1\" stop-color=\"#cdb18a\"></stop></lineargradient>\n<radialgradient id=\"gL11_5d\" cx=\"40%\" cy=\"38%\" r=\"65%\"><stop offset=\"0\" stop-color=\"#fde58f\"></stop><stop offset=\"1\" stop-color=\"#f2b33a\"></stop></radialgradient>\n<clippath id=\"cL11_5\"><rect x=\"14\" y=\"10\" width=\"612\" height=\"302\" rx=\"10\"></rect></clippath></defs>\n<g clip-path=\"url(#cL11_5)\">\n<rect x=\"14\" y=\"10\" width=\"612\" height=\"302\" fill=\"url(#gL11_5a)\"></rect>\n<path d=\"M452,200 C490,160 512,138 534,130 C548,128 566,150 610,180 L626,186 L626,210 L452,210 Z\" fill=\"#c3d6c4\" stroke=\"#8fa58a\" stroke-width=\"1\" stroke-linejoin=\"round\"></path>\n<path d=\"M14,222 L262,222 C232,242 200,270 170,280 C120,290 60,286 14,288 Z\" fill=\"url(#gL11_5b)\"></path>\n<path d=\"M14,288 C60,286 120,290 170,280 C200,270 232,242 262,222 C280,210 300,205 322,203 L392,198 C418,194 438,140 462,108 C468,100 476,102 482,112 C498,140 508,170 524,188 C540,202 580,202 598,188 C608,180 616,174 626,172 L626,312 L14,312 Z\" fill=\"url(#gL11_5c)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<path d=\"M462,108 C468,100 476,102 482,112 C498,140 508,170 524,188 L486,198 C474,170 468,140 462,108Z\" fill=\"#1c1f26\" fill-opacity=\"0.1\"></path>\n<path d=\"M455,118 C460,110 464,104 468,103 C474,102 479,106 482,112 L488,123 C482,119 478,125 473,119 C468,125 462,116 455,118Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"0.8\" stroke-linejoin=\"round\"></path>\n<path d=\"M524,188 C540,202 580,202 598,188 Z\" fill=\"#a9c1f2\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n<path d=\"M14,222 q8,-4 16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 l8,-1\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n<path d=\"M30,240 q7,-4 14,0 t14,0 M150,246 q7,-4 14,0 t14,0 M92,264 q7,-4 14,0 t14,0\" fill=\"none\" stroke=\"#fff\" stroke-opacity=\"0.8\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<path d=\"M298.4,205 L298.9,195.0 L301.1,195.0 L301.6,205 z\" fill=\"#8a6a4a\"></path><circle cx=\"295.0\" cy=\"192.0\" r=\"6.2\" fill=\"#12916a\"></circle><circle cx=\"305.0\" cy=\"192.0\" r=\"6.2\" fill=\"#12916a\"></circle><circle cx=\"300\" cy=\"186.0\" r=\"7.4\" fill=\"#12916a\"></circle><circle cx=\"297.6\" cy=\"184.0\" r=\"3.6\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M320.2,203 L320.7,191.5 L323.3,191.5 L323.8,203 z\" fill=\"#8a6a4a\"></path><circle cx=\"316.2\" cy=\"188.1\" r=\"7.1\" fill=\"#12916a\"></circle><circle cx=\"327.8\" cy=\"188.1\" r=\"7.1\" fill=\"#12916a\"></circle><circle cx=\"322\" cy=\"181.2\" r=\"8.5\" fill=\"#12916a\"></circle><circle cx=\"319.2\" cy=\"178.8\" r=\"4.1\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M364.2,200 L364.7,188.5 L367.3,188.5 L367.8,200 z\" fill=\"#8a6a4a\"></path><circle cx=\"360.2\" cy=\"185.1\" r=\"7.1\" fill=\"#12916a\"></circle><circle cx=\"371.8\" cy=\"185.1\" r=\"7.1\" fill=\"#12916a\"></circle><circle cx=\"366\" cy=\"178.2\" r=\"8.5\" fill=\"#12916a\"></circle><circle cx=\"363.2\" cy=\"175.8\" r=\"4.1\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M386.4,198 L386.9,188.0 L389.1,188.0 L389.6,198 z\" fill=\"#8a6a4a\"></path><circle cx=\"383.0\" cy=\"185.0\" r=\"6.2\" fill=\"#12916a\"></circle><circle cx=\"393.0\" cy=\"185.0\" r=\"6.2\" fill=\"#12916a\"></circle><circle cx=\"388\" cy=\"179.0\" r=\"7.4\" fill=\"#12916a\"></circle><circle cx=\"385.6\" cy=\"177.0\" r=\"3.6\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle>\n</g>\n<circle cx=\"54\" cy=\"50\" r=\"24\" fill=\"#f2c14e\" fill-opacity=\"0.3\"></circle><line x1=\"80.0\" y1=\"50.0\" x2=\"86.0\" y2=\"50.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"76.5\" y1=\"63.0\" x2=\"81.7\" y2=\"66.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"67.0\" y1=\"72.5\" x2=\"70.0\" y2=\"77.7\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"54.0\" y1=\"76.0\" x2=\"54.0\" y2=\"82.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"41.0\" y1=\"72.5\" x2=\"38.0\" y2=\"77.7\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"31.5\" y1=\"63.0\" x2=\"26.3\" y2=\"66.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"28.0\" y1=\"50.0\" x2=\"22.0\" y2=\"50.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"31.5\" y1=\"37.0\" x2=\"26.3\" y2=\"34.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"41.0\" y1=\"27.5\" x2=\"38.0\" y2=\"22.3\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"54.0\" y1=\"24.0\" x2=\"54.0\" y2=\"18.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"67.0\" y1=\"27.5\" x2=\"70.0\" y2=\"22.3\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><line x1=\"76.5\" y1=\"37.0\" x2=\"81.7\" y2=\"34.0\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><circle cx=\"54\" cy=\"50\" r=\"21\" fill=\"url(#gL11_5d)\" stroke=\"#e0701f\" stroke-width=\"1.2\"></circle>\n<path d=\"M108,84 a15.2,15.2 0 0 1 20.2,-17.7 a21.5,21.5 0 0 1 40.5,-6.3 a16.5,16.5 0 0 1 27.8,16.4 a12.7,12.7 0 0 1 -2.5,25.3 h-83.5 a13.2,13.2 0 0 1 -2.5,-17.7 z\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M396,70 a15.2,15.2 0 0 1 20.2,-17.7 a21.5,21.5 0 0 1 40.5,-6.3 a16.5,16.5 0 0 1 27.8,16.4 a12.7,12.7 0 0 1 -2.5,25.3 h-83.5 a13.2,13.2 0 0 1 -2.5,-17.7 z\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n<path d=\"M150,108 l-5,14 M166,108 l-5,14 M158,128 l-5,14 M174,126 l-5,14 M412,94 l-5,14 M452,94 l-5,14 M444,114 l-5,14 M462,112 l-4,11\" stroke=\"#7f9fe0\" stroke-width=\"1.4\" stroke-linecap=\"round\" fill=\"none\"></path>\n<path d=\"M100,214 C92,172 100,134 120,112\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL11_4)\"></path>\n<path d=\"M192,110 C202,140 206,176 201,210\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL11_4)\"></path>\n<path d=\"M344,172 L344,108\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL11_4)\"></path>\n<path d=\"M430,96 C432,116 430,136 425,152\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL11_4)\"></path>\n<path d=\"M556,182 L556,104\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL11_4)\"></path>\n<path d=\"M548,206 C514,274 380,288 232,243\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL11_4)\"></path>\n<text x=\"88\" y=\"150\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">바다에서</text><text x=\"88\" y=\"166\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">물의 증발</text>\n<text x=\"212\" y=\"164\" font-size=\"12.5\" fill=\"#1c1f26\">강수</text><text x=\"420\" y=\"130\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">강수</text>\n<text x=\"336\" y=\"144\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">증산 작용</text>\n<text x=\"566\" y=\"138\" font-size=\"12.5\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">육지에서</text><text x=\"566\" y=\"154\" font-size=\"12.5\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">물의 증발</text>\n<text x=\"404\" y=\"300\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">지하로 침투 · 바다로 이동</text>\n<text x=\"290\" y=\"44\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">기권</text><text x=\"66\" y=\"266\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">수권</text>\n<text x=\"346\" y=\"236\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">생물권</text><text x=\"588\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지권</text>\n<text x=\"54\" y=\"96\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">태양</text>\n</svg>\n    <p class=\"cap\">물의 순환</p>\n  </div>\n  <div class=\"warn\">증발은 에너지 흡수, 응결은 에너지 방출이다. 둘을 바꿔 쓴 선지를 조심한다.</div>",
+   "blanks": [
+    "태양 에너지",
+    "흡수",
+    "방출",
+    "증산 작용"
+   ]
+  },
+  {
+   "title": "6. 탄소 순환",
+   "html": "<table>\n    <thead><tr><th>권역</th><th>탄소의 존재 형태</th></tr></thead>\n    <tbody>\n      <tr><td>기권</td><td>이산화 탄소, <span class=\"blank\">메테인</span></td></tr>\n      <tr><td>수권</td><td><span class=\"blank\">탄산 이온</span></td></tr>\n      <tr><td>지권</td><td><span class=\"blank\">석회암</span>, 화석 연료</td></tr>\n      <tr><td>생물권</td><td>유기물</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>수권 → 지권: 탄산 이온이 칼슘 이온과 결합하여 탄산염으로 해저에 퇴적되고, 오랜 기간이 지난 뒤 석회암이 된다.</li>\n    <li>기권 → 생물권: 식물이 <span class=\"blank\">광합성</span>으로 이산화 탄소를 흡수하여 유기물을 만든다.</li>\n    <li>생물권 → 기권: 호흡. 생물권 → 지권: 생물이 죽으면 화석 연료가 되기도 한다.</li>\n    <li>지권 → 기권: 화석 연료가 연소하거나 화산이 폭발할 때 이산화 탄소가 기권으로 방출된다.</li>\n    <li>수권 → 기권: 해수가 흡수한 태양 에너지는 수온을 상승시키며 이산화 탄소를 기권으로 방출한다.</li>\n    <li>탄소가 순환하는 과정에서 에너지의 흐름도 함께 일어난다. 화산이 폭발할 때에는 지구 내부 에너지가 방출된다.</li>\n    <li>지표의 변화, 날씨의 변화 등 자연 현상은 지구시스템 각 권역의 <b>물질 순환과 에너지 흐름의 결과</b>이다.</li>\n    <li>지구시스템은 상호작용하며 지구 생명체의 존속에 기여한다. 생태적 책임감을 가지고 지구시스템을 최적의 상태로 보전해야 한다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 330\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<marker id=\"arL11_5\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"10\" markerheight=\"10\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" fill=\"#d93a3a\"></path></marker><marker id=\"arL11_5g\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"10\" markerheight=\"10\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" fill=\"#12916a\"></path></marker><marker id=\"arL11_5b\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"10\" markerheight=\"10\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" fill=\"#2f5fd0\"></path></marker><marker id=\"arL11_5k\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"9\" markerheight=\"9\" markerunits=\"userSpaceOnUse\" orient=\"auto-start-reverse\"><path d=\"M0,0.6 L10,5 L0,9.4 L2.4,5 z\" fill=\"#4a5263\"></path></marker>\n<lineargradient id=\"gL11_6a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d5e5fb\"></stop><stop offset=\"1\" stop-color=\"#f6f9fe\"></stop></lineargradient><lineargradient id=\"gL11_6b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c3d7f8\"></stop><stop offset=\"1\" stop-color=\"#86a6e4\"></stop></lineargradient>\n<lineargradient id=\"gL11_6c\" x1=\"0\" y1=\"146\" x2=\"0\" y2=\"320\" gradientunits=\"userSpaceOnUse\"><stop offset=\"0\" stop-color=\"#b9c9b0\"></stop><stop offset=\"0.3\" stop-color=\"#d6e4c8\"></stop><stop offset=\"0.42\" stop-color=\"#ead9bb\"></stop><stop offset=\"1\" stop-color=\"#cdb18a\"></stop></lineargradient>\n<clippath id=\"cL11_6\"><rect x=\"14\" y=\"10\" width=\"612\" height=\"310\" rx=\"10\"></rect></clippath></defs>\n<g clip-path=\"url(#cL11_6)\">\n<rect x=\"14\" y=\"10\" width=\"612\" height=\"310\" fill=\"url(#gL11_6a)\"></rect>\n<path d=\"M400,206 L626,206 L626,276 L462,276 C440,270 430,246 414,216 C410,209 406,206 400,206 Z\" fill=\"url(#gL11_6b)\"></path>\n<path d=\"M14,202 C40,202 50,198 62,186 C75,170 84,152 92,146 L108,146 C116,152 126,172 140,188 C150,198 160,200 175,200 L392,200 C402,200 408,206 414,216 C430,246 440,270 462,276 L626,276 L626,320 L14,320 Z\" fill=\"url(#gL11_6c)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<path d=\"M92,146 L108,146 C112,150 110,160 104,168 C102,160 97,170 94,160 C92,156 90,150 92,146Z\" fill=\"#d93a3a\" fill-opacity=\"0.85\"></path>\n<path d=\"M462,276 C500,270 580,270 626,274 L626,284 C580,280 500,280 462,284 Z\" fill=\"#f4efe2\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path>\n<path d=\"M386,292 C440,286 540,286 626,290 L626,310 C540,306 440,306 386,312 Z\" fill=\"#e6e3d8\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path>\n<path d=\"M470,288 v9 M500,297 v9 M530,287.5 v9 M560,297 v9 M590,288 v9 M612,297.5 v9 M456,297.5 C520,295 580,295 626,298\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" fill=\"none\"></path>\n<ellipse cx=\"176\" cy=\"290\" rx=\"54\" ry=\"13\" fill=\"#4a5263\" stroke=\"#1c1f26\" stroke-width=\"1\"></ellipse>\n<path d=\"M400,206 q8,-4 16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path>\n<path d=\"M172,200 V180 L186,172 V180 L200,172 V180 L214,172 V200 Z\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n<rect x=\"203\" y=\"152\" width=\"9\" height=\"24\" fill=\"#c9ced9\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n<rect x=\"178\" y=\"186\" width=\"7\" height=\"7\" fill=\"#a9c1f2\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></rect><rect x=\"191\" y=\"186\" width=\"7\" height=\"7\" fill=\"#a9c1f2\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></rect>\n<path d=\"M298.3,200 L298.8,189.5 L301.2,189.5 L301.7,200 z\" fill=\"#8a6a4a\"></path><circle cx=\"294.8\" cy=\"186.3\" r=\"6.5\" fill=\"#12916a\"></circle><circle cx=\"305.2\" cy=\"186.3\" r=\"6.5\" fill=\"#12916a\"></circle><circle cx=\"300\" cy=\"180.1\" r=\"7.8\" fill=\"#12916a\"></circle><circle cx=\"297.5\" cy=\"177.9\" r=\"3.8\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M321.1,200 L321.7,188.0 L324.3,188.0 L324.9,200 z\" fill=\"#8a6a4a\"></path><circle cx=\"317.0\" cy=\"184.4\" r=\"7.4\" fill=\"#12916a\"></circle><circle cx=\"329.0\" cy=\"184.4\" r=\"7.4\" fill=\"#12916a\"></circle><circle cx=\"323\" cy=\"177.2\" r=\"8.9\" fill=\"#12916a\"></circle><circle cx=\"320.1\" cy=\"174.8\" r=\"4.3\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M349.1,200 L349.7,188.0 L352.3,188.0 L352.9,200 z\" fill=\"#8a6a4a\"></path><circle cx=\"345.0\" cy=\"184.4\" r=\"7.4\" fill=\"#12916a\"></circle><circle cx=\"357.0\" cy=\"184.4\" r=\"7.4\" fill=\"#12916a\"></circle><circle cx=\"351\" cy=\"177.2\" r=\"8.9\" fill=\"#12916a\"></circle><circle cx=\"348.1\" cy=\"174.8\" r=\"4.3\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle><path d=\"M372.3,200 L372.8,189.5 L375.2,189.5 L375.7,200 z\" fill=\"#8a6a4a\"></path><circle cx=\"368.8\" cy=\"186.3\" r=\"6.5\" fill=\"#12916a\"></circle><circle cx=\"379.2\" cy=\"186.3\" r=\"6.5\" fill=\"#12916a\"></circle><circle cx=\"374\" cy=\"180.1\" r=\"7.8\" fill=\"#12916a\"></circle><circle cx=\"371.5\" cy=\"177.9\" r=\"3.8\" fill=\"#6fc7a6\" fill-opacity=\"0.75\"></circle>\n</g>\n<path d=\"M94,144 C84,140 82,128 91,124 C88,113 100,106 108,112 C116,104 129,112 124,123 C132,130 126,142 116,141 C110,147 100,147 94,144Z\" fill=\"#c9ced9\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linejoin=\"round\"></path>\n<path d=\"M205,148 C199,146 199,138 205,137 C205,130 214,128 217,133 C224,132 226,141 220,144 C217,149 209,150 205,148Z\" fill=\"#dfe3ea\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path>\n<rect x=\"232\" y=\"20\" width=\"186\" height=\"48\" rx=\"24\" fill=\"#fff\" fill-opacity=\"0.85\" class=\"s-ac\" stroke-width=\"1.5\"></rect>\n<text x=\"325\" y=\"39\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">기권</text><text x=\"325\" y=\"57\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">이산화 탄소, 메테인</text>\n<path d=\"M130,112 L224,56\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5)\"></path>\n<path d=\"M224,134 L262,76\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5)\"></path>\n<path d=\"M326,76 L318,164\" fill=\"none\" stroke=\"#12916a\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5g)\"></path>\n<path d=\"M352,166 L360,78\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5)\"></path>\n<path d=\"M428,66 L512,196\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5b)\" marker-start=\"url(#arL11_5b)\"></path>\n<path d=\"M300,206 C292,254 266,278 236,286\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5k)\"></path>\n<path d=\"M530,236 L530,250\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5k)\"></path>\n<path d=\"M478,283 L452,293\" fill=\"none\" stroke=\"#4a5263\" stroke-width=\"2.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_5k)\"></path>\n<text x=\"150\" y=\"70\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">화산 폭발</text>\n<text x=\"250\" y=\"116\" font-size=\"12.5\" fill=\"#1c1f26\">화석 연료의</text><text x=\"250\" y=\"132\" font-size=\"12.5\" fill=\"#1c1f26\">연소</text>\n<text x=\"312\" y=\"150\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">광합성</text><text x=\"364\" y=\"150\" font-size=\"12.5\" fill=\"#1c1f26\">호흡</text>\n<text x=\"530\" y=\"230\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">탄산 이온</text><text x=\"530\" y=\"267\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">해저 탄산염</text>\n<text x=\"422\" y=\"304\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">석회암</text>\n<text x=\"176\" y=\"294.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">화석 연료</text>\n<text x=\"52\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지권</text><text x=\"594\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">수권</text><text x=\"336\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">생물권</text>\n</svg>\n    <p class=\"cap\">탄소 순환</p>\n  </div>\n  <div class=\"point\">화산 폭발 논증: 물질은 지권의 탄소가 기권으로 이동, 에너지는 지구 내부 에너지 방출. 바다 위 소나기 논증: 물질은 물이 수권 → 기권 → 수권, 에너지는 태양 에너지 흡수(증발)와 방출(응결).</div>",
+   "blanks": [
+    "메테인",
+    "탄산 이온",
+    "석회암",
+    "광합성"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "지구는 태양계의 구성 요소이면서 지구 자체로도 하나의 시스템이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "지권, 기권, 수권, 생물권은 모두 성층 구조를 이룬다.",
+   "answer": "×",
+   "explain": "성층 구조를 이루는 것은 지권, 기권, 수권이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "오존층은 대류권에 존재한다.",
+   "answer": "×",
+   "explain": "오존층은 성층권에 존재한다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "지권의 외핵은 액체 상태이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "조력 에너지는 지구시스템의 에너지원 중 가장 많은 양을 차지한다.",
+   "answer": "×",
+   "explain": "가장 많은 양을 차지하는 에너지원은 태양 에너지이다.",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "수증기가 응결하여 구름을 만드는 과정에서 에너지가 방출된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 4
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "수권의 해수는 혼합층, (　　　), 심해층의 3개 층으로 구분한다.",
+   "answer": "수온 약층",
+   "explain": "",
+   "accept": [
+    [
+     "수온 약층"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "지구 내부 에너지는 (　　　) 대류를 일으키고, 지진과 화산 활동을 발생시킨다.",
+   "answer": "맨틀",
+   "explain": "",
+   "accept": [
+    [
+     "맨틀"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "탄소는 수권에서 (　　　)(으)로 존재한다.",
+   "answer": "탄산 이온",
+   "explain": "",
+   "accept": [
+    [
+     "탄산 이온"
+    ]
+   ],
+   "concept": 5
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "식물에 흡수된 물은 (　　　)(으)로 다시 기권으로 이동한다.",
+   "answer": "증산 작용",
+   "explain": "",
+   "accept": [
+    [
+     "증산 작용"
+    ]
+   ],
+   "concept": 4
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 지구시스템의 구성 요소 A~C의 특징을 나타낸 것이다. A~C는 각각 지권, 기권, 수권 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구성 요소</th><th>특징</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>4개의 층으로 구분하며, 그중 한 층에 오존층이 존재한다.</td></tr>\n        <tr><td>B</td><td>4개의 층으로 구분하며, 그중 한 층은 액체 상태이다.</td></tr>\n        <tr><td>C</td><td>해수를 깊이에 따라 3개의 층으로 구분한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A에서 오존층이 존재하는 층은 성층권이다.</p><p>ㄴ. B에서 액체 상태인 층은 외핵이다.</p><p>ㄷ. 빙하는 C에 포함된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>A는 기권, B는 지권, C는 수권이다.</p>\n    <p>ㄱ. (○) 기권은 대류권, 성층권, 중간권, 열권으로 구분하며 오존층은 성층권에 존재한다.</p><p>ㄴ. (○) 지권은 지각, 맨틀, 외핵, 내핵으로 구분하며 외핵이 액체 상태이다.</p><p>ㄷ. (○) 수권은 빙하를 포함하여 지구에 물이 분포하는 영역이다.</p>",
+   "why": "기권과 지권이 모두 4개 층이라 A와 B를 바꿔 판단한다. 오존층과 액체 상태라는 단서로 구분한다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 물의 순환 과정 ㉠~㉣을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>과정</th><th>내용</th></tr></thead>\n      <tbody>\n        <tr><td>㉠</td><td>바다의 물이 증발하여 수증기가 된다.</td></tr>\n        <tr><td>㉡</td><td>수증기가 응결하여 구름이 만들어진다.</td></tr>\n        <tr><td>㉢</td><td>구름에서 비나 눈이 내린다.</td></tr>\n        <tr><td>㉣</td><td>식물에 흡수된 물이 증산 작용으로 빠져나간다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠에서 물은 태양 에너지를 흡수한다.</p><p>ㄴ. ㉡에서 수증기는 에너지를 흡수한다.</p><p>ㄷ. ㉣에서 물은 생물권에서 기권으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 수권의 물은 태양 에너지를 흡수하여 증발한다.</p><p>ㄴ. (×) 수증기는 응결하여 구름을 만드는 과정에서 에너지를 방출한다.</p><p>ㄷ. (○) 식물(생물권)에 흡수된 물은 증산 작용으로 다시 기권으로 이동한다.</p>",
+   "why": "증발과 응결의 에너지 출입 방향을 반대로 기억한다.",
+   "concept": 4
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "다음은 지구시스템에서 일어나는 자연 현상 (가)~(라)이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 화산이 폭발하여 화산재가 대기로 분출된다.</p>\n    <p>(나) 바람이 불어 해류와 파도가 발생한다.</p>\n    <p>(다) 지표에서 흐르는 물이 지형을 변화시킨다.</p>\n    <p>(라) 식물이 이산화 탄소를 흡수하여 광합성을 한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 기권이 지권에 영향을 주어 일어나는 현상이다.</p><p>ㄴ. (나)는 기권이 수권에 영향을 주어 일어나는 현상이다.</p><p>ㄷ. (라)에서 탄소는 기권에서 생물권으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 화산 활동은 지권에서 일어나고 화산재가 대기로 나가므로 지권이 기권에 영향을 준 것이다.</p><p>ㄴ. (○) 기권의 바람이 수권의 해류와 파도를 발생시킨다.</p><p>ㄷ. (○) 기권의 이산화 탄소가 식물에 흡수되어 광합성에 이용된다.</p>",
+   "why": "두 권역은 맞게 찾고도 영향을 준 쪽과 받은 쪽을 거꾸로 읽는다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "표는 지구시스템의 에너지원 A~C가 일으키는 현상을 나타낸 것이다. A~C는 각각 태양 에너지, 지구 내부 에너지, 조력 에너지 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>에너지원</th><th>일으키는 현상</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>날씨 변화를 일으키고, 물을 증발시킨다.</td></tr>\n        <tr><td>B</td><td>맨틀 대류를 일으키고, 외핵의 운동을 일으킨다.</td></tr>\n        <tr><td>C</td><td>밀물과 썰물을 일으켜 해수면 높이를 변하게 한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. B는 지구시스템의 에너지원 중 가장 많은 양을 차지한다.</p><p>ㄴ. C는 해안 지형을 변화시키고 해안 주변의 생태계에 영향을 미친다.</p><p>ㄷ. A는 지권에는 영향을 미치지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>A는 태양 에너지, B는 지구 내부 에너지, C는 조력 에너지이다.</p>\n    <p>ㄱ. (×) 가장 많은 양을 차지하는 에너지원은 태양 에너지(A)이다.</p><p>ㄴ. (○) 조력 에너지는 밀물과 썰물을 일으켜 해안 지형을 변화시키고 해안 주변의 생태계에 영향을 미친다.</p><p>ㄷ. (×) 태양 에너지는 지구시스템의 모든 권역에 영향을 미친다.</p>",
+   "why": "태양 에너지는 날씨에만 관여한다고 생각한다. 교과서는 \"모든 권역에 영향을 미치는 에너지\"라고 썼다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "표는 탄소 순환 과정의 일부 A~D를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>과정</th><th>내용</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>식물이 광합성을 한다.</td></tr>\n        <tr><td>B</td><td>화석 연료가 연소한다.</td></tr>\n        <tr><td>C</td><td>탄산 이온이 칼슘 이온과 결합하여 해저에 퇴적된다.</td></tr>\n        <tr><td>D</td><td>화산이 폭발한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A에서 탄소는 기권에서 생물권으로 이동한다.</p><p>ㄴ. B에서 탄소는 기권에서 지권으로 이동한다.</p><p>ㄷ. D에서는 태양 에너지가 방출된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 식물은 광합성으로 기권의 이산화 탄소를 흡수하여 유기물을 만든다.</p><p>ㄴ. (×) 화석 연료(지권)가 연소하면 이산화 탄소가 기권으로 방출된다. 탄소는 지권에서 기권으로 이동한다.</p><p>ㄷ. (×) 화산이 폭발할 때에는 지구 내부 에너지가 방출된다.</p>",
+   "why": "화석 연료가 지권에 속한다는 것을 놓쳐 연소 때 탄소의 이동 방향을 잘못 잡는다.",
+   "concept": 5
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 기권에서 높이에 따른 기온 변화를 나타낸 것이다. A~D는 기권을 이루는 4개의 층이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 232\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n        <line x1=\"52\" y1=\"181.5\" x2=\"236\" y2=\"181.5\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"52\" y1=\"123.5\" x2=\"236\" y2=\"123.5\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"52\" y1=\"80\" x2=\"236\" y2=\"80\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line>\n        <line x1=\"52\" y1=\"196\" x2=\"236\" y2=\"196\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line>\n        <line x1=\"52\" y1=\"196\" x2=\"52\" y2=\"18\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line>\n        <path d=\"M218.8,196 L117.3,181.5 L117.3,167 L197,123.5 L66.5,80 L66.5,68.4 L192.7,22\" class=\"s-ac\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n        <text x=\"46\" y=\"200\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">0</text>\n        <text x=\"46\" y=\"185.5\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">10</text>\n        <text x=\"46\" y=\"127.5\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">50</text>\n        <text x=\"46\" y=\"84\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">80</text>\n        <line x1=\"124.5\" y1=\"196\" x2=\"124.5\" y2=\"200\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n        <line x1=\"197\" y1=\"196\" x2=\"197\" y2=\"200\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n        <line x1=\"226\" y1=\"196\" x2=\"226\" y2=\"200\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n        <text x=\"54\" y=\"212\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">−100</text>\n        <text x=\"124.5\" y=\"212\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">−50</text>\n        <text x=\"197\" y=\"212\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text>\n        <text x=\"226\" y=\"212\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text>\n        <text x=\"52\" y=\"11\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b7384\">높이(km)</text>\n        <text x=\"236\" y=\"228\" font-size=\"11\" text-anchor=\"end\" fill=\"#6b7384\">기온(℃)</text>\n        <text x=\"256\" y=\"193\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n        <text x=\"256\" y=\"157\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n        <text x=\"256\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n        <text x=\"256\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 오존층은 B에 존재한다.</p><p>ㄴ. 높이 올라갈수록 기온이 낮아지는 층은 A와 C이다.</p><p>ㄷ. 외권은 D에 포함된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>A는 대류권, B는 성층권, C는 중간권, D는 열권이다.</p>\n    <p>ㄱ. (○) 오존층은 성층권(B)에 존재한다.</p><p>ㄴ. (○) 그래프에서 높이 올라갈수록 기온이 낮아지는 층은 A(대류권)와 C(중간권)이다. B와 D에서는 기온이 높아진다.</p><p>ㄷ. (×) 외권은 기권의 바깥 영역이다. 기권의 층인 D(열권)에 포함되지 않는다.</p>",
+   "why": "가장 높은 층인 열권을 외권과 같은 것으로 생각한다. 외권은 기권 바깥이다.",
+   "concept": 1
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 어느 해역에서 깊이에 따른 해수의 수온을 측정한 결과이다. 이 해역의 해수는 깊이 100 m와 1000 m를 경계로 3개의 층으로 구분된다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>깊이(m)</th><th>수온(℃)</th></tr></thead>\n      <tbody>\n        <tr><td>0</td><td>17</td></tr>\n        <tr><td>100</td><td>17</td></tr>\n        <tr><td>500</td><td>11</td></tr>\n        <tr><td>1000</td><td>5</td></tr>\n        <tr><td>2000</td><td>5</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 깊이 0~100 m 구간은 혼합층이다.</p><p>ㄴ. 깊이에 따른 수온 변화는 깊이 100~1000 m 구간이 깊이 1000~2000 m 구간보다 크다.</p><p>ㄷ. 깊이 1500 m의 해수는 심해층에 속한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>깊이 0~100 m는 혼합층, 100~1000 m는 수온 약층, 1000 m보다 깊은 곳은 심해층이다.</p>\n    <p>ㄱ. (○) 수온이 17 ℃로 가장 높은 맨 위층이므로 혼합층이다.</p><p>ㄴ. (○) 깊이 100~1000 m 구간에서는 수온이 17 ℃에서 5 ℃로 12 ℃ 낮아지고, 깊이 1000~2000 m 구간에서는 5 ℃로 변화가 없다.</p><p>ㄷ. (○) 깊이 1000 m보다 깊은 곳은 수온이 낮은 상태로 일정한 심해층이다.</p>",
+   "why": "층의 순서(혼합층 → 수온 약층 → 심해층)를 수온 변화와 연결하지 못한다. 깊어질수록 수온이 낮아지는 층이 수온 약층이다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 지구시스템에서 일어나는 자연 현상 (가)~(다)를 권역 간의 상호작용과 에너지원으로 정리한 것이다. ㉠과 ㉣은 에너지원이고, ㉡과 ㉢은 지구시스템의 구성 요소이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>자연 현상</th><th>상호작용</th><th>에너지원</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>화산이 폭발하여 화산재가 대기로 분출된다.</td><td>지권 → 기권</td><td>㉠</td></tr>\n        <tr><td>(나)</td><td>수온이 높은 바다에서 태풍이 발생한다.</td><td>㉡ → 기권</td><td>태양 에너지</td></tr>\n        <tr><td>(다)</td><td>밀물과 썰물이 해안 지형을 변화시킨다.</td><td>수권 → ㉢</td><td>㉣</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉡과 ㉢은 같은 구성 요소이다.</p><p>ㄴ. ㉠은 맨틀 대류를 일으키는 에너지원이다.</p><p>ㄷ. ㉣은 달과 태양이 지구에 작용하는 힘으로 생기는 에너지이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>㉠은 지구 내부 에너지, ㉡은 수권, ㉢은 지권, ㉣은 조력 에너지이다.</p>\n    <p>ㄱ. (×) (나)는 바다(수권)가 기권에 영향을 준 현상이므로 ㉡은 수권이다. (다)는 해수의 움직임이 해안 지형(지권)을 변화시킨 현상이므로 ㉢은 지권이다.</p><p>ㄴ. (○) 화산 활동을 발생시키는 에너지원은 지구 내부 에너지이고, 지구 내부 에너지는 맨틀 대류를 일으킨다.</p><p>ㄷ. (○) 밀물과 썰물을 일으키는 에너지원은 조력 에너지이고, 조력 에너지는 달과 태양이 지구에 작용하는 힘으로 생긴다.</p>",
+   "why": "(다)에서 밀물과 썰물이 수권의 현상이라는 것만 보고 영향을 받는 쪽(해안 지형, 지권)을 찾지 않는다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 지구시스템에서 1년 동안 일어나는 물의 이동 A~E와 그 양을 상대적인 값으로 나타낸 것이다. 기권, 바다, 육지에 있는 물의 양은 각각 일정하게 유지된다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>과정</th><th>물의 이동</th><th>양</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>바다에서 물의 증발</td><td>86</td></tr>\n        <tr><td>B</td><td>바다에 내리는 강수</td><td>78</td></tr>\n        <tr><td>C</td><td>육지에 내리는 강수</td><td>22</td></tr>\n        <tr><td>D</td><td>육지에서 물의 증발과 식물의 증산 작용</td><td>14</td></tr>\n        <tr><td>E</td><td>육지에서 바다로 이동</td><td>㉠</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 14이다.</p><p>ㄴ. 바다에서 증발한 물의 일부는 육지에 강수로 내린다.</p><p>ㄷ. D에서 물은 모두 지권에서 기권으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>육지에 있는 물의 양이 일정하므로 육지로 들어오는 양과 나가는 양이 같다. C = D + E에서 22 = 14 + ㉠, ㉠ = 8이다. 바다로 검산하면 들어오는 양 B + E = 78 + 8 = 86, 나가는 양 A = 86으로 같다.</p>\n    <p>ㄱ. (×) ㉠은 22 − 14 = 8이다.</p><p>ㄴ. (○) 바다에서 증발한 양(86)이 바다에 내린 강수량(78)보다 8만큼 많다. 이 물은 기권을 거쳐 육지에 강수로 내린다.</p><p>ㄷ. (×) 증산 작용은 식물에 흡수된 물이 기권으로 이동하는 것이므로 생물권에서 기권으로의 이동이 포함된다.</p>",
+   "why": "㉠을 D와 같은 값으로 두거나, 육지와 바다 중 한쪽의 들어오는 양과 나가는 양만 비교하면 된다는 것을 떠올리지 못한다.",
+   "concept": 4
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "그림은 지구시스템의 권역 A~D 사이에서 일어나는 탄소 순환의 일부를 나타낸 것이다. A~D는 각각 지권, 기권, 수권, 생물권 중 하나이고, 화살표는 탄소의 이동 방향이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 200\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL11_q10\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n        <line x1=\"108\" y1=\"34\" x2=\"50\" y2=\"82\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_q10)\"></line>\n        <line x1=\"70\" y1=\"88\" x2=\"128\" y2=\"42\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_q10)\"></line>\n        <line x1=\"140\" y1=\"160\" x2=\"140\" y2=\"42\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_q10)\"></line>\n        <line x1=\"222\" y1=\"83\" x2=\"174\" y2=\"41\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_q10)\" marker-start=\"url(#arL11_q10)\"></line>\n        <line x1=\"58\" y1=\"118\" x2=\"106\" y2=\"166\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_q10)\"></line>\n        <line x1=\"222\" y1=\"118\" x2=\"174\" y2=\"166\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL11_q10)\"></line>\n        <rect x=\"110\" y=\"10\" width=\"60\" height=\"28\" rx=\"5\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n        <text x=\"140\" y=\"28.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n        <rect x=\"10\" y=\"86\" width=\"60\" height=\"28\" rx=\"5\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n        <text x=\"40\" y=\"104.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n        <rect x=\"210\" y=\"86\" width=\"60\" height=\"28\" rx=\"5\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n        <text x=\"240\" y=\"104.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n        <rect x=\"110\" y=\"162\" width=\"60\" height=\"28\" rx=\"5\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n        <text x=\"140\" y=\"180.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n        <text x=\"72\" y=\"50\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">광합성</text>\n        <text x=\"106\" y=\"78\" font-size=\"11.5\" fill=\"#1c1f26\">㉠</text>\n        <text x=\"146\" y=\"112\" font-size=\"11.5\" fill=\"#1c1f26\">연소</text>\n        <text x=\"70\" y=\"152\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">㉡</text>\n        <text x=\"206\" y=\"152\" font-size=\"11.5\" fill=\"#1c1f26\">탄산염 퇴적</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 탄소는 D에서 탄산 이온으로 존재한다.</p><p>ㄴ. ㉡은 생물의 호흡에 해당한다.</p><p>ㄷ. 화산이 폭발할 때 탄소는 A에서 C로 이동하고, 지구 내부 에너지가 방출된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>광합성으로 탄소가 이동하는 방향은 기권 → 생물권이므로 A는 기권, B는 생물권이다. 연소로 탄소를 기권으로 내보내는 C는 화석 연료가 있는 지권이고, 탄산염 퇴적으로 탄소가 지권으로 이동하는 D는 수권이다.</p>\n    <p>ㄱ. (○) 탄소는 수권(D)에서 탄산 이온으로 존재한다.</p><p>ㄴ. (×) ㉡은 생물권에서 지권으로의 이동으로, 생물이 죽어 화석 연료가 되는 과정이다. 호흡은 생물권에서 기권으로 이동하는 ㉠이다.</p><p>ㄷ. (×) 화산이 폭발할 때 지구 내부 에너지가 방출되는 것은 옳지만, 탄소는 지권(C)에서 기권(A)으로 이동한다.</p>",
+   "why": "ㄷ처럼 한 문장에 판단이 두 개 들어 있을 때 뒤쪽(에너지)만 확인하고 앞쪽(이동 방향)을 놓친다.",
+   "concept": 5
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "다음은 시스템에 대한 수업 시간의 대화이다.",
+   "body": "<div class=\"box\"><p>교사: 여러 구성 요소가 모여 ( ㉠ )하면서 균형을 유지하는 체계를 시스템이라고 합니다. 태양계와 지구를 시스템의 관점에서 말해 볼까요?</p><p>학생 A: 태양계는 태양, 행성, 위성, 소행성, 혜성 등으로 구성된 시스템이에요.</p><p>학생 B: 지구는 태양계의 구성 요소이므로 지구 자체는 시스템이라고 할 수 없어요.</p><p>학생 C: 생물권과 외권은 모두 지구시스템의 구성 요소예요.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ‘상호작용’은 ㉠에 들어갈 말로 적절하다.</p><p>ㄴ. 학생 A~C 중 옳게 말한 학생은 2명이다.</p><p>ㄷ. 지구시스템의 구성 요소인 지권과 기권은 서로 영향을 주고받지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 시스템은 여러 구성 요소가 모여 상호작용하면서 균형을 유지하는 체계이다.</p><p>ㄴ. (○) 옳게 말한 학생은 A와 C이다. 지구는 태양계의 구성 요소이면서 지구 자체로도 하나의 시스템이므로 B는 옳지 않다.</p><p>ㄷ. (×) 지구시스템의 구성 요소는 서로 영향을 주고받는다. 화산재가 대기로 분출되는 현상은 지권이 기권에 영향을 준 예이다.</p>",
+   "why": "큰 시스템의 구성 요소이면 그 자체는 시스템이 될 수 없다고 생각한다. 지구는 태양계의 구성 요소이면서 하나의 시스템이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": true,
+   "stem": "그림은 지권을 이루는 4개의 층 A~D의 두께를 나타낸 것이다. A~D는 지각, 맨틀, 외핵, 내핵을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 186\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M108.0 14V142\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"108.0\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1000</text><path d=\"M176.0 14V142\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"176.0\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2000</text><path d=\"M244.0 14V142\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><text x=\"244.0\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3000</text><text x=\"40\" y=\"158\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><rect x=\"40\" y=\"20\" width=\"149.6\" height=\"18\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"30\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"182.6\" y=\"34\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2200</text><rect x=\"40\" y=\"50\" width=\"88.4\" height=\"18\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"30\" y=\"64\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"121.4\" y=\"64\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">1300</text><rect x=\"40\" y=\"80\" width=\"195.8\" height=\"18\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"30\" y=\"94\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"228.8\" y=\"94\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">약 2900</text><rect x=\"40\" y=\"110\" width=\"1.4\" height=\"18\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><text x=\"30\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><text x=\"47.4\" y=\"124\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">5~35</text><path d=\"M40 12V142H262\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"262\" y=\"178\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">두께(km)</text></svg></div><p>[각 층이 끝나는 깊이] 지표에서 가까운 층부터 차례대로 5~35 km, 2900 km, 5100 km, 6400 km이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 액체 상태이다.</p><p>ㄴ. B는 지권에서 가장 깊은 곳에 있는 층이다.</p><p>ㄷ. D는 C보다 깊은 곳에 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>두께는 외핵이 5100 − 2900 = 2200 km, 내핵이 6400 − 5100 = 1300 km이다. 따라서 A는 외핵, B는 내핵, C는 맨틀, D는 지각이다.</p><p>ㄱ. (○) 두께가 2200 km인 층은 깊이 2900 km에서 5100 km까지인 외핵이다. 외핵은 액체 상태이다.</p><p>ㄴ. (○) 두께가 1300 km인 층은 깊이 5100 km에서 6400 km까지인 내핵이다. 내핵은 지구의 중심까지 이어지는 가장 깊은 층이다.</p><p>ㄷ. (×) D는 지표에서 5~35 km까지인 지각이고, C는 지각 아래에 있는 맨틀이다. D가 C보다 얕은 곳에 있다.</p>",
+   "why": "층이 끝나는 깊이를 그 층의 두께로 생각한다. 두께는 그 층이 끝나는 깊이에서 바로 위층이 끝나는 깊이를 빼서 구한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림 (가)는 기권을 높이에 따른 기온 변화를 기준으로, (나)는 해수를 깊이에 따른 수온 변화를 기준으로 각각 여러 층으로 구분하여 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 194\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"58\" y=\"14\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"94\" y=\"37\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><rect x=\"58\" y=\"50\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"94\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><rect x=\"58\" y=\"86\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"94\" y=\"109\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><rect x=\"58\" y=\"122\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"94\" y=\"145\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"52\" y=\"54\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">80 km</text><text x=\"52\" y=\"90\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">50 km</text><text x=\"52\" y=\"126\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">10 km</text><text x=\"52\" y=\"162\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0 km</text><rect x=\"220\" y=\"50\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#e6eeff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"256\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text><rect x=\"220\" y=\"86\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"256\" y=\"109\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">F</text><rect x=\"220\" y=\"122\" width=\"72\" height=\"36\" rx=\"0\" fill=\"#9fbcf5\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"256\" y=\"145\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">G</text><text x=\"256\" y=\"42\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">해수면</text><text x=\"94\" y=\"184\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"256\" y=\"184\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div><p>(단, 그림에서 각 층의 두께는 실제 비율과 다르다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 오존층은 C에 존재한다.</p><p>ㄴ. B와 F에서는 모두 위로 올라갈수록 온도가 높아진다.</p><p>ㄷ. 수온은 E에서가 G에서보다 높다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 대류권, B는 성층권, C는 중간권, D는 열권이고, E는 혼합층, F는 수온 약층, G는 심해층이다.</p><p>ㄱ. (×) 오존층은 높이 약 10~50 km인 성층권(B)에 존재한다. C는 중간권이다.</p><p>ㄴ. (○) 성층권(B)에서는 높이 올라갈수록 기온이 높아진다. 수온 약층(F)에서는 깊어질수록 수온이 낮아지므로, 위로 올라갈수록 수온이 높아진다.</p><p>ㄷ. (○) 해수의 수온은 혼합층(E)에서 가장 높고, 심해층(G)에서 낮은 상태로 거의 일정하다.</p>",
+   "why": "해수의 수온 변화를 위로 올라가는 방향으로 바꾸어 읽지 못한다. 깊어질수록 낮아진다는 것은 위로 올라갈수록 높아진다는 뜻이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 지구시스템의 구성 요소 A~C에 속하는 예를 나타낸 것이다. A~C는 수권, 생물권, 외권을 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것은?",
+   "body": "<div class=\"box\"><table><thead><tr><th>구성 요소</th><th>예</th></tr></thead><tbody><tr><td>A</td><td>빙하, 바닷물</td></tr><tr><td>B</td><td>소나무, 고래</td></tr><tr><td>C</td><td>태양, 달</td></tr></tbody></table></div>",
+   "choices": [
+    "A의 해수는 깊이에 따라 4개의 층으로 구분한다.",
+    "B는 지권, 기권, 수권과 같이 성층 구조를 이룬다.",
+    "B는 지권에만 분포한다.",
+    "C는 기권의 가장 높은 층에 해당한다.",
+    "태양 에너지는 C를 통해 지구로 들어온다."
+   ],
+   "answer": 5,
+   "solution": "<p>A는 수권, B는 생물권, C는 외권이다.</p><p>⑤ (○) 외권은 기권의 바깥 영역이며, 태양 에너지는 외권을 통해 지구로 들어온다.</p><p>① (×) 해수는 혼합층, 수온 약층, 심해층의 3개 층으로 구분한다.</p><p>② (×) 성층 구조를 이루는 것은 지권, 기권, 수권이다.</p><p>③ (×) 생물권은 지권, 기권, 수권에 걸쳐 분포한다.</p><p>④ (×) 기권의 가장 높은 층은 열권이고, 외권은 기권의 바깥 영역이다.</p>",
+   "why": "생물은 땅 위에만 산다고 생각하여 생물권을 지권에 포함된 영역으로 본다. 고래처럼 바다에 사는 생물도 생물권에 속한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 지구시스템의 세 권역 사이에서 일어나는 상호작용을 화살표로 나타낸 것이고, (가)~(다)는 지구시스템에서 일어나는 자연 현상이다. 화살표는 영향을 준 권역에서 영향을 받은 권역으로 향한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 162\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x11_15\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"110\" y=\"12\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"12\" y=\"118\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"208\" y=\"118\" width=\"80\" height=\"34\" rx=\"8\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"150\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">기권</text><text x=\"52\" y=\"140\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">지권</text><text x=\"248\" y=\"140\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수권</text><path d=\"M62 114L120 51\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_15)\"></path><path d=\"M180 50L238 113\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_15)\"></path><path d=\"M204 135H97\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_15)\"></path><text x=\"78\" y=\"78\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"222\" y=\"78\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"150\" y=\"127\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div><p>(가) 바람이 불어 파도가 발생한다.</p><p>(나) 흐르는 강물이 주변의 지형을 변화시킨다.</p><p>(다) 화산이 폭발하여 화산재가 대기로 분출된다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 B에 해당하는 예이다.</p><p>ㄴ. (나)는 A에 해당하는 예이다.</p><p>ㄷ. 바다에서 증발한 수증기가 구름을 만드는 현상은 B와 반대 방향의 상호작용에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 바람(기권)이 파도(수권)를 발생시키므로 기권 → 수권인 B에 해당한다.</p><p>ㄴ. (×) 흐르는 물(수권)이 지형(지권)을 변화시키므로 수권 → 지권인 C에 해당한다. A에 해당하는 예는 (다)이다.</p><p>ㄷ. (○) 바다(수권)에서 증발한 수증기가 기권에서 구름을 만들므로 수권 → 기권의 상호작용이다. 이는 기권 → 수권인 B와 반대 방향이다.</p>",
+   "why": "현상이 나타난 곳을 화살표의 출발점으로 생각한다. 파도는 바다에서 나타나지만 영향을 준 쪽은 바람이 부는 기권이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "그림은 지구시스템의 에너지원을 구분하는 과정을 나타낸 것이다. A~C는 조력 에너지, 지구 내부 에너지, 태양 에너지를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 208\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x11_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"62\" y=\"8\" width=\"176\" height=\"44\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"150\" y=\"26\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">달과 태양이 지구에 작용하는</text><text x=\"150\" y=\"43\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">힘으로 생기는가?</text><path d=\"M238 30H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_16)\"></path><text x=\"254\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">예</text><text x=\"292\" y=\"35\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><path d=\"M150 52V96\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_16)\"></path><text x=\"158\" y=\"79\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><rect x=\"62\" y=\"100\" width=\"176\" height=\"34\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"150\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">맨틀 대류를 일으키는가?</text><path d=\"M238 117H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_16)\"></path><text x=\"254\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">예</text><text x=\"292\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><path d=\"M150 134V178\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_16)\"></path><text x=\"158\" y=\"161\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><text x=\"150\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. B는 외핵의 운동을 일으켜 지구 자기장을 형성한다.</p><p>ㄴ. 태풍이 발생하고 비가 내리는 현상의 에너지원은 A이다.</p><p>ㄷ. 밀물과 썰물을 일으키는 에너지원은 C이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>A는 조력 에너지, B는 지구 내부 에너지, C는 태양 에너지이다.</p><p>ㄱ. (○) 지구 내부 에너지(B)는 맨틀 대류와 외핵의 운동을 일으키며, 외핵의 운동으로 지구 자기장이 형성된다.</p><p>ㄴ. (×) 태풍이 발생하고 비가 내리는 현상은 날씨 변화에 해당하며, 에너지원은 태양 에너지(C)이다.</p><p>ㄷ. (×) 밀물과 썰물은 조력 에너지(A)에 의해 일어난다.</p>",
+   "why": "조력 에너지의 설명에 ‘태양’이 나온다는 것만 보고 태양 에너지와 같은 것으로 생각한다. 조력 에너지는 달과 태양이 지구에 작용하는 힘으로 생긴다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 물의 순환을 알아보기 위한 모형실험이다.",
+   "body": "<div class=\"box\"><p>(가) 투명한 용기에 물을 조금 담고 입구를 비닐 랩으로 덮은 뒤, 랩 위에 얼음을 올려놓는다.</p><p>(나) 용기에 담긴 물에 전등 빛을 비춘다.</p><p>(다) 시간이 지난 뒤 랩의 안쪽에 물방울이 맺혔고, 물방울이 점점 커져 아래로 떨어졌다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)의 전등 빛은 지구 내부 에너지에 해당한다.</p><p>ㄴ. (다)에서 물방울이 맺힐 때 수증기는 에너지를 흡수한다.</p><p>ㄷ. (다)에서 아래로 떨어진 물방울은 강수에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 전등 빛은 물을 증발시키는 역할을 하므로 태양 에너지에 해당한다.</p><p>ㄴ. (×) 물방울은 수증기가 응결하여 맺힌다. 수증기가 응결할 때에는 에너지를 방출한다.</p><p>ㄷ. (○) 랩의 안쪽에 맺힌 물방울은 구름, 아래로 떨어진 물방울은 비나 눈과 같은 강수에 해당한다.</p>",
+   "why": "증발과 응결에서 모두 에너지를 흡수한다고 생각한다. 물이 증발할 때에는 에너지를 흡수하고, 수증기가 응결할 때에는 에너지를 방출한다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "다음은 지구시스템에서 일어나는 탄소 순환의 예를 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가) 태양 에너지를 흡수한 해수의 수온이 높아져 해수에서 이산화 탄소가 방출된다.</p><p>(나) 바닷물 속의 탄산 이온이 칼슘 이온과 결합하여 탄산염으로 해저에 퇴적된다.</p><p>(다) 생물이 호흡할 때 이산화 탄소가 방출된다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 탄소는 기권에서 수권으로 이동한다.</p><p>ㄴ. (나)에서 퇴적된 탄산염은 오랜 기간이 지난 뒤 석회암이 된다.</p><p>ㄷ. (나)와 (다)에서 탄소는 모두 지권으로 이동한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 해수에서 이산화 탄소가 방출되므로 탄소는 수권에서 기권으로 이동한다.</p><p>ㄴ. (○) 해저에 퇴적된 탄산염은 오랜 기간이 지난 뒤 석회암이 된다. 이 과정에서 탄소는 수권에서 지권으로 이동한다.</p><p>ㄷ. (×) (나)에서는 수권에서 지권으로, (다)에서는 생물권에서 기권으로 이동한다.</p>",
+   "why": "수온이 높아지면 바다가 이산화 탄소를 더 많이 흡수한다고 생각한다. 해수의 수온이 높아지면 이산화 탄소가 기권으로 방출된다.",
+   "concept": 5,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "표는 지구시스템에서 일어나는 자연 현상을 물질의 순환과 에너지의 흐름으로 설명한 것이다. ㉠은 지구시스템의 구성 요소이고, ㉣은 지구시스템의 에너지원이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>자연 현상</th><th>물질의 순환</th><th>에너지의 흐름</th></tr></thead><tbody><tr><td>바다에서 증발한 물이 구름이 되어 바다에 비로 내린다.</td><td>물: 수권 → ( ㉠ ) → 수권</td><td>증발할 때 에너지를 ( ㉡ )하고, 응결할 때 에너지를 ( ㉢ )한다.</td></tr><tr><td>화산이 폭발하여 이산화 탄소가 나온다.</td><td>탄소: 지권 → ( ㉠ )</td><td>( ㉣ )이/가 방출된다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 기권이다.</p><p>ㄴ. ‘흡수’는 ㉡에, ‘방출’은 ㉢에 들어갈 말로 적절하다.</p><p>ㄷ. ㉣은 지진을 일으키는 에너지원이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 증발한 물은 기권으로 이동하고, 화산이 폭발할 때 나온 이산화 탄소도 기권으로 이동한다.</p><p>ㄴ. (○) 물은 증발할 때 태양 에너지를 흡수하고, 수증기는 응결할 때 에너지를 방출한다.</p><p>ㄷ. (○) 화산이 폭발할 때 방출되는 ㉣은 지구 내부 에너지이며, 지진과 화산 활동을 발생시킨다.</p>",
+   "why": "물질의 이동과 에너지의 흐름을 서로 관계없는 것으로 생각한다. 자연 현상은 물질의 순환과 에너지의 흐름이 함께 일어난 결과이다.",
+   "concept": 5,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": true,
+   "stem": "그림은 지구시스템의 권역 A~D에서 탄소가 존재하는 형태와, 권역 사이에서 1년 동안 이동하는 탄소의 양을 가상의 상댓값으로 나타낸 것이다. A~D는 지권, 기권, 수권, 생물권을 순서 없이 나타낸 것이고, 각 권역에 있는 탄소의 양은 일정하게 유지된다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 222\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x11_20\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"14\" y=\"8\" width=\"292\" height=\"44\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"160\" y=\"25\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"160\" y=\"43\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">이산화 탄소, 메테인</text><rect x=\"14\" y=\"150\" width=\"80\" height=\"62\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"120\" y=\"150\" width=\"80\" height=\"62\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"226\" y=\"150\" width=\"80\" height=\"62\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"54\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"54\" y=\"194\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">유기물</text><text x=\"160\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"160\" y=\"186\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">석회암,</text><text x=\"160\" y=\"202\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">화석 연료</text><text x=\"266\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><text x=\"266\" y=\"194\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">탄산 이온</text><path d=\"M42 54V146\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><path d=\"M72 148V56\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><path d=\"M160 148V56\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><path d=\"M250 54V146\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><path d=\"M280 148V56\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><path d=\"M95 190H117\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><path d=\"M225 190H203\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x11_20)\"></path><text x=\"37\" y=\"105\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">120</text><text x=\"78\" y=\"105\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"167\" y=\"105\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"245\" y=\"105\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">82</text><text x=\"286\" y=\"105\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">80</text><text x=\"107\" y=\"182\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"213\" y=\"182\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 118이다.</p><p>ㄴ. ㉡은 B에서 C로 이동하는 탄소의 양과 같다.</p><p>ㄷ. 다른 탄소의 이동은 그대로이고 화석 연료가 연소하여 이동하는 탄소의 양만 늘어나면, A와 C에 있는 탄소의 양은 모두 증가한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>A는 기권, B는 생물권, C는 지권, D는 수권이다. A로 들어오는 양은 118 + 4 + 80 = 202, 나가는 양은 120 + 82 = 202로 같다.</p><p>ㄱ. (○) B로 들어오는 탄소의 양은 120이고, B에서 나가는 탄소의 양은 ㉠ + 2이다. B의 탄소의 양이 일정하므로 ㉠은 118이다.</p><p>ㄴ. (×) C로 들어오는 탄소의 양은 B에서 2, D에서 2로 모두 4이다. C에서 나가는 탄소의 양도 4이어야 하므로 ㉡은 4이다.</p><p>ㄷ. (×) 화석 연료가 연소하면 탄소는 지권(C)에서 기권(A)으로 이동한다. 따라서 A의 탄소의 양은 증가하고 C의 탄소의 양은 감소한다.</p>",
+   "why": "C로 들어오는 탄소를 B에서 오는 것만 세어 ㉡을 2로 계산한다. 한 권역으로 들어오는 화살표와 나가는 화살표를 빠짐없이 찾아야 한다.",
+   "concept": 5,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 시스템·태양계 도입 5분 → 구성 요소 5가지와 성층 구조 25분(그래프 2개 판서) → 상호작용 표 15분 → 개념 확인 1~4번 5분. 2차시: 에너지원 3가지 10분 → 물의 순환 10분 → 탄소 순환 15분 → 개념 확인 5~10번과 수능형 문제 15분.</li>\n    <li><b>설명 순서</b> 태양계(시스템) → 지구도 시스템 → 구성 요소 5가지 → 성층 구조(지권·기권·수권) → 권역 간 상호작용 사례 → 에너지원 → 물의 순환 → 탄소 순환 → \"자연 현상은 물질 순환과 에너지 흐름의 결과\" 한 문장으로 마무리.</li>\n    <li><b>판서</b> ① 기권 높이-기온 그래프(경계 10, 50, 80 km, 오존층 위치). ② 해수 깊이-수온 그래프(혼합층, 수온 약층, 심해층). ③ 지권 단면(5~35, 2900, 5100, 6400 km). ④ 기권-생물권-지권-수권 원 4개와 화살표(교과서 그림 Ⅲ-5). ⑤ 탄소의 권역별 존재 형태 표.</li>\n    <li><b>2015 개정과 달라진 점</b> 용어가 지구계 → 지구시스템으로 바뀌었다. 예전 필기 2-3장의 대기 조성 비율(질소 78 % 등), 기권의 역할 5가지, 층별 대류·수증기·기상 현상 ○× 표, 오존층이 없을 때 그래프, 대륙 지각·해양 지각 비교, 맨틀 부피 비율, 수온 약층이 안정하여 물질·에너지 교환을 차단한다는 설명, 심해층 부피 비율은 교과서에 없다. 2-4장의 태양 에너지 = 수소 핵융합, 지구 내부 에너지 = 방사성 원소의 붕괴열, 권역별 탄소량 순서도 이 단원에 없다. 새로 들어온 것은 \"지구시스템은 태양계의 구성 요소\", 메테인, 생태적 책임감, 물질 순환과 에너지 흐름으로 논증하기이다.</li>\n    <li><b>수능 포인트</b> ① 성층 구조를 이루는 것은 지권·기권·수권 셋이다. ② 오존층은 성층권, 액체 상태는 외핵. ③ 현상별 권역 화살표 방향(화산재 분출은 지권 → 기권, 바람에 의한 해류는 기권 → 수권). ④ 증발은 에너지 흡수, 응결은 에너지 방출. ⑤ 탄소 형태: 기권은 이산화 탄소·메테인, 수권은 탄산 이온, 지권은 석회암·화석 연료.</li>\n    <li><b>확인 필요</b> 기권과 해수 그래프는 교과서 그림 Ⅲ-1의 축 눈금(높이 10, 50, 80, 140 km, 기온 -100~20 ℃, 깊이 1000, 2000 m, 수온 5~20 ℃)만 옮겼다. 각 층의 정확한 기온·수온 값과 혼합층 두께는 교과서에 숫자로 나와 있지 않아 쓰지 않았다. 그래프의 꺾이는 위치는 교과서 그림을 눈으로 보고 옮긴 것이다. 수능형 07번의 깊이별 수온(17, 11, 5 ℃)과 층 경계 100 m, 09번의 물 이동량(86, 78, 22, 14, 8)은 문제용으로 만든 수치이다. 09번의 \"물의 양이 일정하게 유지된다\"는 조건도 교과서 본문에는 없고 문제에서 준 조건이다.</li>\n  </ul>"
+}

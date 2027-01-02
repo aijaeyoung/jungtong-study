@@ -1,0 +1,523 @@
+{
+ "id": "L21",
+ "book": "통합과학2",
+ "unit": "Ⅰ. 변화와 다양성",
+ "chapter": "2. 화학 변화",
+ "no": "05",
+ "title": "물질 변화에서 에너지의 출입",
+ "pages": "비상 통합과학2 46~51쪽",
+ "code": "[10통과2-01-05]",
+ "goals": [
+  "물질 변화가 일어날 때 에너지가 출입함을 설명한다.",
+  "생활 주변에서 에너지가 출입하는 현상을 찾아 일상생활에서 어떻게 이용되는지 설명한다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 물질 변화와 에너지의 출입",
+   "html": "<ul>\n    <li>물질 변화: 물리 변화(상태 변화 등)와 화학 변화</li>\n    <li>물질 변화가 일어날 때 주변으로 에너지를 <span class=\"blank\">방출</span>하거나 주변으로부터 에너지를 <span class=\"blank\">흡수</span>한다.</li>\n    <li>열에너지를 방출하면 주변의 온도가 <span class=\"blank\">높아</span>지고, 열에너지를 흡수하면 주변의 온도가 <span class=\"blank\">낮아</span>진다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 214\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n      <marker id=\"arL21_3\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#d93a3a\" stroke=\"#d93a3a\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n      <marker id=\"arL21_4\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#2f5fd0\" stroke=\"#2f5fd0\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n      <radialgradient id=\"gL21_1\" cx=\"0.42\" cy=\"0.5\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#fff\"></stop><stop offset=\"0.45\" stop-color=\"#fdeeea\"></stop><stop offset=\"1\" stop-color=\"#f8cfc7\"></stop></radialgradient>\n      <radialgradient id=\"gL21_2\" cx=\"0.42\" cy=\"0.5\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#fff\"></stop><stop offset=\"0.45\" stop-color=\"#edf3fd\"></stop><stop offset=\"1\" stop-color=\"#cbdbf8\"></stop></radialgradient>\n      <radialgradient id=\"gL21_3\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fff\"></stop><stop offset=\"1\" stop-color=\"#dfe3ea\"></stop></radialgradient>\n      </defs>\n      <rect x=\"14\" y=\"32\" width=\"278\" height=\"148\" rx=\"16\" fill=\"url(#gL21_1)\"></rect>\n      <text x=\"153\" y=\"21\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">열에너지 방출</text>\n      <g transform=\"translate(132 106) rotate(-145)\"><path d=\"M43 0 q3.5 -5 7 0 t7 0 t7 0 l6 0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_3)\"></path></g>\n      <g transform=\"translate(132 106) rotate(-90)\"><path d=\"M43 0 q3.5 -5 7 0 t7 0 t7 0 l6 0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_3)\"></path></g>\n      <g transform=\"translate(132 106) rotate(-35)\"><path d=\"M43 0 q3.5 -5 7 0 t7 0 t7 0 l6 0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_3)\"></path></g>\n      <g transform=\"translate(132 106) rotate(35)\"><path d=\"M43 0 q3.5 -5 7 0 t7 0 t7 0 l6 0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_3)\"></path></g>\n      <g transform=\"translate(132 106) rotate(90)\"><path d=\"M43 0 q3.5 -5 7 0 t7 0 t7 0 l6 0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_3)\"></path></g>\n      <g transform=\"translate(132 106) rotate(145)\"><path d=\"M43 0 q3.5 -5 7 0 t7 0 t7 0 l6 0\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_3)\"></path></g>\n      <circle cx=\"132\" cy=\"106\" r=\"35\" fill=\"url(#gL21_3)\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"132\" y=\"110.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">물질 변화</text>\n      <text x=\"44\" y=\"110.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">주변</text>\n      <text x=\"216\" y=\"110.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">주변</text>\n      <rect x=\"246\" y=\"52\" width=\"12\" height=\"98\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <circle cx=\"252\" cy=\"154\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n      <rect x=\"247.4\" y=\"54\" width=\"9.2\" height=\"98\" rx=\"4.6\" fill=\"#fff\"></rect>\n      <rect x=\"249.4\" y=\"76\" width=\"5.2\" height=\"76\" rx=\"2.6\" fill=\"#d93a3a\"></rect>\n      <circle cx=\"252\" cy=\"154\" r=\"7.4\" fill=\"#d93a3a\"></circle>\n      <circle cx=\"249.4\" cy=\"151.4\" r=\"2\" fill=\"#fff\" fill-opacity=\"0.7\"></circle>\n      <line x1=\"258\" y1=\"64\" x2=\"262\" y2=\"64\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"258\" y1=\"76\" x2=\"262\" y2=\"76\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"258\" y1=\"88\" x2=\"262\" y2=\"88\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"258\" y1=\"100\" x2=\"262\" y2=\"100\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"258\" y1=\"112\" x2=\"262\" y2=\"112\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"258\" y1=\"124\" x2=\"262\" y2=\"124\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"258\" y1=\"136\" x2=\"262\" y2=\"136\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <path d=\"M274 128 L274 84\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL21_3)\"></path>\n      <text x=\"153\" y=\"201\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">주변의 온도가 높아진다</text>\n      <rect x=\"308\" y=\"32\" width=\"278\" height=\"148\" rx=\"16\" fill=\"url(#gL21_2)\"></rect>\n      <text x=\"447\" y=\"21\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">열에너지 흡수</text>\n      <g transform=\"translate(426 106) rotate(-145)\"><path d=\"M73 0 q-3.5 -5 -7 0 t-7 0 t-7 0 l-6 0\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_4)\"></path></g>\n      <g transform=\"translate(426 106) rotate(-90)\"><path d=\"M73 0 q-3.5 -5 -7 0 t-7 0 t-7 0 l-6 0\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_4)\"></path></g>\n      <g transform=\"translate(426 106) rotate(-35)\"><path d=\"M73 0 q-3.5 -5 -7 0 t-7 0 t-7 0 l-6 0\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_4)\"></path></g>\n      <g transform=\"translate(426 106) rotate(35)\"><path d=\"M73 0 q-3.5 -5 -7 0 t-7 0 t-7 0 l-6 0\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_4)\"></path></g>\n      <g transform=\"translate(426 106) rotate(90)\"><path d=\"M73 0 q-3.5 -5 -7 0 t-7 0 t-7 0 l-6 0\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_4)\"></path></g>\n      <g transform=\"translate(426 106) rotate(145)\"><path d=\"M73 0 q-3.5 -5 -7 0 t-7 0 t-7 0 l-6 0\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL21_4)\"></path></g>\n      <circle cx=\"426\" cy=\"106\" r=\"35\" fill=\"url(#gL21_3)\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"426\" y=\"110.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">물질 변화</text>\n      <text x=\"338\" y=\"110.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">주변</text>\n      <text x=\"510\" y=\"110.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#6b7384\">주변</text>\n      <rect x=\"540\" y=\"52\" width=\"12\" height=\"98\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <circle cx=\"546\" cy=\"154\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n      <rect x=\"541.4\" y=\"54\" width=\"9.2\" height=\"98\" rx=\"4.6\" fill=\"#fff\"></rect>\n      <rect x=\"543.4\" y=\"124\" width=\"5.2\" height=\"28\" rx=\"2.6\" fill=\"#2f5fd0\"></rect>\n      <circle cx=\"546\" cy=\"154\" r=\"7.4\" fill=\"#2f5fd0\"></circle>\n      <circle cx=\"543.4\" cy=\"151.4\" r=\"2\" fill=\"#fff\" fill-opacity=\"0.7\"></circle>\n      <line x1=\"552\" y1=\"64\" x2=\"556\" y2=\"64\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"552\" y1=\"76\" x2=\"556\" y2=\"76\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"552\" y1=\"88\" x2=\"556\" y2=\"88\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"552\" y1=\"100\" x2=\"556\" y2=\"100\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"552\" y1=\"112\" x2=\"556\" y2=\"112\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"552\" y1=\"124\" x2=\"556\" y2=\"124\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <line x1=\"552\" y1=\"136\" x2=\"556\" y2=\"136\" stroke=\"#6b7384\" stroke-width=\"0.9\"></line>\n      <path d=\"M568 78 L568 122\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL21_4)\"></path>\n      <text x=\"447\" y=\"201\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">주변의 온도가 낮아진다</text>\n      </svg>\n    <p class=\"cap\">에너지의 방출과 흡수</p>\n  </div>\n  <table>\n    <thead><tr><th>구분</th><th>에너지를 방출하는 변화</th><th>에너지를 흡수하는 변화</th></tr></thead>\n    <tbody>\n    <tr><td>물리 변화</td><td>수증기가 물로 <b>액화</b> — 소나기가 내리기 전 후덥지근한 날씨</td><td>물이 수증기로 <b>기화</b> — 도로에 물을 뿌리면 시원해짐</td></tr>\n    <tr><td>화학 변화 ①</td><td>나무의 <b>연소</b> — 주변의 온도가 높아짐</td><td><b>질산 암모늄과 수산화 바륨의 반응</b> — 주변의 온도가 낮아짐</td></tr>\n    <tr><td>화학 변화 ②</td><td>산과 염기의 <b>중화 반응</b> — 중화열을 방출하여 용액의 온도가 높아짐</td><td>물의 <b>전기 분해</b> — 물이 전기 에너지를 흡수하여 수소 기체와 산소 기체로 분해</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">판단 기준은 \"주변\"이다. 주변의 온도가 높아졌으면 방출, 낮아졌으면 흡수이다.</div>\n  <div class=\"warn\">에너지의 출입은 화학 변화에서만 나타나는 것이 아니다. 상태 변화와 같은 물리 변화에서도 에너지가 출입한다.</div>",
+   "blanks": [
+    "방출",
+    "흡수",
+    "높아",
+    "낮아"
+   ]
+  },
+  {
+   "title": "2. 질산 암모늄과 수산화 바륨의 반응",
+   "html": "<ul>\n    <li>과정: 물을 뿌린 나무판 위에 유리 기구(삼각 플라스크)를 올려놓고, 그 안에서 질산 암모늄과 수산화 바륨을 반응시킨다.</li>\n    <li>결과: 나무판이 유리 기구에 <span class=\"blank\">달라붙는다</span>.</li>\n    <li>까닭: 두 물질이 반응하면서 주변으로부터 열에너지를 <span class=\"blank\">흡수</span>하여 유리 기구와 나무판 사이의 물이 <span class=\"blank\">얼었기</span> 때문이다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 246\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n      <marker id=\"arL21_1\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#d93a3a\" stroke=\"#d93a3a\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n      <marker id=\"arL21_2\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n      <lineargradient id=\"gL21_4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#dfe9f8\"></stop><stop offset=\"0.35\" stop-color=\"#fbfdff\"></stop><stop offset=\"1\" stop-color=\"#d5e2f6\"></stop></lineargradient>\n      <lineargradient id=\"gL21_5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6dc9a\"></stop><stop offset=\"1\" stop-color=\"#e3b862\"></stop></lineargradient>\n      <lineargradient id=\"gL21_6\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3e7ee\"></stop></lineargradient>\n      </defs>\n      <text x=\"128\" y=\"20\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">반응시킬 때</text>\n      <line x1=\"16\" y1=\"209.5\" x2=\"284\" y2=\"209.5\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line>\n      <rect x=\"42\" y=\"194\" width=\"172\" height=\"15\" rx=\"2.5\" fill=\"url(#gL21_5)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <path d=\"M50 199 q29.0 -1.6 58 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M128 199 q30.0 -1.6 60 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M68 204 q35.0 -1.6 70 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M158 204 q24.0 -1.6 48 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M58 194 Q58 189.6 66 189.8 L190 189.8 Q198 189.6 198 194 Z\" fill=\"#a9c1f2\" stroke=\"#2f5fd0\" stroke-width=\"0.8\"></path>\n      <path d=\"M115 72 L115 100 Q115 106 112 111 L73 178 Q68 190 80 190 L176 190 Q188 190 183 178 L144 111 Q141 106 141 100 L141 72 Z\" fill=\"url(#gL21_4)\"></path>\n      <path d=\"M86 160 C98 151 106 161 118 155 C128 149 136 160 148 154 C158 150 166 156 170 160 L180.5 179 Q184 187.5 175 187.5 L81 187.5 Q72 187.5 75.5 179 Z\" fill=\"url(#gL21_6)\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path>\n      <circle cx=\"163.2\" cy=\"179.7\" r=\"1.3\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"98.7\" cy=\"183.5\" r=\"1.0\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"139.0\" cy=\"179.5\" r=\"1.4\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"145.1\" cy=\"174.0\" r=\"0.9\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"97.0\" cy=\"178.8\" r=\"1.2\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"160.9\" cy=\"171.1\" r=\"1.2\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"101.2\" cy=\"176.8\" r=\"1.5\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"155.2\" cy=\"178.2\" r=\"1.1\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"115.8\" cy=\"171.8\" r=\"1.5\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"103.8\" cy=\"173.8\" r=\"0.9\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"133.0\" cy=\"182.8\" r=\"1.3\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"109.3\" cy=\"170.3\" r=\"1.2\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"147.0\" cy=\"173.8\" r=\"1.1\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"152.1\" cy=\"176.8\" r=\"1.0\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"88.6\" cy=\"175.9\" r=\"1.1\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"113.3\" cy=\"169.5\" r=\"1.4\" fill=\"#c3cad8\"></circle>\n      <path d=\"M115 72 L115 100 Q115 106 112 111 L73 178 Q68 190 80 190 L176 190 Q188 190 183 178 L144 111 Q141 106 141 100 L141 72\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <rect x=\"111.5\" y=\"67.5\" width=\"33\" height=\"6\" rx=\"3\" fill=\"#f4f7fc\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n      <path d=\"M107 124 L83 168\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-opacity=\"0.95\"></path>\n      <path d=\"M120 80 L120 96\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"0.95\"></path>\n      <path d=\"M22 92 C40 96 60 112 84 134\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_1)\"></path>\n      <path d=\"M14 150 C30 150 50 158 70 168\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_1)\"></path>\n      <path d=\"M214 62 C196 66 176 80 160 100\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_1)\"></path>\n      <text x=\"44\" y=\"78\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">열에너지</text>\n      <path d=\"M146 176 L194 126\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"146\" cy=\"176\" r=\"1.8\" fill=\"#6b7384\"></circle>\n      <text x=\"198\" y=\"122\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">질산 암모늄</text>\n      <text x=\"198\" y=\"138\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">+ 수산화 바륨</text>\n      <path d=\"M206 199 L222 176\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></path><circle cx=\"206\" cy=\"199\" r=\"1.8\" fill=\"#6b7384\"></circle>\n      <text x=\"196\" y=\"171\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">물을 뿌린 나무판</text>\n      <text x=\"150\" y=\"233\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">주변에서 열에너지를 흡수</text>\n      <line x1=\"300\" y1=\"34\" x2=\"300\" y2=\"236\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n      <text x=\"440\" y=\"20\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">들어 올릴 때</text>\n      <line x1=\"316\" y1=\"209.5\" x2=\"584\" y2=\"209.5\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line>\n      <ellipse cx=\"440\" cy=\"209.5\" rx=\"78\" ry=\"4.5\" fill=\"#1c1f26\" fill-opacity=\"0.09\"></ellipse>\n      <rect x=\"354\" y=\"163\" width=\"172\" height=\"15\" rx=\"2.5\" fill=\"url(#gL21_5)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n      <path d=\"M362 168 q29.0 -1.6 58 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M440 168 q30.0 -1.6 60 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M380 173 q35.0 -1.6 70 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M470 173 q24.0 -1.6 48 0\" fill=\"none\" stroke=\"#c4933a\" stroke-width=\"0.8\" stroke-linecap=\"round\"></path>\n      <path d=\"M370 163 Q369 157.6 378 157.8 L502 157.8 Q511 157.6 510 163 Z\" fill=\"#eef4fe\" stroke=\"#2f5fd0\" stroke-width=\"0.9\"></path>\n      <path d=\"M382 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M396 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M410 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M424 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M438 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M452 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M466 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M480 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M494 162 l3 -3.2 l3 2.2\" fill=\"none\" stroke=\"#7f9fe6\" stroke-width=\"0.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <path d=\"M427 40 L427 68 Q427 74 424 79 L385 146 Q380 158 392 158 L488 158 Q500 158 495 146 L456 79 Q453 74 453 68 L453 40 Z\" fill=\"url(#gL21_4)\"></path>\n      <path d=\"M398 128 C410 119 418 129 430 123 C440 117 448 128 460 122 C470 118 478 124 482 128 L492.5 147 Q496 155.5 487 155.5 L393 155.5 Q384 155.5 387.5 147 Z\" fill=\"url(#gL21_6)\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path>\n      <circle cx=\"409.9\" cy=\"150.5\" r=\"1.1\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"423.6\" cy=\"148.3\" r=\"0.9\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"444.1\" cy=\"141.8\" r=\"1.3\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"451.4\" cy=\"147.8\" r=\"1.2\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"406.7\" cy=\"147.6\" r=\"1.0\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"423.4\" cy=\"144.9\" r=\"1.5\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"458.7\" cy=\"137.9\" r=\"1.2\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"435.3\" cy=\"146.4\" r=\"1.6\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"479.1\" cy=\"142.4\" r=\"1.4\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"431.1\" cy=\"144.4\" r=\"1.0\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"410.7\" cy=\"135.8\" r=\"1.4\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"456.6\" cy=\"152.0\" r=\"1.5\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"478.8\" cy=\"148.6\" r=\"1.1\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"426.6\" cy=\"149.6\" r=\"1.2\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"421.4\" cy=\"136.4\" r=\"1.3\" fill=\"#c3cad8\"></circle>\n      <circle cx=\"470.2\" cy=\"148.8\" r=\"1.1\" fill=\"#c3cad8\"></circle>\n      <path d=\"M427 40 L427 68 Q427 74 424 79 L385 146 Q380 158 392 158 L488 158 Q500 158 495 146 L456 79 Q453 74 453 68 L453 40\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n      <rect x=\"423.5\" y=\"35.5\" width=\"33\" height=\"6\" rx=\"3\" fill=\"#f4f7fc\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n      <path d=\"M419 92 L395 136\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linecap=\"round\" stroke-opacity=\"0.95\"></path>\n      <path d=\"M432 48 L432 64\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-opacity=\"0.95\"></path>\n      <path d=\"M332 150 L332 96\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\" stroke-linecap=\"round\" marker-end=\"url(#arL21_2)\"></path>\n      <path d=\"M548 150 L548 96\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\" stroke-linecap=\"round\" marker-end=\"url(#arL21_2)\"></path>\n      <text x=\"440\" y=\"198\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">나무판이 달라붙어 함께 올라온다</text>\n      <text x=\"440\" y=\"233\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">유리 기구와 나무판 사이의 물이 언다</text>\n      </svg>\n    <p class=\"cap\">질산 암모늄과 수산화 바륨의 반응</p>\n  </div>\n  <div class=\"point\">이 실험에는 변화가 두 개 있다. 질산 암모늄과 수산화 바륨의 반응은 열에너지 흡수, 나무판 위 물의 응고는 열에너지 방출이다.</div>",
+   "blanks": [
+    "달라붙는다",
+    "흡수",
+    "얼었기"
+   ]
+  },
+  {
+   "title": "3. 물질 변화에서 에너지의 출입 이용",
+   "html": "<table>\n    <thead><tr><th>구분</th><th>사례</th><th>일어나는 변화</th></tr></thead>\n    <tbody>\n    <tr><td>에너지의 방출</td><td>과수원에서 개화 시기에 물을 뿌려 냉해 예방</td><td>물이 얼음으로 <span class=\"blank\">응고</span>하면서 열에너지 방출</td></tr>\n    <tr><td>에너지의 방출</td><td>일회용 손난로</td><td><span class=\"blank\">철 가루</span>가 산화되어 산화 철이 되는 과정에서 열에너지 방출</td></tr>\n    <tr><td>에너지의 방출</td><td>메테인의 연소</td><td>연소할 때 발생하는 열을 조리, 난방에 이용</td></tr>\n    <tr><td>에너지의 방출</td><td>가열 장치 없이 음식 조리</td><td>물과 산화 칼슘이 반응할 때 열에너지 방출</td></tr>\n    <tr><td>에너지의 흡수</td><td>신선식품 배달용 얼음주머니</td><td>얼음이 물로 <span class=\"blank\">융해</span>하면서 열에너지 흡수</td></tr>\n    <tr><td>에너지의 흡수</td><td>제빵 소다를 넣어 빵 굽기</td><td><span class=\"blank\">탄산수소 나트륨</span>이 열에너지를 흡수하여 분해되면서 이산화 탄소 기체 발생 → 밀가루 반죽이 부풀어 오름</td></tr>\n    <tr><td>에너지의 흡수</td><td>냉감 물질이 든 기능성 의류</td><td>냉감 물질이 땀과 만나면 열에너지를 흡수하여 체온을 낮춤</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>물과 산화 칼슘의 반응</li>\n  </ul>\n  <div class=\"formula\">CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub></div>\n  <ul>\n    <li>검산: 왼쪽 Ca 1개, O 1 + 1 = 2개, H 2개 = 오른쪽 Ca 1개, O 2개, H 2개</li>\n    <li>반응할 때 많은 양의 수증기와 열이 발생한다. 화상에 주의한다.</li>\n    <li>교과서 예시: 달걀은 물의 온도를 70 °C 이상으로 15분 정도 유지하면 삶을 수 있다. 이 조건을 유지하려면 산화 칼슘 50 g과 물 200 mL 정도를 반응시킨다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 198\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n      <marker id=\"arL21_5\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#d93a3a\" stroke=\"#d93a3a\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n      <marker id=\"arL21_6\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#2f5fd0\" stroke=\"#2f5fd0\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n      <radialgradient id=\"gL21_7\" cx=\"0.36\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f3f7ff\"></stop><stop offset=\"1\" stop-color=\"#8eaae8\"></stop></radialgradient>\n      </defs>\n      <path d=\"M176 20 L206 20\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_6)\"></path>\n      <text x=\"218\" y=\"24.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#2f5fd0\">열에너지 흡수 (주변의 온도가 낮아짐)</text>\n      <path d=\"M208 182 L178 182\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_5)\"></path>\n      <text x=\"218\" y=\"186.2\" font-size=\"12\" text-anchor=\"start\" fill=\"#d93a3a\">열에너지 방출 (주변의 온도가 높아짐)</text>\n      <rect x=\"40\" y=\"42\" width=\"110\" height=\"90\" rx=\"12\" class=\"f-tint s-ac\" stroke-width=\"1.2\"></rect>\n      <circle cx=\"63\" cy=\"116\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"79\" cy=\"116\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"95\" cy=\"116\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"111\" cy=\"116\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"127\" cy=\"116\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"63\" cy=\"100\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"79\" cy=\"100\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"95\" cy=\"100\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"111\" cy=\"100\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"127\" cy=\"100\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"63\" cy=\"84\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"79\" cy=\"84\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"95\" cy=\"84\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"111\" cy=\"84\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"127\" cy=\"84\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <text x=\"95\" y=\"152\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">고체</text>\n      <rect x=\"245\" y=\"42\" width=\"110\" height=\"90\" rx=\"12\" class=\"f-tint s-ac\" stroke-width=\"1.2\"></rect>\n      <circle cx=\"261\" cy=\"118\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"278\" cy=\"117\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"295\" cy=\"119\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"312\" cy=\"117\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"329\" cy=\"118\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"342\" cy=\"106\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"269\" cy=\"102\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"287\" cy=\"101\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"304\" cy=\"103\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"322\" cy=\"101\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"279\" cy=\"86\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"301\" cy=\"87\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <circle cx=\"329\" cy=\"86\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <text x=\"300\" y=\"152\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">액체</text>\n      <rect x=\"450\" y=\"42\" width=\"110\" height=\"90\" rx=\"12\" class=\"f-tint s-ac\" stroke-width=\"1.2\"></rect>\n      <path d=\"M455.1 55.5 L463.2 60.0\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M458.5 51.5 L464.8 55.0\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <circle cx=\"474\" cy=\"66\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <path d=\"M548.8 49.4 L541.6 54.8\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M551.0 54.0 L545.4 58.2\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <circle cx=\"532\" cy=\"62\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <path d=\"M487.2 102.6 L494.4 97.2\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M485.0 98.0 L490.6 93.8\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <circle cx=\"504\" cy=\"90\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <path d=\"M453.1 120.4 L461.2 116.8\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M452.0 115.5 L458.3 112.7\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <circle cx=\"472\" cy=\"112\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <path d=\"M556.8 122.6 L549.6 117.2\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n      <path d=\"M553.0 126.0 L547.4 121.8\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n      <circle cx=\"540\" cy=\"110\" r=\"7.6\" fill=\"url(#gL21_7)\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></circle>\n      <text x=\"505\" y=\"152\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">기체</text>\n      <path d=\"M160 74 L232 74\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_6)\"></path>\n      <text x=\"197.5\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">융해</text>\n      <path d=\"M235 102 L163 102\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_5)\"></path>\n      <text x=\"197.5\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">응고</text>\n      <path d=\"M365 74 L437 74\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_6)\"></path>\n      <text x=\"402.5\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#2f5fd0\">기화</text>\n      <path d=\"M440 102 L368 102\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"2.3\" stroke-linecap=\"round\" marker-end=\"url(#arL21_5)\"></path>\n      <text x=\"402.5\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">액화</text>\n      </svg>\n    <p class=\"cap\">상태 변화와 에너지의 출입</p>\n  </div>\n  <div class=\"point\">상태 변화 네 가지의 방향: 액화·응고는 방출, 기화·융해는 흡수이다. 사례에서 어떤 상태 변화가 일어나는지 먼저 찾는다.</div>\n  <div class=\"warn\">냉해 예방에서 물은 열에너지를 방출하고(주변 온도를 높임), 얼음주머니에서 얼음은 열에너지를 흡수한다(주변 온도를 낮춤). 둘 다 물·얼음이 나오지만 방향이 반대이다.</div>",
+   "blanks": [
+    "응고",
+    "철 가루",
+    "융해",
+    "탄산수소 나트륨"
+   ]
+  },
+  {
+   "title": "4. 생명 현상과 지구 현상에서 에너지의 출입",
+   "html": "<table>\n    <thead><tr><th>현상</th><th>에너지의 출입</th></tr></thead>\n    <tbody>\n    <tr><td><b>세포호흡</b></td><td>열에너지 <span class=\"blank\">방출</span>. 방출된 에너지의 일부는 생명활동에 이용된다.</td></tr>\n    <tr><td><b>광합성</b></td><td>식물이 빛에너지를 <span class=\"blank\">흡수</span>하여 생명을 유지하는 데 필요한 양분을 만든다.</td></tr>\n    <tr><td><b>태풍</b></td><td>바다에서 태양 에너지를 흡수하여 증발한 수증기가 물로 <span class=\"blank\">응결</span>되는 과정에서 열에너지를 방출하며 발달한다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L21_typhoon.jpg\" alt=\"\"><p class=\"cap\">태풍</p></div>\n  <div class=\"point\">태풍은 한 문장 안에 흡수(증발)와 방출(응결)이 모두 들어 있다. 태풍을 발달시키는 것은 수증기가 응결할 때 방출하는 열에너지이다.</div>",
+   "blanks": [
+    "방출",
+    "흡수",
+    "응결"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "수증기가 물로 액화할 때 열에너지를 방출한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "물이 수증기로 기화할 때 주변의 온도가 높아진다.",
+   "answer": "×",
+   "explain": "물이 기화할 때 열에너지를 흡수하므로 주변의 온도가 낮아진다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "에너지의 출입은 화학 변화에서만 나타난다.",
+   "answer": "×",
+   "explain": "상태 변화와 같은 물리 변화에서도 에너지가 출입한다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "질산 암모늄과 수산화 바륨이 반응할 때 주변으로부터 열에너지를 흡수한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "물을 전기 분해할 때 물은 전기 에너지를 방출한다.",
+   "answer": "×",
+   "explain": "물이 전기 에너지를 흡수하여 수소 기체와 산소 기체로 분해된다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "일회용 손난로는 철 가루가 산화될 때 열에너지를 방출하는 현상을 이용한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "물질 변화가 일어날 때 열에너지를 방출하면 주변의 온도가 (　　　)진다.",
+   "answer": "높아",
+   "explain": "",
+   "accept": [
+    [
+     "높아"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "신선식품 배달용 얼음주머니는 얼음이 물로 (　　　)하면서 열에너지를 (　　　)하는 현상을 이용한다.",
+   "answer": "융해, 흡수",
+   "explain": "",
+   "accept": [
+    [
+     "융해"
+    ],
+    [
+     "흡수"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "제빵 소다를 넣어 빵을 구우면 (　　　)이/가 열에너지를 흡수하여 분해되면서 (　　　) 기체가 발생한다.",
+   "answer": "탄산수소 나트륨, 이산화 탄소",
+   "explain": "",
+   "accept": [
+    [
+     "탄산수소 나트륨"
+    ],
+    [
+     "이산화 탄소"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "물과 산화 칼슘이 반응하여 생성되는 물질은 (　　　)이다.",
+   "answer": "수산화 칼슘(Ca(OH)<sub>2</sub>)",
+   "explain": "",
+   "accept": [
+    [
+     "Ca(OH)2",
+     "수산화 칼슘",
+     "수산화 칼슘(Ca(OH)2)"
+    ]
+   ],
+   "concept": 2
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 질산 암모늄과 수산화 바륨의 반응 실험이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 나무판 위에 물을 뿌린 뒤, 질산 암모늄과 수산화 바륨을 넣은 삼각 플라스크를 올려놓는다.</p>\n    <p>(나) 두 물질이 반응한 뒤 삼각 플라스크를 들어 올린다.</p>\n    <p>[결과] 나무판이 삼각 플라스크에 달라붙은 채로 들어 올려졌다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 질산 암모늄과 수산화 바륨이 반응할 때 주변으로 열에너지를 방출한다.</p><p>ㄴ. 나무판과 삼각 플라스크 사이의 물이 응고하였다.</p><p>ㄷ. 나무판 위의 물은 상태가 변할 때 열에너지를 흡수하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 두 물질이 반응할 때 주변으로부터 열에너지를 흡수한다.</p>\n    <p>ㄴ. (○) 반응이 열에너지를 흡수하여 유리 기구와 나무판 사이의 물이 얼었다.</p>\n    <p>ㄷ. (×) 물이 얼음으로 응고할 때에는 열에너지를 방출한다.</p>",
+   "why": "반응(흡수)과 물의 응고(방출)를 구분하지 않고 실험 전체를 '흡수'로만 판단한다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 물질 변화 (가)~(다)를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 메테인이 연소된다.</p>\n    <p>(나) 얼음이 녹아 물이 된다.</p>\n    <p>(다) 묽은 염산과 수산화 나트륨 수용액이 반응한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 일어날 때 주변으로 열에너지를 방출한다.</p><p>ㄴ. (나)가 일어날 때 주변의 온도가 낮아진다.</p><p>ㄷ. (가)와 (다)는 열에너지가 출입하는 방향이 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 연소할 때 주변으로 열에너지를 방출한다.</p>\n    <p>ㄴ. (○) 얼음이 물로 융해하면서 열에너지를 흡수하므로 주변의 온도가 낮아진다.</p>\n    <p>ㄷ. (○) (다)는 중화 반응으로 중화열을 방출한다. (가)와 (다) 모두 방출이다.</p>",
+   "why": "묽은 염산과 수산화 나트륨 수용액의 반응이 중화 반응이라는 점을 앞 단원과 연결하지 못한다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 화학 반응 (가)와 (나)가 일어날 때 주변의 온도 변화를 나타낸 것이다. (가)와 (나)는 각각 '물과 산화 칼슘의 반응'과 '질산 암모늄과 수산화 바륨의 반응' 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>반응</th><th>(가)</th><th>(나)</th></tr></thead>\n      <tbody>\n      <tr><td>주변의 온도 변화</td><td>높아진다.</td><td>낮아진다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 일어날 때 열에너지를 방출한다.</p><p>ㄴ. (가)는 물과 산화 칼슘의 반응이다.</p><p>ㄷ. 가열 장치 없이 음식을 조리할 때에는 (나)를 이용하는 것이 적절하다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 주변의 온도가 높아졌으므로 열에너지를 방출하였다.</p>\n    <p>ㄴ. (○) 물과 산화 칼슘이 반응할 때 열에너지를 방출한다. (나)는 질산 암모늄과 수산화 바륨의 반응이다.</p>\n    <p>ㄷ. (×) 음식을 조리하려면 열에너지를 방출하는 (가)를 이용한다.</p>",
+   "why": "주변의 온도 변화와 에너지의 출입 방향을 반대로 연결한다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 생명 현상과 지구 현상에서 에너지가 출입하는 예이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 우리 몸속에서 세포호흡이 일어난다.</p>\n    <p>(나) 식물이 광합성으로 양분을 만든다.</p>\n    <p>(다) 바다에서 증발한 수증기가 물로 응결되면서 태풍이 발달한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 일어날 때 열에너지가 방출된다.</p><p>ㄴ. (나)에서 식물은 빛에너지를 방출한다.</p><p>ㄷ. (다)에서 수증기가 물로 응결될 때 열에너지를 흡수한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 세포호흡이 일어날 때 열에너지가 방출되며, 일부는 생명활동에 이용된다.</p>\n    <p>ㄴ. (×) 식물은 빛에너지를 흡수하여 광합성을 한다.</p>\n    <p>ㄷ. (×) 수증기가 물로 응결되는 과정에서 열에너지를 방출한다.</p>",
+   "why": "태풍 설명의 '태양 에너지를 흡수하여 증발'과 '응결하면서 방출'을 섞어 읽는다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 물질 변화가 일어날 때 에너지가 출입하는 현상을 이용하는 사례이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 과수원에서 개화 시기에 물을 뿌려 냉해를 예방한다.</p>\n    <p>(나) 제빵 소다를 넣어 빵을 굽는다.</p>\n    <p>(다) 신선식품을 배달할 때 얼음주머니를 넣는다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 물이 응고하면서 열에너지를 흡수하는 현상을 이용한다.</p><p>ㄴ. (나)에서 탄산수소 나트륨은 열에너지를 흡수하여 분해된다.</p><p>ㄷ. (나)와 (다)는 모두 에너지를 흡수하는 현상을 이용한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 물이 얼음으로 응고하면서 열에너지를 방출하는 현상을 이용한다.</p>\n    <p>ㄴ. (○) 탄산수소 나트륨이 열에너지를 흡수하여 분해되면서 이산화 탄소 기체가 발생한다.</p>\n    <p>ㄷ. (○) (다)는 얼음이 융해하면서 열에너지를 흡수하는 현상을 이용한다.</p>",
+   "why": "'냉해 예방'이라는 말 때문에 차갑게 만드는 흡수 현상으로 착각한다.",
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 물의 상태 변화 A~D를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 96\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL21_7\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 Z\" fill=\"#1c1f26\"></path></marker></defs>\n        <rect x=\"8\" y=\"30\" width=\"62\" height=\"36\" rx=\"8\" class=\"f-tint s-ac\" stroke-width=\"1.2\"></rect>\n        <text x=\"39\" y=\"52.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">얼음</text>\n        <rect x=\"114\" y=\"30\" width=\"62\" height=\"36\" rx=\"8\" class=\"f-tint s-ac\" stroke-width=\"1.2\"></rect>\n        <text x=\"145\" y=\"52.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">물</text>\n        <rect x=\"220\" y=\"30\" width=\"62\" height=\"36\" rx=\"8\" class=\"f-tint s-ac\" stroke-width=\"1.2\"></rect>\n        <text x=\"251\" y=\"52.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수증기</text>\n        <path d=\"M75 40 L109 40\" stroke=\"#1c1f26\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\" marker-end=\"url(#arL21_7)\"></path>\n        <text x=\"92\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n        <path d=\"M109 56 L75 56\" stroke=\"#1c1f26\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\" marker-end=\"url(#arL21_7)\"></path>\n        <text x=\"92\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n        <path d=\"M181 40 L215 40\" stroke=\"#1c1f26\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\" marker-end=\"url(#arL21_7)\"></path>\n        <text x=\"198\" y=\"31\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n        <path d=\"M215 56 L181 56\" stroke=\"#1c1f26\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\" marker-end=\"url(#arL21_7)\"></path>\n        <text x=\"198\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n      </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A가 일어날 때 주변의 온도가 낮아진다.</p><p>ㄴ. 과수원에서 개화 시기에 물을 뿌려 냉해를 예방하는 것은 B가 일어날 때 열에너지를 방출하는 현상을 이용한다.</p><p>ㄷ. 더운 여름날 도로에 물을 뿌리면 시원해지는 것은 D가 일어나기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>A는 융해, B는 응고, C는 기화, D는 액화이다.</p>\n    <p>ㄱ. (○) 얼음이 물로 융해할 때 열에너지를 흡수하므로 주변의 온도가 낮아진다.</p>\n    <p>ㄴ. (○) 냉해 예방은 물이 얼음으로 응고(B)하면서 열에너지를 방출하는 현상을 이용한다.</p>\n    <p>ㄷ. (×) 도로에 뿌린 물이 수증기로 기화(C)하면서 열에너지를 흡수하기 때문이다.</p>",
+   "why": "화살표 방향을 확인하지 않고 C와 D를 바꾸어 읽는다.",
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 물질 변화가 일어날 때 온도 변화를 알아보는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>Ⅰ. 일회용 손난로의 포장을 뜯고 흔든 뒤, 손난로 표면의 온도를 1분마다 측정한다.</p>\n    <p>Ⅱ. 삼각 플라스크에 질산 암모늄과 수산화 바륨을 넣고 섞은 뒤, 삼각 플라스크 바닥 바깥면의 온도를 1분마다 측정한다.</p>\n    <table>\n      <thead><tr><th>시간(분)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr></thead>\n      <tbody>\n      <tr><td>Ⅰ의 온도(°C)</td><td>20</td><td>31</td><td>42</td><td>48</td></tr>\n      <tr><td>Ⅱ의 온도(°C)</td><td>20</td><td>8</td><td>−2</td><td>−6</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Ⅰ에서 철 가루는 주변으로부터 열에너지를 흡수하면서 산화된다.</p><p>ㄴ. Ⅱ에서 질산 암모늄과 수산화 바륨이 반응할 때 주변으로부터 열에너지를 흡수한다.</p><p>ㄷ. 3분일 때 물을 뿌린 나무판 위에 올려놓으면 나무판이 달라붙을 수 있는 것은 Ⅱ의 삼각 플라스크이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) Ⅰ에서 온도가 높아졌다. 철 가루가 산화되어 산화 철이 되는 과정에서 열에너지를 방출한다.</p>\n    <p>ㄴ. (○) Ⅱ에서 온도가 낮아졌으므로 반응이 일어날 때 주변으로부터 열에너지를 흡수한다.</p>\n    <p>ㄷ. (○) 3분일 때 Ⅱ의 삼각 플라스크 바닥은 −6 °C로 0 °C보다 낮으므로 나무판 위의 물이 얼어 나무판이 달라붙을 수 있다. Ⅰ의 손난로는 48 °C이다.</p>",
+   "why": "'산화'라는 말만 보고 에너지의 출입 방향을 온도 자료로 확인하지 않는다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "다음은 가열 장치 없이 달걀을 삶는 실험이다. 달걀은 물의 온도를 70 °C 이상으로 15분 정도 유지하면 삶을 수 있다.",
+   "body": "<div class=\"box\">\n    <p>(가) 비커에 산화 칼슘 50 g이 들어 있는 팩을 넣은 뒤 물 200 mL를 넣는다.</p>\n    <p>(나) 팩 위에 달걀과 물이 들어 있는 알루미늄 포일 그릇을 올린다.</p>\n    <p>(다) 그릇에 들어 있는 물의 온도를 5분마다 측정한다.</p>\n    <table>\n      <thead><tr><th>시간(분)</th><th>그릇 속 물의 온도(°C)</th></tr></thead>\n      <tbody>\n      <tr><td>0</td><td>18</td></tr>\n      <tr><td>5</td><td>72</td></tr>\n      <tr><td>10</td><td>80</td></tr>\n      <tr><td>15</td><td>77</td></tr>\n      <tr><td>20</td><td>73</td></tr>\n      <tr><td>25</td><td>66</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 물과 산화 칼슘이 반응하여 수산화 칼슘이 생성된다.</p><p>ㄴ. 그릇 속 물의 온도가 높아진 것은 (가)의 반응이 주변으로부터 열에너지를 흡수하기 때문이다.</p><p>ㄷ. 그릇 속 물의 온도가 70 °C 이상으로 유지된 시간은 10분보다 짧다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub>. 물과 산화 칼슘이 반응하여 수산화 칼슘이 생성된다.</p>\n    <p>ㄴ. (×) 물과 산화 칼슘이 반응할 때 열에너지를 방출하므로 주변에 있는 그릇 속 물의 온도가 높아진다.</p>\n    <p>ㄷ. (×) 5분, 10분, 15분, 20분일 때 모두 70 °C 이상이므로 70 °C 이상으로 유지된 시간은 15분 이상이다.</p>",
+   "why": "온도가 높아진 쪽(그릇 속 물)과 열에너지를 방출한 쪽(물과 산화 칼슘의 반응)을 구분하지 못한다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "그림은 태풍이 발달하는 과정에서 일어나는 물의 상태 변화 ㉠과 ㉡을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 280 180\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n        <marker id=\"arL21_8\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5.5\" markerheight=\"5.5\" orient=\"auto-start-reverse\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker>\n        </defs>\n        <path d=\"M20 150 q10 -5 20 0 t20 0 q10 -5 20 0 t20 0 q10 -5 20 0 t20 0 q10 -5 20 0 t20 0 q10 -5 20 0 t20 0 q10 -5 20 0 t20 0 L260 172 Q260 176 256 176 L24 176 Q20 176 20 172 Z\" class=\"f-tint s-ac\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n        <text x=\"140\" y=\"168.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">바다(물)</text>\n        <rect x=\"100\" y=\"80\" width=\"80\" height=\"28\" rx=\"14\" fill=\"#ffffff\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></rect>\n        <text x=\"140\" y=\"98.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수증기</text>\n        <path d=\"M76 44 C58 44 54 24 72 21 C72 8 96 2 108 12 C118 -1 148 0 154 12 C168 4 192 10 190 23 C208 23 210 44 192 44 Z\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n        <text x=\"133\" y=\"33\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">구름(물방울)</text>\n        <path d=\"M140 141 L140 115\" stroke=\"#1c1f26\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" marker-end=\"url(#arL21_8)\"></path>\n        <text x=\"158\" y=\"132\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text>\n        <path d=\"M140 76 L140 51\" stroke=\"#1c1f26\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" marker-end=\"url(#arL21_8)\"></path>\n        <text x=\"158\" y=\"67\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text>\n        </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠이 일어날 때와 신선식품 배달용 얼음주머니 속 얼음이 녹을 때는 에너지가 출입하는 방향이 서로 반대이다.</p><p>ㄴ. 소나기가 내리기 전에 날씨가 후덥지근한 것은 ㉡과 같이 수증기가 물로 변하면서 열에너지를 방출하기 때문이다.</p><p>ㄷ. 태풍은 ㉠이 일어날 때 방출하는 열에너지로 발달한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>㉠은 바닷물이 수증기로 증발하는 변화, ㉡은 수증기가 물로 응결되는 변화이다.</p>\n    <p>ㄱ. (×) ㉠이 일어날 때 태양 에너지를 흡수하고, 얼음이 물로 융해할 때에도 열에너지를 흡수한다. 방향이 같다.</p>\n    <p>ㄴ. (○) 많은 양의 수증기가 물로 액화하면서 열에너지를 방출하기 때문이다. ㉡도 수증기가 물로 변하면서 열에너지를 방출한다.</p>\n    <p>ㄷ. (×) 태풍은 수증기가 물로 응결되는 과정(㉡)에서 열에너지를 방출하며 발달한다.</p>",
+   "why": "태풍 설명에 나오는 흡수(증발)와 방출(응결) 가운데 태풍을 발달시키는 쪽을 반대로 고른다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 물질 변화 (가)~(라)를 두 가지 기준에 따라 구분한 것이다. (가)~(라)는 각각 '철 가루의 산화', '물의 전기 분해', '얼음의 융해', '물의 응고' 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>기준</th><th>(가)</th><th>(나)</th><th>(다)</th><th>(라)</th></tr></thead>\n      <tbody>\n      <tr><td>화학 변화이다.</td><td>○</td><td>○</td><td>×</td><td>×</td></tr>\n      <tr><td>에너지를 방출한다.</td><td>○</td><td>×</td><td>○</td><td>×</td></tr>\n      </tbody>\n    </table>\n    <p>(○: 예, ×: 아니요)</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 일회용 손난로는 (가)를 이용한다.</p><p>ㄴ. (나)가 일어날 때 물은 전기 에너지를 흡수하여 수소 기체와 산소 기체로 분해된다.</p><p>ㄷ. (다)가 일어날 때는 주변의 온도가 높아지고, (라)가 일어날 때는 주변의 온도가 낮아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>철 가루의 산화와 물의 전기 분해는 화학 변화, 얼음의 융해와 물의 응고는 물리 변화이다. 에너지를 방출하는 것은 철 가루의 산화와 물의 응고이다. 따라서 (가)는 철 가루의 산화, (나)는 물의 전기 분해, (다)는 물의 응고, (라)는 얼음의 융해이다.</p>\n    <p>ㄱ. (○) 일회용 손난로는 철 가루가 산화되어 산화 철이 되는 과정에서 열에너지를 방출하는 현상을 이용한다.</p>\n    <p>ㄴ. (○) 물을 전기 분해할 때 물이 전기 에너지를 흡수하여 수소 기체와 산소 기체로 분해된다.</p>\n    <p>ㄷ. (○) 물이 응고할 때 열에너지를 방출하여 주변의 온도가 높아지고, 얼음이 융해할 때 열에너지를 흡수하여 주변의 온도가 낮아진다.</p>",
+   "why": "(다)와 (라)를 가르는 기준이 에너지의 출입 방향인데, 응고를 흡수로, 융해를 방출로 바꾸어 놓는다.",
+   "concept": 2
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "다음은 물질 변화 (가)~(다)를 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가) 나무가 연소된다.</p><p>(나) 물이 전기 분해되어 수소 기체와 산소 기체가 된다.</p><p>(다) 도로에 뿌린 물이 수증기로 기화한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 일어날 때 주변의 온도가 높아진다.</p><p>ㄴ. (나)가 일어날 때 물은 에너지를 방출한다.</p><p>ㄷ. (다)는 열에너지를 흡수하는 물리 변화이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 나무가 연소될 때 주변으로 열에너지를 방출하므로 주변의 온도가 높아진다.</p><p>ㄴ. (×) 물은 전기 에너지를 흡수하여 수소 기체와 산소 기체로 분해된다.</p><p>ㄷ. (○) 기화는 상태 변화이므로 물리 변화이고, 물이 수증기로 기화할 때 주변으로부터 열에너지를 흡수한다.</p>",
+   "why": "출입하는 에너지를 열에너지로만 생각한다. 물의 전기 분해처럼 전기 에너지를 흡수하는 변화도 있다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "다음은 묽은 염산과 수산화 나트륨 수용액의 반응 실험이다.",
+   "body": "<div class=\"box\"><p>[과정] 온도가 25 °C인 실험실에서, 온도가 25 °C로 같은 묽은 염산과 수산화 나트륨 수용액을 비커에 넣어 섞고 용액의 온도를 측정한다.</p><p>[결과] 용액의 온도는 그림과 같고, t₁일 때 중화 반응이 끝났다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 290 178\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x21_12\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M44 24V146H278\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x21_12)\" marker-end=\"url(#x21_12)\"></path><path d=\"M44 122H270M100 48V146\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M44 122C62 66 76 48 100 48C142 50 160 108 264 117\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M44 130V136\" stroke=\"#fff\" stroke-width=\"4\"></path><path d=\"M38 133L50 127M38 139L50 133\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">용액의 온도(°C)</text><text x=\"38\" y=\"126\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">25</text><text x=\"100\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><text x=\"37\" y=\"161\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"278\" y=\"162\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 묽은 염산과 수산화 나트륨 수용액이 반응할 때 열에너지를 방출한다.</p><p>ㄴ. t₁ 이후 용액의 온도가 낮아지는 것은 중화 반응이 열에너지를 흡수하기 때문이다.</p><p>ㄷ. 이 중화 반응과 물의 전기 분해는 에너지가 출입하는 방향이 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 0~t₁ 동안 용액의 온도가 높아졌으므로 중화 반응이 일어날 때 열에너지(중화열)를 방출한다.</p><p>ㄴ. (×) t₁일 때 반응이 끝났으므로 그 뒤에는 중화 반응이 일어나지 않는다. 온도가 높아진 용액에서 온도가 낮은 주변 공기로 열에너지가 이동하여 용액이 식는 것이다.</p><p>ㄷ. (×) 중화 반응은 에너지를 방출하고, 물의 전기 분해는 에너지를 흡수하므로 방향이 서로 반대이다.</p>",
+   "why": "온도가 낮아지는 구간이 보이면 반응이 열에너지를 흡수한다고 판단한다. 반응이 일어나는 구간과 반응이 끝난 뒤 식는 구간을 구분해야 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": true,
+   "stem": "다음은 물의 기화와 온도 변화를 알아보는 실험이다.",
+   "body": "<div class=\"box\"><p>(가) 온도가 25 °C로 일정하게 유지되는 방에서, 온도계의 끝을 25 °C의 물에 적신 솜으로 감싼다.</p><p>(나) 솜에 약한 바람을 계속 보내면서 온도계가 나타내는 온도와 솜에 남아 있는 물의 질량을 10분마다 측정한다.</p><table><thead><tr><th>시간(분)</th><th>온도(°C)</th><th>물의 질량(g)</th></tr></thead><tbody><tr><td>0</td><td>25</td><td>4.0</td></tr><tr><td>10</td><td>20</td><td>3.0</td></tr><tr><td>20</td><td>20</td><td>2.0</td></tr><tr><td>30</td><td>20</td><td>1.0</td></tr><tr><td>40</td><td>23</td><td>0</td></tr><tr><td>50</td><td>25</td><td>0</td></tr></tbody></table><p>(단, 솜에 있는 물의 질량은 기화에 의해서만 변한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 0분~10분에 솜에 있는 물은 기화하면서 주변으로 열에너지를 방출한다.</p><p>ㄴ. 10분~30분에 솜에 있는 물은 기화하면서 열에너지를 흡수한다.</p><p>ㄷ. 40분~50분에 온도가 높아진 것은 솜에 있는 물이 기화하기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>솜에 있는 물의 질량은 0분~30분에 10분마다 1.0 g씩 줄었고, 40분에는 0이다. 질량이 줄어드는 동안에는 물이 기화하고 있다.</p><p>ㄱ. (×) 물은 기화할 때 주변으로부터 열에너지를 흡수한다. 그 결과 온도계가 나타내는 온도가 25 °C에서 20 °C로 낮아졌다.</p><p>ㄴ. (○) 온도는 20 °C로 일정하지만 물의 질량이 3.0 g에서 1.0 g으로 줄었으므로 기화가 계속 일어나고 있다. 물은 기화하면서 열에너지를 흡수한다.</p><p>ㄷ. (×) 40분부터는 솜에 남아 있는 물이 없으므로 기화가 일어나지 않는다. 온도가 더 높은 방 안 공기로부터 열에너지를 얻어 온도가 높아진 것이다.</p>",
+   "why": "온도가 일정하면 물질 변화도 에너지 출입도 없다고 생각한다. 물의 질량이 줄고 있으면 기화가 계속 일어나고 있는 것이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "다음은 물질 변화와 에너지의 출입에 대해 학생 A~C가 나눈 대화이다.",
+   "body": "<div class=\"box\"><p>학생 A: 화학 변화뿐만 아니라 상태 변화가 일어날 때에도 에너지가 출입해.</p><p>학생 B: 물질 변화가 일어나면서 주변의 온도가 낮아졌다면, 그 변화는 열에너지를 방출한 거야.</p><p>학생 C: 수증기가 물로 액화할 때에는 주변의 온도가 높아져.</p></div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "B",
+    "A, B",
+    "A, C",
+    "B, C"
+   ],
+   "answer": 4,
+   "solution": "<p>A. (○) 상태 변화와 같은 물리 변화가 일어날 때에도 에너지를 방출하거나 흡수한다.</p><p>B. (×) 주변의 온도가 낮아졌다면 그 변화는 주변으로부터 열에너지를 흡수한 것이다.</p><p>C. (○) 수증기가 물로 액화할 때 주변으로 열에너지를 방출하므로 주변의 온도가 높아진다.</p>",
+   "why": "주변의 온도가 낮아지면 열에너지가 빠져나갔으니 방출이라고 생각한다. 방출과 흡수는 물질 변화가 주변에 열에너지를 주었는지, 주변에서 얻었는지로 판단한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "다음은 질산 암모늄과 수산화 바륨의 반응 실험이다.",
+   "body": "<div class=\"box\"><p>[과정] 물을 뿌린 나무판 (가)와 물을 뿌리지 않은 나무판 (나) 위에 삼각 플라스크를 각각 올려놓고, 두 삼각 플라스크 안에서 같은 양의 질산 암모늄과 수산화 바륨을 충분히 반응시킨다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 310 184\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M66 30V58L38 108Q35 116 44 116H108Q117 116 114 108L86 58V30\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linejoin=\"round\"></path><path d=\"M62 30H90\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M46.5 97L40 109Q39 113 44 113H108Q113 113 112 109L105.5 97Z\" fill=\"#e4e7ed\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><rect x=\"30\" y=\"117\" width=\"92\" height=\"7\" fill=\"#9cc3ff\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><rect x=\"18\" y=\"124\" width=\"116\" height=\"13\" fill=\"#e2c08d\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M224 30V58L196 108Q193 116 202 116H266Q275 116 272 108L244 58V30\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linejoin=\"round\"></path><path d=\"M220 30H248\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M204.5 97L198 109Q197 113 202 113H266Q271 113 270 109L263.5 97Z\" fill=\"#e4e7ed\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><rect x=\"176\" y=\"117\" width=\"116\" height=\"13\" fill=\"#e2c08d\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M100 105L144 73M210 105L166 73M118 120.5L141 111\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></path><text x=\"155\" y=\"48\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">질산 암모늄</text><text x=\"155\" y=\"64\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">+ 수산화 바륨</text><text x=\"145\" y=\"114\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">물</text><text x=\"76\" y=\"154\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">물을 뿌린 나무판</text><text x=\"234\" y=\"154\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">물을 뿌리지 않은</text><text x=\"234\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">나무판</text><text x=\"20\" y=\"26\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><text x=\"290\" y=\"26\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text></svg></div><p>[결과] 삼각 플라스크를 들어 올렸더니 (가)에서는 나무판이 달라붙어 함께 올라왔고, (나)에서는 나무판이 달라붙지 않았다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)에서 질산 암모늄과 수산화 바륨이 반응할 때 주변으로부터 열에너지를 흡수한다.</p><p>ㄴ. (가)에서 나무판이 달라붙은 것은 나무판 위의 물이 응고했기 때문이다.</p><p>ㄷ. (가)에서 두 물질 대신 물과 산화 칼슘을 반응시켜도 나무판이 달라붙는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) (나)에서도 (가)와 같은 반응이 일어나므로 주변으로부터 열에너지를 흡수한다. (나)에는 얼 수 있는 물이 없어 나무판이 달라붙지 않았을 뿐이다.</p><p>ㄴ. (○) 두 물질의 반응이 열에너지를 흡수하여 삼각 플라스크와 나무판 사이의 물이 얼었기 때문이다.</p><p>ㄷ. (×) 물과 산화 칼슘이 반응할 때에는 열에너지를 방출하므로 나무판 위의 물이 얼지 않는다.</p>",
+   "why": "나무판이 달라붙지 않으면 열에너지를 흡수하지 않았다고 생각한다. 나무판이 달라붙으려면 열에너지를 흡수하는 반응과 얼 수 있는 물이 모두 필요하다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": true,
+   "stem": "다음은 질산 암모늄과 수산화 바륨의 반응을 이용한 실험이다.",
+   "body": "<div class=\"box\"><p>[과정] 물을 뿌린 나무판 위에 삼각 플라스크를 올려놓고, 그 안에서 질산 암모늄과 수산화 바륨을 반응시킨다.</p><p>[결과] 삼각 플라스크와 나무판 사이에 있는 물질 X의 온도는 그림과 같다. X는 처음에 모두 액체인 물이었고, t₁일 때 얼기 시작하여 t₂일 때 모두 얼음이 되었다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 290 190\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x21_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M44 24V166\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x21_16)\"></path><path d=\"M44 104H280\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x21_16)\"></path><path d=\"M44 44C62 76 78 94 104 102\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M104 102H192\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"3.4\"></path><path d=\"M192 102C212 108 224 130 256 144\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M104 102V124M192 102V124\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">X의 온도(°C)</text><text x=\"36\" y=\"108\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"104\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><text x=\"192\" y=\"138\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₂</text><text x=\"280\" y=\"94\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 0~t₁ 동안 질산 암모늄과 수산화 바륨의 반응은 주변으로부터 열에너지를 흡수한다.</p><p>ㄴ. t₁~t₂ 동안 X는 열에너지를 방출한다.</p><p>ㄷ. t₂ 직후에 삼각 플라스크를 들어 올리면 나무판이 함께 올라올 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>이 실험에는 변화가 두 개 있다. 두 물질의 반응은 열에너지를 흡수하고, 나무판 위 물의 응고는 열에너지를 방출한다.</p><p>ㄱ. (○) X의 온도가 낮아진 것은 두 물질의 반응이 주변에 있는 X로부터 열에너지를 흡수했기 때문이다.</p><p>ㄴ. (○) t₁~t₂ 동안 X는 물에서 얼음으로 응고한다. 온도는 일정하지만 응고가 일어나는 동안 열에너지를 방출한다.</p><p>ㄷ. (○) t₂일 때 삼각 플라스크와 나무판 사이의 물이 모두 얼었으므로 나무판이 삼각 플라스크에 달라붙어 함께 올라올 수 있다.</p>",
+   "why": "온도가 변하지 않는 구간에서는 열에너지가 출입하지 않는다고 생각한다. 물은 온도가 0 °C로 일정한 동안에도 응고하면서 열에너지를 방출한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 태풍이 발달하는 과정에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>바다에서 물이 태양 에너지를 ( ㉠ )하여 수증기로 증발한다. 이 수증기가 물로 응결될 때 열에너지를 ( ㉡ )하므로 주변의 온도가 ( ㉢ ). 이 과정에서 태풍이 발달한다.</p></div><p class=\"ask\">㉠~㉢에 들어갈 말로 가장 적절한 것은?</p>",
+   "choices": [
+    "㉠ 흡수, ㉡ 흡수, ㉢ 낮아진다",
+    "㉠ 흡수, ㉡ 방출, ㉢ 높아진다",
+    "㉠ 흡수, ㉡ 방출, ㉢ 낮아진다",
+    "㉠ 방출, ㉡ 흡수, ㉢ 낮아진다",
+    "㉠ 방출, ㉡ 방출, ㉢ 높아진다"
+   ],
+   "answer": 2,
+   "solution": "<p>㉠ 바다에서 물은 태양 에너지를 흡수하여 수증기로 증발한다.</p><p>㉡ 수증기가 물로 응결될 때에는 열에너지를 방출한다.</p><p>㉢ 열에너지를 방출하면 주변의 온도가 높아진다.</p>",
+   "why": "증발과 응결에서 에너지가 같은 방향으로 출입한다고 생각한다. 증발은 흡수, 응결은 방출이며 태풍은 응결할 때 방출하는 열에너지로 발달한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "다음은 콩의 세포호흡과 온도 변화를 알아보는 실험이다.",
+   "body": "<div class=\"box\"><p>[과정] 보온병 A에는 싹튼 콩을, B에는 삶아서 식힌 콩을 같은 양씩 넣고, 보온병 속 온도를 측정한다.</p><p>[결과]</p><div class=\"fig svg\"><svg viewBox=\"0 0 290 172\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x21_18\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M44 24V140H278\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x21_18)\" marker-end=\"url(#x21_18)\"></path><path d=\"M44 112C110 106 170 70 246 46\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M44 112H246\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><path d=\"M44 122V128\" stroke=\"#fff\" stroke-width=\"4\"></path><path d=\"M38 125L50 119M38 131L50 125\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">보온병 속 온도(°C)</text><text x=\"37\" y=\"116\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><text x=\"254\" y=\"49\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"254\" y=\"116\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"37\" y=\"155\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"278\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text></svg></div><p>(단, 싹튼 콩에서는 세포호흡이 일어나고, 삶은 콩에서는 세포호흡이 일어나지 않는다. 그 밖의 조건은 같다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A의 콩에서 세포호흡이 일어날 때 열에너지가 방출된다.</p><p>ㄴ. A의 콩에서 세포호흡으로 방출된 에너지는 생명활동에 이용되지 않는다.</p><p>ㄷ. A의 콩에서 일어나는 세포호흡과 태풍이 발달할 때 일어나는 수증기의 응결은 모두 에너지를 방출하는 변화이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 세포호흡이 일어나는 A에서만 온도가 높아졌으므로 세포호흡이 일어날 때 열에너지가 방출된다.</p><p>ㄴ. (×) 세포호흡으로 방출된 에너지의 일부는 생명활동에 이용된다.</p><p>ㄷ. (○) 세포호흡이 일어날 때와 수증기가 물로 응결될 때 모두 에너지를 방출한다.</p>",
+   "why": "세포호흡으로 방출된 에너지가 모두 열로 빠져나간다고 생각한다. 방출된 에너지의 일부는 생명활동에 이용된다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "그림은 광합성, 세포호흡, 태풍에서 일어나는 수증기의 응결을 기준에 따라 분류하는 과정을 나타낸 것이다. A~C는 각각 세 현상 중 하나이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 216\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x21_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"10\" y=\"8\" width=\"290\" height=\"30\" rx=\"5\" fill=\"#eef2f8\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"155.0\" y=\"27.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">광합성, 세포호흡, 수증기의 응결</text><path d=\"M110 38V62\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x21_19)\"></path><rect x=\"20\" y=\"64\" width=\"180\" height=\"32\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"110.0\" y=\"84.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">생명체에서 일어나는가?</text><path d=\"M200 80H252\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x21_19)\"></path><rect x=\"254\" y=\"64\" width=\"44\" height=\"32\" rx=\"5\" fill=\"#eef2f8\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"276.0\" y=\"84.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><path d=\"M110 96V124\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x21_19)\"></path><rect x=\"20\" y=\"126\" width=\"180\" height=\"32\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"110.0\" y=\"146.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">에너지를 흡수하는가?</text><path d=\"M60 158V182\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x21_19)\"></path><path d=\"M160 158V182\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x21_19)\"></path><rect x=\"38\" y=\"184\" width=\"44\" height=\"28\" rx=\"5\" fill=\"#eef2f8\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"60.0\" y=\"202.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><rect x=\"138\" y=\"184\" width=\"44\" height=\"28\" rx=\"5\" fill=\"#eef2f8\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"160.0\" y=\"202.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"226\" y=\"73\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">아니요</text><text x=\"118\" y=\"115\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예</text><text x=\"52\" y=\"175\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예</text><text x=\"168\" y=\"175\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A가 일어날 때 빛에너지를 흡수한다.</p><p>ㄴ. B는 세포호흡이다.</p><p>ㄷ. C가 일어날 때 주변의 온도가 낮아진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 광합성, B는 세포호흡, C는 수증기의 응결이다.</p><p>ㄱ. (○) A는 광합성이다. 식물은 빛에너지를 흡수하여 생명을 유지하는 데 필요한 양분을 만든다.</p><p>ㄴ. (○) 생명체에서 일어나고 에너지를 방출하는 B는 세포호흡이다.</p><p>ㄷ. (×) C는 수증기의 응결이다. 수증기가 물로 응결될 때 열에너지를 방출하므로 주변의 온도가 높아진다.</p>",
+   "why": "생명체에서 일어나는 변화는 모두 에너지를 흡수한다고 생각한다. 광합성은 에너지를 흡수하고 세포호흡은 에너지를 방출한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "물질 변화에서 에너지의 출입을 이용하는 사례에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "냉감 물질이 든 기능성 의류는 냉감 물질이 땀과 만나 열에너지를 방출하는 현상을 이용한다.",
+    "일회용 손난로는 철 가루가 산화 철이 되는 과정에서 열에너지를 방출하는 현상을 이용한다.",
+    "메테인을 연료로 쓰는 가스레인지는 메테인이 연소하면서 방출하는 열에너지를 이용한다.",
+    "신선식품 배달용 얼음주머니는 얼음이 물로 융해하면서 열에너지를 흡수하는 현상을 이용한다.",
+    "제빵 소다를 넣은 빵 반죽은 탄산수소 나트륨이 분해되면서 생긴 이산화 탄소 기체로 부풀어 오른다."
+   ],
+   "answer": 1,
+   "solution": "<p>① 냉감 물질은 땀과 만나면 열에너지를 흡수하여 체온을 낮춘다.</p><p>②, ③은 열에너지를 방출하는 변화를, ④, ⑤는 열에너지를 흡수하는 변화를 이용하는 사례이다.</p>",
+   "why": "시원하게 하려면 물질이 열에너지를 방출해야 한다고 생각한다. 냉감 물질이 열에너지를 흡수해야 주변의 온도가 낮아진다.",
+   "concept": 2,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시로 충분하다. 2차시 기준이면 1차시: 개념 1~4(35분) + 개념 확인(15분), 2차시: 수능형 문제(20분) + 화학 변화 중단원(산화·환원, 산·염기, 에너지 출입) 묶어 복습(30분).</li>\n    <li><b>설명 순서</b> 소나기 전 날씨·도로 물 뿌리기(물리 변화) → 연소·중화 반응·질산 암모늄과 수산화 바륨·전기 분해(화학 변화) → 주변 온도로 방출/흡수 판단 → 이용 사례 분류표 → 물과 산화 칼슘 → 세포호흡·광합성·태풍.</li>\n    <li><b>판서</b> 방출/흡수 2열 분류표(물리 변화·화학 변화 2행), 나무판과 삼각 플라스크 그림, CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub>.</li>\n    <li><b>2015 개정과 달라진 점</b> 2022 개정에서 새로 생긴 소단원이라 예전 필기가 없다. 발열 반응·흡열 반응이라는 용어와 에너지 높낮이 그래프(반응물·생성물의 에너지 비교)는 비상 교과서에 나오지 않는다. \"에너지를 방출한다/흡수한다\"와 \"주변의 온도가 높아진다/낮아진다\"로만 설명한다. 승화도 본문에 없다.</li>\n    <li><b>수능 포인트</b> ① 주변 온도 변화로 방출·흡수 판단 ② 액화·응고는 방출, 기화·융해는 흡수 ③ 질산 암모늄과 수산화 바륨 실험에서 반응은 흡수, 물의 응고는 방출 ④ 물의 전기 분해는 열이 아니라 전기 에너지 흡수 ⑤ 태풍은 수증기가 응결할 때 방출하는 열에너지로 발달.</li>\n    <li><b>확인 필요</b> 질산 암모늄, 수산화 바륨, 탄산수소 나트륨 분해의 화학 반응식은 교과서에 없어 넣지 않았다. 교과서에 나오는 반응식은 CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub> 하나뿐이다. 07번의 온도(20 → 48 °C, 20 → −6 °C)와 08번의 시간별 온도(18~80 °C)는 문제용으로 만든 값이다. 08번의 산화 칼슘 50 g, 물 200 mL, 70 °C 이상 15분은 교과서 50쪽 예시 값이다.</li>\n  </ul>"
+}

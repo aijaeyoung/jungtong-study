@@ -1,0 +1,521 @@
+{
+ "id": "L05",
+ "book": "통합과학1",
+ "unit": "Ⅱ. 물질과 규칙성",
+ "chapter": "1. 자연의 구성 원소",
+ "no": "05",
+ "title": "우주의 시작과 원소의 생성",
+ "pages": "비상 통합과학1 42~47쪽",
+ "code": "[10통과1-02-01]",
+ "goals": [
+  "천체에서 방출되는 빛의 스펙트럼을 분석할 수 있다.",
+  "우주 초기에 생성된 원소와 천체의 구성 물질을 추론할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 우주 초기에 생성된 원소",
+   "html": "<ul>\n    <li><b>빅뱅 우주론</b>: 우주는 약 <span class=\"blank\">138억</span> 년 전 밀도가 매우 높고 뜨거운 한 점에서 <span class=\"blank\">빅뱅(대폭발)</span>이 일어나 탄생하였다.</li>\n    <li>빅뱅 직후 우주는 급격히 팽창하였다. 우주가 팽창하면서 온도는 계속 <span class=\"blank\">낮아졌다</span>.</li>\n    <li>온도가 낮아지면서 최초의 입자에서 원자까지 차례대로 만들어졌다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>순서</th><th>만들어진 것</th><th>만들어진 과정</th></tr></thead>\n    <tbody>\n      <tr><td>①</td><td>최초의 입자</td><td>전자와 쿼크 같은 입자가 만들어졌다.</td></tr>\n      <tr><td>②</td><td>양성자, 중성자</td><td><span class=\"blank\">쿼크</span>가 결합하여 만들어졌다. 양성자는 그 자체로 수소 원자핵이다.</td></tr>\n      <tr><td>③</td><td>헬륨 원자핵</td><td>양성자 2개와 중성자 <span class=\"blank\">2</span>개가 결합하여 만들어졌다.</td></tr>\n      <tr><td>④</td><td>수소 원자, 헬륨 원자</td><td>빅뱅 후 약 38만 년이 지난 뒤, 원자핵과 전자가 결합하여 만들어졌다. 수소 원자핵 + 전자 1개 → 수소 원자, 헬륨 원자핵 + 전자 2개 → 헬륨 원자</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 286\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL05_1\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker><lineargradient id=\"gL05_1a\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f6b45c\"></stop><stop offset=\"0.18\" stop-color=\"#fad491\"></stop><stop offset=\"0.45\" stop-color=\"#f7e9c9\"></stop><stop offset=\"0.75\" stop-color=\"#e1e9f8\"></stop><stop offset=\"1\" stop-color=\"#cbd8f4\"></stop></lineargradient><radialgradient id=\"gL05_1b\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#fff6cf\"></stop><stop offset=\"0.45\" stop-color=\"#f2c14e\" stop-opacity=\"0.75\"></stop><stop offset=\"1\" stop-color=\"#f2c14e\" stop-opacity=\"0\"></stop></radialgradient><radialgradient id=\"gL05_1p\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f7a199\"></stop><stop offset=\"0.55\" stop-color=\"#d93a3a\"></stop><stop offset=\"1\" stop-color=\"#a82626\"></stop></radialgradient><radialgradient id=\"gL05_1n\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#d3d7e0\"></stop><stop offset=\"0.55\" stop-color=\"#7b8394\"></stop><stop offset=\"1\" stop-color=\"#4f5666\"></stop></radialgradient><radialgradient id=\"gL05_1e\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#a9c1f2\"></stop><stop offset=\"0.6\" stop-color=\"#2f5fd0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient><radialgradient id=\"gL05_1q\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#d5dae3\"></stop></radialgradient></defs>\n<path d=\"M66 132 C72 104 104 80 160 74 L622 40 L622 224 L160 190 C104 184 72 160 66 132 Z\" fill=\"url(#gL05_1a)\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n<ellipse cx=\"622\" cy=\"132\" rx=\"8\" ry=\"92\" fill=\"#dbe6fb\" stroke=\"#9aa3b5\" stroke-width=\"1.2\"></ellipse>\n<path d=\"M160 74.0 A7 58.0 0 0 1 160 190.0\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M275 65.5 A7 66.5 0 0 1 275 198.5\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M390 57.1 A7 74.9 0 0 1 390 206.9\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<path d=\"M505 48.6 A7 83.4 0 0 1 505 215.4\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></path>\n<circle cx=\"36\" cy=\"132\" r=\"28\" fill=\"url(#gL05_1b)\"></circle>\n<polygon points=\"36.0,113.0 38.2,123.8 45.5,115.5 42.0,126.0 52.5,122.5 44.2,129.8 55.0,132.0 44.2,134.2 52.5,141.5 42.0,138.0 45.5,148.5 38.2,140.2 36.0,151.0 33.8,140.2 26.5,148.5 30.0,138.0 19.5,141.5 27.8,134.2 17.0,132.0 27.8,129.8 19.5,122.5 30.0,126.0 26.5,115.5 33.8,123.8\" fill=\"#f8d76b\" stroke=\"#e0701f\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon>\n<circle cx=\"36\" cy=\"132\" r=\"5\" fill=\"#fff\" fill-opacity=\"0.85\"></circle>\n<text x=\"36\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">빅뱅</text>\n<text x=\"217\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">① 최초의 입자</text>\n<text x=\"332\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">② 양성자, 중성자</text>\n<text x=\"447\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">③ 원자핵</text>\n<text x=\"563\" y=\"24\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">④ 원자</text>\n<circle cx=\"178\" cy=\"104\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"200\" cy=\"90\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"232\" cy=\"112\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"252\" cy=\"94\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"186\" cy=\"150\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"214\" cy=\"132\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"244\" cy=\"160\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"262\" cy=\"134\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"206\" cy=\"172\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"176\" cy=\"178\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"190\" cy=\"124\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"218\" cy=\"106\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"238\" cy=\"84\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"258\" cy=\"116\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"198\" cy=\"158\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"228\" cy=\"146\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"252\" cy=\"176\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"180\" cy=\"92\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"226\" cy=\"178\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"264\" cy=\"152\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle>\n<circle cx=\"298\" cy=\"96\" r=\"7\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<circle cx=\"340\" cy=\"84\" r=\"7\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<circle cx=\"366\" cy=\"124\" r=\"7\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<circle cx=\"312\" cy=\"150\" r=\"7\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<circle cx=\"352\" cy=\"170\" r=\"7\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<circle cx=\"322\" cy=\"118\" r=\"7\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<circle cx=\"372\" cy=\"92\" r=\"7\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<circle cx=\"296\" cy=\"182\" r=\"7\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<circle cx=\"338\" cy=\"146\" r=\"7\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<circle cx=\"378\" cy=\"160\" r=\"7\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<circle cx=\"312\" cy=\"78\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"356\" cy=\"104\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"288\" cy=\"134\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"330\" cy=\"186\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"374\" cy=\"188\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"447\" cy=\"84\" r=\"7.5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<text x=\"447\" y=\"108\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수소 원자핵</text>\n<circle cx=\"441.8\" cy=\"140.8\" r=\"6.5\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle><circle cx=\"452.2\" cy=\"140.8\" r=\"6.5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle><circle cx=\"441.8\" cy=\"151.2\" r=\"6.5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle><circle cx=\"452.2\" cy=\"151.2\" r=\"6.5\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<text x=\"447\" y=\"176\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">헬륨 원자핵</text>\n<text x=\"447\" y=\"191\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b7384\">(양성자 2, 중성자 2)</text>\n<circle cx=\"408\" cy=\"74\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"492\" cy=\"66\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"404\" cy=\"132\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"494\" cy=\"128\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"402\" cy=\"160\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"497\" cy=\"166\" r=\"3.2\" fill=\"url(#gL05_1e)\"></circle>\n<ellipse cx=\"563\" cy=\"86\" rx=\"24\" ry=\"10\" transform=\"rotate(-18 563 86)\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#6b7384\" stroke-width=\"0.9\"></ellipse>\n<circle cx=\"563\" cy=\"86\" r=\"6.5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle>\n<circle cx=\"585.8\" cy=\"78.6\" r=\"3.4\" fill=\"url(#gL05_1e)\"></circle>\n<text x=\"563\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수소 원자</text>\n<ellipse cx=\"563\" cy=\"160\" rx=\"28\" ry=\"12\" transform=\"rotate(-18 563 160)\" fill=\"#fff\" fill-opacity=\"0.55\" stroke=\"#6b7384\" stroke-width=\"0.9\"></ellipse>\n<circle cx=\"559\" cy=\"156\" r=\"5\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle><circle cx=\"567\" cy=\"156\" r=\"5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle><circle cx=\"559\" cy=\"164\" r=\"5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle><circle cx=\"567\" cy=\"164\" r=\"5\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle>\n<circle cx=\"589.6\" cy=\"151.3\" r=\"3.4\" fill=\"url(#gL05_1e)\"></circle>\n<circle cx=\"536.4\" cy=\"168.7\" r=\"3.4\" fill=\"url(#gL05_1e)\"></circle>\n<text x=\"563\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">헬륨 원자</text>\n<circle cx=\"186\" cy=\"225\" r=\"3.6\" fill=\"url(#gL05_1e)\"></circle><text x=\"194\" y=\"229\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전자</text><circle cx=\"228\" cy=\"225\" r=\"3.4\" fill=\"url(#gL05_1q)\" stroke=\"#6b7384\" stroke-width=\"0.9\"></circle><text x=\"236\" y=\"229\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">쿼크</text>\n<circle cx=\"288\" cy=\"225\" r=\"5.5\" fill=\"url(#gL05_1p)\" stroke=\"#8a1f1f\" stroke-width=\"0.6\"></circle><text x=\"297\" y=\"229\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">양성자</text><circle cx=\"346\" cy=\"225\" r=\"5.5\" fill=\"url(#gL05_1n)\" stroke=\"#3d4452\" stroke-width=\"0.6\"></circle><text x=\"355\" y=\"229\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">중성자</text>\n<line x1=\"505\" y1=\"217\" x2=\"505\" y2=\"256\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"></line>\n<line x1=\"160\" y1=\"256\" x2=\"620\" y2=\"256\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" marker-end=\"url(#arL05_1)\"></line>\n<circle cx=\"505\" cy=\"256\" r=\"3\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n<text x=\"512\" y=\"246\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">약 38만 년</text>\n<text x=\"391\" y=\"276\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">우주가 팽창하면서 온도가 낮아진다</text>\n    </svg>\n    <p class=\"cap\">빅뱅 이후 원소의 생성</p>\n  </div>\n  <ul>\n    <li>결과: 우주가 생성된 초기에 우주 전역에는 <b>수소</b>와 <b>헬륨</b>이 존재하게 되었다.</li>\n  </ul>\n  <div class=\"point\">순서 판단: 전자·쿼크 → 양성자·중성자 → 헬륨 원자핵 → 원자. 뒤 단계일수록 우주의 온도가 낮다.</div>\n  <div class=\"warn\">원자핵이 먼저, 원자가 나중이다. 원자는 빅뱅 후 약 38만 년이 지나 우주의 온도가 더 낮아진 뒤에 만들어졌다. \"수소 원자핵 = 양성자 1개\"이므로 수소 원자핵은 헬륨 원자핵보다 먼저 있었다.</div>",
+   "blanks": [
+    "138억",
+    "빅뱅(대폭발)",
+    "낮아졌다",
+    "쿼크",
+    "2"
+   ]
+  },
+  {
+   "title": "2. 스펙트럼의 원리와 종류",
+   "html": "<ul>\n    <li><b>스펙트럼</b>: 햇빛을 프리즘에 통과시킬 때 나타나는 여러 가지 색의 띠.</li>\n    <li>원리: 빛의 <span class=\"blank\">파장</span>에 따라 굴절되는 정도가 다르기 때문에 나타난다.</li>\n    <li>우주의 천체에서 방출되는 빛을 관측하면 스펙트럼을 볼 수 있다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 578 238\" width=\"578\" xmlns=\"http://www.w3.org/2000/svg\">\n<g transform=\"translate(-6 0)\">\n<defs><lineargradient id=\"gL05_2a\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"0.5\" stop-color=\"#e6eefc\"></stop><stop offset=\"1\" stop-color=\"#c3d3f3\"></stop></lineargradient><lineargradient id=\"gL05_2b\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#aab1c0\"></stop><stop offset=\"0.5\" stop-color=\"#7c8496\"></stop><stop offset=\"1\" stop-color=\"#5b6272\"></stop></lineargradient><lineargradient id=\"gL05_2c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8f97a8\"></stop><stop offset=\"1\" stop-color=\"#5b6272\"></stop></lineargradient></defs>\n<g transform=\"rotate(-15.5 40 150)\"><rect x=\"16\" y=\"141\" width=\"34\" height=\"18\" rx=\"4\" fill=\"url(#gL05_2c)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M50 143 L62 137 L62 163 L50 157 Z\" fill=\"#aab1c0\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><rect x=\"26\" y=\"138.5\" width=\"10\" height=\"4\" rx=\"1.5\" fill=\"#d93a3a\"></rect></g>\n<polygon points=\"63,140.4 181.3,107.6 183.3,114.6 65,147.6\" fill=\"#fdecb0\" stroke=\"#e0a92e\" stroke-width=\"0.8\" stroke-linejoin=\"round\"></polygon>\n<polygon points=\"262,108 514,112.0 514,115.0\" fill=\"#ba2c2c\"></polygon><polygon points=\"262,108 514,114.3 514,117.3\" fill=\"#c23030\"></polygon><polygon points=\"262,108 514,116.6 514,119.6\" fill=\"#cc3434\"></polygon><polygon points=\"262,108 514,118.9 514,121.9\" fill=\"#d53838\"></polygon><polygon points=\"262,108 514,121.2 514,124.2\" fill=\"#da4037\"></polygon><polygon points=\"262,108 514,123.5 514,126.5\" fill=\"#db4b32\"></polygon><polygon points=\"262,108 514,125.8 514,128.8\" fill=\"#dd562c\"></polygon><polygon points=\"262,108 514,128.1 514,131.1\" fill=\"#de6126\"></polygon><polygon points=\"262,108 514,130.4 514,133.4\" fill=\"#e06d21\"></polygon><polygon points=\"262,108 514,132.7 514,135.7\" fill=\"#e27924\"></polygon><polygon points=\"262,108 514,135.0 514,138.0\" fill=\"#e5862b\"></polygon><polygon points=\"262,108 514,137.3 514,140.3\" fill=\"#e89233\"></polygon><polygon points=\"262,108 514,139.6 514,142.6\" fill=\"#ea9f3a\"></polygon><polygon points=\"262,108 514,141.9 514,144.9\" fill=\"#edab42\"></polygon><polygon points=\"262,108 514,144.2 514,147.2\" fill=\"#f0b849\"></polygon><polygon points=\"262,108 514,146.5 514,149.5\" fill=\"#e8bf4f\"></polygon><polygon points=\"262,108 514,148.8 514,151.8\" fill=\"#c8b954\"></polygon><polygon points=\"262,108 514,151.1 514,154.1\" fill=\"#a8b358\"></polygon><polygon points=\"262,108 514,153.4 514,156.4\" fill=\"#88ad5d\"></polygon><polygon points=\"262,108 514,155.7 514,158.7\" fill=\"#68a661\"></polygon><polygon points=\"262,108 514,158.0 514,161.0\" fill=\"#47a065\"></polygon><polygon points=\"262,108 514,160.3 514,163.3\" fill=\"#279a6a\"></polygon><polygon points=\"262,108 514,162.6 514,165.6\" fill=\"#189674\"></polygon><polygon points=\"262,108 514,164.9 514,167.9\" fill=\"#1a9483\"></polygon><polygon points=\"262,108 514,167.2 514,170.2\" fill=\"#1c9193\"></polygon><polygon points=\"262,108 514,169.5 514,172.5\" fill=\"#1e8fa2\"></polygon><polygon points=\"262,108 514,171.8 514,174.8\" fill=\"#208cb2\"></polygon><polygon points=\"262,108 514,174.1 514,177.1\" fill=\"#228ac1\"></polygon><polygon points=\"262,108 514,176.4 514,179.4\" fill=\"#2585c9\"></polygon><polygon points=\"262,108 514,178.7 514,181.7\" fill=\"#287dca\"></polygon><polygon points=\"262,108 514,181.0 514,184.0\" fill=\"#2c75ca\"></polygon><polygon points=\"262,108 514,183.3 514,186.3\" fill=\"#306dcb\"></polygon><polygon points=\"262,108 514,185.6 514,188.6\" fill=\"#3364cb\"></polygon><polygon points=\"262,108 514,187.9 514,190.9\" fill=\"#375ccc\"></polygon><polygon points=\"262,108 514,190.2 514,193.2\" fill=\"#3b55cc\"></polygon><polygon points=\"262,108 514,192.5 514,195.5\" fill=\"#4051c6\"></polygon><polygon points=\"262,108 514,194.8 514,197.8\" fill=\"#464dc2\"></polygon><polygon points=\"262,108 514,197.1 514,200.1\" fill=\"#4c49bc\"></polygon><polygon points=\"262,108 514,199.4 514,202.4\" fill=\"#5245b8\"></polygon><polygon points=\"262,108 514,201.7 514,204.0\" fill=\"#5841b2\"></polygon>\n<polygon points=\"222,26 300,182 144,182\" fill=\"url(#gL05_2a)\" fill-opacity=\"0.88\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></polygon>\n<polygon points=\"222,44 282,172 222,172\" fill=\"#fff\" fill-opacity=\"0.35\"></polygon>\n<polygon points=\"182.3,111.1 262,104.5 262,111.5\" fill=\"#fdecb0\" fill-opacity=\"0.9\"></polygon>\n<line x1=\"222\" y1=\"26\" x2=\"222\" y2=\"182\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.7\"></line>\n<rect x=\"514\" y=\"64\" width=\"11\" height=\"158\" rx=\"2\" fill=\"url(#gL05_2b)\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n<text x=\"92\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">빛</text>\n<text x=\"222\" y=\"202\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">프리즘</text>\n<text x=\"519\" y=\"52\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">스크린</text>\n<line x1=\"526\" y1=\"119\" x2=\"540\" y2=\"119\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"526\" cy=\"119\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"544\" y=\"123\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">빨강</text>\n<line x1=\"526\" y1=\"184\" x2=\"540\" y2=\"184\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"526\" cy=\"184\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"544\" y=\"188\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">파랑</text>\n<text x=\"400\" y=\"226\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">파장에 따라 굴절되는 정도가 다르다</text>\n</g>\n    </svg>\n    <p class=\"cap\">스펙트럼의 원리</p>\n  </div>\n  <div class=\"fig photo\"><img src=\"content/photos/L05_prism.jpg\" alt=\"\"><p class=\"cap\">프리즘을 통과한 빛의 스펙트럼</p></div>\n  <table>\n    <thead><tr><th>종류</th><th>모습</th><th>관측되는 경우</th></tr></thead>\n    <tbody>\n      <tr><td><span class=\"blank\">연속</span> 스펙트럼</td><td>연속적인 색의 띠</td><td>별의 표면에서 방출되는 빛</td></tr>\n      <tr><td><span class=\"blank\">흡수</span> 스펙트럼</td><td>연속 스펙트럼에 검은 선(흡수선)이 나타남</td><td>별의 표면에서 방출된 빛이 상대적으로 온도가 낮은 별의 대기를 통과한 경우</td></tr>\n      <tr><td><span class=\"blank\">방출</span> 스펙트럼</td><td>검은 바탕에 여러 색의 밝은 선(방출선)이 나타남</td><td>고온의 별 주변에서 가열된 기체를 관측한 경우</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 644 312\" width=\"644\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL05_2\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#e0a92e\" stroke=\"#e0a92e\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker><lineargradient id=\"gL05_3a\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#5b3fb0\"></stop><stop offset=\"0.14\" stop-color=\"#3a55cc\"></stop><stop offset=\"0.3\" stop-color=\"#2389c9\"></stop><stop offset=\"0.45\" stop-color=\"#17976c\"></stop><stop offset=\"0.62\" stop-color=\"#f2c14e\"></stop><stop offset=\"0.78\" stop-color=\"#e0701f\"></stop><stop offset=\"0.9\" stop-color=\"#d93a3a\"></stop><stop offset=\"1\" stop-color=\"#b52a2a\"></stop></lineargradient><radialgradient id=\"gL05_3b\" cx=\"0.4\" cy=\"0.35\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#fff4c2\"></stop><stop offset=\"0.55\" stop-color=\"#f6c94f\"></stop><stop offset=\"1\" stop-color=\"#e88a2a\"></stop></radialgradient><radialgradient id=\"gL05_3c\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#dbe6fb\" stop-opacity=\"0.2\"></stop><stop offset=\"0.62\" stop-color=\"#c9d8f7\" stop-opacity=\"0.75\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\" stop-opacity=\"0.15\"></stop></radialgradient><radialgradient id=\"gL05_3d\" cx=\"0.45\" cy=\"0.4\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#fde3d0\"></stop><stop offset=\"0.6\" stop-color=\"#f6b9a0\"></stop><stop offset=\"1\" stop-color=\"#f0d5df\"></stop></radialgradient><lineargradient id=\"gL05_3e\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e3ebfb\"></stop><stop offset=\"1\" stop-color=\"#a9c1f2\"></stop></lineargradient></defs>\n<circle cx=\"88\" cy=\"84\" r=\"58\" fill=\"url(#gL05_3c)\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></circle>\n<circle cx=\"88\" cy=\"84\" r=\"36\" fill=\"url(#gL05_3b)\" stroke=\"#e0701f\" stroke-width=\"1.4\"></circle>\n<text x=\"88\" y=\"89\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">별</text>\n<line x1=\"124\" y1=\"44\" x2=\"142\" y2=\"28\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"124\" cy=\"44\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"146\" y=\"28\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">별의 대기</text>\n<line x1=\"88\" y1=\"120\" x2=\"88\" y2=\"160\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"88\" cy=\"120\" r=\"1.8\" fill=\"#6b7384\"></circle>\n<rect x=\"24\" y=\"160\" width=\"128\" height=\"18\" rx=\"2\" fill=\"url(#gL05_3a)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<text x=\"88\" y=\"196\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">연속 스펙트럼</text>\n<text x=\"88\" y=\"211\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">(별의 표면에서 나온 빛)</text>\n<path d=\"M40 264 C28 248 46 232 62 240 C68 222 96 222 102 238 C120 226 144 242 134 258 C148 270 132 288 114 280 C104 294 78 292 72 280 C58 290 38 280 40 264 Z\" fill=\"url(#gL05_3d)\" stroke=\"#e0701f\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<text x=\"88\" y=\"262\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">고온의 기체</text>\n<line x1=\"158\" y1=\"84\" x2=\"300\" y2=\"84\" stroke=\"#f2c14e\" stroke-width=\"5\" stroke-linecap=\"round\" marker-end=\"url(#arL05_2)\"></line>\n<text x=\"230\" y=\"71\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">별의 대기를 통과한 빛</text>\n<line x1=\"345\" y1=\"90\" x2=\"334\" y2=\"114\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line><line x1=\"345\" y1=\"90\" x2=\"356\" y2=\"114\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line><line x1=\"345\" y1=\"90\" x2=\"345\" y2=\"112\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line><rect x=\"325\" y=\"76\" width=\"38\" height=\"16\" rx=\"3\" fill=\"url(#gL05_3e)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"320\" y=\"73.5\" width=\"8\" height=\"21\" rx=\"2.5\" fill=\"url(#gL05_3e)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"363\" y=\"80\" width=\"9\" height=\"8\" rx=\"1.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><circle cx=\"345\" cy=\"91\" r=\"2.6\" fill=\"#1c1f26\"></circle>\n<text x=\"345\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">지구의 망원경</text>\n<line x1=\"158\" y1=\"258\" x2=\"300\" y2=\"258\" stroke=\"#f2c14e\" stroke-width=\"5\" stroke-linecap=\"round\" marker-end=\"url(#arL05_2)\"></line>\n<text x=\"230\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">고온의 기체에서 나온 빛</text>\n<line x1=\"345\" y1=\"264\" x2=\"334\" y2=\"288\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line><line x1=\"345\" y1=\"264\" x2=\"356\" y2=\"288\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line><line x1=\"345\" y1=\"264\" x2=\"345\" y2=\"286\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\"></line><rect x=\"325\" y=\"250\" width=\"38\" height=\"16\" rx=\"3\" fill=\"url(#gL05_3e)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"320\" y=\"247.5\" width=\"8\" height=\"21\" rx=\"2.5\" fill=\"url(#gL05_3e)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"363\" y=\"254\" width=\"9\" height=\"8\" rx=\"1.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><circle cx=\"345\" cy=\"265\" r=\"2.6\" fill=\"#1c1f26\"></circle>\n<text x=\"345\" y=\"304\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">지구의 망원경</text>\n<text x=\"518\" y=\"56\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">흡수 스펙트럼</text>\n<rect x=\"408\" y=\"66\" width=\"220\" height=\"36\" rx=\"2\" fill=\"url(#gL05_3a)\"></rect><line x1=\"423.4\" y1=\"66\" x2=\"423.4\" y2=\"102\" stroke=\"#0e1014\" stroke-width=\"2.4\"></line><line x1=\"441.0\" y1=\"66\" x2=\"441.0\" y2=\"102\" stroke=\"#0e1014\" stroke-width=\"2.4\"></line><line x1=\"474.0\" y1=\"66\" x2=\"474.0\" y2=\"102\" stroke=\"#0e1014\" stroke-width=\"2.4\"></line><line x1=\"597.2\" y1=\"66\" x2=\"597.2\" y2=\"102\" stroke=\"#0e1014\" stroke-width=\"2.4\"></line><rect x=\"408\" y=\"66\" width=\"220\" height=\"36\" rx=\"2\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<text x=\"518\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">연속 스펙트럼에 검은 선(흡수선)</text>\n<text x=\"518\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">방출 스펙트럼</text>\n<rect x=\"408\" y=\"240\" width=\"220\" height=\"36\" rx=\"2\" fill=\"#14161b\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><line x1=\"423.4\" y1=\"241\" x2=\"423.4\" y2=\"275\" stroke=\"#4a4abe\" stroke-width=\"2.4\"></line><line x1=\"441.0\" y1=\"241\" x2=\"441.0\" y2=\"275\" stroke=\"#3958cc\" stroke-width=\"2.4\"></line><line x1=\"474.0\" y1=\"241\" x2=\"474.0\" y2=\"275\" stroke=\"#2389c9\" stroke-width=\"2.4\"></line><line x1=\"597.2\" y1=\"241\" x2=\"597.2\" y2=\"275\" stroke=\"#db4c31\" stroke-width=\"2.4\"></line>\n<text x=\"518\" y=\"294\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">검은 바탕에 밝은 선(방출선)</text>\n    </svg>\n    <p class=\"cap\">스펙트럼의 종류</p>\n  </div>\n  <div class=\"point\">별빛의 스펙트럼은 흡수 스펙트럼으로 관측된다. 별의 표면에서 나온 빛이 온도가 낮은 별의 대기를 통과하기 때문이다.</div>\n  <div class=\"warn\">\"가열된 고온의 기체 = 방출 스펙트럼\", \"온도가 낮은 기체(별의 대기)를 통과한 빛 = 흡수 스펙트럼\". 둘을 바꾸어 답하는 경우가 많다.</div>",
+   "blanks": [
+    "파장",
+    "연속",
+    "흡수",
+    "방출"
+   ]
+  },
+  {
+   "title": "3. 원소의 고유한 스펙트럼",
+   "html": "<ul>\n    <li>원소는 저마다 고유의 스펙트럼을 나타낸다. 원소마다 <span class=\"blank\">특정한 파장</span>의 에너지만을 흡수하거나 방출하기 때문이다.</li>\n    <li>원소의 종류가 다르면 흡수선과 방출선의 위치가 <span class=\"blank\">다르다</span>.</li>\n    <li>한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 <span class=\"blank\">동일하다</span>.</li>\n    <li>따라서 별, 은하 같은 천체에서 방출되는 빛의 스펙트럼을 분석하면 우주에 존재하는 <b>원소</b>의 정보를 얻을 수 있다.</li>\n    <li>19세기 초 <span class=\"blank\">프라운호퍼</span>가 최초로 태양의 스펙트럼에서 수백 개의 흡수선을 발견하였다. 이후 과학자들이 태양의 흡수선을 분석하여 태양이 수소, 헬륨, 나트륨 등 다양한 원소로 구성되어 있음을 알아냈다.</li>\n  </ul>\n  <div class=\"fig photo\"><img src=\"content/photos/L05_fraunhofer.png\" alt=\"\"><p class=\"cap\">태양의 스펙트럼에 나타난 흡수선</p></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 580 158\" width=\"580\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL05_4a\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#5b3fb0\"></stop><stop offset=\"0.14\" stop-color=\"#3a55cc\"></stop><stop offset=\"0.3\" stop-color=\"#2389c9\"></stop><stop offset=\"0.45\" stop-color=\"#17976c\"></stop><stop offset=\"0.62\" stop-color=\"#f2c14e\"></stop><stop offset=\"0.78\" stop-color=\"#e0701f\"></stop><stop offset=\"0.9\" stop-color=\"#d93a3a\"></stop><stop offset=\"1\" stop-color=\"#b52a2a\"></stop></lineargradient></defs>\n<text x=\"110\" y=\"45\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">흡수 스펙트럼</text>\n<rect x=\"124\" y=\"22\" width=\"440\" height=\"36\" rx=\"2\" fill=\"url(#gL05_4a)\"></rect><line x1=\"141.6\" y1=\"22\" x2=\"141.6\" y2=\"58\" stroke=\"#0e1014\" stroke-width=\"2.6\"></line><line x1=\"163.6\" y1=\"22\" x2=\"163.6\" y2=\"58\" stroke=\"#0e1014\" stroke-width=\"2.6\"></line><line x1=\"190.0\" y1=\"22\" x2=\"190.0\" y2=\"58\" stroke=\"#0e1014\" stroke-width=\"2.6\"></line><line x1=\"256.0\" y1=\"22\" x2=\"256.0\" y2=\"58\" stroke=\"#0e1014\" stroke-width=\"2.6\"></line><line x1=\"502.4\" y1=\"22\" x2=\"502.4\" y2=\"58\" stroke=\"#0e1014\" stroke-width=\"2.6\"></line><rect x=\"124\" y=\"22\" width=\"440\" height=\"36\" rx=\"2\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<text x=\"110\" y=\"129\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">방출 스펙트럼</text>\n<rect x=\"124\" y=\"106\" width=\"440\" height=\"36\" rx=\"2\" fill=\"#14161b\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><line x1=\"141.6\" y1=\"107\" x2=\"141.6\" y2=\"141\" stroke=\"#5245b8\" stroke-width=\"2.6\"></line><line x1=\"163.6\" y1=\"107\" x2=\"163.6\" y2=\"141\" stroke=\"#464dc2\" stroke-width=\"2.6\"></line><line x1=\"190.0\" y1=\"107\" x2=\"190.0\" y2=\"141\" stroke=\"#3958cc\" stroke-width=\"2.6\"></line><line x1=\"256.0\" y1=\"107\" x2=\"256.0\" y2=\"141\" stroke=\"#2389c9\" stroke-width=\"2.6\"></line><line x1=\"502.4\" y1=\"107\" x2=\"502.4\" y2=\"141\" stroke=\"#db4c31\" stroke-width=\"2.6\"></line>\n<line x1=\"141.6\" y1=\"61\" x2=\"141.6\" y2=\"103\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<line x1=\"163.6\" y1=\"61\" x2=\"163.6\" y2=\"103\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<line x1=\"190.0\" y1=\"61\" x2=\"190.0\" y2=\"103\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<line x1=\"256.0\" y1=\"61\" x2=\"256.0\" y2=\"103\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<line x1=\"502.4\" y1=\"61\" x2=\"502.4\" y2=\"103\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<text x=\"379.2\" y=\"87\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">흡수선과 방출선의 위치가 같다</text>\n    </svg>\n    <p class=\"cap\">수소의 스펙트럼</p>\n  </div>\n  <div class=\"point\">별의 흡수 스펙트럼에 어떤 원소의 방출선과 같은 위치의 흡수선이 <b>모두</b> 있으면 그 별에 그 원소가 있다. 하나라도 빠지면 없다.</div>",
+   "blanks": [
+    "특정한 파장",
+    "다르다",
+    "동일하다",
+    "프라운호퍼"
+   ]
+  },
+  {
+   "title": "4. 스펙트럼 분석과 우주의 원소 분포",
+   "html": "<ul>\n    <li>탐구(분광기 관찰): 태양 → 연속적인 색의 띠에 검은 선(흡수 스펙트럼). 수소 방전관, 헬륨 방전관 → 검은 바탕에 밝은 선(방출 스펙트럼). 수소와 헬륨은 선의 위치가 서로 다르다.</li>\n    <li>별의 스펙트럼과 원소의 스펙트럼을 비교하면 별을 구성하는 원소의 유무를 알 수 있다.</li>\n    <li>우주 전역의 천체에서 방출되는 빛의 스펙트럼을 분석한 결과: 우주에 존재하는 원소는 <span class=\"blank\">수소</span>와 <span class=\"blank\">헬륨</span>이 대부분을 차지한다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L05_hydrogen_tube.jpg\" alt=\"\"><figcaption>수소 방전관</figcaption></figure>\n    <figure><img src=\"content/photos/L05_helium_tube.jpg\" alt=\"\"><figcaption>헬륨 방전관</figcaption></figure>\n  </div>\n  <table>\n    <thead><tr><th>원소</th><th>수소</th><th>헬륨</th><th>기타</th></tr></thead>\n    <tbody><tr><td>우주의 구성 원소 비율</td><td>약 <span class=\"blank\">74</span> %</td><td>약 <span class=\"blank\">24</span> %</td><td>2 %</td></tr></tbody>\n  </table>\n  <ul>\n    <li>우주를 구성하는 수소와 헬륨은 빅뱅 이후 우주가 팽창하던 초기에 생성되었으며, 별과 은하를 이루는 재료가 되었다.</li>\n  </ul>\n  <div class=\"fig photo\"><img src=\"content/photos/L05_deep_field.jpg\" alt=\"\"><p class=\"cap\">우주의 은하</p></div>\n  <div class=\"point\">여러 별의 스펙트럼에서 공통으로 수소와 헬륨의 선이 나타난다 → 수소와 헬륨은 우주 초기에 만들어져 우주 전역에 퍼져 있다.</div>\n  <div class=\"deep\">[심화] 수소 약 74 %, 헬륨 약 24 %는 질량비이다. 수소 : 헬륨 ≒ 3 : 1로 기억한다. \"약 3 : 1\"이라는 표현은 교과서 본문에는 없지만 문제에서 자주 쓰인다.</div>",
+   "blanks": [
+    "수소",
+    "헬륨",
+    "74",
+    "24"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "빅뱅 이후 우주가 팽창하면서 우주의 온도는 계속 높아졌다.",
+   "answer": "×",
+   "explain": "우주가 팽창하면서 우주의 온도는 계속 낮아졌다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "헬륨 원자핵은 양성자 2개와 중성자 2개가 결합하여 만들어졌다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "수소 원자와 헬륨 원자는 헬륨 원자핵보다 먼저 만들어졌다.",
+   "answer": "×",
+   "explain": "헬륨 원자핵이 먼저 만들어지고, 빅뱅 후 약 38만 년이 지난 뒤 원자핵이 전자와 결합하여 원자가 만들어졌다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "별의 표면에서 방출된 빛이 상대적으로 온도가 낮은 별의 대기를 통과하면 흡수 스펙트럼으로 관측된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 서로 다르다.",
+   "answer": "×",
+   "explain": "한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 동일하다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "우주에 존재하는 원소는 수소와 헬륨이 대부분을 차지한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "쿼크가 결합하여 (　　　)와/과 중성자가 만들어졌다.",
+   "answer": "양성자",
+   "explain": "",
+   "accept": [
+    [
+     "양성자"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "스펙트럼은 빛의 (　　　)에 따라 굴절되는 정도가 다르기 때문에 나타난다.",
+   "answer": "파장",
+   "explain": "",
+   "accept": [
+    [
+     "파장"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "고온의 별 주변에서 가열된 기체를 관측하면 검은 바탕에 밝은 선이 보이는 (　　　) 스펙트럼이 나타난다.",
+   "answer": "방출",
+   "explain": "",
+   "accept": [
+    [
+     "방출"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "우주에 존재하는 원소의 비율은 수소가 약 (　　　) %, 헬륨이 약 (　　　) %이다.",
+   "answer": "74, 24",
+   "explain": "",
+   "accept": [
+    [
+     "74"
+    ],
+    [
+     "24"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 빅뱅 이후 우주에서 일어난 사건 (가)~(다)를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>사건</th><th>내용</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>쿼크가 결합하여 양성자와 중성자가 만들어졌다.</td></tr>\n        <tr><td>(나)</td><td>원자핵과 전자가 결합하여 원자가 만들어졌다.</td></tr>\n        <tr><td>(다)</td><td>양성자와 중성자가 결합하여 헬륨 원자핵이 만들어졌다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 일어난 순서는 (가) → (다) → (나)이다.</p><p>ㄴ. (나)는 빅뱅이 일어나고 약 38만 년이 지난 뒤에 일어났다.</p><p>ㄷ. 우주의 온도는 (나)가 일어날 때가 (다)가 일어날 때보다 높았다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 쿼크가 결합하여 양성자와 중성자가 만들어지고(가), 양성자와 중성자가 결합하여 헬륨 원자핵이 만들어진 뒤(다), 원자핵과 전자가 결합하여 원자가 만들어졌다(나).</p>\n    <p>ㄴ. (○) 원자는 빅뱅이 일어나고 약 38만 년이 지난 뒤에 만들어졌다.</p>\n    <p>ㄷ. (×) 우주는 팽창하면서 온도가 계속 낮아졌다. (나)는 (다)보다 나중이므로 (나)가 일어날 때의 온도가 더 낮다.</p>",
+   "why": "원자핵의 생성과 원자의 생성을 같은 시기로 생각하여 순서를 바꾼다.",
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "그림은 별과 고온의 기체에서 나온 빛을 지구에서 관측하는 모습을, 표는 이때 관측할 수 있는 스펙트럼 A~C의 모습을 나타낸 것이다. (가)는 원소 X로만 이루어진 고온의 기체이고, 별의 대기에도 원소 X가 있다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 182\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL05_4\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#1c1f26\"></path></marker></defs>\n<circle cx=\"52\" cy=\"58\" r=\"38\" class=\"f-tint\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></circle>\n<circle cx=\"52\" cy=\"58\" r=\"22\" fill=\"#f2c14e\" stroke=\"#e0701f\" stroke-width=\"1.4\"></circle>\n<text x=\"52\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">별</text>\n<line x1=\"78\" y1=\"30\" x2=\"92\" y2=\"18\" stroke=\"#9aa3b5\" stroke-width=\"1\"></line>\n<text x=\"95\" y=\"17\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">별의 대기</text>\n<path d=\"M21.4 143.4 C12.4 130.8 28.6 120 39.4 126.3 C44.8 114.6 64.6 116.4 67.3 128.1 C82.6 123.6 89.8 139.8 79 147 C75.4 157.8 55.6 157.8 50.2 151.5 C39.4 159.6 23.2 154.2 21.4 143.4 Z\" fill=\"#eef0f4\" stroke=\"#e0701f\" stroke-width=\"1.4\"></path>\n<text x=\"52\" y=\"142\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text>\n<text x=\"52\" y=\"174\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">고온의 기체</text>\n<line x1=\"94\" y1=\"64\" x2=\"206\" y2=\"92\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL05_4)\"></line>\n<line x1=\"92\" y1=\"134\" x2=\"206\" y2=\"106\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL05_4)\"></line>\n<line x1=\"232\" y1=\"102\" x2=\"223\" y2=\"120\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"232\" y1=\"102\" x2=\"241\" y2=\"120\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><rect x=\"215\" y=\"91\" width=\"30\" height=\"14\" rx=\"2\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"245\" y=\"94\" width=\"8\" height=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n<text x=\"232\" y=\"136\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">지구의 망원경</text>\n    </svg>\n  </div>\n    <table>\n      <thead><tr><th>스펙트럼</th><th>모습</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>연속적인 색의 띠</td></tr>\n        <tr><td>B</td><td>연속적인 색의 띠에 검은 선이 나타남</td></tr>\n        <tr><td>C</td><td>검은 바탕에 밝은 선이 나타남</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 별의 표면에서 방출되는 빛의 스펙트럼은 A이다.</p><p>ㄴ. 별의 대기를 통과한 빛을 관측하면 B가 나타난다.</p><p>ㄷ. (가)를 관측한 C의 밝은 선과 같은 위치에 B의 검은 선이 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 별의 표면에서 방출되는 빛은 연속적인 색의 띠인 연속 스펙트럼(A)으로 나타난다.</p>\n    <p>ㄴ. (○) 별의 표면에서 나온 빛이 상대적으로 온도가 낮은 별의 대기를 통과하면 흡수선이 나타나는 흡수 스펙트럼(B)으로 관측된다.</p>\n    <p>ㄷ. (○) 별의 대기에 X가 있으므로 B에는 X의 흡수선이 있다. 한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 동일하므로, X의 방출 스펙트럼인 C의 밝은 선과 같은 위치에 B의 검은 선이 있다.</p>",
+   "why": "흡수 스펙트럼과 방출 스펙트럼이 관측되는 조건(온도가 낮은 대기 통과 / 가열된 고온의 기체)을 서로 바꾸어 기억한다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 별 S의 흡수 스펙트럼에 나타난 흡수선의 위치와, 원소 X~Z의 방출 스펙트럼에 나타난 방출선의 위치를 같은 눈금으로 나타낸 것이다. 눈금의 숫자는 스펙트럼에서 선이 나타난 위치이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>선이 나타난 위치(눈금)</th></tr></thead>\n      <tbody>\n        <tr><td>별 S (흡수선)</td><td>2, 7, 9, 12, 15</td></tr>\n        <tr><td>원소 X (방출선)</td><td>2, 7, 12</td></tr>\n        <tr><td>원소 Y (방출선)</td><td>7, 10</td></tr>\n        <tr><td>원소 Z (방출선)</td><td>9, 15</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 별 S에는 X가 있다.</p><p>ㄴ. 별 S에는 Y가 있다.</p><p>ㄷ. Z의 흡수 스펙트럼에서 흡수선은 눈금 9와 15의 위치에 나타난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) X의 방출선 위치 2, 7, 12가 별 S의 흡수선에 모두 있다.</p>\n    <p>ㄴ. (×) Y의 방출선 위치 7, 10 중 10이 별 S의 흡수선에 없다. 7이 겹치는 것만으로는 Y가 있다고 할 수 없다(7은 X의 선이다).</p>\n    <p>ㄷ. (○) 한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 동일하다. Z의 방출선이 9, 15에 있으므로 흡수선도 9, 15에 나타난다.</p>",
+   "why": "선이 하나만 겹쳐도 그 원소가 있다고 판단한다. 그 원소의 선이 모두 나타나야 한다. 별 S의 흡수선 2, 7, 12는 X, 9, 15는 Z의 선이다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "표는 우주를 구성하는 원소의 비율을 나타낸 것이다. A와 B는 각각 수소와 헬륨 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>원소</th><th>A</th><th>B</th><th>기타</th></tr></thead>\n      <tbody><tr><td>비율(%)</td><td>74</td><td>24</td><td>2</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 수소이다.</p><p>ㄴ. 우주 초기에 B의 원자핵은 A의 원자핵보다 먼저 만들어졌다.</p><p>ㄷ. A의 원자핵은 양성자 2개와 중성자 2개로 이루어져 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 우주의 구성 원소 비율은 수소가 약 74 %, 헬륨이 약 24 %이다. A는 수소, B는 헬륨이다.</p>\n    <p>ㄴ. (×) 양성자는 그 자체로 수소 원자핵이다. 헬륨 원자핵(B)은 그 뒤에 양성자와 중성자가 결합하여 만들어졌다.</p>\n    <p>ㄷ. (×) 양성자 2개와 중성자 2개로 이루어진 것은 헬륨(B) 원자핵이다. 수소(A) 원자핵은 양성자 1개이다.</p>",
+   "why": "수소 원자핵이 양성자 1개라는 점을 놓쳐 ㄴ의 생성 순서를 판단하지 못한다.",
+   "concept": 0
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 분광기를 활용한 스펙트럼 관찰 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(가) 스마트폰의 카메라 렌즈 쪽에 간이 분광기를 붙인다.</p>\n    <p>(나) 어두운 곳에서 좁은 틈으로 들어오는 햇빛을 관찰하고 스펙트럼을 촬영한다.</p>\n    <p>(다) 수소 방전관과 헬륨 방전관에서 방출되는 빛을 각각 관찰하고 스펙트럼을 촬영한다.</p>\n    <p>[결과]</p>\n    <table>\n      <thead><tr><th>광원</th><th>스펙트럼의 특징</th></tr></thead>\n      <tbody>\n        <tr><td>태양</td><td>연속적인 색의 띠에 검은 선이 여러 개 나타난다.</td></tr>\n        <tr><td>수소 방전관</td><td>검은 바탕에 밝은 선이 몇 개 나타난다.</td></tr>\n        <tr><td>헬륨 방전관</td><td>검은 바탕에 밝은 선이 몇 개 나타난다. 선의 위치는 수소 방전관과 다르다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳지 <b>않은</b> 것은?</p>",
+   "choices": [
+    "태양의 스펙트럼은 흡수 스펙트럼이다.",
+    "수소 방전관의 스펙트럼은 연속 스펙트럼이다.",
+    "수소와 헬륨의 선의 위치가 다른 것은 원소마다 특정한 파장의 에너지만을 방출하기 때문이다.",
+    "태양의 스펙트럼에 수소 방전관의 밝은 선과 같은 위치의 검은 선이 모두 있으면 태양에 수소가 있다.",
+    "같은 방법으로 별빛의 스펙트럼을 분석하면 별을 구성하는 원소를 알아낼 수 있다."
+   ],
+   "answer": 2,
+   "solution": "<p>① (○) 연속적인 색의 띠에 검은 선(흡수선)이 나타나므로 흡수 스펙트럼이다.</p>\n    <p>② (×) 검은 바탕에 밝은 선이 나타나므로 방출 스펙트럼이다.</p>\n    <p>③ (○) 원소마다 특정한 파장의 에너지만을 흡수하거나 방출하므로 원소의 종류에 따라 선의 위치가 다르다.</p>\n    <p>④ (○) 한 종류의 원소에서 흡수선과 방출선의 위치는 동일하다.</p>\n    <p>⑤ (○) 천체에서 방출되는 빛의 스펙트럼을 분석하면 원소의 정보를 얻을 수 있다.</p>",
+   "why": "\"방전관에서 빛이 나온다\"는 것만 보고 연속 스펙트럼이라고 생각한다. 스펙트럼의 종류는 모습(색 띠 / 검은 선 / 밝은 선)으로 판단한다.",
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 빅뱅 이후 우주 초기에 만들어진 입자 (가)~(다)를 이루는 양성자, 중성자, 전자의 수를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>입자</th><th>양성자 수</th><th>중성자 수</th><th>전자 수</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>1</td><td>0</td><td>1</td></tr>\n        <tr><td>(나)</td><td>2</td><td>2</td><td>0</td></tr>\n        <tr><td>(다)</td><td>1</td><td>0</td><td>0</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (다)는 쿼크가 결합하여 만들어졌다.</p><p>ㄴ. 우주에서 처음 만들어진 순서는 (다) → (나) → (가)이다.</p><p>ㄷ. (나)가 전자 2개와 결합하면 헬륨 원자가 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>(가)는 양성자 1개와 전자 1개로 이루어진 수소 원자, (나)는 양성자 2개와 중성자 2개로 이루어진 헬륨 원자핵, (다)는 양성자(수소 원자핵)이다.</p>\n    <p>ㄱ. (○) 쿼크가 결합하여 양성자와 중성자가 만들어졌다.</p>\n    <p>ㄴ. (○) 양성자(다)가 만들어진 뒤 양성자와 중성자가 결합하여 헬륨 원자핵(나)이 만들어졌고, 빅뱅 후 약 38만 년이 지난 뒤 원자핵과 전자가 결합하여 수소 원자(가)가 만들어졌다.</p>\n    <p>ㄷ. (○) 헬륨 원자핵은 전자 2개와 결합하여 헬륨 원자가 된다.</p>",
+   "why": "전자 수가 0인 (나)와 (다)를 원자로 생각한다. 전자와 결합하지 않은 것은 원자핵이다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림은 햇빛이 프리즘을 통과하여 스크린에 여러 가지 색의 띠가 나타난 모습이다. A와 B는 색의 띠의 양쪽 끝이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 176\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n<polygon points=\"100,20 150,120 50,120\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></polygon>\n<line x1=\"10\" y1=\"70\" x2=\"75\" y2=\"70\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line>\n<line x1=\"75\" y1=\"70\" x2=\"129\" y2=\"78\" stroke=\"#9aa3b5\" stroke-width=\"1\"></line>\n<line x1=\"129\" y1=\"70\" x2=\"235\" y2=\"70\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<polygon points=\"129,78 235,95.0 235,97.5\" fill=\"#bb2d2d\"></polygon><polygon points=\"129,78 235,96.8 235,99.4\" fill=\"#c73232\"></polygon><polygon points=\"129,78 235,98.7 235,101.2\" fill=\"#d33737\"></polygon><polygon points=\"129,78 235,100.5 235,103.0\" fill=\"#da4236\"></polygon><polygon points=\"129,78 235,102.3 235,104.9\" fill=\"#dc512f\"></polygon><polygon points=\"129,78 235,104.2 235,106.7\" fill=\"#de6027\"></polygon><polygon points=\"129,78 235,106.0 235,108.5\" fill=\"#e06f20\"></polygon><polygon points=\"129,78 235,107.8 235,110.4\" fill=\"#e37f28\"></polygon><polygon points=\"129,78 235,109.7 235,112.2\" fill=\"#e79032\"></polygon><polygon points=\"129,78 235,111.5 235,114.0\" fill=\"#eba13b\"></polygon><polygon points=\"129,78 235,113.3 235,115.9\" fill=\"#efb245\"></polygon><polygon points=\"129,78 235,115.2 235,117.7\" fill=\"#eec04f\"></polygon><polygon points=\"129,78 235,117.0 235,119.5\" fill=\"#c3b854\"></polygon><polygon points=\"129,78 235,118.8 235,121.4\" fill=\"#98b05a\"></polygon><polygon points=\"129,78 235,120.7 235,123.2\" fill=\"#6da760\"></polygon><polygon points=\"129,78 235,122.5 235,125.0\" fill=\"#429f66\"></polygon><polygon points=\"129,78 235,124.3 235,126.9\" fill=\"#17976c\"></polygon><polygon points=\"129,78 235,126.2 235,128.7\" fill=\"#1a9481\"></polygon><polygon points=\"129,78 235,128.0 235,130.5\" fill=\"#1c9195\"></polygon><polygon points=\"129,78 235,129.8 235,132.4\" fill=\"#1f8eaa\"></polygon><polygon points=\"129,78 235,131.7 235,134.2\" fill=\"#228bbf\"></polygon><polygon points=\"129,78 235,133.5 235,136.0\" fill=\"#2584c9\"></polygon><polygon points=\"129,78 235,135.3 235,137.9\" fill=\"#2a79ca\"></polygon><polygon points=\"129,78 235,137.2 235,139.7\" fill=\"#2f6ecb\"></polygon><polygon points=\"129,78 235,139.0 235,141.5\" fill=\"#3463cb\"></polygon><polygon points=\"129,78 235,140.8 235,143.4\" fill=\"#3958cc\"></polygon><polygon points=\"129,78 235,142.7 235,145.2\" fill=\"#4051c7\"></polygon><polygon points=\"129,78 235,144.5 235,147.0\" fill=\"#474cc1\"></polygon><polygon points=\"129,78 235,146.3 235,148.9\" fill=\"#4f47ba\"></polygon><polygon points=\"129,78 235,148.2 235,150.0\" fill=\"#5742b3\"></polygon>\n<rect x=\"235\" y=\"52\" width=\"7\" height=\"112\" fill=\"#6b7384\"></rect>\n<text x=\"34\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">햇빛</text>\n<text x=\"100\" y=\"138\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">프리즘</text>\n<text x=\"238\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">스크린</text>\n<text x=\"250\" y=\"104\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n<text x=\"250\" y=\"150\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n<text x=\"180\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#6b7384\">처음 나아가던 방향</text>\n    </svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A에 도달한 빛과 B에 도달한 빛은 파장이 같다.</p><p>ㄴ. 프리즘을 통과하면서 굴절된 정도는 B에 도달한 빛이 A에 도달한 빛보다 크다.</p><p>ㄷ. 햇빛 대신 고온의 별 주변에서 가열된 기체에서 나온 빛을 통과시키면 스크린에 연속적인 색의 띠가 나타난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 스펙트럼은 빛의 파장에 따라 굴절되는 정도가 다르기 때문에 나타난다. 스크린의 서로 다른 위치에 도달한 A와 B의 빛은 파장이 다르다.</p>\n    <p>ㄴ. (○) B에 도달한 빛이 A에 도달한 빛보다 햇빛이 처음 나아가던 방향(점선)에서 더 많이 벗어났다.</p>\n    <p>ㄷ. (×) 고온의 별 주변에서 가열된 기체에서 나온 빛은 검은 바탕에 밝은 선이 보이는 방출 스펙트럼으로 나타난다.</p>",
+   "why": "색의 띠가 생기는 까닭(파장에 따라 굴절되는 정도가 다름)을 그림의 위치와 연결하지 못한다. 점선에서 멀리 벗어날수록 많이 굴절된 빛이다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "다음은 태양의 스펙트럼을 연구한 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 19세기 초 프라운호퍼는 태양의 스펙트럼에서 수백 개의 ㉠<u>검은 선</u>을 발견하였다.</p>\n    <p>(나) 이후 과학자들은 ㉠의 위치를 여러 원소의 방출 스펙트럼에 나타난 밝은 선의 위치와 비교하여, 태양이 수소, 헬륨, 나트륨 등으로 구성되어 있음을 알아냈다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 프라운호퍼가 관찰한 태양의 스펙트럼은 흡수 스펙트럼이다.</p><p>ㄴ. 태양의 표면에서 방출된 빛이 태양의 대기를 통과하기 전에도 그 빛의 스펙트럼에는 ㉠이 나타난다.</p><p>ㄷ. (나)에서 나트륨의 밝은 선은 ㉠ 중 어느 것과도 위치가 같지 않았다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 연속 스펙트럼에 검은 선(흡수선)이 나타나므로 흡수 스펙트럼이다.</p>\n    <p>ㄴ. (×) 별의 표면에서 방출되는 빛은 연속 스펙트럼으로 나타난다. 흡수선은 이 빛이 상대적으로 온도가 낮은 대기를 통과한 뒤에 나타난다.</p>\n    <p>ㄷ. (×) 한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 동일하다. 태양에 나트륨이 있다는 것은 나트륨의 밝은 선과 같은 위치에 ㉠이 있었기 때문에 알아낸 것이다.</p>",
+   "why": "흡수선이 별의 표면에서 빛이 나올 때부터 있다고 생각한다. 흡수선은 빛이 별의 대기를 통과하면서 생긴다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "그림은 별 P와 Q의 흡수 스펙트럼, 원소 X~Z의 방출 스펙트럼을 같은 눈금에 맞추어 나타낸 것이다. X~Z의 스펙트럼에는 각 원소의 방출선을 모두 나타내었다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 290 148\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL05_7a\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#5b3fb0\"></stop><stop offset=\"0.14\" stop-color=\"#3a55cc\"></stop><stop offset=\"0.3\" stop-color=\"#2389c9\"></stop><stop offset=\"0.45\" stop-color=\"#17976c\"></stop><stop offset=\"0.62\" stop-color=\"#f2c14e\"></stop><stop offset=\"0.78\" stop-color=\"#e0701f\"></stop><stop offset=\"0.9\" stop-color=\"#d93a3a\"></stop><stop offset=\"1\" stop-color=\"#b52a2a\"></stop></lineargradient></defs>\n<line x1=\"71.5\" y1=\"6\" x2=\"71.5\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"89.1\" y1=\"6\" x2=\"89.1\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"106.6\" y1=\"6\" x2=\"106.6\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"124.2\" y1=\"6\" x2=\"124.2\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"141.7\" y1=\"6\" x2=\"141.7\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"159.2\" y1=\"6\" x2=\"159.2\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"176.8\" y1=\"6\" x2=\"176.8\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"194.3\" y1=\"6\" x2=\"194.3\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"211.8\" y1=\"6\" x2=\"211.8\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"229.4\" y1=\"6\" x2=\"229.4\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"246.9\" y1=\"6\" x2=\"246.9\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<line x1=\"264.5\" y1=\"6\" x2=\"264.5\" y2=\"142\" stroke=\"#9aa3b5\" stroke-width=\"0.8\" stroke-dasharray=\"2 3\"></line>\n<text x=\"46\" y=\"22\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">별 P</text>\n<rect x=\"54\" y=\"10\" width=\"228\" height=\"16\" fill=\"url(#gL05_7a)\"></rect>\n<line x1=\"89.1\" y1=\"10\" x2=\"89.1\" y2=\"26\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"124.2\" y1=\"10\" x2=\"124.2\" y2=\"26\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"141.7\" y1=\"10\" x2=\"141.7\" y2=\"26\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"211.8\" y1=\"10\" x2=\"211.8\" y2=\"26\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"246.9\" y1=\"10\" x2=\"246.9\" y2=\"26\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<rect x=\"54\" y=\"10\" width=\"228\" height=\"16\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<text x=\"46\" y=\"48\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">별 Q</text>\n<rect x=\"54\" y=\"36\" width=\"228\" height=\"16\" fill=\"url(#gL05_7a)\"></rect>\n<line x1=\"89.1\" y1=\"36\" x2=\"89.1\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"106.6\" y1=\"36\" x2=\"106.6\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"159.2\" y1=\"36\" x2=\"159.2\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"141.7\" y1=\"36\" x2=\"141.7\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"176.8\" y1=\"36\" x2=\"176.8\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"211.8\" y1=\"36\" x2=\"211.8\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<line x1=\"229.4\" y1=\"36\" x2=\"229.4\" y2=\"52\" stroke=\"#1c1f26\" stroke-width=\"2.6\"></line>\n<rect x=\"54\" y=\"36\" width=\"228\" height=\"16\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect>\n<text x=\"46\" y=\"82\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">X</text>\n<rect x=\"54\" y=\"70\" width=\"228\" height=\"16\" fill=\"#1c1f26\"></rect>\n<line x1=\"89.1\" y1=\"71\" x2=\"89.1\" y2=\"85\" stroke=\"#385acc\" stroke-width=\"2.6\"></line>\n<line x1=\"141.7\" y1=\"71\" x2=\"141.7\" y2=\"85\" stroke=\"#1c9195\" stroke-width=\"2.6\"></line>\n<line x1=\"211.8\" y1=\"71\" x2=\"211.8\" y2=\"85\" stroke=\"#ea9c39\" stroke-width=\"2.6\"></line>\n<text x=\"46\" y=\"108\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">Y</text>\n<rect x=\"54\" y=\"96\" width=\"228\" height=\"16\" fill=\"#1c1f26\"></rect>\n<line x1=\"124.2\" y1=\"97\" x2=\"124.2\" y2=\"111\" stroke=\"#228ac4\" stroke-width=\"2.6\"></line>\n<line x1=\"246.9\" y1=\"97\" x2=\"246.9\" y2=\"111\" stroke=\"#dc522e\" stroke-width=\"2.6\"></line>\n<text x=\"46\" y=\"134\" font-size=\"12\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">Z</text>\n<rect x=\"54\" y=\"122\" width=\"228\" height=\"16\" fill=\"#1c1f26\"></rect>\n<line x1=\"106.6\" y1=\"123\" x2=\"106.6\" y2=\"137\" stroke=\"#2d72ca\" stroke-width=\"2.6\"></line>\n<line x1=\"176.8\" y1=\"123\" x2=\"176.8\" y2=\"137\" stroke=\"#89ad5c\" stroke-width=\"2.6\"></line>\n<line x1=\"229.4\" y1=\"123\" x2=\"229.4\" y2=\"137\" stroke=\"#e17522\" stroke-width=\"2.6\"></line>\n    </svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X~Z 중 P와 Q에 공통으로 있는 원소는 X뿐이다.</p><p>ㄴ. Q에는 Y가 있다.</p><p>ㄷ. Q에는 X~Z가 아닌 다른 원소가 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>P의 흡수선에는 X의 선 3개와 Y의 선 2개가 모두 있고, Z의 선은 없다. Q의 흡수선에는 X의 선 3개와 Z의 선 3개가 모두 있고, Y의 선은 하나도 없다. Q에는 X~Z의 어느 선과도 위치가 다른 흡수선이 1개 더 있다.</p>\n    <p>ㄱ. (○) P에는 X와 Y가 있고, Q에는 X와 Z가 있다. 공통으로 있는 원소는 X뿐이다.</p>\n    <p>ㄴ. (×) Y의 방출선 2개와 같은 위치의 흡수선이 Q에 없다.</p>\n    <p>ㄷ. (○) Q의 흡수선 7개 중 X와 Z의 선 6개를 뺀 나머지 1개는 X~Z의 어느 방출선과도 위치가 다르다. 원소마다 선의 위치가 다르므로 이 선은 X~Z가 아닌 다른 원소가 만든 것이다.</p>",
+   "why": "흡수선의 개수만 세고 위치를 하나씩 맞춰 보지 않아, Q의 남는 선을 Y의 선으로 처리한다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 우주 초기에 원자핵과 원자가 만들어지는 과정을 알아보는 모형 활동이다. 양성자 모형 1개와 중성자 모형 1개의 질량은 같고, 전자 모형의 질량은 무시한다.",
+   "body": "<div class=\"box\">\n    <p>(가) 양성자 모형 14개와 중성자 모형 2개를 준비한다.</p>\n    <p>(나) 양성자 모형과 중성자 모형을 묶어 헬륨 원자핵 모형을 만든다. 중성자 모형이 남지 않을 때까지 만든다.</p>\n    <p>(다) 남은 양성자 모형은 1개씩 수소 원자핵 모형으로 둔다.</p>\n    <p>(라) (나)와 (다)의 원자핵 모형마다 전자 모형을 붙여 헬륨 원자 모형과 수소 원자 모형을 만든다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (나)에서 만들어진 헬륨 원자핵 모형은 1개이다.</p><p>ㄴ. (라)에서 필요한 전자 모형은 모두 14개이다.</p><p>ㄷ. (다)의 수소 원자핵 모형 전체의 질량은 (나)의 헬륨 원자핵 모형 전체의 질량의 12배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 헬륨 원자핵은 양성자 2개와 중성자 2개로 이루어진다. 중성자 모형이 2개이므로 헬륨 원자핵 모형은 2 ÷ 2 = 1(개) 만들어진다.</p>\n    <p>ㄴ. (○) 남은 양성자 모형은 14 − 2 = 12(개)이므로 수소 원자핵 모형은 12개이다. 수소 원자핵은 전자 1개, 헬륨 원자핵은 전자 2개와 결합하므로 전자 모형은 12 × 1 + 1 × 2 = 14(개) 필요하다.</p>\n    <p>ㄷ. (×) 수소 원자핵 모형 전체는 모형 12개, 헬륨 원자핵 모형 전체는 모형 2 + 2 = 4(개)로 이루어진다. 모형 1개의 질량이 같으므로 질량은 12 ÷ 4 = 3(배)이다. 12배는 개수의 비이다.</p>",
+   "why": "원자핵의 개수 비(12 : 1)와 질량의 비(3 : 1)를 구별하지 못한다. 헬륨 원자핵 1개는 양성자와 중성자 4개로 이루어진다.",
+   "concept": 0
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 빅뱅 이후 시간에 따른 우주의 온도를 간단히 나타낸 것이다. t₁~t₃은 원자, 헬륨 원자핵, 양성자와 중성자가 처음 만들어진 때를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 182\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x05_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M44 24V150H286\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x05_11)\" marker-end=\"url(#x05_11)\"></path><path d=\"M46 36.9L50 42.6L54 48.0L58 53.1L62 57.9L66 62.5L70 66.8L74 70.9L78 74.8L82 78.5L86 82.0L90 85.3L94 88.5L98 91.5L102 94.3L106 97.0L110 99.5L114 102.0L118 104.2L122 106.4L126 108.5L130 110.4L134 112.3L138 114.0L142 115.7L146 117.3L150 118.7L154 120.2L158 121.5L162 122.8L166 124.0L170 125.1L174 126.2L178 127.2L182 128.2L186 129.1L190 130.0L194 130.8L198 131.6L202 132.4L206 133.1L210 133.8L214 134.4L218 135.0L222 135.6L226 136.1L230 136.6L234 137.1L238 137.6L242 138.0L246 138.4L250 138.8L254 139.2L258 139.5L262 139.9L266 140.2L270 140.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M78 74.8V150\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"78\" cy=\"74.8\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"78\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₁</text><path d=\"M124 107.5V150\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"124\" cy=\"107.5\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"124\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₂</text><path d=\"M214 134.4V150\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"214\" cy=\"134.4\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"214\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">t₃</text><text x=\"4\" y=\"14\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">우주의 온도</text><text x=\"290\" y=\"167\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간</text><text x=\"38\" y=\"164\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text></svg></div><p>(단, 시간과 온도의 눈금은 실제 비율과 다르다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. t₂일 때 처음 만들어진 것은 전자를 포함한다.</p><p>ㄴ. t₃은 빅뱅이 일어나고 약 38만 년이 지난 뒤이다.</p><p>ㄷ. 우주의 크기는 t₁일 때가 t₃일 때보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>t₁은 양성자와 중성자, t₂는 헬륨 원자핵, t₃은 원자가 처음 만들어진 때이다.</p><p>ㄱ. (×) t₂일 때 처음 만들어진 것은 헬륨 원자핵이다. 헬륨 원자핵은 양성자 2개와 중성자 2개로 이루어져 있다.</p><p>ㄴ. (○) t₃은 원자핵과 전자가 결합하여 원자가 만들어진 때로, 빅뱅이 일어나고 약 38만 년이 지난 뒤이다.</p><p>ㄷ. (×) 우주는 빅뱅 이후 팽창하였으므로 나중인 t₃일 때가 t₁일 때보다 크다.</p>",
+   "why": "원자핵과 원자가 같은 때에 만들어졌다고 생각한다. 원자핵이 먼저 만들어지고, 우주의 온도가 더 낮아진 뒤에 원자핵이 전자와 결합하여 원자가 만들어졌다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 우주 초기에 만들어진 (가)~(다)를 이루는 입자의 종류와 수를 모형으로 나타낸 것이다. (가)~(다)는 수소 원자, 헬륨 원자, 헬륨 원자핵을, ㉠~㉢은 양성자, 전자, 중성자를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 166\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"8\" width=\"94\" height=\"94\" rx=\"6\" fill=\"none\" stroke=\"#8790a0\" stroke-width=\"1\"></rect><rect x=\"108\" y=\"8\" width=\"94\" height=\"94\" rx=\"6\" fill=\"none\" stroke=\"#8790a0\" stroke-width=\"1\"></rect><rect x=\"210\" y=\"8\" width=\"94\" height=\"94\" rx=\"6\" fill=\"none\" stroke=\"#8790a0\" stroke-width=\"1\"></rect><circle cx=\"53\" cy=\"55\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"84\" cy=\"30\" r=\"5\" fill=\"#1c1f26\"></circle><circle cx=\"145\" cy=\"45\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"165\" cy=\"45\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M158 49L169 38M161 53L173 41\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"145\" cy=\"65\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M138 69L149 58M141 73L153 61\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"165\" cy=\"65\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"247\" cy=\"45\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"267\" cy=\"45\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M260 49L271 38M263 53L275 41\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"247\" cy=\"65\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M240 69L251 58M243 73L255 61\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><circle cx=\"267\" cy=\"65\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"226\" cy=\"24\" r=\"5\" fill=\"#1c1f26\"></circle><circle cx=\"288\" cy=\"86\" r=\"5\" fill=\"#1c1f26\"></circle><text x=\"53\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"155\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><text x=\"257\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다)</text><circle cx=\"70\" cy=\"148\" r=\"11\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"86\" y=\"153\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><circle cx=\"142\" cy=\"148\" r=\"11\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><path d=\"M135 152L146 141M138 156L150 144\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"158\" y=\"153\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><circle cx=\"218\" cy=\"148\" r=\"5\" fill=\"#1c1f26\"></circle><text x=\"228\" y=\"153\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 그 자체로 수소 원자핵이다.</p><p>ㄴ. ㉢은 쿼크가 결합하여 만들어졌다.</p><p>ㄷ. 우주의 온도는 (나)가 처음 만들어졌을 때가 (다)가 처음 만들어졌을 때보다 높았다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)는 수소 원자, (나)는 헬륨 원자핵, (다)는 헬륨 원자이고, ㉠은 양성자, ㉡은 중성자, ㉢은 전자이다.</p><p>ㄱ. (○) 수소 원자(가)와 헬륨 원자핵(나)에 모두 있는 ㉠은 양성자이다. 양성자는 그 자체로 수소 원자핵이다.</p><p>ㄴ. (×) ㉢은 원자에만 있는 전자이다. 쿼크가 결합하여 만들어진 것은 양성자(㉠)와 중성자(㉡)이다.</p><p>ㄷ. (○) 헬륨 원자핵(나)이 먼저 만들어지고, 온도가 더 낮아진 뒤에 전자와 결합하여 헬륨 원자(다)가 만들어졌다.</p>",
+   "why": "전자도 쿼크가 결합하여 만들어졌다고 생각한다. 전자는 쿼크와 함께 최초로 만들어진 입자이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "표는 빅뱅 이후 서로 다른 세 시기 (가)~(다)에 대하여, 그 시기까지 우주에서 입자 A~C가 만들어진 적이 있는지를 나타낸 것이다. A~C는 수소 원자, 전자, 헬륨 원자핵을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>입자</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>○</td><td>○</td></tr><tr><td>B</td><td>×</td><td>○</td><td>○</td></tr><tr><td>C</td><td>×</td><td>○</td><td>×</td></tr></tbody></table><p>(○: 만들어진 적이 있음, ×: 아직 만들어지지 않음)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 시간 순서대로 나열하면 (가) → (다) → (나)이다.</p><p>ㄴ. (다)에는 전자가 원자핵과 결합하여 원자를 이루고 있다.</p><p>ㄷ. B는 양성자 2개와 중성자 2개가 결합하여 만들어진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>전자는 최초의 입자이므로 세 시기에 모두 ○인 A이다. 헬륨 원자핵이 수소 원자보다 먼저 만들어졌으므로 B는 헬륨 원자핵, C는 수소 원자이다.</p><p>ㄱ. (○) 만들어진 입자의 종류는 시간이 지날수록 늘어난다. (가)에는 A만, (다)에는 A와 B가, (나)에는 A~C가 모두 만들어져 있다.</p><p>ㄴ. (×) (다)에는 아직 수소 원자(C)가 만들어지지 않았다. 원자는 (다)보다 나중에 만들어졌으므로 전자는 원자핵과 결합하지 않은 상태이다.</p><p>ㄷ. (○) B는 헬륨 원자핵이며, 양성자 2개와 중성자 2개가 결합하여 만들어진다.</p>",
+   "why": "표에 적힌 (가), (나), (다)의 차례를 시간 순서로 생각한다. 만들어진 입자의 종류가 적은 시기일수록 먼저이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 빛 (가)~(다)를, 그림은 (가)~(다)의 스펙트럼을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>빛</th><th>설명</th></tr></thead><tbody><tr><td>(가)</td><td>별의 표면에서 방출되어 별의 대기를 통과하기 전의 빛</td></tr><tr><td>(나)</td><td>별의 표면에서 방출되어 별의 대기를 통과한 빛</td></tr><tr><td>(다)</td><td>고온의 별 주변에서 가열된 기체에서 나온 빛</td></tr></tbody></table><div class=\"fig svg\"><svg viewBox=\"0 0 300 132\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"g05_14\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#7a3fd0\"></stop><stop offset=\"18%\" stop-color=\"#3f6be8\"></stop><stop offset=\"36%\" stop-color=\"#22b5d8\"></stop><stop offset=\"52%\" stop-color=\"#3dbb4a\"></stop><stop offset=\"68%\" stop-color=\"#f2d21f\"></stop><stop offset=\"82%\" stop-color=\"#f28a1f\"></stop><stop offset=\"100%\" stop-color=\"#e0312b\"></stop></linearGradient></defs><rect x=\"34\" y=\"6\" width=\"256\" height=\"30\" fill=\"url(#g05_14)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M69.8 6.5V35.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><path d=\"M118.5 6.5V35.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><path d=\"M154.3 6.5V35.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><path d=\"M215.8 6.5V35.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><path d=\"M254.2 6.5V35.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><text x=\"16\" y=\"26\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><rect x=\"34\" y=\"50\" width=\"256\" height=\"30\" fill=\"#14161c\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M69.8 50.5V79.5\" stroke=\"#4c61e3\" stroke-width=\"2.6\"></path><path d=\"M118.5 50.5V79.5\" stroke=\"#27a9db\" stroke-width=\"2.6\"></path><path d=\"M154.3 50.5V79.5\" stroke=\"#35b976\" stroke-width=\"2.6\"></path><path d=\"M215.8 50.5V79.5\" stroke=\"#f2c31f\" stroke-width=\"2.6\"></path><path d=\"M254.2 50.5V79.5\" stroke=\"#ee7622\" stroke-width=\"2.6\"></path><text x=\"16\" y=\"70\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><rect x=\"34\" y=\"94\" width=\"256\" height=\"30\" fill=\"url(#g05_14)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><text x=\"16\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 스펙트럼은 ㉢이다.</p><p>ㄴ. ㉡에 밝은 선이 나타나는 것은 기체를 이루는 원소가 특정한 파장의 에너지만을 방출하기 때문이다.</p><p>ㄷ. ㉠에 검은 선이 나타나는 것은 별의 대기가 별의 표면보다 온도가 높기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)의 스펙트럼은 ㉢, (나)의 스펙트럼은 ㉠, (다)의 스펙트럼은 ㉡이다.</p><p>ㄱ. (○) 별의 표면에서 방출되는 빛은 연속적인 색의 띠인 연속 스펙트럼(㉢)으로 나타난다.</p><p>ㄴ. (○) ㉡은 (다)의 방출 스펙트럼이다. 원소마다 특정한 파장의 에너지만을 방출하므로 검은 바탕에 밝은 선이 나타난다.</p><p>ㄷ. (×) ㉠은 (나)의 흡수 스펙트럼이다. 별의 표면에서 방출된 빛이 상대적으로 온도가 낮은 별의 대기를 통과할 때 검은 선이 나타난다.</p>",
+   "why": "별의 대기도 뜨거우므로 방출선이 나타난다고 생각한다. 별의 대기는 별의 표면보다 온도가 낮아 별빛의 일부를 흡수하므로 검은 선이 나타난다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림 (가)는 원소 X와 Y로만 이루어진 고온의 기체를 관측한 스펙트럼을, (나)는 X의 흡수 스펙트럼을 같은 눈금에 맞추어 나타낸 것이다. (가)에는 X와 Y의 선이 모두 나타나 있다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 118\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"g05_15\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#7a3fd0\"></stop><stop offset=\"18%\" stop-color=\"#3f6be8\"></stop><stop offset=\"36%\" stop-color=\"#22b5d8\"></stop><stop offset=\"52%\" stop-color=\"#3dbb4a\"></stop><stop offset=\"68%\" stop-color=\"#f2d21f\"></stop><stop offset=\"82%\" stop-color=\"#f28a1f\"></stop><stop offset=\"100%\" stop-color=\"#e0312b\"></stop></linearGradient></defs><rect x=\"42\" y=\"6\" width=\"250\" height=\"30\" fill=\"#14161c\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M92.0 6.5V35.5\" stroke=\"#3c73e6\" stroke-width=\"2.6\"></path><path d=\"M142.0 6.5V35.5\" stroke=\"#29b6b4\" stroke-width=\"2.6\"></path><path d=\"M167.0 6.5V35.5\" stroke=\"#3aba5c\" stroke-width=\"2.6\"></path><path d=\"M217.0 6.5V35.5\" stroke=\"#f2c81f\" stroke-width=\"2.6\"></path><path d=\"M267.0 6.5V35.5\" stroke=\"#ea6224\" stroke-width=\"2.6\"></path><rect x=\"42\" y=\"48\" width=\"250\" height=\"30\" fill=\"url(#g05_15)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M92.0 48.5V77.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><path d=\"M167.0 48.5V77.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><path d=\"M267.0 48.5V77.5\" stroke=\"#14161c\" stroke-width=\"2.6\"></path><text x=\"20\" y=\"26\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"20\" y=\"68\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><path d=\"M42 84H292\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M42.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"42.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><path d=\"M67.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"67.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><path d=\"M92.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"92.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><path d=\"M117.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"117.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><path d=\"M142.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"142.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><path d=\"M167.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"167.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text><path d=\"M192.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"192.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text><path d=\"M217.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"217.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">7</text><path d=\"M242.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"242.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">8</text><path d=\"M267.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"267.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">9</text><path d=\"M292.0 84v5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"292.0\" y=\"102\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text><text x=\"20\" y=\"103\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">눈금</text></svg></div><p>(단, X와 Y의 선 중에서 위치가 같은 것은 없다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Y의 방출 스펙트럼에 나타나는 밝은 선은 2개이다.</p><p>ㄴ. (가)에서 눈금 5에 있는 밝은 선은 X가 방출한 빛에 의한 것이다.</p><p>ㄷ. Y의 흡수 스펙트럼에는 눈금 7에 검은 선이 나타난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>X의 선은 눈금 2, 5, 9에, Y의 선은 눈금 4, 7에 있다.</p><p>ㄱ. (○) (가)의 밝은 선 5개 중 X의 선이 3개(눈금 2, 5, 9)이므로 나머지 2개(눈금 4, 7)가 Y의 선이다.</p><p>ㄴ. (○) 한 종류의 원소에서 관측되는 흡수선과 방출선의 위치는 동일하다. X의 흡수선이 눈금 5에 있으므로 X의 방출선도 눈금 5에 있다.</p><p>ㄷ. (○) Y의 방출선이 눈금 4와 7에 있으므로 Y의 흡수선도 눈금 4와 7에 나타난다.</p>",
+   "why": "흡수 스펙트럼과 방출 스펙트럼은 모습이 다르므로 선의 위치도 다르다고 생각한다. 같은 원소이면 흡수선과 방출선의 위치가 같다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": true,
+   "stem": "표는 별 A~C의 대기에 있는 원소와 흡수 스펙트럼에 나타난 흡수선의 위치를 나타낸 것이다. 흡수선의 위치는 모두 같은 눈금으로 나타내었고, 각 별의 흡수 스펙트럼에는 대기에 있는 원소의 흡수선이 모두 나타난다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>별</th><th>대기에 있는 원소</th><th>흡수선의 위치(눈금)</th></tr></thead><tbody><tr><td>A</td><td>X, Y</td><td>1, 3, 6, 8, 11</td></tr><tr><td>B</td><td>Y, Z</td><td>3, 5, 8, 11, 12</td></tr><tr><td>C</td><td>X, Z</td><td>( ㉠ )</td></tr></tbody></table><p>(단, A~C의 대기에는 표에 제시된 원소만 있고, X~Z의 선 중에서 위치가 같은 것은 없다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Y의 방출 스펙트럼에는 눈금 8에 밝은 선이 나타난다.</p><p>ㄴ. ㉠에 들어갈 흡수선은 모두 4개이다.</p><p>ㄷ. Z로만 이루어진 고온의 기체를 관측하면 눈금 5와 12에 검은 선이 나타난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A와 B에 공통으로 있는 원소는 Y이고, 서로 다른 원소의 선은 위치가 겹치지 않으므로 A와 B의 흡수선에 공통으로 있는 3, 8, 11이 Y의 선이다. 따라서 X의 선은 1, 6, Z의 선은 5, 12이다.</p><p>ㄱ. (○) Y의 흡수선은 눈금 3, 8, 11에 있다. 같은 원소의 흡수선과 방출선은 위치가 같으므로 눈금 8에 밝은 선이 나타난다.</p><p>ㄴ. (○) C의 흡수선은 X의 선(눈금 1, 6)과 Z의 선(눈금 5, 12)을 합한 1, 5, 6, 12이므로 4개이다.</p><p>ㄷ. (×) 고온의 기체를 관측하면 방출 스펙트럼이 나타난다. Z의 선의 위치는 눈금 5와 12가 맞지만, 검은 선이 아니라 밝은 선이 나타난다.</p>",
+   "why": "선의 위치만 맞으면 검은 선과 밝은 선을 가리지 않고 옳다고 판단한다. 고온의 기체에서는 밝은 선(방출선)이 나타난다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": true,
+   "stem": "그림은 수소 방전관, 헬륨 방전관, 방전관 Q에서 방출되는 빛의 스펙트럼과 별 S의 흡수 스펙트럼을 같은 눈금에 맞추어 나타낸 것이다. Q에는 두 종류 이상의 원소가 들어 있고, 각 스펙트럼에는 들어 있는 원소의 선이 모두 나타나 있다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 158\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"g05_17\" x1=\"0\" x2=\"1\" y1=\"0\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#7a3fd0\"></stop><stop offset=\"18%\" stop-color=\"#3f6be8\"></stop><stop offset=\"36%\" stop-color=\"#22b5d8\"></stop><stop offset=\"52%\" stop-color=\"#3dbb4a\"></stop><stop offset=\"68%\" stop-color=\"#f2d21f\"></stop><stop offset=\"82%\" stop-color=\"#f28a1f\"></stop><stop offset=\"100%\" stop-color=\"#e0312b\"></stop></linearGradient></defs><rect x=\"84\" y=\"4\" width=\"230\" height=\"30\" fill=\"#14161c\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M99.3 4.5V33.5\" stroke=\"#644fd9\" stroke-width=\"2.4\"></path><path d=\"M117.7 4.5V33.5\" stroke=\"#4a63e4\" stroke-width=\"2.4\"></path><path d=\"M157.6 4.5V33.5\" stroke=\"#28a5dc\" stroke-width=\"2.4\"></path><path d=\"M287.9 4.5V33.5\" stroke=\"#eb6923\" stroke-width=\"2.4\"></path><text x=\"78\" y=\"23\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">수소 방전관</text><rect x=\"84\" y=\"42\" width=\"230\" height=\"30\" fill=\"#14161c\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M127.7 42.5V71.5\" stroke=\"#3d6fe7\" stroke-width=\"2.4\"></path><path d=\"M169.9 42.5V71.5\" stroke=\"#24b6cc\" stroke-width=\"2.4\"></path><path d=\"M235.8 42.5V71.5\" stroke=\"#dbcf24\" stroke-width=\"2.4\"></path><path d=\"M297.1 42.5V71.5\" stroke=\"#e75526\" stroke-width=\"2.4\"></path><text x=\"78\" y=\"61\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">헬륨 방전관</text><rect x=\"84\" y=\"80\" width=\"230\" height=\"30\" fill=\"#14161c\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M99.3 80.5V109.5\" stroke=\"#644fd9\" stroke-width=\"2.4\"></path><path d=\"M117.7 80.5V109.5\" stroke=\"#4a63e4\" stroke-width=\"2.4\"></path><path d=\"M157.6 80.5V109.5\" stroke=\"#28a5dc\" stroke-width=\"2.4\"></path><path d=\"M199.0 80.5V109.5\" stroke=\"#3aba5c\" stroke-width=\"2.4\"></path><path d=\"M260.3 80.5V109.5\" stroke=\"#f2a51f\" stroke-width=\"2.4\"></path><path d=\"M287.9 80.5V109.5\" stroke=\"#eb6923\" stroke-width=\"2.4\"></path><text x=\"78\" y=\"99\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">방전관 Q</text><rect x=\"84\" y=\"118\" width=\"230\" height=\"30\" fill=\"url(#g05_17)\" stroke=\"#1c1f26\" stroke-width=\"1\"></rect><path d=\"M99.3 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M117.7 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M127.7 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M157.6 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M169.9 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M181.4 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M235.8 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M287.9 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><path d=\"M297.1 118.5V147.5\" stroke=\"#14161c\" stroke-width=\"2.4\"></path><text x=\"78\" y=\"137\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">별 S</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Q에는 수소가 들어 있다.</p><p>ㄴ. S의 대기에는 헬륨이 있다.</p><p>ㄷ. Q에 들어 있는 원소 중에는 S의 대기에 없는 원소가 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>Q의 선은 수소의 선 4개와 다른 원소의 선 2개이고, S의 선은 수소의 선 4개, 헬륨의 선 4개와 다른 원소의 선 1개이다.</p><p>ㄱ. (○) 수소 방전관의 밝은 선 4개와 같은 위치의 밝은 선이 Q의 스펙트럼에 모두 있다.</p><p>ㄴ. (○) 헬륨 방전관의 밝은 선 4개와 같은 위치의 검은 선이 S의 스펙트럼에 모두 있다.</p><p>ㄷ. (○) Q의 밝은 선 6개 중 수소의 선 4개를 뺀 2개는 수소가 아닌 원소의 선이다. 이 위치에는 S의 검은 선이 없으므로 이 선을 나타내는 원소는 S의 대기에 없다.</p>",
+   "why": "Q와 S의 스펙트럼에 같은 위치의 선이 있으면 두 곳에 있는 원소가 모두 같다고 판단한다. 같은 위치의 선은 공통으로 있는 원소만 알려 주므로 나머지 선도 하나씩 비교해야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 별 P~R의 스펙트럼을 분석하여 각 별에 원소 A~C가 있는지를 나타낸 것이다. A~C는 나트륨, 수소, 헬륨을 순서 없이 나타낸 것이며, 우주에 존재하는 비율은 A가 B보다 크다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>원소</th><th>P</th><th>Q</th><th>R</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>○</td><td>○</td></tr><tr><td>B</td><td>○</td><td>○</td><td>○</td></tr><tr><td>C</td><td>○</td><td>×</td><td>○</td></tr></tbody></table><p>(○: 있음, ×: 없음)</p><p>• A와 B는 우주에 존재하는 원소의 대부분을 차지한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. B는 빅뱅 이후 우주가 팽창하던 초기에 생성되었다.</p><p>ㄴ. Q의 흡수 스펙트럼에는 C의 방출선과 같은 위치의 흡수선이 모두 있다.</p><p>ㄷ. 우주에 존재하는 원소의 비율은 C가 B보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>우주에 존재하는 원소의 대부분은 수소와 헬륨이고 수소의 비율이 더 크므로 A는 수소, B는 헬륨, C는 나트륨이다.</p><p>ㄱ. (○) B는 헬륨이다. 우주를 구성하는 수소와 헬륨은 빅뱅 이후 우주가 팽창하던 초기에 생성되었다.</p><p>ㄴ. (×) Q에는 C가 없으므로 C의 방출선과 같은 위치의 흡수선이 모두 있을 수 없다.</p><p>ㄷ. (×) 헬륨(B)은 약 24 %를 차지하고, 수소와 헬륨을 뺀 나머지 원소는 모두 합하여 2 %이다. 따라서 C의 비율은 B보다 작다.</p>",
+   "why": "여러 별에서 확인된 원소이면 우주에 많이 있다고 생각한다. 수소와 헬륨이 아닌 원소는 모두 합하여도 2 %뿐이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "다음은 우주의 원소 분포에 대한 수업 시간의 대화이다.",
+   "body": "<div class=\"box\"><p>교사: 우주 전역의 천체에서 방출되는 빛의 스펙트럼을 분석하면, 우주를 구성하는 원소는 ( ㉠ )가 약 74 %, ( ㉡ )이 약 24 %를 차지합니다.</p><p>학생 A: ㉠과 ㉡은 별과 은하를 이루는 재료가 되었어요.</p><p>학생 B: 멀리 있는 별은 직접 가서 물질을 가져와야만 구성 원소를 알 수 있어요.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ‘수소’는 ㉠에 들어갈 말로 적절하다.</p><p>ㄴ. 원자 1개에 들어 있는 전자의 수는 ㉠이 ㉡보다 많다.</p><p>ㄷ. 학생 A와 B의 설명은 모두 옳다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>㉠은 수소, ㉡은 헬륨이다.</p><p>ㄱ. (○) 우주에서 가장 큰 비율을 차지하는 원소는 수소이다.</p><p>ㄴ. (×) 수소 원자에는 전자가 1개, 헬륨 원자에는 전자가 2개 있다.</p><p>ㄷ. (×) A의 설명은 옳다. 별빛의 스펙트럼을 분석하면 별에 직접 가지 않아도 구성 원소를 알 수 있으므로 B의 설명은 옳지 않다.</p>",
+   "why": "비율이 큰 원소일수록 원자에 들어 있는 전자도 많다고 생각한다. 우주에 가장 많은 수소는 원자 1개에 전자가 1개뿐이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "스펙트럼에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "햇빛이 프리즘을 통과할 때 빛은 파장에 관계없이 같은 정도로 굴절된다.",
+    "흡수선은 별의 대기에 있는 원소가 특정한 파장의 에너지를 흡수하여 나타난다.",
+    "연속 스펙트럼은 검은 바탕에 여러 색의 밝은 선이 나타나는 스펙트럼이다.",
+    "원소의 종류가 달라도 방출 스펙트럼에 나타나는 밝은 선의 위치는 같다.",
+    "지구에서 관측한 태양의 스펙트럼에는 검은 선이 나타나지 않는다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 별의 표면에서 방출된 빛이 별의 대기를 통과할 때 대기에 있는 원소가 특정한 파장의 에너지만을 흡수하므로 그 위치에 흡수선이 나타난다.</p><p>① 빛은 파장에 따라 굴절되는 정도가 다르기 때문에 여러 가지 색의 띠로 나누어진다.</p><p>③ 검은 바탕에 밝은 선이 나타나는 것은 방출 스펙트럼이다.</p><p>④ 원소의 종류가 다르면 방출선의 위치가 다르다.</p><p>⑤ 태양의 스펙트럼에는 태양의 대기에 있는 원소에 의한 흡수선이 나타난다.</p>",
+   "why": "햇빛의 스펙트럼에서는 무지개색 띠만 보인다고 생각한다. 태양의 스펙트럼을 자세히 관찰하면 수많은 흡수선이 나타난다.",
+   "concept": 1,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 빅뱅과 입자 생성 순서(20분) → 스펙트럼의 원리와 3종류(30분). 2차시: 원소의 고유한 스펙트럼과 별의 구성 원소 찾기(20분) → 우주의 원소 분포(10분) → 개념 확인·수능형 문제(20분).</li>\n    <li><b>설명 순서</b> \"지구의 물질을 이루는 원소는 어디서 왔나\"로 시작 → 빅뱅 → 팽창과 온도 하강 → 입자 생성 4단계 → \"그 증거를 어떻게 아는가\"로 스펙트럼 도입 → 3종류 → 흡수선과 방출선의 위치가 같다 → 별의 구성 원소 판별 → 수소 74 %, 헬륨 24 %.</li>\n    <li><b>판서</b> ① 빅뱅 나팔 그림(4구간, 아래에 입자 이름). ② 별·별의 대기·고온의 기체·지구를 한 그림에 넣고 연속·흡수·방출 스펙트럼 띠 3개. ③ 수소의 흡수선과 방출선을 위아래로 나란히 그리고 점선으로 연결.</li>\n    <li><b>2015 개정과 달라진 점</b> 정적 우주론·정상 우주론, 허블 법칙(V=Hr)과 우주 나이 계산, 적색 편이·도플러 효과, 우주 배경 복사, 쿼크·렙톤의 종류와 전하량, 쌍생성·쌍소멸, 4대 힘, 동위 원소, 3분·38만 년의 온도 수치는 교과서에 없다. 시간 수치는 \"약 138억 년 전\"과 \"약 38만 년\" 두 개뿐이다. \"우주 팽창\"은 이전 학습 내용으로만 제시된다. 헬륨 원자핵 생성 시기(3분)는 교과서에 없으니 말하지 않는다.</li>\n    <li><b>수능 포인트</b> ① 입자 생성 순서와 온도(나중일수록 낮다). ② 헬륨 원자핵 = 양성자 2 + 중성자 2, 수소 원자핵 = 양성자. ③ 스펙트럼 종류와 관측 조건 짝짓기. ④ 같은 원소의 흡수선·방출선 위치 동일 → 별의 구성 원소 판별(선이 모두 있어야 함). ⑤ 수소 약 74 %, 헬륨 약 24 %와 그 기원(우주 초기).</li>\n    <li><b>확인 필요</b> 교과서 본문과 그림 Ⅱ-6에는 \"수소 약 74 %, 헬륨 약 24 %, 기타 2 %\"만 있고 \"질량비 3 : 1\"이라는 표현은 없다(56쪽 05번 문제에서 이 그래프를 \"질량비\"라고 부른다). 3 : 1은 [심화]로만 넣었다. 46쪽 탐구의 별 A, B 스펙트럼은 색 그림이라 선의 위치를 글로 옮기지 않았고, 수능형 03번은 눈금 숫자로 새로 만든 자료이다. 수능형 09번의 스펙트럼 선의 위치와 10번의 모형 개수(양성자 모형 14개, 중성자 모형 2개)는 문제용으로 만든 자료이다. 10번의 \"양성자와 중성자의 질량이 같다\"는 조건은 교과서에 없어 문제의 조건으로 주었다.</li>\n  </ul>"
+}

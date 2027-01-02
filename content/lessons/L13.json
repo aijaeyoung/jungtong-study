@@ -1,0 +1,529 @@
+{
+ "id": "L13",
+ "book": "통합과학1",
+ "unit": "Ⅲ. 시스템과 상호작용",
+ "chapter": "2. 역학 시스템",
+ "no": "13",
+ "title": "중력을 받는 물체의 운동",
+ "pages": "비상 통합과학1 112~117쪽",
+ "code": "[10통과1-03-03]",
+ "goals": [
+  "중력의 특징을 설명할 수 있다.",
+  "중력의 작용으로 인한 지구 표면과 지구 주위의 다양한 운동을 설명할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 중력과 역학 시스템",
+   "html": "<ul>\n    <li><b>중력</b>: 질량이 있는 모든 물체가 <span class=\"blank\">상호작용</span> 하여 서로 끌어당기는 힘.</li>\n    <li>사과가 지면으로 떨어질 때: 지구가 사과를 끌어당기는 힘만큼 동시에 사과도 지구를 끌어당긴다. 두 힘은 크기가 <span class=\"blank\">같고</span> 방향이 <span class=\"blank\">반대</span>이다.</li>\n    <li>물체가 <span class=\"blank\">지구 중심</span> 방향으로 가속하는 원인은 중력이다.</li>\n    <li>중력은 지구 표면의 물체뿐만 아니라 지구 주위의 모든 물체에 끊임없이 작용하며 물체의 다양한 운동에 영향을 준다.</li>\n    <li><b>역학 시스템</b>: 여러 가지 힘이 작용하여 일정한 운동 체계를 유지하는 시스템. 중력은 역학 시스템에서 중요한 역할을 한다.</li>\n    <li>중력은 다양한 자연 현상을 일으키고 생명체의 생명활동에도 영향을 준다.</li>\n    <li>중력이 작용하여 나타나는 현상: 번지 점프, 물이 높은 곳에서 낮은 곳으로 떨어짐, 비·눈이 내림, 야구공이 앞으로 나아가면서 떨어짐, 나무에 매달린 사과가 지면으로 떨어짐, 달이 지구를 공전함.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 560 214\" width=\"560\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_1\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#d93a3a\"></path></marker><marker id=\"arL13_1b\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#2f5fd0\"></path></marker><radialgradient id=\"gL13_1\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f6faff\"></stop><stop offset=\"0.6\" stop-color=\"#cfe0fb\"></stop><stop offset=\"1\" stop-color=\"#9bb8ee\"></stop></radialgradient><clippath id=\"cL13_1\"><circle cx=\"148\" cy=\"108\" r=\"86\"></circle></clippath><radialgradient id=\"gL13_1a\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f7a59c\"></stop><stop offset=\"0.55\" stop-color=\"#d93a3a\"></stop><stop offset=\"1\" stop-color=\"#a82222\"></stop></radialgradient></defs><circle cx=\"148\" cy=\"108\" r=\"86\" fill=\"url(#gL13_1)\"></circle><g clip-path=\"url(#cL13_1)\"><g transform=\"translate(148 108) scale(86)\" fill=\"#a9dcc2\" fill-opacity=\"0.9\"><path d=\"M-0.78,-0.35 C-0.62,-0.72 -0.2,-0.82 0.1,-0.66 C0.36,-0.55 0.3,-0.3 0.1,-0.2 C0,-0.05 0.15,0.1 0,0.2 C-0.15,0.3 -0.3,0.1 -0.4,-0.05 C-0.55,-0.1 -0.84,-0.14 -0.78,-0.35z\"></path><path d=\"M0.3,0.35 C0.45,0.25 0.7,0.3 0.72,0.5 C0.7,0.68 0.45,0.72 0.32,0.6 C0.22,0.52 0.22,0.42 0.3,0.35z\"></path><path d=\"M0.55,-0.52 C0.7,-0.58 0.92,-0.42 1,-0.2 C0.86,-0.08 0.64,-0.2 0.55,-0.3 C0.5,-0.38 0.5,-0.46 0.55,-0.52z\"></path><path d=\"M-0.62,0.5 C-0.45,0.4 -0.25,0.5 -0.2,0.7 C-0.25,0.98 -0.5,0.98 -0.62,0.8 C-0.68,0.7 -0.68,0.58 -0.62,0.5z\"></path></g></g><circle cx=\"148\" cy=\"108\" r=\"86\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"1.4\"></circle><line x1=\"148\" y1=\"108\" x2=\"445\" y2=\"108\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><path d=\"M470.0,95.0 C477.4,87.0 492.1,91.2 491.0,107.0 C490.4,120.6 480.5,129.4 472.5,127.3 Q470.0,126.1 467.5,127.3 C459.5,129.4 449.6,120.6 449.0,107.0 C447.9,91.2 462.6,87.0 470.0,95.0z\" fill=\"url(#gL13_1a)\" stroke=\"#8f1d1d\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><path d=\"M470.0,95.0 Q470.0,87.0 473.4,82.4\" fill=\"none\" stroke=\"#6b4a2a\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path><path d=\"M471.3,89.9 C476.3,80.7 485.8,81.5 488.5,84.9 C482.6,90.4 476.3,91.2 471.3,89.9z\" fill=\"#12916a\" stroke=\"#0b6b4d\" stroke-width=\"0.8\" stroke-linejoin=\"round\"></path><line x1=\"151\" y1=\"108\" x2=\"220\" y2=\"108\" stroke=\"#2f5fd0\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_1b)\"></line><line x1=\"443\" y1=\"108\" x2=\"374\" y2=\"108\" stroke=\"#d93a3a\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_1)\"></line><circle cx=\"148\" cy=\"108\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"148\" y=\"70\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지구</text><text x=\"148\" y=\"129\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#4a5162\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지구 중심</text><text x=\"470\" y=\"151\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">사과</text><text x=\"396\" y=\"66\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d93a3a\">지구가 사과를 끌어당기는 힘</text><path d=\"M200,113 L252,146\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"200\" cy=\"113\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"258\" y=\"154\" font-size=\"12.5\" font-weight=\"700\" fill=\"#2f5fd0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">사과가 지구를 끌어당기는 힘</text></svg>\n    <p class=\"cap\">지구와 사과 사이의 중력</p>\n  </div>\n  <div class=\"point\">지구가 사과를 당기는 힘과 사과가 지구를 당기는 힘은 크기가 같다. \"지구가 더 크므로 지구가 당기는 힘이 더 크다\"는 틀린 선지이다.</div>",
+   "blanks": [
+    "상호작용",
+    "같고",
+    "반대",
+    "지구 중심"
+   ]
+  },
+  {
+   "title": "2. 자유 낙하 운동과 가속도",
+   "html": "<ul>\n    <li><b>자유 낙하</b>: 공기 저항을 무시할 때 지표면 근처에서 물체를 가만히 놓으면 중력의 작용으로 떨어지는 운동.</li>\n    <li>자유 낙하 하는 물체의 속도는 1초마다 약 <span class=\"blank\">9.8 m/s</span>씩 증가한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>낙하 시간</th><th>0초</th><th>1초</th><th>2초</th><th>3초</th></tr></thead>\n    <tbody>\n      <tr><td>낙하 속도</td><td>0</td><td>9.8 m/s</td><td>19.6 m/s</td><td>29.4 m/s</td></tr>\n      <tr><td>1초 동안 속도 변화량</td><td>—</td><td>9.8 m/s</td><td>9.8 m/s</td><td>9.8 m/s</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 470 330\" width=\"470\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_n\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#2f5fd0\"></path></marker><radialgradient id=\"gL13_2\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#b9cdf8\"></stop><stop offset=\"0.55\" stop-color=\"#2f5fd0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient></defs><rect x=\"84\" y=\"10\" width=\"72\" height=\"22\" rx=\"11\" class=\"f-tint\"></rect><rect x=\"226\" y=\"10\" width=\"72\" height=\"22\" rx=\"11\" class=\"f-tint\"></rect><text x=\"120\" y=\"25.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">낙하 시간</text><text x=\"262\" y=\"25.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">낙하 속도</text><line x1=\"190\" y1=\"52\" x2=\"190\" y2=\"259\" stroke=\"#c9cfdb\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"2 4\"></line><line x1=\"142\" y1=\"52\" x2=\"174\" y2=\"52\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"206\" y1=\"52\" x2=\"226\" y2=\"52\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><circle cx=\"190\" cy=\"52\" r=\"9\" fill=\"url(#gL13_2)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><text x=\"120\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0초</text><text x=\"232\" y=\"56.5\" font-size=\"12.5\" fill=\"#1c1f26\">0</text><line x1=\"142\" y1=\"75\" x2=\"174\" y2=\"75\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"206\" y1=\"75\" x2=\"226\" y2=\"75\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"190\" y1=\"87\" x2=\"190\" y2=\"101\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL13_n)\"></line><circle cx=\"190\" cy=\"75\" r=\"9\" fill=\"url(#gL13_2)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><text x=\"120\" y=\"79.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1초</text><text x=\"232\" y=\"79.5\" font-size=\"12.5\" fill=\"#1c1f26\">9.8 m/s</text><line x1=\"142\" y1=\"144\" x2=\"174\" y2=\"144\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"206\" y1=\"144\" x2=\"226\" y2=\"144\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"190\" y1=\"156\" x2=\"190\" y2=\"184\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL13_n)\"></line><circle cx=\"190\" cy=\"144\" r=\"9\" fill=\"url(#gL13_2)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><text x=\"120\" y=\"148.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2초</text><text x=\"232\" y=\"148.5\" font-size=\"12.5\" fill=\"#1c1f26\">19.6 m/s</text><line x1=\"142\" y1=\"259\" x2=\"174\" y2=\"259\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"206\" y1=\"259\" x2=\"226\" y2=\"259\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"190\" y1=\"271\" x2=\"190\" y2=\"313\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL13_n)\"></line><circle cx=\"190\" cy=\"259\" r=\"9\" fill=\"url(#gL13_2)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><text x=\"120\" y=\"263.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3초</text><text x=\"232\" y=\"263.5\" font-size=\"12.5\" fill=\"#1c1f26\">29.4 m/s</text><path d=\"M316,53.5 h8 v20 h-8\" stroke=\"#d93a3a\" fill=\"none\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"332\" y=\"68\" font-size=\"12\" font-weight=\"700\" fill=\"#d93a3a\">+9.8 m/s</text><path d=\"M316,76.5 h8 v66 h-8\" stroke=\"#d93a3a\" fill=\"none\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"332\" y=\"114\" font-size=\"12\" font-weight=\"700\" fill=\"#d93a3a\">+9.8 m/s</text><path d=\"M316,145.5 h8 v112 h-8\" stroke=\"#d93a3a\" fill=\"none\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"332\" y=\"206\" font-size=\"12\" font-weight=\"700\" fill=\"#d93a3a\">+9.8 m/s</text></svg>\n    <p class=\"cap\">자유 낙하 운동</p>\n  </div>\n  <ul>\n    <li><b>가속도 운동</b>: 물체의 <span class=\"blank\">속력</span>이나 <span class=\"blank\">운동 방향</span>이 변하는 운동. 자유 낙하 운동은 속력이 변하는 가속도 운동이다.</li>\n    <li><b>가속도</b>: 단위 시간당 속도 변화량. 단위는 <span class=\"blank\">m/s<sup>2</sup></span>.</li>\n  </ul>\n  <div class=\"formula\">가속도 = <span class=\"frac\"><span>속도 변화량</span><span>걸린 시간</span></span></div>\n  <ul>\n    <li>계산 ① 표에서 가속도 구하기 (1초 → 2초 구간)</li>\n    <li>　속도 변화량 = 19.6 m/s − 9.8 m/s = 9.8 m/s</li>\n    <li>　걸린 시간 = 2 s − 1 s = 1 s</li>\n    <li>　가속도 = 9.8 m/s ÷ 1 s = 9.8 m/s<sup>2</sup></li>\n    <li>계산 ② 가만히 놓은 뒤 4초일 때 속도 구하기</li>\n    <li>　처음 속도 = 0 (가만히 놓았으므로)</li>\n    <li>　1초마다 9.8 m/s씩 증가하므로 4초 동안 증가한 속도 = 9.8 m/s × 4 = 39.2 m/s</li>\n    <li>　4초일 때 속도 = 0 + 39.2 m/s = 39.2 m/s</li>\n    <li>단위 읽는 법: m/s는 \"1초에 몇 m 가는가\", m/s<sup>2</sup>은 \"1초에 속도가 몇 m/s 변하는가\". (m/s) ÷ s = m/s<sup>2</sup>.</li>\n  </ul>\n  <div class=\"point\">자유 낙하에서 일정한 것은 \"1초마다 속도가 증가하는 양\"이고, 속도 자체는 계속 커진다. 같은 시간 간격으로 찍은 사진에서 물체 사이 간격은 아래로 갈수록 넓어진다.</div>\n  <div class=\"warn\">9.8 m/s는 속도, 9.8 m/s<sup>2</sup>은 가속도이다. 단위를 섞어 쓰지 않는다.</div>\n  <div class=\"deep\">[심화] 공기 저항을 무시하면 질량이 다른 물체도 자유 낙하 할 때 속도가 1초마다 약 9.8 m/s씩 똑같이 증가한다. 중학교에서 배운 내용이며 이 교과서 본문에는 다시 나오지 않는다.</div>",
+   "blanks": [
+    "9.8 m/s",
+    "속력",
+    "운동 방향",
+    "m/s2"
+   ]
+  },
+  {
+   "title": "3. 수평 방향으로 던진 물체의 운동",
+   "html": "<table>\n    <thead><tr><th>방향</th><th>작용하는 힘</th><th>운동</th><th>속도</th></tr></thead>\n    <tbody>\n      <tr><td>수평 방향</td><td>힘이 작용하지 않는다</td><td><span class=\"blank\">등속 운동</span></td><td>일정하다</td></tr>\n      <tr><td>연직 아래 방향</td><td>일정한 크기의 <span class=\"blank\">중력</span></td><td><span class=\"blank\">자유 낙하 운동</span></td><td>일정하게 증가한다</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>공기 저항을 무시할 때 수평 방향의 등속 운동과 연직 아래 방향의 자유 낙하 운동이 합쳐져 <span class=\"blank\">포물선</span>을 그리며 운동한다.</li>\n    <li>자유 낙하 하는 물체와 수평 방향으로 던진 물체는 운동하는 동안 일정한 크기의 중력이 작용하여 연직 아래 방향의 가속도가 같다.</li>\n    <li>같은 높이에서 하나는 가만히 떨어뜨리고 동시에 다른 하나는 수평 방향으로 던지면 두 물체는 <span class=\"blank\">동시에</span> 바닥에 도달한다.</li>\n    <li>같은 높이에서 수평 방향으로 던지는 속력이 빠를수록 물체는 수평 방향으로 더 멀리 나아간다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 352\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_3g\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#6b7384\"></path></marker><radialgradient id=\"gL13_3a\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#b9cdf8\"></stop><stop offset=\"0.55\" stop-color=\"#2f5fd0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient><radialgradient id=\"gL13_3b\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fbd3a8\"></stop><stop offset=\"0.55\" stop-color=\"#e0701f\"></stop><stop offset=\"1\" stop-color=\"#b9540f\"></stop></radialgradient><lineargradient id=\"gL13_3c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d5d9e2\"></stop><stop offset=\"1\" stop-color=\"#f4f5f8\"></stop></lineargradient></defs><rect x=\"14\" y=\"297.7\" width=\"572\" height=\"10\" fill=\"url(#gL13_3c)\"></rect><line x1=\"14\" y1=\"297.7\" x2=\"586\" y2=\"297.7\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></line><line x1=\"64\" y1=\"50\" x2=\"550\" y2=\"50\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"64\" y1=\"65\" x2=\"250\" y2=\"65\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"250\" y1=\"50\" x2=\"250\" y2=\"65\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"64\" y1=\"110\" x2=\"350\" y2=\"110\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"350\" y1=\"50\" x2=\"350\" y2=\"110\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"64\" y1=\"185\" x2=\"450\" y2=\"185\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"450\" y1=\"50\" x2=\"450\" y2=\"185\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"64\" y1=\"290\" x2=\"550\" y2=\"290\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><line x1=\"550\" y1=\"50\" x2=\"550\" y2=\"290\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><path d=\"M150,50 Q350,50 550,290\" stroke=\"#e0701f\" fill=\"none\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path><circle cx=\"64\" cy=\"50\" r=\"7\" fill=\"url(#gL13_3a)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><circle cx=\"150\" cy=\"50\" r=\"7\" fill=\"url(#gL13_3b)\" stroke=\"#b9540f\" stroke-width=\"1\"></circle><circle cx=\"64\" cy=\"65\" r=\"7\" fill=\"url(#gL13_3a)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><circle cx=\"250\" cy=\"65\" r=\"7\" fill=\"url(#gL13_3b)\" stroke=\"#b9540f\" stroke-width=\"1\"></circle><circle cx=\"64\" cy=\"110\" r=\"7\" fill=\"url(#gL13_3a)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><circle cx=\"350\" cy=\"110\" r=\"7\" fill=\"url(#gL13_3b)\" stroke=\"#b9540f\" stroke-width=\"1\"></circle><circle cx=\"64\" cy=\"185\" r=\"7\" fill=\"url(#gL13_3a)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><circle cx=\"450\" cy=\"185\" r=\"7\" fill=\"url(#gL13_3b)\" stroke=\"#b9540f\" stroke-width=\"1\"></circle><circle cx=\"64\" cy=\"290\" r=\"7\" fill=\"url(#gL13_3a)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><circle cx=\"550\" cy=\"290\" r=\"7\" fill=\"url(#gL13_3b)\" stroke=\"#b9540f\" stroke-width=\"1\"></circle><line x1=\"155\" y1=\"319.7\" x2=\"245\" y2=\"319.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\" marker-start=\"url(#arL13_3g)\" marker-end=\"url(#arL13_3g)\"></line><line x1=\"255\" y1=\"319.7\" x2=\"345\" y2=\"319.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\" marker-start=\"url(#arL13_3g)\" marker-end=\"url(#arL13_3g)\"></line><line x1=\"355\" y1=\"319.7\" x2=\"445\" y2=\"319.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\" marker-start=\"url(#arL13_3g)\" marker-end=\"url(#arL13_3g)\"></line><line x1=\"455\" y1=\"319.7\" x2=\"545\" y2=\"319.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\" marker-start=\"url(#arL13_3g)\" marker-end=\"url(#arL13_3g)\"></line><line x1=\"150\" y1=\"314.7\" x2=\"150\" y2=\"324.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"250\" y1=\"314.7\" x2=\"250\" y2=\"324.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"350\" y1=\"314.7\" x2=\"350\" y2=\"324.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"450\" y1=\"314.7\" x2=\"450\" y2=\"324.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"550\" y1=\"314.7\" x2=\"550\" y2=\"324.7\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"34\" y1=\"50\" x2=\"34\" y2=\"290\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"29\" y1=\"50\" x2=\"39\" y2=\"50\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"29\" y1=\"65\" x2=\"39\" y2=\"65\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"29\" y1=\"110\" x2=\"39\" y2=\"110\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"29\" y1=\"185\" x2=\"39\" y2=\"185\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><line x1=\"29\" y1=\"290\" x2=\"39\" y2=\"290\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></line><text x=\"34\" y=\"26\" font-size=\"13\" font-weight=\"700\" fill=\"#1f3f95\">A (가만히 놓음)</text><text x=\"142\" y=\"26\" font-size=\"13\" font-weight=\"700\" fill=\"#b9540f\">B (수평 방향으로 던짐)</text><text x=\"350\" y=\"341.7\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수평 방향: 간격 일정 (등속 운동)</text><text x=\"84\" y=\"232\" font-size=\"12.5\" fill=\"#1c1f26\">연직 아래 방향:</text><text x=\"84\" y=\"249\" font-size=\"12.5\" fill=\"#1c1f26\">간격 증가</text></svg>\n    <p class=\"cap\">가만히 놓은 물체와 수평으로 던진 물체</p>\n  </div>\n  <ul>\n    <li>위 그림 읽는 법: 같은 시간 간격으로 찍은 위치이다. 같은 시각에 A와 B의 높이가 같다(가로 점선). B의 가로 간격은 모두 같다(세로 점선).</li>\n    <li>계산 ③ 수평 방향 속력 구하기: 0.1초마다 수평 방향으로 20 cm씩 이동했다면</li>\n    <li>　20 cm = 0.2 m (100 cm = 1 m)</li>\n    <li>　수평 방향 속력 = 이동 거리 ÷ 걸린 시간 = 0.2 m ÷ 0.1 s = 2 m/s</li>\n    <li>계산 ④ 수평 방향으로 2 m/s로 던진 물체가 0.5초 뒤 바닥에 닿았다면</li>\n    <li>　수평 방향 이동 거리 = 속력 × 시간 = 2 m/s × 0.5 s = 1 m</li>\n    <li>　바닥에 닿는 순간 연직 아래 방향 속도 = 9.8 m/s × 0.5 = 4.9 m/s (가만히 놓은 물체와 같다)</li>\n  </ul>\n  <div class=\"point\">같은 높이에서 수평 방향으로 던지는 속력을 바꾸어도 ① 바닥에 닿는 데 걸리는 시간 ② 연직 아래 방향 속도는 변하지 않는다. 달라지는 것은 수평 방향 이동 거리뿐이다.</div>\n  <div class=\"warn\">\"수평 방향으로 던진 물체에는 던진 방향으로 힘이 계속 작용한다\"는 틀린 문장이다. 손을 떠난 뒤 작용하는 힘은 중력뿐이다(공기 저항 무시).</div>",
+   "blanks": [
+    "등속 운동",
+    "중력",
+    "자유 낙하 운동",
+    "포물선",
+    "동시에"
+   ]
+  },
+  {
+   "title": "4. 뉴턴의 사고 실험",
+   "html": "<ul>\n    <li>공기 저항을 무시할 때 지구의 높은 산꼭대기에서 물체를 수평 방향으로 던지면 중력이 작용하여 물체는 <span class=\"blank\">지구 중심</span> 방향으로 떨어진다.</li>\n    <li>더 빠른 속력으로 던지면 더 멀리 나아가지만 결국 지면에 떨어진다.</li>\n    <li>던지는 속력이 어떤 특정한 속력에 도달하면 물체는 지구 중심 방향으로 계속 떨어지지만, 지구가 <span class=\"blank\">둥글기</span> 때문에 지면에 닿지 않고 지구 주위를 <span class=\"blank\">원운동</span>하게 된다.</li>\n    <li>뉴턴은 이 사고 실험으로 지구 주위의 물체의 운동과 지구 표면의 물체의 운동을 같은 원리로 설명할 수 있음을 알아냈다. 지구 주위를 공전하는 달이 지구로 떨어지지 않는 까닭도 밝혀냈다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 560 328\" width=\"560\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_3c\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#d93a3a\"></path></marker><radialgradient id=\"gL13_4\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f6faff\"></stop><stop offset=\"0.6\" stop-color=\"#cfe0fb\"></stop><stop offset=\"1\" stop-color=\"#9bb8ee\"></stop></radialgradient><clippath id=\"cL13_4\"><circle cx=\"172\" cy=\"178\" r=\"92\"></circle></clippath><lineargradient id=\"gL13_4m\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f4f5f8\"></stop><stop offset=\"1\" stop-color=\"#b9c0cf\"></stop></lineargradient></defs><circle cx=\"172\" cy=\"178\" r=\"125\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"></circle><path d=\"M297.0,178.0 L296.5,188.9\" stroke=\"#d93a3a\" fill=\"none\" stroke-width=\"2.2\" marker-end=\"url(#arL13_3c)\"></path><path d=\"M54.5,220.8 L51.3,210.4\" stroke=\"#d93a3a\" fill=\"none\" stroke-width=\"2.2\" marker-end=\"url(#arL13_3c)\"></path><circle cx=\"172\" cy=\"178\" r=\"92\" fill=\"url(#gL13_4)\"></circle><g clip-path=\"url(#cL13_4)\"><g transform=\"translate(172 178) scale(92)\" fill=\"#a9dcc2\" fill-opacity=\"0.9\"><path d=\"M-0.78,-0.35 C-0.62,-0.72 -0.2,-0.82 0.1,-0.66 C0.36,-0.55 0.3,-0.3 0.1,-0.2 C0,-0.05 0.15,0.1 0,0.2 C-0.15,0.3 -0.3,0.1 -0.4,-0.05 C-0.55,-0.1 -0.84,-0.14 -0.78,-0.35z\"></path><path d=\"M0.3,0.35 C0.45,0.25 0.7,0.3 0.72,0.5 C0.7,0.68 0.45,0.72 0.32,0.6 C0.22,0.52 0.22,0.42 0.3,0.35z\"></path><path d=\"M0.55,-0.52 C0.7,-0.58 0.92,-0.42 1,-0.2 C0.86,-0.08 0.64,-0.2 0.55,-0.3 C0.5,-0.38 0.5,-0.46 0.55,-0.52z\"></path><path d=\"M-0.62,0.5 C-0.45,0.4 -0.25,0.5 -0.2,0.7 C-0.25,0.98 -0.5,0.98 -0.62,0.8 C-0.68,0.7 -0.68,0.58 -0.62,0.5z\"></path></g></g><circle cx=\"172\" cy=\"178\" r=\"92\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"1.4\"></circle><path d=\"M142.0,92.0 C153.6,84.2 163.0,71.0 168,61.5 Q172,56.5 176,61.5 C181.0,71.0 190.4,84.2 202.0,92.0 Q172,88.0 142.0,92.0z\" fill=\"url(#gL13_4m)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><rect x=\"166\" y=\"50\" width=\"19\" height=\"6.5\" rx=\"2\" fill=\"#4a5162\"></rect><circle cx=\"171\" cy=\"57.5\" r=\"3.6\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><path d=\"M185,53 Q230,54 226.1,103.6\" stroke=\"#12916a\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path><path d=\"M185,53 C234,53 284,112 263.5,187.6\" stroke=\"#2f5fd0\" fill=\"none\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path><circle cx=\"226.1\" cy=\"103.6\" r=\"3.6\" fill=\"#12916a\" stroke=\"#fff\" stroke-width=\"1\"></circle><circle cx=\"263.5\" cy=\"187.6\" r=\"3.6\" fill=\"#2f5fd0\" stroke=\"#fff\" stroke-width=\"1\"></circle><text x=\"172\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지구</text><text x=\"158\" y=\"46\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">대포</text><line x1=\"352\" y1=\"102\" x2=\"380\" y2=\"102\" stroke=\"#12916a\" stroke-width=\"2.6\" stroke-linecap=\"round\"></line><text x=\"390\" y=\"106.5\" font-size=\"13\" font-weight=\"700\" fill=\"#12916a\">느리게 발사</text><text x=\"390\" y=\"125\" font-size=\"12.5\" fill=\"#1c1f26\">가까운 지면에 떨어진다</text><line x1=\"352\" y1=\"168\" x2=\"380\" y2=\"168\" stroke=\"#2f5fd0\" stroke-width=\"2.6\" stroke-linecap=\"round\"></line><text x=\"390\" y=\"172.5\" font-size=\"13\" font-weight=\"700\" fill=\"#2f5fd0\">더 빠르게 발사</text><text x=\"390\" y=\"191\" font-size=\"12.5\" fill=\"#1c1f26\">더 먼 지면에 떨어진다</text><line x1=\"352\" y1=\"234\" x2=\"380\" y2=\"234\" stroke=\"#d93a3a\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"></line><text x=\"390\" y=\"238.5\" font-size=\"13\" font-weight=\"700\" fill=\"#d93a3a\">특정한 속력으로 발사</text><text x=\"390\" y=\"257\" font-size=\"12.5\" fill=\"#1c1f26\">지구 주위를 원운동한다</text></svg>\n    <p class=\"cap\">뉴턴의 사고 실험</p>\n  </div>\n  <div class=\"warn\">원운동하는 물체도 지구 중심 방향으로 계속 떨어지고 있다. \"중력이 작용하지 않아서 떨어지지 않는다\"는 틀린 문장이다.</div>",
+   "blanks": [
+    "지구 중심",
+    "둥글기",
+    "원운동"
+   ]
+  },
+  {
+   "title": "5. 원운동과 중력",
+   "html": "<ul>\n    <li>물체가 원운동을 하기 위해서는 원의 <span class=\"blank\">중심</span> 방향으로 끌어당기는 힘이 필요하다.</li>\n    <li>해머던지기: 해머와 연결된 줄을 중심 방향으로 끌어당기며 해머를 회전시킨다. 줄을 놓으면 그 순간 해머는 <span class=\"blank\">운동 방향</span>으로 날아간다.</li>\n    <li>원운동을 하는 물체는 중심 방향으로 끌어당기는 힘 때문에 운동 방향이 계속 변하여 <span class=\"blank\">가속도 운동</span>을 한다.</li>\n    <li>달과 인공위성이 지구 주위를 원운동하는 까닭: 중력이 두 물체를 지구 중심 방향으로 끌어당기기 때문이다.</li>\n    <li>인공위성은 지구로부터 멀리 떨어진 곳에서 아주 빠른 속력으로 움직이고 있지만, 중력의 작용으로 운동 방향이 매 순간 바뀌어 지구 주위를 원운동한다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L13_moon.jpg\" alt=\"\"><figcaption>달</figcaption></figure>\n    <figure><img src=\"content/photos/L13_satellite.jpg\" alt=\"\"><figcaption>인공위성</figcaption></figure>\n  </div>\n  <table>\n    <thead><tr><th>운동</th><th>중력의 방향</th><th>변하는 것</th></tr></thead>\n    <tbody>\n      <tr><td>자유 낙하 운동</td><td>지구 중심 방향</td><td>속력</td></tr>\n      <tr><td>수평 방향으로 던진 물체의 운동</td><td>지구 중심 방향</td><td>속력과 운동 방향</td></tr>\n      <tr><td>지구 주위를 공전하는 원운동</td><td>지구 중심 방향</td><td>운동 방향</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>세 운동은 모두 중력에 의한 지구 중심 방향의 <span class=\"blank\">가속도 운동</span>으로 설명할 수 있다.</li>\n    <li>태양계에 속하는 다양한 천체의 운동도 중력에 의한 상호작용으로 설명할 수 있다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 480 312\" width=\"480\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_4\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#d93a3a\"></path></marker><marker id=\"arL13_4b\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#2f5fd0\"></path></marker><marker id=\"arL13_4c\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#9aa3b5\"></path></marker><radialgradient id=\"gL13_5\" cx=\"0.36\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f6faff\"></stop><stop offset=\"0.6\" stop-color=\"#cfe0fb\"></stop><stop offset=\"1\" stop-color=\"#9bb8ee\"></stop></radialgradient><clippath id=\"cL13_5\"><circle cx=\"226\" cy=\"176\" r=\"56\"></circle></clippath></defs><circle cx=\"226\" cy=\"176\" r=\"120\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"></circle><path d=\"M175.3,284.8 L166.0,279.9\" stroke=\"#9aa3b5\" fill=\"none\" stroke-width=\"1.6\" marker-end=\"url(#arL13_4c)\"></path><circle cx=\"226\" cy=\"176\" r=\"56\" fill=\"url(#gL13_5)\"></circle><g clip-path=\"url(#cL13_5)\"><g transform=\"translate(226 176) scale(56)\" fill=\"#a9dcc2\" fill-opacity=\"0.9\"><path d=\"M-0.78,-0.35 C-0.62,-0.72 -0.2,-0.82 0.1,-0.66 C0.36,-0.55 0.3,-0.3 0.1,-0.2 C0,-0.05 0.15,0.1 0,0.2 C-0.15,0.3 -0.3,0.1 -0.4,-0.05 C-0.55,-0.1 -0.84,-0.14 -0.78,-0.35z\"></path><path d=\"M0.3,0.35 C0.45,0.25 0.7,0.3 0.72,0.5 C0.7,0.68 0.45,0.72 0.32,0.6 C0.22,0.52 0.22,0.42 0.3,0.35z\"></path><path d=\"M0.55,-0.52 C0.7,-0.58 0.92,-0.42 1,-0.2 C0.86,-0.08 0.64,-0.2 0.55,-0.3 C0.5,-0.38 0.5,-0.46 0.55,-0.52z\"></path><path d=\"M-0.62,0.5 C-0.45,0.4 -0.25,0.5 -0.2,0.7 C-0.25,0.98 -0.5,0.98 -0.62,0.8 C-0.68,0.7 -0.68,0.58 -0.62,0.5z\"></path></g></g><circle cx=\"226\" cy=\"176\" r=\"56\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"1.4\"></circle><circle cx=\"226\" cy=\"176\" r=\"2.6\" fill=\"#1c1f26\"></circle><text x=\"226\" y=\"197\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">지구</text><line x1=\"334\" y1=\"176\" x2=\"300\" y2=\"176\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL13_4)\" opacity=\"0.45\"></line><line x1=\"346\" y1=\"206\" x2=\"346\" y2=\"254\" stroke=\"#2f5fd0\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL13_4b)\" opacity=\"0.45\"></line><g transform=\"translate(346 176) rotate(90)\" opacity=\"0.5\"><path d=\"M-9,0 H9\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><rect x=\"-25\" y=\"-6\" width=\"15\" height=\"12\" rx=\"1\" fill=\"#a9c1f2\" stroke=\"#1f3f95\" stroke-width=\"1\"></rect><path d=\"M-20,-6V6M-15,-6V6\" stroke=\"#1f3f95\" stroke-width=\"0.7\"></path><rect x=\"10\" y=\"-6\" width=\"15\" height=\"12\" rx=\"1\" fill=\"#a9c1f2\" stroke=\"#1f3f95\" stroke-width=\"1\"></rect><path d=\"M15,-6V6M20,-6V6\" stroke=\"#1f3f95\" stroke-width=\"0.7\"></path><rect x=\"-7\" y=\"-8\" width=\"14\" height=\"16\" rx=\"2.5\" fill=\"#e3e6ec\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M-4,-8 Q0,-15 4,-8z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path></g><line x1=\"226\" y1=\"69\" x2=\"226\" y2=\"111\" stroke=\"#d93a3a\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_4)\"></line><line x1=\"256\" y1=\"56\" x2=\"318\" y2=\"56\" stroke=\"#2f5fd0\" stroke-width=\"2.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_4b)\"></line><path d=\"M228,78 h9 v-9\" stroke=\"#6b7384\" fill=\"none\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><g transform=\"translate(226 56) rotate(0)\" opacity=\"1\"><path d=\"M-9,0 H9\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><rect x=\"-25\" y=\"-6\" width=\"15\" height=\"12\" rx=\"1\" fill=\"#a9c1f2\" stroke=\"#1f3f95\" stroke-width=\"1\"></rect><path d=\"M-20,-6V6M-15,-6V6\" stroke=\"#1f3f95\" stroke-width=\"0.7\"></path><rect x=\"10\" y=\"-6\" width=\"15\" height=\"12\" rx=\"1\" fill=\"#a9c1f2\" stroke=\"#1f3f95\" stroke-width=\"1\"></rect><path d=\"M15,-6V6M20,-6V6\" stroke=\"#1f3f95\" stroke-width=\"0.7\"></path><rect x=\"-7\" y=\"-8\" width=\"14\" height=\"16\" rx=\"2.5\" fill=\"#e3e6ec\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M-4,-8 Q0,-15 4,-8z\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path></g><text x=\"194\" y=\"42\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">인공위성</text><text x=\"330\" y=\"60.5\" font-size=\"13\" font-weight=\"700\" fill=\"#2f5fd0\">운동 방향</text><text x=\"238\" y=\"100\" font-size=\"13\" font-weight=\"700\" fill=\"#d93a3a\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">중력 방향</text><path d=\"M303.1,267.9 L329.1,281.9\" stroke=\"#9aa3b5\" stroke-width=\"0.9\" stroke-linecap=\"round\"></path><circle cx=\"303.1\" cy=\"267.9\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"334.135\" y=\"286.925\" font-size=\"12\" fill=\"#4a5162\">원 궤도</text></svg>\n    <p class=\"cap\">인공위성의 원운동</p>\n  </div>\n  <div class=\"point\">인공위성에서 중력 방향(지구 중심 방향)과 운동 방향은 서로 다르다. 가속도 운동인지 묻는 선지는 \"속력 또는 운동 방향 중 하나라도 변하는가\"로 판단한다.</div>",
+   "blanks": [
+    "중심",
+    "운동 방향",
+    "가속도 운동",
+    "가속도 운동"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "중력은 질량이 있는 모든 물체가 상호작용하여 서로 끌어당기는 힘이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "지구가 사과를 끌어당기는 힘은 사과가 지구를 끌어당기는 힘보다 크다.",
+   "answer": "×",
+   "explain": "두 힘은 크기가 같고 방향이 반대이다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "공기 저항을 무시할 때 자유 낙하 하는 물체의 속도는 일정하다.",
+   "answer": "×",
+   "explain": "속도가 1초마다 약 9.8 m/s씩 증가하는 가속도 운동을 한다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "수평 방향으로 던진 물체는 수평 방향으로 등속 운동을 한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "공기 저항을 무시할 때 같은 높이에서 가만히 놓은 물체와 동시에 수평 방향으로 던진 물체는 동시에 바닥에 도달한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "원운동을 하는 물체는 운동 방향이 변하지 않는다.",
+   "answer": "×",
+   "explain": "원운동을 하는 물체는 운동 방향이 계속 변한다.",
+   "accept": [],
+   "concept": 4
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "단위 시간당 속도 변화량을 (　　　)(이)라고 하며, 단위는 m/s<sup>2</sup>을 사용한다.",
+   "answer": "가속도",
+   "explain": "",
+   "accept": [
+    [
+     "가속도"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "공기 저항을 무시할 때 지표면 근처에서 자유 낙하 하는 물체의 속도는 1초마다 약 (　　　) m/s씩 증가한다.",
+   "answer": "9.8",
+   "explain": "",
+   "accept": [
+    [
+     "9.8"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "공기 저항을 무시할 때 수평 방향으로 던진 물체는 (　　　)을/를 그리며 운동한다.",
+   "answer": "포물선",
+   "explain": "",
+   "accept": [
+    [
+     "포물선"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "공기 저항을 무시할 때 가만히 놓은 물체가 2초 동안 자유 낙하 했을 때의 속도는 약 (　　　) m/s이다.",
+   "answer": "19.6 (9.8 m/s × 2 = 19.6 m/s)",
+   "explain": "",
+   "accept": [
+    [
+     "19.6",
+     "19.6 (9.8 m/s × 2 = 19.6 m/s)",
+     "9.8 m/s × 2 = 19.6 m/s"
+    ]
+   ],
+   "concept": 1
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 지표면 근처에서 가만히 놓은 물체가 자유 낙하 할 때 낙하 시간에 따른 속도를 나타낸 것이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>낙하 시간(초)</th><th>0</th><th>1</th><th>2</th><th>3</th></tr></thead>\n      <tbody>\n        <tr><td>속도(m/s)</td><td>0</td><td>9.8</td><td>19.6</td><td>㉠</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 39.2이다.</p><p>ㄴ. 물체의 가속도의 크기는 9.8 m/s<sup>2</sup>이다.</p><p>ㄷ. 낙하 시간이 5초일 때 물체의 속도는 98 m/s이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>속도는 1초마다 9.8 m/s씩 증가한다.</p>\n    <p>ㄱ. (×) ㉠ = 19.6 m/s + 9.8 m/s = 29.4 m/s이다. 39.2 m/s는 4초일 때의 속도이다.</p><p>ㄴ. (○) 가속도 = 속도 변화량 ÷ 걸린 시간 = 9.8 m/s ÷ 1 s = 9.8 m/s<sup>2</sup>이다.</p><p>ㄷ. (×) 5초일 때 속도 = 9.8 m/s × 5 = 49 m/s이다.</p>",
+   "why": "속도가 매초 2배씩 된다고 생각해 0초 → 1초 → 2초의 9.8, 19.6을 보고 다음을 39.2로 쓴다. 매초 같은 양(9.8 m/s)을 더한다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 같은 높이에서 물체 A는 가만히 놓고 동시에 물체 B는 수평 방향으로 던진 뒤, 0.1초 간격으로 각 구간에서 이동한 거리를 측정한 것이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구간</th><th>0~0.1초</th><th>0.1~0.2초</th><th>0.2~0.3초</th><th>0.3~0.4초</th></tr></thead>\n      <tbody>\n        <tr><td>A의 연직 아래 방향 구간 거리(cm)</td><td>4.9</td><td>14.7</td><td>24.5</td><td>34.3</td></tr>\n        <tr><td>B의 연직 아래 방향 구간 거리(cm)</td><td>4.9</td><td>14.7</td><td>24.5</td><td>34.3</td></tr>\n        <tr><td>B의 수평 방향 구간 거리(cm)</td><td>20</td><td>20</td><td>20</td><td>20</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. B의 수평 방향 속력은 2 m/s로 일정하다.</p><p>ㄴ. 0.4초일 때 A와 B의 높이는 같다.</p><p>ㄷ. B에는 운동하는 동안 수평 방향으로 힘이 계속 작용한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 수평 방향으로 0.1초마다 20 cm = 0.2 m씩 이동한다. 속력 = 0.2 m ÷ 0.1 s = 2 m/s이고, 모든 구간에서 같다.</p><p>ㄴ. (○) A와 B의 연직 아래 방향 구간 거리가 모든 구간에서 같다. 같은 높이에서 동시에 출발했으므로 0.4초일 때 두 물체가 내려온 거리는 4.9 + 14.7 + 24.5 + 34.3 = 78.4 cm로 같다.</p><p>ㄷ. (×) 수평 방향으로는 힘이 작용하지 않아 등속 운동을 한다.</p>",
+   "why": "물체가 수평 방향으로 계속 움직이므로 그 방향으로 힘이 계속 작용한다고 생각한다. 수평 방향 구간 거리가 일정하다는 것이 힘이 작용하지 않는다는 근거이다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "다음은 같은 높이에서 동시에 운동을 시작한 물체 A~C에 대한 자료이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>운동을 시작한 방법</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>가만히 놓았다.</td></tr>\n        <tr><td>B</td><td>수평 방향으로 2 m/s의 속력으로 던졌다.</td></tr>\n        <tr><td>C</td><td>수평 방향으로 4 m/s의 속력으로 던졌다.</td></tr>\n      </tbody>\n    </table>\n    <p>A는 운동을 시작한 뒤 0.5초일 때 바닥에 닿았다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 바닥에 닿는 데 걸리는 시간은 C가 B보다 짧다.</p><p>ㄴ. 바닥에 닿을 때까지 수평 방향으로 이동한 거리는 C가 B의 2배이다.</p><p>ㄷ. 바닥에 닿는 순간 연직 아래 방향의 속도는 A, B, C가 모두 4.9 m/s이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 연직 아래 방향으로는 A, B, C 모두 자유 낙하 운동을 한다. 같은 높이에서 동시에 출발했으므로 B와 C도 0.5초일 때 바닥에 닿는다.</p><p>ㄴ. (○) B의 수평 방향 이동 거리 = 2 m/s × 0.5 s = 1 m, C의 수평 방향 이동 거리 = 4 m/s × 0.5 s = 2 m이다. 2 m ÷ 1 m = 2배이다.</p><p>ㄷ. (○) 연직 아래 방향 속도는 1초마다 9.8 m/s씩 증가한다. 0.5초일 때 9.8 m/s × 0.5 = 4.9 m/s이며, 세 물체가 모두 같다.</p>",
+   "why": "빠르게 던진 물체가 더 빨리(또는 더 늦게) 바닥에 닿는다고 생각한다. 수평 방향 속력은 연직 아래 방향 운동에 영향을 주지 않는다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "그림은 지구의 높은 산꼭대기에서 대포알 A~C를 수평 방향으로 서로 다른 속력으로 발사했을 때의 운동 경로를 나타낸 것이다. A와 B는 지면에 떨어졌고, C는 지구 주위를 원운동한다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 236\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_qc\" viewbox=\"0 0 10 10\" refx=\"7\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"134\" cy=\"118\" r=\"103\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\"></circle><path d=\"M237.0,118.0 L236.6,127.0\" stroke=\"#1c1f26\" fill=\"none\" stroke-width=\"1.8\" marker-end=\"url(#arL13_qc)\"></path><circle cx=\"134\" cy=\"118\" r=\"64\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><path d=\"M113.2,58.5 C121.2,49.0 125.0,33.0 130,23.5 Q134,18.5 138,23.5 C143.0,33.0 146.8,49.0 154.8,58.5 Q134,54.5 113.2,58.5z\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><rect x=\"128\" y=\"12\" width=\"19\" height=\"6.5\" rx=\"2\" fill=\"#6b7384\"></rect><path d=\"M147,15 Q180,16 171.6,66.2\" stroke=\"#1c1f26\" fill=\"none\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><path d=\"M147,15 C186,15 220,68 197.6,124.7\" stroke=\"#1c1f26\" fill=\"none\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><circle cx=\"171.6\" cy=\"66.2\" r=\"3\" fill=\"#1c1f26\"></circle><circle cx=\"197.6\" cy=\"124.7\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"134\" y=\"122\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">지구</text><text x=\"163.013\" y=\"47.1613\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"184.331\" y=\"60.5862\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"249\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg>\n  </div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A, B, C에는 모두 지구 중심 방향으로 중력이 작용한다.</p><p>ㄴ. 발사한 속력은 A가 B보다 빠르다.</p><p>ㄷ. C는 가속도 운동을 하지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 중력은 지구 표면의 물체뿐만 아니라 지구 주위의 모든 물체에 지구 중심 방향으로 작용한다.</p><p>ㄴ. (×) 같은 높이에서 수평 방향으로 던지는 속력이 빠를수록 더 멀리 나아간다. 더 멀리 간 B가 A보다 빠르게 발사되었다.</p><p>ㄷ. (×) 원운동을 하는 물체는 운동 방향이 계속 변하므로 가속도 운동을 한다.</p>",
+   "why": "지면에 떨어지지 않는 C에는 중력이 작용하지 않는다고 생각하거나, 가속도 운동을 속력이 변하는 운동으로만 기억한다.",
+   "concept": 4
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 중력과 물체의 운동에 대한 학생 A~E의 설명이다.",
+   "body": "<div class=\"box\">\n    <p>A: 사과가 지면으로 떨어질 때 지구는 사과를 끌어당기지만 사과는 지구를 끌어당기지 않아.</p>\n    <p>B: 지구가 사과를 끌어당기는 힘은 사과가 지구를 끌어당기는 힘보다 커.</p>\n    <p>C: 해머던지기에서 줄을 놓으면 해머는 그 순간 원의 중심 방향으로 날아가.</p>\n    <p>D: 지구 주위를 원운동하는 인공위성에 작용하는 중력의 방향은 인공위성의 운동 방향과 같아.</p>\n    <p>E: 달이 지구 주위를 원운동하는 것은 중력이 달을 지구 중심 방향으로 끌어당기기 때문이야.</p>\n  </div><p class=\"ask\">설명한 내용이 옳은 학생은?</p>",
+   "choices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": 5,
+   "solution": "<p>A. (×) 중력은 질량이 있는 모든 물체가 서로 끌어당기는 힘이다. 사과도 지구를 끌어당긴다.</p><p>B. (×) 두 힘은 크기가 같고 방향이 반대이다.</p><p>C. (×) 줄을 놓으면 그 순간 해머는 운동 방향으로 날아간다.</p><p>D. (×) 중력은 지구 중심 방향으로 작용하고, 인공위성의 운동 방향은 이와 다르다.</p><p>E. (○) 달과 인공위성이 지구 주위를 원운동하는 까닭은 중력이 두 물체를 지구 중심 방향으로 끌어당기기 때문이다.</p>",
+   "why": "힘의 방향과 운동 방향이 항상 같다고 생각한다. 원운동에서는 힘은 중심 방향, 운동은 다른 방향이다.",
+   "concept": 4
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 중력을 받아 운동하는 물체 A~C의 속력과 운동 방향이 변하는지를 나타낸 것이다. A~C는 지표면 근처에서 가만히 놓은 공, 수평 방향으로 던진 공, 지구 주위를 원운동하는 인공위성을 순서 없이 나타낸 것이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>속력</th><th>운동 방향</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>변한다</td><td>변하지 않는다</td></tr>\n        <tr><td>B</td><td>변한다</td><td>변한다</td></tr>\n        <tr><td>C</td><td>변하지 않는다</td><td>변한다</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 가만히 놓은 공이다.</p><p>ㄴ. B는 수평 방향으로 속도가 일정하게 증가한다.</p><p>ㄷ. A~C는 모두 지구 중심 방향으로 중력을 받아 가속도 운동을 한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>속력만 변하는 A는 가만히 놓은 공(자유 낙하 운동), 속력과 운동 방향이 모두 변하는 B는 수평 방향으로 던진 공, 운동 방향만 변하는 C는 인공위성이다.</p>\n    <p>ㄱ. (○) 가만히 놓은 공은 연직 아래 방향으로만 운동하므로 운동 방향은 변하지 않고 속력만 변한다.</p><p>ㄴ. (×) 수평 방향으로 던진 공은 수평 방향으로 힘이 작용하지 않아 등속 운동을 한다. 속도가 일정하게 증가하는 것은 연직 아래 방향이다.</p><p>ㄷ. (○) 세 운동은 모두 중력에 의한 지구 중심 방향의 가속도 운동이다. 속력이나 운동 방향 중 하나라도 변하면 가속도 운동이다.</p>",
+   "why": "속력이 변하지 않는 C는 가속도 운동이 아니라고 생각한다. 운동 방향만 변해도 가속도 운동이다.",
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림은 지표면 근처에서 가만히 놓은 공이 자유 낙하 하면서 지점 P, Q, R를 지나는 순간의 속도를 나타낸 것이다. 공이 P에서 Q까지, Q에서 R까지 가는 데 걸린 시간은 각각 1초이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\">\n    <svg viewbox=\"0 0 230 284\" width=\"230\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"84\" y1=\"16\" x2=\"84\" y2=\"278\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"></line><circle cx=\"84\" cy=\"16\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><circle cx=\"84\" cy=\"26\" r=\"4.5\" class=\"f-ac\"></circle><circle cx=\"84\" cy=\"106\" r=\"4.5\" class=\"f-ac\"></circle><circle cx=\"84\" cy=\"266\" r=\"4.5\" class=\"f-ac\"></circle><text x=\"72\" y=\"18\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">놓은 곳</text><text x=\"72\" y=\"37\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"72\" y=\"110.5\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"72\" y=\"270.5\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">R</text><text x=\"96\" y=\"33\" font-size=\"12\" fill=\"#1c1f26\">4.9 m/s</text><text x=\"96\" y=\"270.5\" font-size=\"12\" fill=\"#1c1f26\">24.5 m/s</text><path d=\"M164,26 h7 v80 h-7\" stroke=\"#1c1f26\" fill=\"none\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M164,106 h7 v160 h-7\" stroke=\"#1c1f26\" fill=\"none\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"178\" y=\"70.5\" font-size=\"12\" fill=\"#1c1f26\">1초</text><text x=\"178\" y=\"190.5\" font-size=\"12\" fill=\"#1c1f26\">1초</text></svg>\n  </div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 공을 놓은 뒤 P에 도달하는 데 걸린 시간은 0.5초이다.</p><p>ㄴ. Q를 지나는 순간 공의 속도는 14.7 m/s이다.</p><p>ㄷ. P에서 R까지 운동하는 동안 공의 가속도의 크기는 9.8 m/s<sup>2</sup>이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 가만히 놓은 공의 속도는 1초마다 9.8 m/s씩 증가한다. 4.9 m/s ÷ 9.8 m/s<sup>2</sup> = 0.5 s이다.</p><p>ㄴ. (○) P에서 Q까지 1초가 걸리므로 Q에서의 속도 = 4.9 m/s + 9.8 m/s = 14.7 m/s이다. Q에서 R까지 1초 뒤의 속도 14.7 m/s + 9.8 m/s = 24.5 m/s와도 맞는다.</p><p>ㄷ. (○) 속도 변화량 = 24.5 m/s − 4.9 m/s = 19.6 m/s, 걸린 시간 = 2 s이므로 가속도 = 19.6 m/s ÷ 2 s = 9.8 m/s<sup>2</sup>이다.</p>",
+   "why": "P에서의 속도가 0이 아닌데도 P를 출발점으로 생각한다. 공은 P보다 0.5초 먼저 놓은 곳에서 출발했다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "그림 (가)는 해머던지기에서 해머가 점 O를 중심으로 화살표 방향으로 원운동하는 모습을 위에서 본 것이고, (나)는 인공위성이 지구 주위를 원운동하는 모습을 나타낸 것이다. a~c는 해머가 지점 P를 지나는 순간 P에서의 세 방향이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\">\n    <svg viewbox=\"0 0 270 168\" width=\"270\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL13_q8\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0.8 L10,5 L0,9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n      <circle cx=\"70\" cy=\"96\" r=\"42\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></circle>\n      <line x1=\"70\" y1=\"96\" x2=\"70\" y2=\"54\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></line>\n      <path d=\"M31.5,113 A42,42 0 0 1 28.4,90\" stroke=\"#1c1f26\" fill=\"none\" stroke-width=\"1.6\" stroke-linecap=\"round\" marker-end=\"url(#arL13_q8)\"></path>\n      <circle cx=\"70\" cy=\"96\" r=\"2.4\" fill=\"#1c1f26\"></circle>\n      <line x1=\"77\" y1=\"54\" x2=\"106\" y2=\"54\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_q8)\"></line>\n      <line x1=\"70\" y1=\"47\" x2=\"70\" y2=\"20\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_q8)\"></line>\n      <line x1=\"70\" y1=\"61\" x2=\"70\" y2=\"84\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\" marker-end=\"url(#arL13_q8)\"></line>\n      <circle cx=\"70\" cy=\"54\" r=\"5.5\" fill=\"#6b7384\"></circle>\n      <text x=\"58\" y=\"50\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">P</text>\n      <text x=\"112\" y=\"58\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1c1f26\">a</text>\n      <text x=\"78\" y=\"26\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1c1f26\">b</text>\n      <text x=\"78\" y=\"82\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1c1f26\">c</text>\n      <text x=\"70\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">O</text>\n      <text x=\"70\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text>\n      <circle cx=\"208\" cy=\"96\" r=\"44\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></circle>\n      <circle cx=\"208\" cy=\"96\" r=\"18\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n      <text x=\"208\" y=\"100\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">지구</text>\n      <rect x=\"202\" y=\"47\" width=\"12\" height=\"10\" rx=\"1.5\" fill=\"#6b7384\"></rect>\n      <text x=\"208\" y=\"38\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">인공위성</text>\n      <text x=\"208\" y=\"162\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text>\n    </svg>\n  </div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. P에서 줄이 해머를 끌어당기는 방향은 b이다.</p><p>ㄴ. 해머가 P를 지나는 순간 줄을 놓으면 해머는 a 방향으로 날아간다.</p><p>ㄷ. (나)에서 인공위성은 중력의 작용으로 운동 방향이 계속 변하는 가속도 운동을 한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 줄은 해머를 원의 중심 방향으로 끌어당긴다. P에서 중심 O를 향하는 방향은 c이다.</p><p>ㄴ. (○) 줄을 놓으면 그 순간 해머는 운동 방향으로 날아간다. 해머는 화살표 방향으로 회전하므로 P에서의 운동 방향은 a이다.</p><p>ㄷ. (○) 인공위성은 지구 중심 방향으로 끌어당기는 중력의 작용으로 운동 방향이 매 순간 바뀌어 원운동한다. 운동 방향이 변하므로 가속도 운동이다.</p>",
+   "why": "줄을 놓으면 해머가 원의 바깥쪽(b)으로 날아간다고 생각한다. 줄을 놓는 순간의 운동 방향(a)으로 날아간다.",
+   "concept": 4
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 지표면 근처의 같은 지점에서 공 A를 가만히 놓고 1초 뒤에 공 B를 가만히 놓았을 때, A를 놓은 순간부터 잰 시간에 따른 A와 B의 속도를 나타낸 것이다. 공기 저항은 무시하고, A와 B는 3초까지 바닥에 닿지 않는다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시간(초)</th><th>1</th><th>2</th><th>3</th></tr></thead>\n      <tbody>\n        <tr><td>A의 속도(m/s)</td><td>9.8</td><td>19.6</td><td>29.4</td></tr>\n        <tr><td>B의 속도(m/s)</td><td>0</td><td>9.8</td><td>㉠</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 29.4이다.</p><p>ㄴ. A와 B의 속도 차는 2초일 때와 3초일 때가 같다.</p><p>ㄷ. 2초부터 3초까지 A와 B 사이의 거리는 일정하다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>B는 A보다 1초 늦게 놓았으므로 B의 낙하 시간은 표의 시간보다 1초 짧다.</p>\n    <p>ㄱ. (×) 3초일 때 B의 낙하 시간은 2초이다. ㉠ = 9.8 m/s × 2 = 19.6 m/s이다.</p><p>ㄴ. (○) 2초일 때 19.6 m/s − 9.8 m/s = 9.8 m/s, 3초일 때 29.4 m/s − 19.6 m/s = 9.8 m/s로 같다.</p><p>ㄷ. (×) 2초부터 3초까지 A는 B보다 항상 9.8 m/s만큼 빠르다. 같은 시간 동안 A가 B보다 더 많이 내려가므로 A와 B 사이의 거리는 점점 커진다.</p>",
+   "why": "두 공의 속도가 똑같이 증가하므로 두 공 사이의 거리도 그대로라고 생각한다. 속도 차가 0이 아니면 거리는 계속 벌어진다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 물체 P와 Q를 서로 다른 높이에서 각각 수평 방향으로 던졌을 때, 던진 속력, 바닥에 닿을 때까지 걸린 시간, 바닥에 닿을 때까지 수평 방향으로 이동한 거리를 나타낸 것이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>물체</th><th>던진 속력(m/s)</th><th>걸린 시간(초)</th><th>수평 방향 이동 거리(m)</th></tr></thead>\n      <tbody>\n        <tr><td>P</td><td>3</td><td>0.4</td><td>㉠</td></tr>\n        <tr><td>Q</td><td>㉡</td><td>0.6</td><td>1.2</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 1.2이다.</p><p>ㄴ. ㉡은 3보다 크다.</p><p>ㄷ. 바닥에 닿는 순간 연직 아래 방향의 속도는 Q가 P의 2배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>수평 방향으로는 등속 운동을 하므로 수평 방향 이동 거리 = 던진 속력 × 걸린 시간이다.</p>\n    <p>ㄱ. (○) ㉠ = 3 m/s × 0.4 s = 1.2 m이다.</p><p>ㄴ. (×) ㉡ = 1.2 m ÷ 0.6 s = 2 m/s이다. 3보다 작다.</p><p>ㄷ. (×) 연직 아래 방향의 속도는 1초마다 9.8 m/s씩 증가한다. P는 9.8 m/s × 0.4 = 3.92 m/s, Q는 9.8 m/s × 0.6 = 5.88 m/s이다. 5.88 m/s ÷ 3.92 m/s = 1.5배이다.</p>",
+   "why": "수평 방향으로 같은 거리를 갔으므로 던진 속력도 같다고 생각하거나, 연직 아래 방향의 속도를 던진 속력으로 비교한다. 연직 아래 방향의 속도는 걸린 시간으로만 정해진다.",
+   "concept": 2
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "다음은 중력에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>중력은 질량이 있는 모든 물체가 상호작용하여 서로 ( ㉠ ) 힘이다. 중력은 지구 표면에 있는 물체뿐만 아니라 지구 주위에 있는 물체에도 끊임없이 작용하며, 중력에 의해 ㉡ <u>다양한 자연 현상</u>이 나타난다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ‘밀어내는’은 ㉠에 들어갈 말로 적절하다.</p><p>ㄴ. 비가 내리는 것은 ㉡에 해당한다.</p><p>ㄷ. 사과가 지면으로 떨어지는 동안, 지구가 사과에 작용하는 중력과 사과가 지구에 작용하는 중력은 크기가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 중력은 서로 끌어당기는 힘이므로 ㉠에 들어갈 말은 ‘끌어당기는’이다.</p><p>ㄴ. (○) 비나 눈이 내리는 것, 물이 높은 곳에서 낮은 곳으로 떨어지는 것은 모두 중력이 작용하여 나타나는 현상이다.</p><p>ㄷ. (○) 지구와 사과가 서로 끌어당기는 두 힘은 크기가 같고 방향이 반대이다.</p>",
+   "why": "질량이 큰 지구가 사과를 더 큰 힘으로 끌어당긴다고 생각한다. 서로 끌어당기는 두 힘의 크기는 같다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 지구 표면 근처의 서로 다른 세 지점 A, B, C에 있는 물체를 나타낸 것이다. A와 C는 지구 중심을 지나는 한 직선 위에 있다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 214\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"145\" cy=\"107\" r=\"62\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><path d=\"M145 20V194\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"145\" cy=\"107\" r=\"3\" fill=\"#1c1f26\"></circle><text x=\"152\" y=\"112\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">지구 중심</text><text x=\"112\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">지구</text><circle cx=\"145\" cy=\"32\" r=\"6\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"220\" cy=\"107\" r=\"6\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"145\" cy=\"182\" r=\"6\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"160\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"236\" y=\"112\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"160\" y=\"190\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 물체에 작용하는 중력의 방향은 A와 C에서 서로 반대이다.</p><p>ㄴ. B에서 물체를 가만히 놓으면 물체는 지구 중심 방향으로 떨어진다.</p><p>ㄷ. 지구에서 멀리 떨어진 달에는 지구의 중력이 작용하지 않는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 중력은 지구 중심 방향으로 작용한다. A와 C는 지구 중심을 사이에 두고 마주 보는 위치이므로 중력의 방향이 서로 반대이다.</p><p>ㄴ. (○) 물체가 지구 중심 방향으로 가속하는 원인은 중력이다. B에서도 물체는 지구 중심 방향으로 떨어진다.</p><p>ㄷ. (×) 중력은 지구 주위의 모든 물체에 작용한다. 달이 지구를 공전하는 것도 지구의 중력이 작용하기 때문이다.</p>",
+   "why": "중력이 어디에서나 그림의 아래쪽으로 작용한다고 생각한다. 중력은 각 지점에서 지구 중심을 향한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 지구의 지표면 근처에서 가만히 놓은 물체 A와 가상의 천체 X의 표면 근처에서 가만히 놓은 물체 B의 속도를 시간에 따라 나타낸 것이다. 공기 저항은 무시하고, A와 B는 5초까지 바닥에 닿지 않으며 속도는 그래프와 같이 일정하게 증가한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 176\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x13_13\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M46 20V152H282\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x13_13)\" marker-end=\"url(#x13_13)\"></path><path d=\"M232 152V34.4H46M232 93.2H46\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M108 152v-4M170 152v-4\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M46 152L232 34.4\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M46 152L232 93.2\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 3\"></path><text x=\"240\" y=\"39\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"240\" y=\"98\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"40\" y=\"38.400000000000006\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">29.4</text><text x=\"40\" y=\"97.2\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">14.7</text><text x=\"108\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><text x=\"170\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"232\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><text x=\"40\" y=\"166\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">속도(m/s)</text><text x=\"298\" y=\"168\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(초)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A와 B의 속도 차는 시간이 지나도 일정하다.</p><p>ㄴ. 가속도의 크기는 A가 B의 2배이다.</p><p>ㄷ. B의 속도가 19.6 m/s가 되는 때는 2초이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) A의 속도는 1초마다 9.8 m/s씩, B의 속도는 1초마다 4.9 m/s씩 증가한다. 속도 차는 1초일 때 4.9 m/s, 2초일 때 9.8 m/s, 3초일 때 14.7 m/s로 점점 커진다.</p><p>ㄴ. (○) A의 가속도는 29.4 m/s ÷ 3 s = 9.8 m/s<sup>2</sup>, B의 가속도는 14.7 m/s ÷ 3 s = 4.9 m/s<sup>2</sup>이다. 9.8 ÷ 4.9 = 2배이다.</p><p>ㄷ. (×) B의 속도는 1초마다 4.9 m/s씩 증가하므로 19.6 ÷ 4.9 = 4초일 때 19.6 m/s가 된다. 2초일 때 19.6 m/s인 것은 A이다.</p>",
+   "why": "어디에서나 속도가 1초마다 9.8 m/s씩 증가한다고 생각한다. 가속도는 자료에서 속도 변화량을 걸린 시간으로 나누어 구한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 지표면 근처의 P에서 가만히 놓은 공이 자유 낙하 할 때, 공을 놓은 순간부터 0.1초 간격으로 공의 위치 P, Q, R, S를 나타낸 것이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 280 190\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M110 24V168\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"110\" cy=\"24\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"90\" y=\"29\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"130\" y=\"29\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">0초 (놓은 순간)</text><circle cx=\"110\" cy=\"40\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"90\" y=\"45\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"130\" y=\"45\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">0.1초</text><circle cx=\"110\" cy=\"88\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"90\" y=\"93\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">R</text><text x=\"130\" y=\"93\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">0.2초</text><circle cx=\"110\" cy=\"168\" r=\"6.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"90\" y=\"173\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">S</text><text x=\"130\" y=\"173\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">0.3초</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Q에서 R까지와 R에서 S까지 공의 속도 변화량은 같다.</p><p>ㄴ. 공 사이의 간격이 점점 넓어지는 것은 공에 작용하는 중력의 크기가 점점 커지기 때문이다.</p><p>ㄷ. 공의 속도는 S에서가 Q에서의 9배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 속도는 1초마다 9.8 m/s씩 일정하게 증가한다. 걸린 시간이 0.1초로 같으므로 속도 변화량은 9.8 m/s × 0.1 = 0.98 m/s로 같다.</p><p>ㄴ. (×) 지표면 근처에서 공에는 일정한 크기의 중력이 작용한다. 간격이 넓어지는 것은 공의 속력이 점점 빨라지기 때문이다.</p><p>ㄷ. (×) Q에서의 속도는 9.8 m/s × 0.1 = 0.98 m/s, S에서의 속도는 9.8 m/s × 0.3 = 2.94 m/s이다. 2.94 ÷ 0.98 = 3배이다.</p>",
+   "why": "떨어진 거리의 비를 속도의 비로 생각한다. 가만히 놓은 물체의 속도는 걸린 시간에 비례하여 증가한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": true,
+   "stem": "그림은 지표면 근처의 같은 지점 O에서 동시에 수평 방향으로 던진 물체 A와 B의 위치를 던진 순간부터 0.1초 간격으로 나타낸 것이다. 세로 점선 사이의 간격은 15 cm로 일정하다. 공기 저항은 무시하고, A와 B는 0.4초까지 바닥에 닿지 않는다. 자유 낙하 하는 물체의 속도는 1초마다 9.8 m/s씩 증가한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 318 218\" width=\"318\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x13_15\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M24.0 30V200M54.8 30V200M85.5 30V200M116.2 30V200M147.0 30V200M177.8 30V200M208.5 30V200M239.2 30V200M270.0 30V200\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><circle cx=\"54.8\" cy=\"40.0\" r=\"5.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><circle cx=\"85.5\" cy=\"70.2\" r=\"5.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><circle cx=\"116.2\" cy=\"120.4\" r=\"5.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><circle cx=\"147.0\" cy=\"190.7\" r=\"5.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><circle cx=\"85.5\" cy=\"40.0\" r=\"5.5\" fill=\"#1c1f26\"></circle><circle cx=\"147.0\" cy=\"70.2\" r=\"5.5\" fill=\"#1c1f26\"></circle><circle cx=\"208.5\" cy=\"120.4\" r=\"5.5\" fill=\"#1c1f26\"></circle><circle cx=\"270.0\" cy=\"190.7\" r=\"5.5\" fill=\"#1c1f26\"></circle><circle cx=\"24\" cy=\"30\" r=\"5.5\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"14\" y=\"22\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">O</text><path d=\"M24.0 208H54.8\" stroke=\"#1c1f26\" stroke-width=\"1.2\" marker-start=\"url(#x13_15)\" marker-end=\"url(#x13_15)\"></path><text x=\"60.8\" y=\"213\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">15 cm</text><circle cx=\"196\" cy=\"11\" r=\"5.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"206\" y=\"16\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"246\" cy=\"11\" r=\"5.5\" fill=\"#1c1f26\"></circle><text x=\"256\" y=\"16\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">B</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 수평 방향으로 던진 속력은 B가 A의 2배이다.</p><p>ㄴ. 0.4초일 때 연직 아래 방향의 속도는 A와 B가 3.92 m/s로 같다.</p><p>ㄷ. A와 B 사이의 거리는 0.4초일 때가 0.2초일 때의 2배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>수평 방향은 등속 운동, 연직 아래 방향은 자유 낙하 운동으로 나누어 판단한다.</p><p>ㄱ. (○) 0.1초 동안 수평 방향으로 A는 15 cm, B는 30 cm씩 이동한다. A의 속력은 0.15 m ÷ 0.1 s = 1.5 m/s, B의 속력은 0.3 m ÷ 0.1 s = 3 m/s이다.</p><p>ㄴ. (○) 연직 아래 방향으로는 두 물체 모두 자유 낙하 운동을 하므로 0.4초일 때 속도는 9.8 m/s × 0.4 = 3.92 m/s로 같다.</p><p>ㄷ. (○) 같은 시각에 A와 B의 높이가 같으므로 두 물체 사이의 거리는 수평 방향으로 이동한 거리의 차이다. 0.2초일 때 60 cm − 30 cm = 30 cm, 0.4초일 때 120 cm − 60 cm = 60 cm이므로 2배이다.</p>",
+   "why": "빠르게 던진 B가 연직 아래 방향으로도 더 빠르게 떨어진다고 생각한다. 같은 시각에 두 물체의 높이가 같다는 것이 연직 아래 방향의 운동이 같다는 근거이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": true,
+   "stem": "그림은 지표면 근처에서 수평 방향으로 던진 물체의 수평 방향 속도와 연직 아래 방향 속도를 던진 순간부터 시간에 따라 나타낸 것이다. ㉠과 ㉡은 두 방향의 속도를 순서 없이 나타낸 것이다. 공기 저항은 무시하고, 물체는 1초까지 바닥에 닿지 않는다. 자유 낙하 하는 물체의 속도는 1초마다 9.8 m/s씩 증가한다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 184\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x13_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M46 20V150H282\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x13_16)\" marker-end=\"url(#x13_16)\"></path><path d=\"M146.0 93.7V150M246 37.3V150\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M46 93.7H246\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M46 150L246 37.3\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"254\" y=\"98.65\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"254\" y=\"42.3\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"146.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0.5</text><text x=\"246\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><text x=\"40\" y=\"164\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">O</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">속도</text><text x=\"296\" y=\"181\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(초)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 수평 방향 속도이다.</p><p>ㄴ. 물체를 더 빠른 속력으로 던지면 0.5초일 때 연직 아래 방향 속도는 더 커진다.</p><p>ㄷ. 0초부터 1초까지 물체가 수평 방향으로 이동한 거리는 4.9 m이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 수평 방향으로는 힘이 작용하지 않아 속도가 일정하므로 ㉠이 수평 방향 속도, 일정하게 증가하는 ㉡이 연직 아래 방향 속도이다.</p><p>ㄴ. (×) 수평 방향으로 던지는 속력을 바꾸어도 연직 아래 방향으로는 똑같이 자유 낙하 운동을 한다. 0.5초일 때 연직 아래 방향 속도는 항상 9.8 m/s × 0.5 = 4.9 m/s이다.</p><p>ㄷ. (○) 0.5초일 때 ㉠과 ㉡이 같으므로 수평 방향 속도는 4.9 m/s이다. 1초 동안 이동한 거리는 4.9 m/s × 1 s = 4.9 m이다.</p>",
+   "why": "속도 축에 값이 없어 구할 수 없다고 생각한다. 연직 아래 방향 속도가 1초마다 9.8 m/s씩 증가한다는 것을 이용하면 두 그래프가 만나는 점의 속도를 구할 수 있다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "다음은 뉴턴의 사고 실험에 대한 설명이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><p>(가) 지구의 높은 산꼭대기에서 물체를 수평 방향으로 던지면 물체는 ( ㉠ ) 방향으로 떨어져 지면에 닿는다.</p><p>(나) 던지는 속력이 특정한 속력에 도달하면 물체는 지면에 닿지 않고 지구 주위를 원운동한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ‘지구 중심’은 ㉠에 들어갈 말로 적절하다.</p><p>ㄴ. (나)에서 물체가 지면에 닿지 않는 것은 지구가 둥글기 때문이다.</p><p>ㄷ. 지구 주위를 공전하는 달이 지구로 떨어지지 않는 까닭은 (나)와 같은 원리로 설명할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 중력이 지구 중심 방향으로 작용하므로 물체는 지구 중심 방향으로 떨어진다.</p><p>ㄴ. (○) (나)의 물체도 지구 중심 방향으로 계속 떨어지지만, 지구가 둥글기 때문에 지면에 닿지 않고 원운동한다.</p><p>ㄷ. (○) 뉴턴은 이 사고 실험으로 지구 주위의 물체의 운동과 지구 표면의 물체의 운동을 같은 원리로 설명하였다.</p>",
+   "why": "(나)의 물체는 떨어지지 않는다고 생각한다. (나)의 물체도 중력을 받아 지구 중심 방향으로 계속 떨어지고 있다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "다음은 지구 주위를 원운동하는 물체에 대한 학생들의 대화이다. 공기 저항은 무시한다.",
+   "body": "<div class=\"box\"><p>학생 A: 높은 산꼭대기에서 수평 방향으로 던진 물체가 원운동을 하려면 던진 방향으로 힘이 계속 작용해야 해.</p><p>학생 B: 원운동하는 물체도 지구 중심 방향으로 계속 떨어지고 있어.</p><p>학생 C: 달의 공전은 사과가 떨어지는 운동과 다른 원리로 설명해야 해.</p></div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "B",
+    "A, C",
+    "B, C",
+    "A, B, C"
+   ],
+   "answer": 2,
+   "solution": "<p>A. (×) 던진 뒤 물체에 작용하는 힘은 지구 중심 방향의 중력이다. 던진 방향으로는 힘이 작용하지 않는다.</p><p>B. (○) 원운동하는 물체는 중력이 작용하여 지구 중심 방향으로 계속 떨어지지만 지면에 닿지 않는다.</p><p>C. (×) 뉴턴은 사고 실험을 통해 지구 주위의 물체의 운동과 지구 표면의 물체의 운동을 같은 원리로 설명할 수 있음을 알아냈다.</p>",
+   "why": "계속 움직이는 물체에는 운동 방향으로 힘이 계속 작용한다고 생각한다. 지구 주위를 원운동하는 물체에 작용하는 힘은 지구 중심 방향의 중력이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "그림은 지구 주위를 원운동하는 인공위성이 점 P를 지나 점 R에 도달한 것을 나타낸 것이다. 점 Q는 인공위성이 P를 지나는 순간 중력이 사라진다고 가정할 때, 인공위성이 R에 도달하는 데 걸린 시간과 같은 시간 뒤에 도달하는 위치이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 238\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x13_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"120\" cy=\"128\" r=\"96\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></circle><circle cx=\"120\" cy=\"128\" r=\"36\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"120\" y=\"133\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">지구</text><path d=\"M120 32A96 96 0 0 1 189.5 61.3\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x13_19)\"></path><path d=\"M120 32H195.8\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 4\" marker-end=\"url(#x13_19)\"></path><circle cx=\"120.0\" cy=\"32.0\" r=\"5.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"193.5\" cy=\"66.3\" r=\"5.5\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"203.8\" cy=\"32\" r=\"5.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><text x=\"120\" y=\"19\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"203.77580409572784\" y=\"19\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Q</text><text x=\"207.5402665394219\" y=\"72.29238947009222\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">R</text><text x=\"215.5402665394219\" y=\"92.29238947009222\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">실제 경로</text><text x=\"215.77580409572784\" y=\"36\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">중력이</text><text x=\"215.77580409572784\" y=\"52\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">없을 때</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. P에서 인공위성에 작용하는 중력의 방향은 P에서 Q를 향하는 방향이다.</p><p>ㄴ. P에서 R까지 운동하는 동안 인공위성의 운동 방향은 계속 변한다.</p><p>ㄷ. 인공위성이 Q가 아닌 R에 도달한 것은 지구가 인공위성을 끌어당기기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 중력은 지구 중심 방향으로 작용한다. P에서 Q를 향하는 방향은 P에서 인공위성의 운동 방향이다.</p><p>ㄴ. (○) 원운동을 하는 물체는 중심 방향으로 끌어당기는 힘 때문에 운동 방향이 계속 변한다.</p><p>ㄷ. (○) 중력이 인공위성을 지구 중심 방향으로 끌어당기므로 인공위성은 직선 경로에서 벗어나 원 궤도를 따라 운동한다.</p>",
+   "why": "운동 방향과 힘의 방향을 같다고 생각한다. 원운동에서 힘은 원의 중심을 향하고 운동 방향은 이와 다르다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "물체의 운동에 대한 설명으로 옳은 것은? (단, 공기 저항은 무시한다.)",
+   "body": "",
+   "choices": [
+    "속력이 일정해도 운동 방향이 변하면 가속도 운동이다.",
+    "자유 낙하 하는 물체의 가속도는 시간이 지날수록 점점 커진다.",
+    "수평 방향으로 던진 물체의 운동 방향은 변하지 않는다.",
+    "해머던지기에서 줄을 놓으면 해머는 줄을 당기던 방향으로 날아간다.",
+    "9.8 m/s는 가속도의 크기를 나타낸 것이다."
+   ],
+   "answer": 1,
+   "solution": "<p>① 가속도 운동은 물체의 속력이나 운동 방향이 변하는 운동이다. 운동 방향만 변하는 원운동도 가속도 운동이다.</p><p>② 자유 낙하 하는 물체의 속도는 일정하게 증가하므로 가속도는 약 9.8 m/s<sup>2</sup>으로 일정하다.</p><p>③ 수평 방향으로 던진 물체는 포물선을 그리며 운동하므로 속력과 운동 방향이 모두 변한다.</p><p>④ 줄을 놓으면 해머는 그 순간의 운동 방향으로 날아간다.</p><p>⑤ m/s는 속도의 단위이다. 가속도의 단위는 m/s<sup>2</sup>이다.</p>",
+   "why": "가속도 운동을 속력이 변하는 운동으로만 기억한다. 속력과 운동 방향 중 하나라도 변하면 가속도 운동이다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 중력의 뜻과 역학 시스템 10분 → 자유 낙하 표와 가속도(계산 ①②를 판서로 한 줄씩) 25분 → 개념 확인 1~3, 7, 8, 10번 15분. 2차시: 수평 방향으로 던진 물체(그림과 계산 ③④) 20분 → 뉴턴의 사고 실험과 원운동 15분 → 나머지 개념 확인과 수능형 문제 15분.</li>\n    <li><b>설명 순서</b> 중력(서로 끌어당김) → 가만히 놓으면 자유 낙하 → 속도 표에서 \"1초마다 9.8 m/s\" 찾기 → 가속도의 뜻과 단위 → 수평 방향으로 던지면 수평은 등속, 연직은 자유 낙하 → 동시에 바닥 도달 → 더 세게 던지면 더 멀리 → 아주 세게 던지면 원운동(뉴턴) → 원운동에는 중심 방향 힘 → 세 운동 모두 중력에 의한 가속도 운동.</li>\n    <li><b>판서</b> ① 낙하 시간-속도 표(0, 9.8, 19.6, 29.4 m/s)와 화살표로 \"+9.8\"을 세 번 표시. ② 가만히 놓은 물체와 수평 방향으로 던진 물체를 같은 시간 간격으로 찍은 그림(가로 점선으로 높이가 같음을 표시). ③ 뉴턴의 대포 그림(경로 3개). ④ 인공위성에 중력 방향과 운동 방향 화살표 2개.</li>\n    <li><b>계산은 이 순서로만</b> 이 교과서에 나온 숫자는 0, 9.8, 19.6, 29.4 m/s와 단위 m/s, m/s<sup>2</sup>이 전부이고, 식은 한 개도 없다. 수업에서 쓰는 계산은 세 가지이다. (가) 가속도 = 속도 변화량 ÷ 걸린 시간. (나) 가만히 놓은 뒤 t초일 때 속도 = 9.8 m/s × t. (다) 수평 방향 이동 거리 = 수평 방향 속력 × 시간. (가)는 교과서의 \"단위 시간당 속도 변화량\"을 나눗셈으로 쓴 것이고, (나)는 \"1초마다 9.8 m/s씩 증가\"를 곱셈으로 쓴 것이며, (다)는 중학교 등속 운동의 식이다. 낙하한 거리를 구하는 식은 교과서에 없으므로 문제에서 낙하 거리는 표로 준 값을 읽게만 한다.</li>\n    <li><b>학생이 물을 만한 질문과 답</b> 아래 질문 1~9. 모두 교과서 범위 안에서 답한다.</li>\n    <li><b>질문 1</b> m/s<sup>2</sup>에서 s가 왜 두 번 나오나요? → 속도(m/s)가 1초(s)에 얼마나 변하는지이므로 (m/s) ÷ s이다. \"매초 9.8 m/s씩\"을 줄여 쓴 것이다.</li>\n    <li><b>질문 2</b> 왜 하필 9.8인가요? → 지표면 근처에서 재면 그 값이 나온다. 교과서는 \"약 9.8 m/s씩 증가\"라는 결과만 다룬다. 까닭은 『물리학』에서 배운다고 안내한다.</li>\n    <li><b>질문 3</b> 속도와 속력은 다른가요? → 속력은 빠르기만, 속도는 빠르기와 방향을 함께 본다. 교과서는 둘을 따로 설명하지 않고 \"가속도 운동은 속력이나 운동 방향이 변하는 운동\"이라고만 쓴다. 이 문장을 기준으로 답한다.</li>\n    <li><b>질문 4</b> 무거운 물체가 더 빨리 떨어지지 않나요? → 공기 저항을 무시하면 질량과 관계없이 같이 떨어진다(중학교 내용, 교재 [심화]). 깃털이 늦게 떨어지는 것은 공기 저항 때문이다.</li>\n    <li><b>질문 5</b> 세게 던지면 공중에 더 오래 떠 있지 않나요? → 수평 방향으로 던졌다면 아니다. 연직 아래 방향으로는 가만히 놓은 물체와 똑같이 떨어지므로 걸리는 시간이 같다. 더 멀리 갈 뿐이다.</li>\n    <li><b>질문 6</b> 던진 물체가 앞으로 가는데 왜 수평 방향 힘이 없나요? → 힘은 손이 미는 동안에만 작용했다. 손을 떠난 뒤에는 수평 방향으로 힘이 없어서 속력이 변하지 않고 그대로 간다.</li>\n    <li><b>질문 7</b> 인공위성은 중력을 받는데 왜 안 떨어지나요? → 계속 떨어지고 있다. 떨어지는 만큼 지구 표면도 둥글게 휘어 있어서 지면에 닿지 않는다.</li>\n    <li><b>질문 8</b> 인공위성은 무중력 아닌가요? → 중력이 작용한다. 중력이 지구 중심 방향으로 끌어당기기 때문에 원운동을 한다. 중력이 없으면 해머의 줄을 놓았을 때처럼 운동 방향으로 날아간다.</li>\n    <li><b>질문 9</b> 원운동은 빠르기가 그대로 같은데 왜 가속도 운동인가요? → 운동 방향이 계속 변하기 때문이다. 속력과 운동 방향 중 하나만 변해도 가속도 운동이다.</li>\n    <li><b>2015 개정과 달라진 점</b> 용어가 역학적 시스템 → 역학 시스템으로 바뀌었다. 예전 필기 2-1장에서 교과서에 없는 것: 만유인력 식(F = GMm/r<sup>2</sup>)과 \"질량에 비례, 거리의 제곱에 반비례\", 위도에 따른 중력, 무게 = 질량 × 9.8과 지구·달의 무게 비교 계산, F = 0일 때와 F ≠ 0일 때의 운동 분류, 갈릴레이의 사고 실험, 등가속도 운동 공식(v = v<sub>0</sub> + at, s = v<sub>0</sub>t + ½at<sup>2</sup>)과 그래프, v = gt, h = ½gt<sup>2</sup>, 등속 원운동이라는 용어, 제1 우주 속도(7.9 km/s), 탈출 속도(11.2 km/s)와 대기 구성. 마찰력·탄성력·전기력·자기력·부력 나열도 없다. 포물선 운동은 수평 방향으로 던진 경우만 다룬다(비스듬히 던진 경우 없음).</li>\n    <li><b>수능 포인트</b> ① 지구가 물체를 당기는 힘과 물체가 지구를 당기는 힘은 크기가 같고 방향이 반대. ② 자유 낙하: 속도가 1초마다 약 9.8 m/s씩 증가. ③ 수평 방향으로 던진 물체: 수평은 등속 운동, 연직 아래는 자유 낙하 운동, 가만히 놓은 물체와 동시에 바닥 도달. ④ 던지는 속력이 빠를수록 수평 방향으로 더 멀리, 걸리는 시간은 같음. ⑤ 원운동: 중심 방향 힘, 운동 방향이 변하는 가속도 운동, 줄을 놓으면 운동 방향으로 날아감.</li>\n    <li><b>확인 필요</b> 수능형 02번의 구간 거리(4.9, 14.7, 24.5, 34.3 cm)는 교과서 탐구 표가 빈칸이라 교과서 값이 아니다. 속도가 0.1초마다 0.98 m/s씩 증가하는 경우에 맞게 계산해 만든 값이다. 학생에게는 값을 읽고 비교하게만 하고, 어떻게 나온 값인지는 다루지 않는다. 탐구에서 실제로 측정하면 이 값과 조금 다르게 나온다.</li>\n    <li><b>확인 필요(06~10번)</b> 문제용으로 만든 수치: 07번 4.9·14.7·24.5 m/s(9.8 m/s에 0.5·1.5·2.5초를 곱한 값), 09번 놓은 시간 차 1초, 10번 던진 속력 3 m/s·2 m/s, 걸린 시간 0.4초·0.6초, 수평 방향 이동 거리 1.2 m. 모두 \"1초마다 9.8 m/s씩 증가\"와 \"거리 = 속력 × 시간\"으로 계산한 값이다. 06번 표의 \"인공위성의 속력은 변하지 않는다\"는 교과서 문장에 직접 나오지 않아 자료로 제시했다. 10번에서 높이가 다르면 걸린 시간이 달라지는 까닭은 묻지 않고 표의 값으로만 준다.</li>\n  </ul>"
+}

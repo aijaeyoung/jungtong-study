@@ -1,0 +1,526 @@
+{
+ "id": "L27",
+ "book": "통합과학2",
+ "unit": "Ⅱ. 환경과 에너지",
+ "chapter": "2. 에너지 전환과 활용",
+ "no": "11",
+ "title": "에너지 효율과 신재생 에너지",
+ "pages": "비상 통합과학2 96~103쪽",
+ "code": "[10통과2-02-06]",
+ "goals": [
+  "에너지 효율의 의미와 중요성을 설명할 수 있다.",
+  "지속가능한 발전과 지구 환경 문제 해결에 신재생 에너지 기술을 활용하는 방안을 탐색할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 에너지 전환과 보존",
+   "html": "<ul>\n    <li>물체가 <span class=\"blank\">일</span>을 할 수 있는 능력이 있을 때 그 물체는 에너지를 가지고 있다고 한다.</li>\n    <li>에너지의 종류: 운동 에너지, 위치 에너지, 열에너지, 전기 에너지, 화학 에너지, 빛에너지, 소리 에너지 등.</li>\n    <li>일상생활에서는 에너지를 다양한 형태로 <b>전환</b>하여 사용한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>예</th><th>에너지 전환</th><th>예</th><th>에너지 전환</th></tr></thead>\n    <tbody>\n      <tr><td>발전기</td><td>역학적 에너지 → 전기 에너지</td><td>전동기</td><td>전기 에너지 → 역학적 에너지</td></tr>\n      <tr><td>전등</td><td>전기 에너지 → 빛에너지</td><td>태양 전지</td><td>빛에너지 → 전기 에너지</td></tr>\n      <tr><td>전열기</td><td>전기 에너지 → 열에너지</td><td>화력 발전</td><td>열에너지 → 전기 에너지</td></tr>\n      <tr><td>전지</td><td>화학 에너지 → 전기 에너지</td><td>충전</td><td>전기 에너지 → 화학 에너지</td></tr>\n      <tr><td>연소</td><td>화학 에너지 → 열에너지</td><td>마찰</td><td>역학적 에너지 → 열에너지</td></tr>\n      <tr><td>광합성</td><td>빛에너지 → 화학 에너지</td><td>반딧불이</td><td>화학 에너지 → 빛에너지</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>에너지 보존 법칙</b>: 에너지는 여러 가지 형태로 전환될 수 있지만 새롭게 <span class=\"blank\">생겨나거나</span> <span class=\"blank\">소멸</span>되지 않고, 에너지가 전환되는 과정에서 전환 전과 후의 총량은 항상 <span class=\"blank\">같다</span>.</li>\n    <li>스마트 기기: 충전에 사용된 전기 에너지 = 소리 에너지(음악) + 빛에너지(화면) + 운동 에너지(진동) + 열에너지(발열) + 기타.</li>\n  </ul>\n  <div class=\"formula\">전환 전 에너지의 총량 = 전환 후 에너지의 총량</div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 600 250\" width=\"600\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><lineargradient id=\"gL27_1sc\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef3fd\"></stop><stop offset=\"1\" stop-color=\"#b9c9ee\"></stop></lineargradient><lineargradient id=\"gL27_1in\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#a9c1f2\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\"></stop></lineargradient></defs>\n<path d=\"M118,85 L222,85 L234,110 L222,135 L118,135 Z\" fill=\"url(#gL27_1in)\"></path>\n<rect x=\"16\" y=\"80\" width=\"112\" height=\"60\" rx=\"14\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect>\n<text x=\"72\" y=\"115\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전기 에너지</text>\n<path d=\"M312,85 C352.0,85 352.0,29.0 392,29.0 L401,34 L392,39.0 C352.0,39.0 352.0,95 312,95 Z\" fill=\"#dbe6fb\" stroke=\"#2f5fd0\" stroke-width=\"0.8\" stroke-opacity=\"0.55\"></path>\n<path d=\"M312,95 C352.0,95 352.0,67.0 392,67.0 L401,72 L392,77.0 C352.0,77.0 352.0,105 312,105 Z\" fill=\"#fdf1c7\" stroke=\"#d9a521\" stroke-width=\"0.8\" stroke-opacity=\"0.55\"></path>\n<path d=\"M312,105 C352.0,105 352.0,105.0 392,105.0 L401,110 L392,115.0 C352.0,115.0 352.0,115 312,115 Z\" fill=\"#d3efe3\" stroke=\"#12916a\" stroke-width=\"0.8\" stroke-opacity=\"0.55\"></path>\n<path d=\"M312,115 C352.0,115 352.0,143.0 392,143.0 L401,148 L392,153.0 C352.0,153.0 352.0,125 312,125 Z\" fill=\"#f9dada\" stroke=\"#d93a3a\" stroke-width=\"0.8\" stroke-opacity=\"0.55\"></path>\n<path d=\"M312,125 C373.0,125 373.0,181.0 434,181.0 L443,186 L434,191.0 C373.0,191.0 373.0,135 312,135 Z\" fill=\"#eef0f4\" stroke=\"#6b7384\" stroke-width=\"0.8\" stroke-opacity=\"0.55\"></path>\n<rect x=\"236\" y=\"30\" width=\"82\" height=\"160\" rx=\"13\" fill=\"#2b303b\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect>\n<rect x=\"241\" y=\"36\" width=\"72\" height=\"148\" rx=\"9\" fill=\"url(#gL27_1sc)\"></rect>\n<rect x=\"266\" y=\"40\" width=\"22\" height=\"5\" rx=\"2.5\" fill=\"#2b303b\"></rect>\n<rect x=\"263\" y=\"176\" width=\"28\" height=\"3\" rx=\"1.5\" fill=\"#2b303b\" fill-opacity=\"0.6\"></rect>\n<path d=\"M270,78 L270,58 L286,54 L286,74\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path><ellipse cx=\"266\" cy=\"78\" rx=\"5\" ry=\"4\" fill=\"#1f3f95\"></ellipse><ellipse cx=\"282\" cy=\"74\" rx=\"5\" ry=\"4\" fill=\"#1f3f95\"></ellipse>\n<text x=\"277\" y=\"116\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">스마트</text>\n<text x=\"277\" y=\"133\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">기기</text>\n<rect x=\"258\" y=\"148\" width=\"38\" height=\"14\" rx=\"7\" fill=\"#fff\" stroke=\"#1f3f95\" stroke-width=\"1\"></rect><rect x=\"261\" y=\"151\" width=\"22\" height=\"8\" rx=\"4\" fill=\"#12916a\"></rect>\n<rect x=\"405.0\" y=\"24.0\" width=\"40\" height=\"20\" rx=\"10.0\" fill=\"#fff\" stroke=\"#c9cfdb\" stroke-width=\"0.9\"></rect><text x=\"425\" y=\"38.14\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">음악</text>\n<rect x=\"456.0\" y=\"21.0\" width=\"128\" height=\"26\" rx=\"13.0\" fill=\"#dbe6fb\" stroke=\"#2f5fd0\" stroke-width=\"1.2\"></rect><text x=\"520\" y=\"38.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">소리 에너지</text>\n<rect x=\"405.0\" y=\"62.0\" width=\"40\" height=\"20\" rx=\"10.0\" fill=\"#fff\" stroke=\"#c9cfdb\" stroke-width=\"0.9\"></rect><text x=\"425\" y=\"76.14\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">화면</text>\n<rect x=\"456.0\" y=\"59.0\" width=\"128\" height=\"26\" rx=\"13.0\" fill=\"#fdf1c7\" stroke=\"#d9a521\" stroke-width=\"1.2\"></rect><text x=\"520\" y=\"76.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#8a6508\">빛에너지</text>\n<rect x=\"405.0\" y=\"100.0\" width=\"40\" height=\"20\" rx=\"10.0\" fill=\"#fff\" stroke=\"#c9cfdb\" stroke-width=\"0.9\"></rect><text x=\"425\" y=\"114.14\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">진동</text>\n<rect x=\"456.0\" y=\"97.0\" width=\"128\" height=\"26\" rx=\"13.0\" fill=\"#d3efe3\" stroke=\"#12916a\" stroke-width=\"1.2\"></rect><text x=\"520\" y=\"114.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0c6a4d\">운동 에너지</text>\n<rect x=\"405.0\" y=\"138.0\" width=\"40\" height=\"20\" rx=\"10.0\" fill=\"#fff\" stroke=\"#c9cfdb\" stroke-width=\"0.9\"></rect><text x=\"425\" y=\"152.14\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">발열</text>\n<rect x=\"456.0\" y=\"135.0\" width=\"128\" height=\"26\" rx=\"13.0\" fill=\"#f9dada\" stroke=\"#d93a3a\" stroke-width=\"1.2\"></rect><text x=\"520\" y=\"152.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#a32424\">열에너지</text>\n<rect x=\"456.0\" y=\"173.0\" width=\"128\" height=\"26\" rx=\"13.0\" fill=\"#eef0f4\" stroke=\"#6b7384\" stroke-width=\"1.2\"></rect><text x=\"520\" y=\"190.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#3a3f4b\">기타</text>\n<path d=\"M16,208 L16,215 L128,215 L128,208\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path>\n<path d=\"M404,208 L404,215 L584,215 L584,208\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path>\n<text x=\"72\" y=\"235\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">전환 전 에너지의 총량</text>\n<text x=\"494\" y=\"235\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">전환 후 에너지의 총량</text>\n<circle cx=\"277\" cy=\"222\" r=\"13\" class=\"f-ac\"></circle><text x=\"277\" y=\"227.5\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">=</text>\n</svg>\n    <p class=\"cap\">스마트 기기에서의 에너지 보존</p>\n  </div>\n  <div class=\"point\">\"에너지가 전환되면 총량이 줄어든다.\"(×) 총량은 항상 같다. 줄어드는 것은 우리가 사용할 수 있는 유용한 에너지의 양이다.</div>",
+   "blanks": [
+    "일",
+    "생겨나거나",
+    "소멸",
+    "같다"
+   ]
+  },
+  {
+   "title": "2. 에너지 효율",
+   "html": "<ul>\n    <li>전기 에너지를 우리가 원하는 형태의 에너지로 전환하는 과정에서는 항상 <span class=\"blank\">열에너지</span>가 발생한다. 이 열에너지는 다시 사용하기 어렵다. (예: 선풍기를 오래 사용하면 모터가 뜨거워진다.)</li>\n    <li>에너지가 전환될 때 총 에너지는 항상 보존되지만, 일부 에너지는 사용되지 못하고 버려진다.</li>\n    <li><b>에너지 효율</b>: 공급된 에너지 중에서 <span class=\"blank\">유용하게 사용된</span> 에너지의 비율(%).</li>\n  </ul>\n  <div class=\"formula\">에너지 효율(%) = <span class=\"frac\"><span>유용하게 사용된 에너지</span><span>공급된 에너지</span></span> × 100</div>\n  <ul>\n    <li>에너지가 전환되는 과정에서는 버려지는 열에너지가 있기 때문에 에너지 효율은 항상 <span class=\"blank\">100</span> %보다 작다.</li>\n    <li>에너지가 전환될수록 사용할 수 있는 유용한 에너지의 양이 점점 줄어든다. → 에너지를 효율적으로 사용해야 한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>계산 순서</th><th>예: 전동기에 전기 에너지 200 J을 공급하였더니 운동 에너지 150 J로 전환되었다.</th></tr></thead>\n    <tbody>\n      <tr><td>① 공급된 에너지를 찾는다.</td><td>공급된 에너지 = 200 J</td></tr>\n      <tr><td>② 유용하게 사용된 에너지를 찾는다.</td><td>전동기의 목적은 운동이므로 유용하게 사용된 에너지 = 150 J</td></tr>\n      <tr><td>③ 식에 넣는다. 분모가 공급된 에너지이다.</td><td>에너지 효율 = <span class=\"frac\"><span>150 J</span><span>200 J</span></span> × 100</td></tr>\n      <tr><td>④ 나눗셈을 먼저 한다. 단위 J은 약분된다.</td><td>150 ÷ 200 = 0.75</td></tr>\n      <tr><td>⑤ 100을 곱하고 %를 붙인다.</td><td>0.75 × 100 = 75 → 75 %</td></tr>\n      <tr><td>⑥ 버려진 에너지는 에너지 보존 법칙으로 구한다.</td><td>200 J − 150 J = 50 J (열에너지 등)</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 624 214\" width=\"624\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL27_2k\" markerwidth=\"6\" markerheight=\"6\" refx=\"2.1\" refy=\"3.0\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L6,3.0 L0,6 z\" fill=\"#1c1f26\"></path></marker><lineargradient id=\"gL27_2b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eef1f6\"></stop><stop offset=\"0.45\" stop-color=\"#b9c1d0\"></stop><stop offset=\"1\" stop-color=\"#7f8798\"></stop></lineargradient><lineargradient id=\"gL27_2c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#c9cfdb\"></stop><stop offset=\"1\" stop-color=\"#6b7384\"></stop></lineargradient><lineargradient id=\"gL27_2m\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6f7fa\"></stop><stop offset=\"0.5\" stop-color=\"#c9cfdb\"></stop><stop offset=\"1\" stop-color=\"#8d95a6\"></stop></lineargradient><lineargradient id=\"gL27_2h\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6c9c9\"></stop><stop offset=\"1\" stop-color=\"#fbe9e9\"></stop></lineargradient></defs>\n<rect x=\"16\" y=\"50\" width=\"222\" height=\"80\" rx=\"6\" class=\"f-mid\"></rect>\n<text x=\"124\" y=\"86\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">공급된 에너지</text>\n<text x=\"124\" y=\"105\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전기 에너지 200 J</text>\n<path d=\"M326,50 L484,50 L516,80 L484,110 L326,110 Z\" class=\"f-tint s-ac\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<path d=\"M326,110 L352,110 C380,110 394,124 394,150 L394,176 L404,176 L384,200 L364,176 L374,176 L374,150 C374,138 366,130 352,130 L326,130 Z\" fill=\"url(#gL27_2h)\" stroke=\"#d98a8a\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path>\n<text x=\"426\" y=\"76\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">유용하게 사용된 에너지</text>\n<text x=\"426\" y=\"95\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">운동 에너지 150 J</text>\n<text x=\"414\" y=\"172\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#a32424\">버려진 에너지</text>\n<text x=\"414\" y=\"190\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">열에너지 등 50 J</text>\n<path d=\"M238,150 L242,134 L312,134 L316,150 Z\" fill=\"url(#gL27_2c)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path>\n<rect x=\"326\" y=\"83\" width=\"22\" height=\"12\" rx=\"2\" fill=\"url(#gL27_2m)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></rect>\n<rect x=\"262\" y=\"30\" width=\"32\" height=\"16\" rx=\"3\" fill=\"url(#gL27_2c)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></rect>\n<rect x=\"230\" y=\"40\" width=\"90\" height=\"98\" rx=\"16\" fill=\"url(#gL27_2b)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></rect>\n<line x1=\"244\" y1=\"52\" x2=\"308\" y2=\"52\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"61\" x2=\"308\" y2=\"61\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"70\" x2=\"308\" y2=\"70\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"79\" x2=\"308\" y2=\"79\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"88\" x2=\"308\" y2=\"88\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"97\" x2=\"308\" y2=\"97\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"106\" x2=\"308\" y2=\"106\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"115\" x2=\"308\" y2=\"115\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<line x1=\"244\" y1=\"124\" x2=\"308\" y2=\"124\" stroke=\"#596173\" stroke-width=\"0.9\" stroke-opacity=\"0.65\"></line>\n<rect x=\"316\" y=\"54\" width=\"12\" height=\"70\" rx=\"4\" fill=\"url(#gL27_2c)\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></rect>\n<path d=\"M340,74 A12,16 0 0 1 340,104\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\" marker-end=\"url(#arL27_2k)\"></path>\n<text x=\"275\" y=\"95\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\">전동기</text>\n<text x=\"570\" y=\"76\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">에너지 효율</text>\n<text x=\"570\" y=\"98\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">= 75 %</text>\n</svg>\n    <p class=\"cap\">전동기의 에너지 효율</p>\n  </div>\n  <div class=\"point\">효율을 알 때 거꾸로 구하기: 유용하게 사용된 에너지 = 공급된 에너지 × <span class=\"frac\"><span>에너지 효율(%)</span><span>100</span></span>. 예: 400 J을 공급하고 효율이 25 %이면 400 J × 0.25 = 100 J.</div>\n  <div class=\"warn\">분자와 분모를 바꾸지 않는다. 효율은 100 %보다 작으므로 작은 값(유용하게 사용된 에너지)이 분자, 큰 값(공급된 에너지)이 분모이다.</div>\n  <div class=\"warn\">\"에너지는 보존되므로 절약할 필요가 없다.\"(×) 전환될 때마다 다시 사용하기 어려운 열에너지가 생기기 때문에 절약해야 한다.</div>",
+   "blanks": [
+    "열에너지",
+    "유용하게 사용된",
+    "100"
+   ]
+  },
+  {
+   "title": "3. 에너지 효율을 높이는 기술",
+   "html": "<ul>\n    <li><b>열기관</b>: 자동차에 사용되는 엔진과 같이 화석 연료가 연소할 때 발생하는 열에너지를 이용하여 동력을 얻는 장치. 열기관의 에너지 효율을 <span class=\"blank\">열효율</span>이라고 한다.</li>\n    <li>화석 연료를 사용하는 자동차: 연소해서 만들어진 에너지의 많은 부분이 열에너지 형태로 공기 중으로 빠져나가고, 일부만 바퀴를 움직이는 일을 한다. → 에너지 효율이 <span class=\"blank\">낮다</span>.</li>\n    <li>전기 자동차: 배터리의 전기 에너지로 <span class=\"blank\">전동기</span>를 작동하여 바퀴를 움직이므로 발생하는 열에너지의 양이 적다. 운행 중 버려지는 에너지의 일부를 재사용한다. → 에너지 효율이 <span class=\"blank\">높다</span>.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>화석 연료를 사용하는 자동차</th><th>전기 자동차</th></tr></thead>\n    <tbody>\n      <tr><td>공급된 에너지</td><td>연료의 화학 에너지 100 %</td><td>배터리의 전기 에너지 100 %</td></tr>\n      <tr><td>버려지는 에너지</td><td>연료가 연소할 때 발생하는 에너지 68 %~72 % / 냉각 장치, 전자 장치, 진동 등에 소모되는 에너지 7 %~13 %</td><td>충전할 때 소모되는 에너지 약 10 % / 냉각 장치, 전자 장치, 진동 등에 소모되는 에너지 21 %~25 %</td></tr>\n      <tr><td>재사용되는 에너지</td><td>—</td><td>약 22 %</td></tr>\n      <tr><td>바퀴를 움직이는 데 사용되는 에너지</td><td>15 %~25 %</td><td>87 %~91 %</td></tr>\n      <tr><td>에너지 효율</td><td>약 15 %~25 %</td><td>약 87 %~91 %</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 690 318\" width=\"690\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL27_3g\" markerwidth=\"8\" markerheight=\"8\" refx=\"2.8\" refy=\"4.0\" orient=\"auto\" markerunits=\"userSpaceOnUse\"><path d=\"M0,0 L8,4.0 L0,8 z\" fill=\"#12916a\"></path></marker><lineargradient id=\"gL27_3f\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#aab3c5\"></stop><stop offset=\"1\" stop-color=\"#6b7384\"></stop></lineargradient><lineargradient id=\"gL27_3e\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8fb0f0\"></stop><stop offset=\"1\" stop-color=\"#3f6fd8\"></stop></lineargradient><lineargradient id=\"gL27_3w\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f3f8ff\"></stop><stop offset=\"1\" stop-color=\"#c6d8f7\"></stop></lineargradient><radialgradient id=\"gL27_3h\" cx=\"50%\" cy=\"50%\" r=\"60%\"><stop offset=\"0\" stop-color=\"#f6f7fa\"></stop><stop offset=\"1\" stop-color=\"#aeb6c6\"></stop></radialgradient><lineargradient id=\"gL27_3l\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#f3c2c2\"></stop><stop offset=\"1\" stop-color=\"#fbe6e6\"></stop></lineargradient><lineargradient id=\"gL27_3u\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#8fb0f0\"></stop><stop offset=\"1\" stop-color=\"#c9d8f7\"></stop></lineargradient></defs>\n<line x1=\"345\" y1=\"14\" x2=\"345\" y2=\"308\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-dasharray=\"4 3\"></line>\n<rect x=\"47.0\" y=\"9.0\" width=\"250\" height=\"26\" rx=\"13.0\" class=\"f-tint\"></rect><text x=\"172\" y=\"26.68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">화석 연료를 사용하는 자동차</text>\n<path d=\"M128,122 C164.0,122 164.0,53.5 200,53.5 L213,78 L200,102.5 C164.0,102.5 164.0,171 128,171 Z\" fill=\"url(#gL27_3l)\" stroke=\"#d98a8a\" stroke-width=\"0.8\"></path>\n<text x=\"226\" y=\"67.0\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">연료가 연소할 때</text>\n<text x=\"226\" y=\"82.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">발생하는 에너지</text>\n<text x=\"226\" y=\"98.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">68 %~72 %</text>\n<path d=\"M128,171 C164.0,171 164.0,146.5 200,146.5 L208,150 L200,153.5 C164.0,153.5 164.0,178 128,178 Z\" fill=\"url(#gL27_3l)\" stroke=\"#d98a8a\" stroke-width=\"0.8\"></path>\n<text x=\"226\" y=\"139.0\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">냉각 장치, 전자 장치,</text>\n<text x=\"226\" y=\"154.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">진동 등에 소모되는</text>\n<text x=\"226\" y=\"170.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">에너지 7 %~13 %</text>\n<path d=\"M128,178 C164.0,178 164.0,219.0 200,219.0 L208,226 L200,233.0 C164.0,233.0 164.0,192 128,192 Z\" fill=\"url(#gL27_3u)\" stroke=\"#5f88e6\" stroke-width=\"0.8\"></path>\n<text x=\"226\" y=\"215.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">바퀴를 움직이는 데</text>\n<text x=\"226\" y=\"230.5\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">사용되는 에너지</text>\n<text x=\"226\" y=\"246.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">15 %~25 %</text>\n<circle cx=\"20\" cy=\"170\" r=\"5\" fill=\"#c9cfdb\" fill-opacity=\"0.8\"></circle>\n<circle cx=\"11\" cy=\"163\" r=\"6.5\" fill=\"#c9cfdb\" fill-opacity=\"0.8\"></circle>\n<circle cx=\"5\" cy=\"152\" r=\"5\" fill=\"#c9cfdb\" fill-opacity=\"0.8\"></circle>\n<rect x=\"18\" y=\"170\" width=\"9\" height=\"4\" rx=\"1.5\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></rect>\n<g transform=\"translate(20,128)\"><path d=\"M4,36 C4,29 7,25 13,24 C18,13 27,6 40,6 L60,6 C72,6 80,13 88,24 L104,27 C112,28 116,32 116,39 C116,44 114,46 111,46 L9,46 C5,46 4,43 4,39 Z\" fill=\"url(#gL27_3f)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M19,24 C23,15 30,10 40,10 L50,10 L50,24 Z M54,10 L60,10 C69,10 76,16 82,24 L54,24 Z\" fill=\"url(#gL27_3w)\" stroke=\"#1c1f26\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path><path d=\"M52,25 L52,44 M20,26 C18,32 18,38 20,44 M84,25 C86,32 86,38 84,44\" fill=\"none\" stroke=\"#3a3f4b\" stroke-width=\"0.9\"></path><rect x=\"57\" y=\"29\" width=\"8\" height=\"2.4\" rx=\"1.2\" fill=\"#3a3f4b\"></rect><rect x=\"25\" y=\"29\" width=\"8\" height=\"2.4\" rx=\"1.2\" fill=\"#3a3f4b\"></rect><path d=\"M110,31 C114,31 115.5,34 115.5,37 L110,37 Z\" fill=\"#f9d55e\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></path><rect x=\"4\" y=\"32\" width=\"4\" height=\"6\" rx=\"1.5\" fill=\"#d93a3a\"></rect><circle cx=\"28\" cy=\"46\" r=\"11\" fill=\"#2b303b\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"28\" cy=\"46\" r=\"5.5\" fill=\"url(#gL27_3h)\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></circle><circle cx=\"28\" cy=\"46\" r=\"1.6\" fill=\"#2b303b\"></circle><circle cx=\"92\" cy=\"46\" r=\"11\" fill=\"#2b303b\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"92\" cy=\"46\" r=\"5.5\" fill=\"url(#gL27_3h)\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></circle><circle cx=\"92\" cy=\"46\" r=\"1.6\" fill=\"#2b303b\"></circle></g>\n<text x=\"78\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">연료의 화학</text>\n<text x=\"78\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">에너지 100 %</text>\n<rect x=\"77.0\" y=\"281.0\" width=\"190\" height=\"26\" rx=\"13.0\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"172\" y=\"298.68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">에너지 효율 약 15 %~25 %</text>\n<rect x=\"392.0\" y=\"9.0\" width=\"250\" height=\"26\" rx=\"13.0\" class=\"f-tint\"></rect><text x=\"517\" y=\"26.68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전기 자동차</text>\n<path d=\"M473,122 C509.0,122 509.0,74.5 545,74.5 L553,78 L545,81.5 C509.0,81.5 509.0,129 473,129 Z\" fill=\"url(#gL27_3l)\" stroke=\"#d98a8a\" stroke-width=\"0.8\"></path>\n<text x=\"571\" y=\"67.0\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">충전할 때</text>\n<text x=\"571\" y=\"82.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">소모되는 에너지</text>\n<text x=\"571\" y=\"98.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">약 10 %</text>\n<path d=\"M473,129 C509.0,129 509.0,142.0 545,142.0 L553,150 L545,158.0 C509.0,158.0 509.0,145 473,145 Z\" fill=\"url(#gL27_3l)\" stroke=\"#d98a8a\" stroke-width=\"0.8\"></path>\n<text x=\"571\" y=\"139.0\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">냉각 장치, 전자 장치,</text>\n<text x=\"571\" y=\"154.5\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">진동 등에 소모되는</text>\n<text x=\"571\" y=\"170.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">에너지 21 %~25 %</text>\n<path d=\"M473,145 C509.0,145 509.0,202.5 545,202.5 L558,226 L545,249.5 C509.0,249.5 509.0,192 473,192 Z\" fill=\"url(#gL27_3u)\" stroke=\"#5f88e6\" stroke-width=\"0.8\"></path>\n<text x=\"571\" y=\"215.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">바퀴를 움직이는 데</text>\n<text x=\"571\" y=\"230.5\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">사용되는 에너지</text>\n<text x=\"571\" y=\"246.0\" font-size=\"12\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1f3f95\">87 %~91 %</text>\n<g transform=\"translate(365,128)\"><path d=\"M4,36 C4,29 7,25 13,24 C18,13 27,6 40,6 L60,6 C72,6 80,13 88,24 L104,27 C112,28 116,32 116,39 C116,44 114,46 111,46 L9,46 C5,46 4,43 4,39 Z\" fill=\"url(#gL27_3e)\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M19,24 C23,15 30,10 40,10 L50,10 L50,24 Z M54,10 L60,10 C69,10 76,16 82,24 L54,24 Z\" fill=\"url(#gL27_3w)\" stroke=\"#1c1f26\" stroke-width=\"0.9\" stroke-linejoin=\"round\"></path><path d=\"M52,25 L52,44 M20,26 C18,32 18,38 20,44 M84,25 C86,32 86,38 84,44\" fill=\"none\" stroke=\"#1f3f95\" stroke-width=\"0.9\"></path><rect x=\"57\" y=\"29\" width=\"8\" height=\"2.4\" rx=\"1.2\" fill=\"#1f3f95\"></rect><rect x=\"25\" y=\"29\" width=\"8\" height=\"2.4\" rx=\"1.2\" fill=\"#1f3f95\"></rect><path d=\"M110,31 C114,31 115.5,34 115.5,37 L110,37 Z\" fill=\"#f9d55e\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></path><rect x=\"4\" y=\"32\" width=\"4\" height=\"6\" rx=\"1.5\" fill=\"#d93a3a\"></rect><circle cx=\"28\" cy=\"46\" r=\"11\" fill=\"#2b303b\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"28\" cy=\"46\" r=\"5.5\" fill=\"url(#gL27_3h)\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></circle><circle cx=\"28\" cy=\"46\" r=\"1.6\" fill=\"#2b303b\"></circle><circle cx=\"92\" cy=\"46\" r=\"11\" fill=\"#2b303b\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"92\" cy=\"46\" r=\"5.5\" fill=\"url(#gL27_3h)\" stroke=\"#1c1f26\" stroke-width=\"0.7\"></circle><circle cx=\"92\" cy=\"46\" r=\"1.6\" fill=\"#2b303b\"></circle></g>\n<path d=\"M427,146 l-6,9 h5 l-3,8 l9,-11 h-5 l3,-6 z\" fill=\"#f9d55e\" stroke=\"#1c1f26\" stroke-width=\"0.7\" stroke-linejoin=\"round\"></path>\n<path d=\"M523,251 C509,272 469,268 459,200\" fill=\"none\" stroke=\"#12916a\" stroke-width=\"2.6\" stroke-linecap=\"round\" marker-end=\"url(#arL27_3g)\"></path>\n<text x=\"449\" y=\"240\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#12916a\">재사용되는 에너지</text>\n<text x=\"449\" y=\"256\" font-size=\"12.5\" text-anchor=\"end\" font-weight=\"700\" fill=\"#12916a\">약 22 %</text>\n<text x=\"423\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">배터리의 전기</text>\n<text x=\"423\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">에너지 100 %</text>\n<rect x=\"422.0\" y=\"281.0\" width=\"190\" height=\"26\" rx=\"13.0\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.1\"></rect><text x=\"517\" y=\"298.68\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1f3f95\">에너지 효율 약 87 %~91 %</text>\n</svg>\n    <p class=\"cap\">자동차의 에너지 효율</p>\n  </div>\n  <ul>\n    <li>표 읽기(화석 연료 자동차): 공급된 에너지 100 중 바퀴를 움직이는 데 15~25가 쓰였다. 에너지 효율 = <span class=\"frac\"><span>15~25</span><span>100</span></span> × 100 = 15 %~25 %.</li>\n    <li>표 읽기(전기 자동차): 100 − 10(충전) − 21~25(냉각 장치 등) + 22(재사용) = 87~91. 에너지 효율 = 약 87 %~91 %.</li>\n    <li>조명 기구: 과거에는 백열등 → 최근에는 에너지 효율이 높은 <span class=\"blank\">LED</span>등.</li>\n    <li><b>에너지 소비 효율 등급</b>: 에너지 소비가 많은 제품을 대상으로 에너지를 효율적으로 사용하는 정도에 따라 1등급~5등급을 부여한다. 1등급에 가까울수록 에너지가 절약된다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L27_bulb.jpg\" alt=\"\"><figcaption>백열등</figcaption></figure>\n    <figure><img src=\"content/photos/L27_led.jpg\" alt=\"\"><figcaption>LED등</figcaption></figure>\n    <figure><img src=\"content/photos/L27_ev.jpg\" alt=\"\"><figcaption>전기 자동차</figcaption></figure>\n  </div>\n  <div class=\"point\">전기 자동차의 에너지 효율이 높은 까닭 두 가지: ① 발생하는 열에너지의 양이 적다. ② 운행 중 버려지는 에너지의 일부를 재사용한다.</div>",
+   "blanks": [
+    "열효율",
+    "낮다",
+    "전동기",
+    "높다",
+    "LED"
+   ]
+  },
+  {
+   "title": "4. 신재생 에너지",
+   "html": "<ul>\n    <li>화력 발전과 핵발전은 연료의 매장량이 한정되어 있고, 지구 온난화와 안전사고를 유발할 위험이 있다.</li>\n    <li><b>신재생 에너지</b>: 기존의 <span class=\"blank\">화석 연료</span>를 변환하여 이용하거나 햇빛, 바다, 바람 등의 <span class=\"blank\">재생</span> 가능한 에너지를 변환하여 이용하는 에너지.</li>\n    <li>에너지를 만드는 자원이 고갈될 염려가 적고 지구 환경 문제 해결에 기여할 수 있다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>종류</th></tr></thead>\n    <tbody>\n      <tr><td><span class=\"blank\">신</span>에너지</td><td>수소, 연료 전지, 석탄의 액화 및 가스화 등을 이용한 에너지</td></tr>\n      <tr><td><span class=\"blank\">재생</span> 에너지</td><td>태양광, 태양열, 풍력, 수력, 해양, 지열, 바이오, 폐기물 등을 이용한 에너지</td></tr>\n    </tbody>\n  </table>\n  <table>\n    <thead><tr><th>에너지</th><th>뜻</th><th>이용 방식</th></tr></thead>\n    <tbody>\n      <tr><td>태양광 에너지</td><td>햇빛이 가지고 있는 에너지</td><td>태양광 발전: 태양 전지에서 태양의 빛에너지를 <b>직접</b> 전기 에너지로 전환한다.</td></tr>\n      <tr><td>풍력 에너지</td><td>바람의 힘을 이용하는 에너지</td><td>풍력 발전: 바람의 운동 에너지를 이용하여 발전기와 연결된 날개를 돌린다.</td></tr>\n      <tr><td>수력 에너지</td><td>높은 곳에 있는 물이 가진 위치 에너지</td><td>수력 발전: 높은 곳에서 낮은 곳으로 흐르는 물로 터빈을 돌린다.</td></tr>\n      <tr><td>조력 에너지</td><td>밀물과 썰물 때 해수면의 높이차로 생기는 에너지</td><td>조력 발전: 밀물 때 바닷물이 들어오면서 터빈을 돌린다.</td></tr>\n      <tr><td>파력 에너지</td><td>파도가 갖는 에너지</td><td>파력 발전: 파도가 칠 때 해수면이 상승하거나 하강하여 생기는 공기의 흐름을 이용한다.</td></tr>\n      <tr><td>지열 에너지</td><td>지구 내부의 열에너지</td><td>지열 발전: 지하에 있는 뜨거운 물과 수증기의 열에너지를 이용한다.</td></tr>\n      <tr><td>바이오 에너지</td><td>농작물, 목재, 해조류 등 살아 있는 생명체의 에너지를 이용하는 에너지</td><td>매립지의 가스를 원료로 이용하기도 한다.</td></tr>\n      <tr><td>폐기물 에너지</td><td>산업체와 가정에서 발생하는 가연성 폐기물을 소각할 때 생긴 열을 이용하는 에너지</td><td>폐기물로 연료를 만들어 사용하기도 한다.</td></tr>\n      <tr><td>수소 에너지</td><td>수소가 연소하면서 발생하는 에너지</td><td>수소가 연소할 때 공해 물질이 발생하지 않아 청정에너지로 알려져 있다.</td></tr>\n      <tr><td>연료 전지</td><td>화학 반응으로 연료의 화학 에너지를 전기 에너지로 전환하는 전지</td><td>—</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L27_wind.jpg\" alt=\"\"><figcaption>풍력 발전</figcaption></figure>\n    <figure><img src=\"content/photos/L27_geothermal.jpg\" alt=\"\"><figcaption>지열 발전</figcaption></figure>\n  </div>\n  <div class=\"point\">분류 선지: 수소, 연료 전지 → 신에너지. 태양광, 풍력, 수력, 지열, 바이오, 폐기물 → 재생 에너지. 조력·파력은 바다를 이용한다(교과서 분류의 '해양').</div>\n  <div class=\"warn\">조력(밀물과 썰물, 해수면의 높이차)과 파력(파도, 공기의 흐름)을 바꿔 놓은 선지에 주의한다.</div>",
+   "blanks": [
+    "화석 연료",
+    "재생",
+    "신",
+    "재생"
+   ]
+  },
+  {
+   "title": "5. 신재생 에너지의 활용과 한계",
+   "html": "<ul>\n    <li>신재생 에너지를 활용하면 화석 연료의 고갈 문제에 대비하여 <span class=\"blank\">지속가능한 발전</span>을 할 수 있고, 지구 온난화와 같은 환경 문제를 해결할 수 있다.</li>\n    <li>활용 예: 친환경 에너지 도시(영국의 베드제드 마을, 독일의 프라이부르크, 아랍에미리트의 마스다르), 우리나라의 에너지 자립 마을(삼척시 도계읍 무지개 마을 — 각 가정의 지붕에 태양광 패널 설치).</li>\n    <li>한계: 친환경적이지만 설치 비용이 <span class=\"blank\">많이</span> 들고, 발전 효율이 <span class=\"blank\">낮다</span>. → 경제성과 발전 효율을 높이기 위한 연구가 진행되고 있다.</li>\n    <li>새로운 에너지원 개발: <b>핵융합</b> 연구. 우리나라를 포함해 35개국이 참여하는 국제 핵융합 실험로(ITER) 연구, 우리나라의 한국형 핵융합 연구 장치(KSTAR).</li>\n    <li>국제 사회의 노력: 지속가능한 발전을 국제 사회의 공동 목표로 정함. 기업에서 사용하는 전력의 100 %를 재생 에너지로 사용하기 위한 에너지 협약 프로젝트.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L27_solar_roof.jpg\" alt=\"\"><figcaption>지붕에 설치한 태양광 패널</figcaption></figure>\n    <figure><img src=\"content/photos/L27_kstar.jpg\" alt=\"\"><figcaption>한국형 핵융합 연구 장치(KSTAR)</figcaption></figure>\n  </div>\n  <div class=\"point\">\"신재생 에너지는 화력 발전에 비해 발전 효율이 높아 대규모 전력 공급이 가능하다.\"(×) / \"자원이 고갈될 염려가 적다.\"(○)</div>",
+   "blanks": [
+    "지속가능한 발전",
+    "많이",
+    "낮다"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "에너지가 전환될 때 전환 전과 후의 에너지 총량은 항상 같다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "전기 에너지를 다른 형태의 에너지로 전환하는 과정에서 발생한 열에너지는 다시 사용하기 쉽다.",
+   "answer": "×",
+   "explain": "이 열에너지는 다시 사용하기 어렵다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "에너지 효율은 항상 100 %보다 작다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "화석 연료를 사용하는 자동차는 전기 자동차보다 에너지 효율이 높다.",
+   "answer": "×",
+   "explain": "화석 연료를 사용하는 자동차는 약 15 %~25 %, 전기 자동차는 약 87 %~91 %로 전기 자동차가 높다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "태양광 발전은 태양 전지에서 태양의 빛에너지를 직접 전기 에너지로 전환한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "신재생 에너지는 설치 비용이 적게 들고 발전 효율이 높다.",
+   "answer": "×",
+   "explain": "설치 비용이 많이 들고 발전 효율이 낮은 한계가 있다.",
+   "accept": [],
+   "concept": 4
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "공급된 에너지 중에서 유용하게 사용된 에너지의 비율(%)을 (　　　)(이)라고 한다.",
+   "answer": "에너지 효율",
+   "explain": "",
+   "accept": [
+    [
+     "에너지 효율"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "전동기에 전기 에너지 500 J을 공급하였더니 운동 에너지 300 J로 전환되었다. 이 전동기의 에너지 효율은 (　　　) %이다.",
+   "answer": "60",
+   "explain": "(300 J ÷ 500 J) × 100 = 0.6 × 100 = 60",
+   "accept": [
+    [
+     "60"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "화석 연료가 연소할 때 발생하는 열에너지를 이용하여 동력을 얻는 장치를 (　　　)(이)라고 한다.",
+   "answer": "열기관",
+   "explain": "",
+   "accept": [
+    [
+     "열기관"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "밀물과 썰물 때 해수면의 높이차로 생기는 에너지를 (　　　) 에너지라고 한다.",
+   "answer": "조력",
+   "explain": "",
+   "accept": [
+    [
+     "조력"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 전동기 A와 B에 공급된 전기 에너지와, 그중 운동 에너지로 전환되어 유용하게 사용된 에너지를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>전동기</th><th>공급된 전기 에너지</th><th>유용하게 사용된 에너지</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>500 J</td><td>400 J</td></tr>\n        <tr><td>B</td><td>400 J</td><td>300 J</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A의 에너지 효율은 80 %이다.</p><p>ㄴ. 유용하게 사용되지 못하고 버려진 에너지는 A와 B가 같다.</p><p>ㄷ. 에너지 효율은 B가 A보다 높다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) A의 에너지 효율 = (400 J ÷ 500 J) × 100 = 0.8 × 100 = 80 %.</p>\n    <p>ㄴ. (○) 버려진 에너지 = 공급된 에너지 − 유용하게 사용된 에너지. A: 500 J − 400 J = 100 J, B: 400 J − 300 J = 100 J로 같다.</p>\n    <p>ㄷ. (×) B의 에너지 효율 = (300 J ÷ 400 J) × 100 = 0.75 × 100 = 75 %. A(80 %)가 B(75 %)보다 높다.</p>",
+   "why": "버려진 에너지의 양이 같으면 효율도 같다고 생각한다. 효율은 차이가 아니라 비율이다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 자동차 (가)와 (나)에서 공급된 에너지를 100 %라고 할 때 바퀴를 움직이는 데 사용되는 에너지의 비율을 나타낸 것이다. (가)와 (나)는 각각 화석 연료를 사용하는 자동차와 전기 자동차 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>자동차</th><th>공급된 에너지</th><th>바퀴를 움직이는 데 사용되는 에너지</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>100 %</td><td>15 %~25 %</td></tr>\n        <tr><td>(나)</td><td>100 %</td><td>87 %~91 %</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 전기 자동차이다.</p><p>ㄴ. (가)에서 바퀴를 움직이는 데 사용되지 않은 에너지는 소멸된다.</p><p>ㄷ. (나)는 운행 중 버려지는 에너지의 일부를 재사용한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>바퀴를 움직이는 데 사용되는 에너지의 비율이 에너지 효율이다. (가)는 약 15 %~25 %인 화석 연료를 사용하는 자동차, (나)는 약 87 %~91 %인 전기 자동차이다.</p>\n    <p>ㄱ. (×) (가)는 화석 연료를 사용하는 자동차이다.</p>\n    <p>ㄴ. (×) 에너지는 소멸되지 않는다. 많은 부분이 열에너지 형태로 공기 중으로 빠져나간다.</p>\n    <p>ㄷ. (○) 전기 자동차는 운행 중 버려지는 에너지의 일부를 재사용한다.</p>",
+   "why": "\"버려진다\"를 \"없어진다\"로 읽는다. 버려지는 에너지는 다시 사용하기 어려운 형태로 전환된 것이고, 총량은 보존된다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 어떤 스마트 기기에 전기 에너지 100 J을 공급하였을 때 전환된 에너지를 모두 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>전환된 에너지</th><th>소리 에너지</th><th>빛에너지</th><th>운동 에너지</th><th>열에너지</th><th>기타</th></tr></thead>\n      <tbody>\n        <tr><td>에너지의 양</td><td>10 J</td><td>( ㉠ )</td><td>5 J</td><td>40 J</td><td>5 J</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 40 J이다.</p><p>ㄴ. 전환된 후의 에너지 총량은 100 J이다.</p><p>ㄷ. 빛에너지만 유용하게 사용된 에너지라고 하면 이 기기의 에너지 효율은 40 %이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 전환 전과 후의 총량이 같다. 100 J = 10 J + ㉠ + 5 J + 40 J + 5 J = ㉠ + 60 J이므로 ㉠ = 40 J.</p>\n    <p>ㄴ. (○) 에너지 보존 법칙에 따라 전환된 후의 총량은 공급된 100 J과 같다.</p>\n    <p>ㄷ. (○) 에너지 효율 = (40 J ÷ 100 J) × 100 = 0.4 × 100 = 40 %.</p>",
+   "why": "'기타' 5 J을 빼고 더하여 ㉠을 45 J로 계산한다. 전환된 에너지를 모두 더해야 한다.",
+   "concept": 0
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 신재생 에너지를 이용하는 방식 (가)~(다)에 대한 설명이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 화학 반응으로 연료의 화학 에너지를 전기 에너지로 전환하는 전지이다.</p>\n    <p>(나) 태양 전지에서 태양의 빛에너지를 전기 에너지로 전환하는 발전 방식이다.</p>\n    <p>(다) 바람의 운동 에너지를 이용하여 발전기와 연결된 날개를 돌려 전기를 생산하는 발전 방식이다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 신에너지에 해당한다.</p><p>ㄴ. (나)는 터빈을 돌려서 생긴 전자기 유도 현상을 이용하여 전기를 생산한다.</p><p>ㄷ. (다)는 기존의 화석 연료를 변환하여 이용하는 에너지에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>(가)는 연료 전지, (나)는 태양광 발전, (다)는 풍력 발전이다.</p>\n    <p>ㄱ. (○) 신에너지는 수소, 연료 전지, 석탄의 액화 및 가스화 등을 이용한 에너지이다.</p>\n    <p>ㄴ. (×) 태양광 발전은 태양 전지에서 빛에너지를 직접 전기 에너지로 전환한다. 터빈을 돌리지 않는다.</p>\n    <p>ㄷ. (×) 풍력은 재생 가능한 에너지를 변환하여 이용하는 재생 에너지이다.</p>",
+   "why": "발전 방식은 모두 터빈과 발전기를 쓴다고 생각한다. 태양광 발전과 연료 전지는 직접 전기 에너지로 전환한다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 신재생 에너지에 대해 학생 A~E가 정리한 내용이다.",
+   "body": "<div class=\"box\">\n    <p>A: 지열 발전은 지하에 있는 뜨거운 물과 수증기의 열에너지를 이용하여 전기를 생산한다.</p>\n    <p>B: 조력 발전은 밀물 때 바닷물이 들어오면서 터빈을 돌려 전기를 생산한다.</p>\n    <p>C: 수소 에너지는 수소가 연소할 때 공해 물질이 발생하지 않아 청정에너지로 알려져 있다.</p>\n    <p>D: 신재생 에너지는 설치 비용이 적게 들고 발전 효율이 높아 한계가 없다.</p>\n    <p>E: 신재생 에너지는 에너지를 만드는 자원이 고갈될 염려가 적다.</p>\n  </div><p class=\"ask\">정리한 내용이 옳지 <b>않은</b> 학생은?</p>",
+   "choices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": 4,
+   "solution": "<p>D. (×) 신재생 에너지는 친환경적이지만 설치 비용이 많이 들고, 발전 효율이 낮은 한계가 있다.</p>\n    <p>A, B, C, E. (○) 교과서의 설명과 같다.</p>",
+   "why": "신재생 에너지의 장점(친환경, 자원 고갈 염려가 적음)만 기억하고 한계를 빠뜨린다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "그림은 일상생활에서 일어나는 에너지 전환의 예를 나타낸 것이다. A~C는 각각 빛에너지, 화학 에너지, 역학적 에너지 중 하나이고, 화살표는 에너지가 전환되는 방향이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 180\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL27_q6\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"8\" markerheight=\"8\" orient=\"auto\"><path d=\"M0 1L10 5L0 9z\" fill=\"#1c1f26\"></path></marker></defs>\n<rect x=\"12\" y=\"17\" width=\"50\" height=\"34\" rx=\"6\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"37\" y=\"38.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><path d=\"M68 26H199\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL27_q6)\"></path><text x=\"134\" y=\"21\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">발전기</text><path d=\"M200 42H69\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL27_q6)\"></path><text x=\"134\" y=\"56\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전동기</text><rect x=\"12\" y=\"73\" width=\"50\" height=\"34\" rx=\"6\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"37\" y=\"94.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><path d=\"M68 82H199\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL27_q6)\"></path><text x=\"134\" y=\"77\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전지</text><path d=\"M200 98H69\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL27_q6)\"></path><text x=\"134\" y=\"112\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">충전</text><rect x=\"12\" y=\"129\" width=\"50\" height=\"34\" rx=\"6\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"37\" y=\"150.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><path d=\"M68 138H199\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL27_q6)\"></path><text x=\"134\" y=\"133\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">㉠</text><path d=\"M200 154H69\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL27_q6)\"></path><text x=\"134\" y=\"168\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">전등</text><rect x=\"206\" y=\"14\" width=\"62\" height=\"152\" rx=\"6\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"237\" y=\"87\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전기</text><text x=\"237\" y=\"103\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">에너지</text>\n  </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 역학적 에너지이다.</p><p>ㄴ. 전열기는 ㉠에 해당한다.</p><p>ㄷ. 광합성에서는 B가 C로 전환된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>발전기는 역학적 에너지를 전기 에너지로, 전동기는 전기 에너지를 역학적 에너지로 전환하므로 A는 역학적 에너지이다. 전지는 화학 에너지를 전기 에너지로 전환하고 충전할 때는 전기 에너지가 화학 에너지로 전환되므로 B는 화학 에너지이다. 전등은 전기 에너지를 빛에너지로 전환하므로 C는 빛에너지이다.</p>\n    <p>ㄱ. (○) A는 역학적 에너지이다.</p>\n    <p>ㄴ. (×) ㉠은 빛에너지(C)를 전기 에너지로 전환하는 태양 전지이다. 전열기는 전기 에너지를 열에너지로 전환한다.</p>\n    <p>ㄷ. (×) 광합성에서는 빛에너지(C)가 화학 에너지(B)로 전환된다.</p>",
+   "why": "화살표의 방향을 확인하지 않고 두 에너지의 짝만 본다. 광합성과 반딧불이, 전등과 태양 전지는 전환 방향이 서로 반대이다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 조명 기구 A와 B를 같은 시간 동안 켰을 때 공급된 전기 에너지와 에너지 효율을 나타낸 것이다. A와 B는 각각 백열등과 LED등 중 하나이고, 빛에너지로 전환된 에너지만 유용하게 사용된 에너지이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>조명 기구</th><th>공급된 전기 에너지</th><th>에너지 효율</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>200 J</td><td>5 %</td></tr>\n        <tr><td>B</td><td>40 J</td><td>25 %</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 LED등이다.</p><p>ㄴ. 빛에너지로 전환된 에너지는 A와 B가 같다.</p><p>ㄷ. 빛에너지로 전환되지 않은 에너지는 A가 B보다 160 J 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 에너지 효율은 LED등이 백열등보다 높다. 에너지 효율이 낮은 A가 백열등, 높은 B가 LED등이다.</p>\n    <p>ㄴ. (○) 유용하게 사용된 에너지 = 공급된 에너지 × (에너지 효율 ÷ 100). A: 200 J × 0.05 = 10 J, B: 40 J × 0.25 = 10 J로 같다.</p>\n    <p>ㄷ. (○) 빛에너지로 전환되지 않은 에너지 = 공급된 에너지 − 빛에너지. A: 200 J − 10 J = 190 J, B: 40 J − 10 J = 30 J. 190 J − 30 J = 160 J.</p>",
+   "why": "공급된 전기 에너지가 큰 A가 빛에너지도 더 많이 낸다고 생각한다. 효율을 곱해서 빛에너지의 양을 구해야 한다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 발전 방식 (가)~(다)의 특징을 나타낸 것이다. (가)~(다)는 각각 수력 발전, 조력 발전, 파력 발전 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>특징</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead>\n      <tbody>\n        <tr><td>해수면의 높이 변화를 이용한다.</td><td>○</td><td>×</td><td>○</td></tr>\n        <tr><td>공기의 흐름을 이용하여 전기를 생산한다.</td><td>×</td><td>×</td><td>○</td></tr>\n      </tbody>\n    </table>\n    <p>(○: 있음, ×: 없음)</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 조력 발전이다.</p><p>ㄴ. (나)는 파도가 갖는 에너지를 이용한다.</p><p>ㄷ. (가)~(다)를 활용하면 화석 연료의 고갈 문제에 대비할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>조력 발전은 밀물과 썰물 때 해수면의 높이차를, 파력 발전은 파도가 칠 때 해수면이 상승하거나 하강하여 생기는 공기의 흐름을 이용한다. 두 특징이 모두 있는 (다)가 파력 발전, 해수면의 높이 변화만 이용하는 (가)가 조력 발전, 두 특징이 모두 없는 (나)가 수력 발전이다.</p>\n    <p>ㄱ. (○) (가)는 조력 발전이다.</p>\n    <p>ㄴ. (×) (나)는 수력 발전으로, 높은 곳에 있는 물이 가진 위치 에너지를 이용한다. 파도가 갖는 에너지를 이용하는 것은 (다)이다.</p>\n    <p>ㄷ. (○) (가)~(다)는 모두 신재생 에너지를 이용한다. 신재생 에너지를 활용하면 화석 연료의 고갈 문제에 대비할 수 있다.</p>",
+   "why": "조력 발전과 파력 발전을 바꾸어 짝 짓는다. 공기의 흐름을 이용하는 것은 파력 발전이다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 태양 전지에서 생산한 전기 에너지를 모두 전동기에 공급하여 물체를 움직일 때, 각 장치에 공급된 에너지와 유용하게 사용된 에너지, 에너지 효율을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>장치</th><th>공급된 에너지</th><th>유용하게 사용된 에너지</th><th>에너지 효율</th></tr></thead>\n      <tbody>\n        <tr><td>태양 전지</td><td>빛에너지 500 J</td><td>전기 에너지 ( ㉠ )</td><td>20 %</td></tr>\n        <tr><td>전동기</td><td>전기 에너지 ( ㉠ )</td><td>운동 에너지 80 J</td><td>( ㉡ )</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 400 J이다.</p><p>ㄴ. ㉡은 80 %이다.</p><p>ㄷ. 태양 전지에 공급된 빛에너지 중에서 운동 에너지로 전환된 에너지의 비율은 20 %보다 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) ㉠ = 태양 전지에 공급된 에너지 × (에너지 효율 ÷ 100) = 500 J × 0.2 = 100 J. 400 J은 태양 전지에서 전기 에너지로 전환되지 않은 에너지이다(500 J − 100 J).</p>\n    <p>ㄴ. (○) 전동기에 공급된 에너지는 ㉠ = 100 J이다. ㉡ = (80 J ÷ 100 J) × 100 = 0.8 × 100 = 80 %.</p>\n    <p>ㄷ. (×) (80 J ÷ 500 J) × 100 = 0.16 × 100 = 16 %로 20 %보다 작다.</p>",
+   "why": "두 장치의 효율 20 %와 80 % 중 하나를 전체 비율로 쓴다. 에너지가 전환될 때마다 유용한 에너지가 줄어들므로 전체 비율은 처음 공급된 500 J을 분모로 계산한다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 자동차 A와 B에 공급된 에너지와 그중 바퀴를 움직이는 데 사용된 에너지, 에너지 효율을 나타낸 것이다. A와 B는 각각 화석 연료를 사용하는 자동차와 전기 자동차 중 하나이고, 바퀴를 움직이는 데 사용된 에너지만 유용하게 사용된 에너지이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>자동차</th><th>공급된 에너지</th><th>바퀴를 움직이는 데 사용된 에너지</th><th>에너지 효율</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>5000 J</td><td>1000 J</td><td>( ㉠ )</td></tr>\n        <tr><td>B</td><td>( ㉡ )</td><td>1800 J</td><td>90 %</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 열기관이 있는 자동차이다.</p><p>ㄴ. ㉡은 1620 J이다.</p><p>ㄷ. 바퀴를 움직이는 데 사용되지 않은 에너지는 A가 B의 20배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>㉠ = (1000 J ÷ 5000 J) × 100 = 0.2 × 100 = 20 %. 에너지 효율은 화석 연료를 사용하는 자동차가 약 15 %~25 %, 전기 자동차가 약 87 %~91 %이므로 A는 화석 연료를 사용하는 자동차, B는 전기 자동차이다.</p>\n    <p>ㄱ. (○) 화석 연료를 사용하는 자동차에는 열기관이 있다.</p>\n    <p>ㄴ. (×) 에너지 효율(%) = (유용하게 사용된 에너지 ÷ 공급된 에너지) × 100이므로 90 = (1800 J ÷ ㉡) × 100이다. ㉡ = 1800 J ÷ 0.9 = 2000 J. 검산: 2000 J × 0.9 = 1800 J.</p>\n    <p>ㄷ. (○) A: 5000 J − 1000 J = 4000 J, B: 2000 J − 1800 J = 200 J. 4000 J ÷ 200 J = 20(배).</p>",
+   "why": "㉡을 구할 때 1800 J에 0.9를 곱한다. 공급된 에너지는 유용하게 사용된 에너지보다 커야 하므로 0.9로 나눈다.",
+   "concept": 2
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "표는 에너지 전환의 예를 나타낸 것이다. ㉠과 ㉡은 열에너지와 화학 에너지를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>예</th><th>에너지 전환</th></tr></thead><tbody><tr><td>반딧불이가 빛을 낸다.</td><td>㉠ → 빛에너지</td></tr><tr><td>연료가 연소한다.</td><td>㉠ → ㉡</td></tr><tr><td>화력 발전으로 전기를 생산한다.</td><td>㉡ → 전기 에너지</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 식물의 광합성에서는 빛에너지가 ㉠으로 전환된다.</p><p>ㄴ. 물체가 움직일 때 마찰에 의해 역학적 에너지가 ㉡으로 전환된다.</p><p>ㄷ. 스마트 기기의 배터리를 충전할 때 전기 에너지가 ㉠으로 전환된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>반딧불이는 화학 에너지를 빛에너지로 전환하고, 연소에서는 화학 에너지가 열에너지로 전환된다. 따라서 ㉠은 화학 에너지, ㉡은 열에너지이다.</p><p>ㄱ. (○) 광합성에서는 빛에너지가 화학 에너지(㉠)로 전환되어 양분으로 저장된다.</p><p>ㄴ. (○) 마찰이 있으면 역학적 에너지가 열에너지(㉡)로 전환된다.</p><p>ㄷ. (○) 배터리를 충전할 때에는 전기 에너지가 화학 에너지(㉠)로 전환된다.</p>",
+   "why": "충전한 배터리에 전기 에너지가 그대로 저장된다고 생각한다. 충전할 때 전기 에너지는 화학 에너지로 전환되어 저장된다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": true,
+   "stem": "그림은 전동기 A와 B에 공급된 전기 에너지에 따라 유용하게 사용된 에너지를 나타낸 것이다. 전동기에서 유용하게 사용된 에너지는 운동 에너지이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 206\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x27_12\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 20V168H292\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x27_12)\" marker-end=\"url(#x27_12)\"></path><path d=\"M50 36.0H260.0V168M50 85.5H260.0\" stroke=\"#8790a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\" fill=\"none\"></path><path d=\"M50 168L260.0 36.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M50 168L260.0 85.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"6 3\"></path><text x=\"44\" y=\"40.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">400</text><text x=\"44\" y=\"89.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">250</text><text x=\"260.0\" y=\"184\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">500</text><text x=\"44\" y=\"182\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"268.0\" y=\"40.0\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"268.0\" y=\"89.5\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">유용하게 사용된 에너지(J)</text><text x=\"300\" y=\"201\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">공급된 전기 에너지(J)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A의 에너지 효율은 80 %이다.</p><p>ㄴ. 유용하게 사용된 에너지가 200 J일 때 공급된 전기 에너지는 A가 B보다 많다.</p><p>ㄷ. 공급된 전기 에너지가 400 J일 때 버려진 에너지는 B가 A의 2.5배이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 500 J을 공급하였을 때 400 J이 유용하게 사용되었으므로 에너지 효율은 (400 J ÷ 500 J) × 100 = 80 %이다.</p><p>ㄴ. (×) B의 에너지 효율은 (250 J ÷ 500 J) × 100 = 50 %이다. 200 J을 유용하게 사용하려면 A에는 200 J ÷ 0.8 = 250 J, B에는 200 J ÷ 0.5 = 400 J을 공급해야 한다.</p><p>ㄷ. (○) A에서 버려진 에너지는 400 J × 0.2 = 80 J, B에서 버려진 에너지는 400 J × 0.5 = 200 J이다. 200 J ÷ 80 J = 2.5(배)이다.</p>",
+   "why": "그래프에서 위쪽에 있는 A에 에너지를 더 많이 공급해야 한다고 생각한다. 같은 세로축 값에서 가로축 값을 비교하면 에너지 효율이 높은 A에 더 적게 공급해도 된다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "표는 열기관 A와 B에 공급된 열에너지, 열기관이 한 일, 버려진 열에너지를 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>열기관</th><th>공급된 열에너지</th><th>한 일</th><th>버려진 열에너지</th></tr></thead><tbody><tr><td>A</td><td>1000 J</td><td>300 J</td><td>700 J</td></tr><tr><td>B</td><td>( ㉠ )</td><td>300 J</td><td>500 J</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A의 열효율은 70 %이다.</p><p>ㄴ. ㉠은 800 J이다.</p><p>ㄷ. 열효율은 B가 A보다 높다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 열기관에서 유용하게 사용된 에너지는 한 일이다. A의 열효율은 (300 J ÷ 1000 J) × 100 = 30 %이다.</p><p>ㄴ. (○) 에너지는 보존되므로 공급된 열에너지는 한 일과 버려진 열에너지의 합과 같다. ㉠ = 300 J + 500 J = 800 J이다.</p><p>ㄷ. (○) B의 열효율은 (300 J ÷ 800 J) × 100 = 37.5 %이므로 A의 30 %보다 높다.</p>",
+   "why": "두 열기관이 한 일이 같으면 열효율도 같다고 생각한다. 공급된 열에너지가 적은 B의 열효율이 더 높다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": true,
+   "stem": "그림은 어느 전기 자동차에 공급된 배터리의 전기 에너지를 100이라고 할 때, 이 에너지가 사용되는 과정을 나타낸 것이다. 재사용되는 에너지는 모두 바퀴를 움직이는 데 사용된다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 218\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x27_14\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"6\" y=\"68\" width=\"92\" height=\"50\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"52\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">배터리의</text><text x=\"52\" y=\"106\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">전기 에너지 100</text><rect x=\"146\" y=\"8\" width=\"168\" height=\"34\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"230\" y=\"30\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">충전할 때 소모 10</text><rect x=\"146\" y=\"60\" width=\"168\" height=\"46\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"230\" y=\"79\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">냉각 장치, 전자 장치,</text><text x=\"230\" y=\"97\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">진동 등에 소모 23</text><rect x=\"146\" y=\"124\" width=\"168\" height=\"34\" rx=\"4\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"230\" y=\"146\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">바퀴를 움직이는 데 사용 ㉠</text><rect x=\"146\" y=\"180\" width=\"168\" height=\"32\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"230\" y=\"201\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">재사용되는 에너지 22</text><path d=\"M98 93L142 28\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_14)\"></path><path d=\"M98 93L142 84\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_14)\"></path><path d=\"M98 93L142 138\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_14)\"></path><path d=\"M230 180V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_14)\"></path></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 89이다.</p><p>ㄴ. 재사용되는 에너지가 없고 다른 조건이 같다면 ㉠은 67이 된다.</p><p>ㄷ. 에너지 효율이 20 %인 화석 연료 자동차가 바퀴를 움직이는 데 ㉠만큼의 에너지를 사용하려면 공급된 에너지가 200보다 적어야 한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) ㉠ = 100 − 10 − 23 + 22 = 89이다.</p><p>ㄴ. (○) 재사용되는 에너지가 없다면 ㉠ = 100 − 10 − 23 = 67이다.</p><p>ㄷ. (×) 화석 연료 자동차에 공급된 에너지를 x라고 하면 x × 0.2 = 89이므로 x = 445이다. 따라서 200보다 많아야 한다.</p>",
+   "why": "재사용되는 에너지 22를 더하지 않고 빼서 ㉠을 45로 계산한다. 버려지는 에너지의 일부를 다시 사용하는 것이므로 바퀴를 움직이는 데 사용되는 에너지에 더해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "표는 크기와 기능이 같은 냉장고 X와 Y의 에너지 소비 효율 등급과, 같은 조건에서 1년 동안 사용한 전기 에너지를 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>냉장고</th><th>에너지 소비 효율 등급</th><th>1년 동안 사용한 전기 에너지(상댓값)</th></tr></thead><tbody><tr><td>X</td><td>1등급</td><td>100</td></tr><tr><td>Y</td><td>4등급</td><td>150</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 에너지를 효율적으로 사용하는 정도는 X가 Y보다 크다.</p><p>ㄴ. Y 대신 X를 사용하면 1년 동안 사용하는 전기 에너지가 절반으로 줄어든다.</p><p>ㄷ. X에서는 공급된 전기 에너지가 모두 유용하게 사용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 에너지 소비 효율 등급은 1등급에 가까울수록 에너지를 효율적으로 사용한다. 같은 기능의 냉장고를 같은 조건에서 사용할 때 X가 전기 에너지를 더 적게 사용한다.</p><p>ㄴ. (×) 150에서 100으로 줄어들므로 줄어든 양은 처음의 1/3이다.</p><p>ㄷ. (×) 에너지가 전환되는 과정에서는 버려지는 열에너지가 있으므로 에너지 효율은 항상 100 %보다 작다.</p>",
+   "why": "1등급 제품은 에너지 효율이 100 %라고 생각한다. 1등급 제품에서도 버려지는 열에너지가 있다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "그림은 신재생 에너지를 구분하는 과정을 나타낸 것이다. A~C는 연료 전지, 지열 에너지, 태양광 에너지를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 208\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x27_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"54\" y=\"12\" width=\"168\" height=\"34\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"138\" y=\"34\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">재생 에너지에 속하는가?</text><path d=\"M222 29H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_16)\"></path><text x=\"246\" y=\"22\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">아니요</text><text x=\"292\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><path d=\"M138 46V88\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_16)\"></path><text x=\"146\" y=\"72\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예</text><rect x=\"54\" y=\"92\" width=\"168\" height=\"44\" rx=\"4\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"138\" y=\"110\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">빛에너지를 직접 전기</text><text x=\"138\" y=\"127\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">에너지로 전환하는가?</text><path d=\"M222 114H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_16)\"></path><text x=\"246\" y=\"107\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">예</text><text x=\"292\" y=\"119\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><path d=\"M138 136V178\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_16)\"></path><text x=\"146\" y=\"162\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><text x=\"138\" y=\"198\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 화학 에너지를 전기 에너지로 전환한다.</p><p>ㄴ. 수소 에너지는 B와 같이 재생 에너지에 속한다.</p><p>ㄷ. C는 지구 내부의 열에너지를 이용한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>A는 연료 전지, B는 태양광 에너지, C는 지열 에너지이다.</p><p>ㄱ. (○) 신에너지인 A는 연료 전지이다. 연료 전지는 화학 반응으로 연료의 화학 에너지를 전기 에너지로 전환한다.</p><p>ㄴ. (×) 수소 에너지는 연료 전지와 같이 신에너지에 속한다.</p><p>ㄷ. (○) C는 지열 에너지이다. 지열 발전은 지하에 있는 뜨거운 물과 수증기의 열에너지를 이용한다.</p>",
+   "why": "신에너지와 재생 에너지를 같은 뜻으로 생각한다. 수소, 연료 전지는 신에너지이고, 태양광, 지열, 풍력 등은 재생 에너지이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "그림은 해안에 설치한 어떤 발전소에서 밀물 때 바닷물이 들어오는 모습을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 170\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x27_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M8 46H134V140H8Z\" fill=\"#c9daff\"></path><path d=\"M176 92H302V140H176Z\" fill=\"#c9daff\"></path><path d=\"M134 108H176V134H134Z\" fill=\"#c9daff\"></path><path d=\"M8 46H134M176 92H302\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></path><path d=\"M134 26H176V108H134Z\" fill=\"#d9dde5\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></path><path d=\"M134 134H176V140H134Z\" fill=\"#d9dde5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><path d=\"M8 140H302V150H8Z\" fill=\"#b9a58a\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><ellipse cx=\"155\" cy=\"115\" rx=\"4\" ry=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></ellipse><ellipse cx=\"155\" cy=\"127\" rx=\"4\" ry=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></ellipse><path d=\"M86 121H126\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_17)\"></path><path d=\"M184 121H224\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x27_17)\"></path><text x=\"62\" y=\"78\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">바다</text><text x=\"264\" y=\"115\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">저수지</text><text x=\"155\" y=\"70\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">제방</text><path d=\"M159 115L198 62\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"202\" y=\"60\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">터빈</text><text x=\"62\" y=\"38\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">해수면</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 발전에 이용하는 에너지는 신에너지에 속한다.</p><p>ㄴ. 이 발전은 해수면의 높이차로 생기는 에너지를 이용한다.</p><p>ㄷ. 이 발전은 파도가 칠 때 생기는 공기의 흐름으로 터빈을 돌린다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>밀물 때 바닷물이 들어오면서 터빈을 돌리는 조력 발전이다.</p><p>ㄱ. (×) 조력 발전은 바다를 이용하며, 해양 에너지는 재생 에너지에 속한다.</p><p>ㄴ. (○) 조력 에너지는 밀물과 썰물 때 해수면의 높이차로 생기는 에너지이다.</p><p>ㄷ. (×) 조력 발전은 밀물 때 들어오는 바닷물로 터빈을 돌린다. 공기의 흐름을 이용하는 것은 파력 발전이다.</p>",
+   "why": "바다에서 전기를 생산하면 모두 파도를 이용한다고 생각한다. 조력 발전은 밀물과 썰물을, 파력 발전은 파도를 이용한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 신재생 에너지 (가)~(다)의 뜻을 나타낸 것이다. (가)~(다)는 바이오 에너지, 수소 에너지, 폐기물 에너지를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>뜻</th></tr></thead><tbody><tr><td>(가)</td><td>산업체와 가정에서 나오는 가연성 폐기물을 소각할 때 생긴 열을 이용한다.</td></tr><tr><td>(나)</td><td>농작물, 목재, 해조류 등 살아 있는 생명체의 에너지를 이용한다.</td></tr><tr><td>(다)</td><td>수소가 연소하면서 발생하는 에너지를 이용한다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에는 폐기물로 연료를 만들어 사용하는 방식도 있다.</p><p>ㄴ. (나)는 매립지의 가스를 원료로 이용하기도 한다.</p><p>ㄷ. (가)~(다) 중 신에너지에 속하는 것은 (다)뿐이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>(가)는 폐기물 에너지, (나)는 바이오 에너지, (다)는 수소 에너지이다.</p><p>ㄱ. (○) 폐기물 에너지는 소각할 때 생긴 열을 이용하는 것 외에 폐기물로 연료를 만들어 사용하기도 한다.</p><p>ㄴ. (○) 바이오 에너지는 매립지의 가스를 원료로 이용하기도 한다.</p><p>ㄷ. (○) 수소 에너지는 신에너지이고, 폐기물 에너지와 바이오 에너지는 재생 에너지이다.</p>",
+   "why": "폐기물을 태우는 것은 신재생 에너지가 아니라고 생각한다. 교과서에서는 폐기물을 이용한 에너지를 재생 에너지로 분류한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "다음은 어느 에너지 자립 마을을 조사한 보고서의 일부이다.",
+   "body": "<div class=\"box\"><p>이 마을은 각 가정의 지붕에 태양광 패널을 설치하여 필요한 전기를 생산한다. 마을 주민들은 화력 발전으로 생산한 전기의 사용량을 줄여 환경 문제 해결에 참여하고 있다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 마을에서 전기를 생산하는 데 이용하는 자원은 고갈될 염려가 적다.</p><p>ㄴ. 태양광 패널에서는 화학 에너지가 전기 에너지로 전환된다.</p><p>ㄷ. 신재생 에너지는 발전 효율이 충분히 높아 이를 더 높이기 위한 연구가 필요하지 않다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 태양광 에너지는 햇빛을 이용하는 재생 에너지이므로 자원이 고갈될 염려가 적다.</p><p>ㄴ. (×) 태양광 패널의 태양 전지에서는 태양의 빛에너지가 전기 에너지로 전환된다.</p><p>ㄷ. (×) 신재생 에너지는 설치 비용이 많이 들고 발전 효율이 낮은 한계가 있어, 경제성과 발전 효율을 높이기 위한 연구가 진행되고 있다.</p>",
+   "why": "친환경적이고 자원이 풍부하면 발전 효율도 높다고 생각한다. 자원이 고갈될 염려가 적은 것과 발전 효율은 다른 문제이다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "에너지의 효율적 이용과 지속가능한 발전에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "에너지는 항상 보존되므로 에너지를 절약할 필요가 없다.",
+    "우리나라의 KSTAR는 새로운 에너지원을 개발하기 위한 핵융합 연구 장치이다.",
+    "LED등을 백열등으로 바꾸면 조명 기구의 에너지 효율이 높아진다.",
+    "화석 연료는 매장량이 한정되어 있지 않아 지속가능한 발전에 가장 알맞은 자원이다.",
+    "에너지가 여러 번 전환될수록 사용할 수 있는 유용한 에너지의 양이 점점 늘어난다."
+   ],
+   "answer": 2,
+   "solution": "<p>② (○) KSTAR는 한국형 핵융합 연구 장치로, 새로운 에너지원을 개발하기 위한 핵융합 연구에 이용된다.</p><p>① (×) 에너지의 총량은 보존되지만 전환될 때마다 다시 사용하기 어려운 열에너지가 생기므로 절약해야 한다.</p><p>③ (×) 에너지 효율은 LED등이 백열등보다 높다.</p><p>④ (×) 화석 연료는 매장량이 한정되어 있다.</p><p>⑤ (×) 에너지가 전환될수록 유용한 에너지의 양은 점점 줄어든다.</p>",
+   "why": "에너지의 총량이 보존된다는 말을 유용한 에너지의 양이 그대로라는 뜻으로 생각한다. 총량은 같지만 유용하게 쓸 수 있는 양은 줄어든다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시(50분): 에너지 전환의 예와 에너지 보존 법칙 15분 → 에너지 효율 식과 계산 연습 20분 → 자동차 자료(그림 Ⅱ-27) 읽기 10분 → 수능형 01번 5분. 2차시(50분): 수능형 02, 03번 10분 → 신재생 에너지의 뜻과 분류 10분 → 종류별 표 15분 → 활용과 한계 5분 → 수능형 04, 05번 10분.</li>\n    <li><b>설명 순서</b> ① 에너지 전환의 예(그림 Ⅱ-25) → ② 스마트 기기로 에너지 보존 법칙 → ③ \"보존되는데 왜 절약하나?\" 질문 → ④ 선풍기 열화상 사진(다시 사용하기 어려운 열에너지) → ⑤ 에너지 효율 식 → ⑥ 계산 연습 → ⑦ 자동차 비교 → ⑧ 화력 발전·핵발전의 문제점에서 신재생 에너지로 연결 → ⑨ 신에너지와 재생 에너지 분류 → ⑩ 한계와 핵융합 연구.</li>\n    <li><b>판서</b> (1) 에너지 효율 식을 칸을 쳐서 크게 쓴다. 분자 \"유용하게 사용된 에너지\", 분모 \"공급된 에너지\". (2) 화살표 그림: 왼쪽 \"공급된 에너지 200 J\" → 오른쪽 두 갈래 \"유용하게 사용된 에너지 150 J\", \"버려진 에너지 50 J\". 두 갈래의 합이 왼쪽과 같다는 것을 등호로 적는다. (3) 신에너지와 재생 에너지의 2칸 분류표.</li>\n    <li><b>계산 지도</b> 순서를 고정한다: 공급된 에너지에 밑줄 → 유용하게 사용된 에너지에 동그라미 → 나눗셈 → × 100 → % 붙이기. 분수 계산이 느린 학생은 분모를 100으로 만드는 방법을 쓴다. 예: 300 ÷ 400 = 3 ÷ 4 = 75 ÷ 100 → 75 %. 단위 J(줄)은 분자와 분모에서 약분되어 효율에는 %만 남는다.</li>\n    <li><b>질문 1</b> Q. 에너지가 보존된다면 왜 절약해야 하나요? — A. 총량은 그대로지만 전환될 때마다 다시 사용하기 어려운 열에너지가 생긴다. 전환될수록 사용할 수 있는 유용한 에너지의 양이 점점 줄어든다(교과서 98쪽).</li>\n    <li><b>질문 2</b> Q. 에너지 효율이 100 %인 기계는 없나요? — A. 교과서 문장은 \"버려지는 열에너지가 있기 때문에 에너지 효율은 항상 100 %보다 작다\"이다. 100 % 이상인 값이 나오면 분자와 분모를 바꿔 넣은 것이다.</li>\n    <li><b>질문 3</b> Q. 무엇이 \"유용하게 사용된 에너지\"인지는 어떻게 정하나요? — A. 그 기구를 쓰는 목적으로 정한다. 전동기·자동차는 운동, 전등은 빛이다. 문제에서는 표나 글로 알려 준다.</li>\n    <li><b>질문 4</b> Q. 전기 자동차 그림에서 숫자를 다 더하면 100이 넘는데요? — A. 재사용되는 약 22 %는 버려질 에너지의 일부를 다시 쓰는 것이라 더해 준다. 100 − 10 − 21 + 22 = 91, 100 − 10 − 25 + 22 = 87로 그림의 87 %~91 %와 맞는다. 화석 연료 자동차는 68~72, 7~13, 15~25를 더하면 약 100이 된다.</li>\n    <li><b>질문 5</b> Q. 연료 전지는 연료를 쓰는데 왜 신재생 에너지인가요? — A. 교과서 분류에서 신에너지는 수소, 연료 전지, 석탄의 액화 및 가스화 등 \"기존의 화석 연료를 변환하여 이용\"하는 쪽이다. 재생 가능한 에너지가 아니라 새로운 방식의 에너지라는 뜻이다.</li>\n    <li><b>질문 6</b> Q. 폐기물을 태우는데 왜 재생 에너지인가요? — A. 교과서 100쪽 옆 주석의 분류가 재생 에너지에 폐기물을 포함한다. 분류는 교과서 표를 그대로 외우게 한다.</li>\n    <li><b>2015 개정과 달라진 점</b> 에너지 전환·보존과 에너지 효율이 2022 개정에서는 이 소단원으로 옮겨 왔다. 교과서에서 '열효율'은 99쪽 옆 주석에 용어로만 나온다(열기관의 에너지 효율). 열효율을 따로 계산하는 식은 본문에 없다. 효율 계산은 에너지 효율 식 하나로 한다. 초전도는 103쪽 '한국 차세대 초전도 토카막 연구'라는 이름에 한 번만 나온다. 초전도체의 성질은 설명하지 않는다. 송전 단원이 삭제되어 송전 과정의 손실 전력과 효율을 연결하는 내용도 없다.</li>\n    <li><b>수능 포인트</b> ① 전환 전 총량 = 전환 후 총량(빈칸 값을 뺄셈으로 구하기). ② 에너지 효율 = 유용하게 사용된 에너지 ÷ 공급된 에너지 × 100, 항상 100 %보다 작다. ③ 버려진 에너지의 양이 같아도 공급된 에너지가 다르면 효율이 다르다. ④ 전기 자동차가 효율이 높은 까닭 두 가지(열에너지 적음, 재사용). ⑤ 신에너지와 재생 에너지 분류, 태양광 발전과 연료 전지는 직접 전기 에너지로 전환, 신재생 에너지의 한계(설치 비용, 발전 효율).</li>\n    <li><b>확인 필요</b> 개념 정리 1의 에너지 전환 표는 97쪽 그림 Ⅱ-25의 화살표를 읽어 적은 것이다. 그림에서 '화력 발전'은 열에너지 → 전기 에너지 화살표에 적혀 있고, '역학적 에너지'라는 낱말은 이 소단원에서 이 그림에만 나온다. 개념 정리 2의 계산 예(200 J, 150 J)와 수능형 01, 03번의 수치는 연습용으로 만든 값이다. 교과서에 실린 수치는 그림 Ⅱ-27의 자동차 자료뿐이다. 조력·파력이 '해양'에 속한다는 문장은 교과서에 직접 나오지 않는다(재생 에너지 설명의 \"햇빛, 바다, 바람\"과 옆 주석의 \"해양\"으로 연결하였다).</li>\n    <li><b>확인 필요(06~10번)</b> 수능형 07번(200 J·5 %, 40 J·25 %), 09번(500 J·20 %, 80 J), 10번(5000 J·1000 J, 1800 J·90 %)의 수치는 연습용으로 만든 값이다. 교과서에는 백열등·LED등·태양 전지·전동기의 효율 수치가 없고, LED등의 에너지 효율이 백열등보다 높다는 것만 나온다. 10번의 20 %와 90 %는 그림 Ⅱ-27의 범위(약 15 %~25 %, 약 87 %~91 %) 안에서 고른 값이다. 06번 그림은 그림 Ⅱ-25의 전환 예 가운데 여섯 가지만 골라 새로 배치하였다.</li>\n  </ul>"
+}

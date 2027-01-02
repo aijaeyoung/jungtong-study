@@ -1,0 +1,510 @@
+{
+ "id": "L28",
+ "book": "통합과학2",
+ "unit": "Ⅲ. 과학과 미래 사회",
+ "chapter": "1. 과학 기술의 활용",
+ "no": "12",
+ "title": "과학의 유용성과 필요성",
+ "pages": "비상 통합과학2 114~119쪽",
+ "code": "[10통과2-03-01]",
+ "goals": [
+  "감염병 진단 및 추적을 사례로 과학의 유용성을 설명할 수 있다.",
+  "미래 사회 문제 해결에서 과학의 필요성을 논증할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 감염병과 병원체",
+   "html": "<ul>\n    <li><b>감염병</b>: 바이러스, 세균, 곰팡이 등과 같은 <span class=\"blank\">병원체</span>에 감염되어 발생하는 질병. 예) 감기, 독감, 결핵, 폐렴, 무좀</li>\n    <li>병원체 감염 경로: 호흡을 통한 흡입, 오염된 물과 음식물의 섭취, 피부 접촉, 수혈 등</li>\n    <li><b>감염병 진단</b>: 병원체에 감염되었는지를 판별하는 것. 증상이 나타나는 사람에게서 <span class=\"blank\">검체</span>를 채취한 다음 실험실에서 병원체의 존재를 확인한다.</li>\n    <li>검체: 혈액이나 소변 등으로, 사람 또는 동물로부터 수집하거나 채취한 것</li>\n  </ul>",
+   "blanks": [
+    "병원체",
+    "검체"
+   ]
+  },
+  {
+   "title": "2. 감염병 진단 기술",
+   "html": "<ul>\n    <li>독감, 코로나바이러스감염증처럼 바이러스에 감염되어 발생하는 감염병은 단백질이나 핵산을 이용하여 진단한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>신속항원검사</th><th>유전자증폭검사</th></tr></thead>\n    <tbody>\n      <tr><td>이용하는 물질</td><td><span class=\"blank\">단백질</span></td><td><span class=\"blank\">핵산</span></td></tr>\n      <tr><td>방법</td><td>검체에 바이러스를 구성하는 단백질이 존재하는지 확인한다.</td><td>검체에 들어 있는 바이러스의 특정 유전자를 <span class=\"blank\">증폭</span>한 다음 바이러스가 존재하는지 확인한다.</td></tr>\n      <tr><td>특징</td><td>일상생활에서 간편하게 할 수 있다. 검체에 들어 있는 병원체의 양이 적으면 병원체가 검출되지 않을 수도 있다.</td><td>매우 적은 양의 핵산을 단시간에 많은 양으로 복제하여 감염 여부를 보다 정밀하게 분석한다.</td></tr>\n      <tr><td>최종 진단</td><td>—</td><td>감염 여부의 최종 진단은 일반적으로 유전자증폭검사로 한다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L28_virus.jpg\" alt=\"\"><p class=\"cap\">바이러스(병원체)</p></div>\n  <ul>\n    <li><b>나노바이오센서</b>: 바이오센서(물질을 검출하고 이를 해석 가능한 신호로 바꿔주는 장치)와 나노 기술(나노미터 크기의 물질을 다루는 기술)이 결합한 것. 아주 적은 양의 병원체도 찾아낼 수 있다.</li>\n    <li><b>생물정보학</b>: 빅데이터 기술과 인공지능(AI) 기술 등을 토대로 한다. 신종 감염병을 연구하고 진단하는 데 이용된다.</li>\n  </ul>\n  <table>\n    <thead><tr><th colspan=\"5\">[탐구] 단백질을 이용한 감염병 진단 기술 체험</th></tr></thead>\n    <tbody>\n      <tr><td>홈판</td><td>A</td><td>B</td><td>C</td><td>D</td></tr>\n      <tr><td>진단 시료</td><td>표준 시료 1<br>(음성 표준 시료)</td><td>표준 시료 2<br>(양성 표준 시료)</td><td>사람 1의 검체</td><td>사람 2의 검체</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 318\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL28_1\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"11\" markerheight=\"11\" orient=\"auto-start-reverse\"><path d=\"M1.5 1.6L8.8 5L1.5 8.4z\" class=\"f-ac\"></path></marker><lineargradient id=\"gL28_1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f9fafc\"></stop><stop offset=\"1\" stop-color=\"#dfe3ea\"></stop></lineargradient><radialgradient id=\"gL28_2\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\"></stop></radialgradient><lineargradient id=\"gL28_3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#eef0f4\"></stop></lineargradient></defs>\n<text x=\"98\" y=\"30\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">4 홈판</text>\n<rect x=\"24\" y=\"48\" width=\"148\" height=\"134\" rx=\"16\" fill=\"#c5cbd8\"></rect>\n<rect x=\"24\" y=\"42\" width=\"148\" height=\"134\" rx=\"16\" fill=\"url(#gL28_1)\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n<circle cx=\"64\" cy=\"79\" r=\"25\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<circle cx=\"64\" cy=\"79\" r=\"19.5\" fill=\"url(#gL28_2)\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></circle>\n<text x=\"64\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n<circle cx=\"132\" cy=\"79\" r=\"25\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<circle cx=\"132\" cy=\"79\" r=\"19.5\" fill=\"url(#gL28_2)\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></circle>\n<text x=\"132\" y=\"84\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n<circle cx=\"64\" cy=\"139\" r=\"25\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<circle cx=\"64\" cy=\"139\" r=\"19.5\" fill=\"url(#gL28_2)\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></circle>\n<text x=\"64\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n<circle cx=\"132\" cy=\"139\" r=\"25\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle>\n<circle cx=\"132\" cy=\"139\" r=\"19.5\" fill=\"url(#gL28_2)\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></circle>\n<text x=\"132\" y=\"144\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n<rect x=\"192\" y=\"42\" width=\"222\" height=\"26\" rx=\"13\" class=\"f-tint\"></rect>\n<text x=\"303\" y=\"59.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A~D 홈에 넣는 진단 시료</text>\n<circle cx=\"208\" cy=\"90\" r=\"10.5\" class=\"f-ac\"></circle>\n<text x=\"208\" y=\"94.2\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">A</text>\n<text x=\"228\" y=\"94.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">표준 시료 1 (음성 표준 시료)</text>\n<path d=\"M228 104H410\" fill=\"none\" stroke=\"#eef0f4\" stroke-width=\"1\"></path>\n<circle cx=\"208\" cy=\"118\" r=\"10.5\" class=\"f-ac\"></circle>\n<text x=\"208\" y=\"122.2\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">B</text>\n<text x=\"228\" y=\"122.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">표준 시료 2 (양성 표준 시료)</text>\n<path d=\"M228 132H410\" fill=\"none\" stroke=\"#eef0f4\" stroke-width=\"1\"></path>\n<circle cx=\"208\" cy=\"146\" r=\"10.5\" class=\"f-ac\"></circle>\n<text x=\"208\" y=\"150.2\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">C</text>\n<text x=\"228\" y=\"150.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">사람 1의 검체</text>\n<path d=\"M228 160H410\" fill=\"none\" stroke=\"#eef0f4\" stroke-width=\"1\"></path>\n<circle cx=\"208\" cy=\"174\" r=\"10.5\" class=\"f-ac\"></circle>\n<text x=\"208\" y=\"178.2\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">D</text>\n<text x=\"228\" y=\"178.3\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">사람 2의 검체</text>\n<rect x=\"432\" y=\"42\" width=\"194\" height=\"140\" rx=\"14\" fill=\"url(#gL28_3)\" stroke=\"#c5cbd8\" stroke-width=\"1\"></rect>\n<text x=\"529\" y=\"63\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A~D 홈에 각각 두 방울씩</text>\n<ellipse cx=\"529\" cy=\"84\" rx=\"8.5\" ry=\"11\" class=\"f-mid\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></ellipse>\n<rect x=\"521.5\" y=\"93\" width=\"15\" height=\"5.5\" rx=\"2\" fill=\"#6b7384\"></rect>\n<path d=\"M524 98.5V119L527.6 129H530.4L534 119V98.5Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path>\n<path d=\"M525.4 108V118.7L528.4 127.6H529.6L532.6 118.7V108Z\" fill=\"#a9c1f2\"></path>\n<path d=\"M529 133.1C533.0 137.6 532.4 141.6 529 141.6C525.6 141.6 525.0 137.6 529 133.1Z\" fill=\"#2f5fd0\"></path>\n<path d=\"M529 145.1C533.0 149.6 532.4 153.6 529 153.6C525.6 153.6 525.0 149.6 529 145.1Z\" fill=\"#2f5fd0\"></path>\n<path d=\"M503 162H553V168Q553 174 547 174H509Q503 174 503 168Z\" fill=\"#dbe6fb\"></path>\n<path d=\"M490 154H502V168Q502 175 509 175H547Q554 175 554 168V154H568\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<rect x=\"18\" y=\"206\" width=\"92\" height=\"98\" rx=\"12\" class=\"f-tint\"></rect>\n<ellipse cx=\"64\" cy=\"264\" rx=\"20\" ry=\"3.2\" fill=\"#1c1f26\" fill-opacity=\"0.08\"></ellipse>\n<g transform=\"translate(50 219)\"><rect x=\"8.5\" y=\"0\" width=\"11\" height=\"8\" rx=\"2.2\" fill=\"#6b7384\"></rect><rect x=\"10.5\" y=\"8\" width=\"7\" height=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"3\" y=\"13\" width=\"22\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M4.4 26H23.6V37.5Q23.6 41.6 19.6 41.6H8.4Q4.4 41.6 4.4 37.5Z\" class=\"f-mid\"></path><rect x=\"8\" y=\"29\" width=\"12\" height=\"7\" rx=\"1.6\" fill=\"#fff\" fill-opacity=\"0.85\"></rect></g>\n<text x=\"64\" y=\"288\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">포획 항체</text>\n<path d=\"M116 258H140\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_1)\"></path>\n<circle cx=\"128\" cy=\"226\" r=\"7.5\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"1.2\"></circle><path d=\"M128 221.7V226H131.6\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"128\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">5분</text>\n<rect x=\"146\" y=\"206\" width=\"92\" height=\"98\" rx=\"12\" class=\"f-tint\"></rect>\n<ellipse cx=\"192\" cy=\"264\" rx=\"20\" ry=\"3.2\" fill=\"#1c1f26\" fill-opacity=\"0.08\"></ellipse>\n<g transform=\"translate(178 219)\"><rect x=\"6\" y=\"0\" width=\"16\" height=\"6\" rx=\"2\" fill=\"#6b7384\"></rect><path d=\"M8 6V34Q8 43 14 43Q20 43 20 34V6Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M9.4 22H18.6V34Q18.6 41.6 14 41.6Q9.4 41.6 9.4 34Z\" fill=\"#a9c1f2\"></path><path d=\"M11 12H15M11 16H14\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path></g>\n<text x=\"192\" y=\"288\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">진단 시료</text>\n<path d=\"M244 258H268\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_1)\"></path>\n<circle cx=\"256\" cy=\"226\" r=\"7.5\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"1.2\"></circle><path d=\"M256 221.7V226H259.6\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"256\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">5분</text>\n<rect x=\"274\" y=\"206\" width=\"92\" height=\"98\" rx=\"12\" class=\"f-tint\"></rect>\n<ellipse cx=\"320\" cy=\"264\" rx=\"20\" ry=\"3.2\" fill=\"#1c1f26\" fill-opacity=\"0.08\"></ellipse>\n<g transform=\"translate(306 219)\"><rect x=\"8.5\" y=\"0\" width=\"11\" height=\"8\" rx=\"2.2\" fill=\"#6b7384\"></rect><rect x=\"10.5\" y=\"8\" width=\"7\" height=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"3\" y=\"13\" width=\"22\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M4.4 26H23.6V37.5Q23.6 41.6 19.6 41.6H8.4Q4.4 41.6 4.4 37.5Z\" class=\"f-mid\"></path><rect x=\"8\" y=\"29\" width=\"12\" height=\"7\" rx=\"1.6\" fill=\"#fff\" fill-opacity=\"0.85\"></rect></g>\n<text x=\"320\" y=\"288\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">검출 시약</text>\n<path d=\"M372 258H396\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_1)\"></path>\n<circle cx=\"384\" cy=\"226\" r=\"7.5\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"1.2\"></circle><path d=\"M384 221.7V226H387.6\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"384\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">5분</text>\n<rect x=\"402\" y=\"206\" width=\"92\" height=\"98\" rx=\"12\" class=\"f-tint\"></rect>\n<ellipse cx=\"448\" cy=\"264\" rx=\"20\" ry=\"3.2\" fill=\"#1c1f26\" fill-opacity=\"0.08\"></ellipse>\n<g transform=\"translate(434 219)\"><rect x=\"8.5\" y=\"0\" width=\"11\" height=\"8\" rx=\"2.2\" fill=\"#6b7384\"></rect><rect x=\"10.5\" y=\"8\" width=\"7\" height=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><rect x=\"3\" y=\"13\" width=\"22\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><path d=\"M4.4 26H23.6V37.5Q23.6 41.6 19.6 41.6H8.4Q4.4 41.6 4.4 37.5Z\" class=\"f-mid\"></path><rect x=\"8\" y=\"29\" width=\"12\" height=\"7\" rx=\"1.6\" fill=\"#fff\" fill-opacity=\"0.85\"></rect></g>\n<text x=\"448\" y=\"288\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">진단 반응 시약</text>\n<path d=\"M500 258H524\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_1)\"></path>\n<rect x=\"530\" y=\"206\" width=\"92\" height=\"98\" rx=\"12\" class=\"f-ac\"></rect>\n<rect x=\"549\" y=\"218\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#fff\" fill-opacity=\"0.22\" stroke=\"#fff\" stroke-width=\"1.6\"></rect>\n<circle cx=\"560\" cy=\"229\" r=\"6\" fill=\"#fff\"></circle>\n<circle cx=\"578\" cy=\"229\" r=\"6\" fill=\"#fff\"></circle>\n<circle cx=\"560\" cy=\"247\" r=\"6\" fill=\"#fff\"></circle>\n<circle cx=\"578\" cy=\"247\" r=\"6\" fill=\"#fff\"></circle>\n<circle cx=\"585\" cy=\"246\" r=\"13\" class=\"f-ac\" stroke=\"#fff\" stroke-width=\"2.6\"></circle>\n<circle cx=\"585\" cy=\"246\" r=\"7\" fill=\"#fff\"></circle>\n<path d=\"M595 256L603 264\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.6\" stroke-linecap=\"round\"></path>\n<text x=\"576\" y=\"288\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">색 변화 관찰</text>\n</svg>\n    <p class=\"cap\">단백질을 이용한 진단 체험</p>\n  </div>\n  <ul>\n    <li>과정: 포획 항체 → (5분) → 진단 시료 → (5분) → 검출 시약 → (5분) → 진단 반응 시약 → 색 변화 관찰. 각각 두 방울씩 떨어뜨린다.</li>\n    <li>항체: 병원체, 병원체가 분비하는 독소, 화학 물질 등과 결합하는 단백질. 포획 항체는 시료와 결합하여 복합체를 형성하도록 만든 항체이다.</li>\n    <li>표준 시료: 판별의 기준이 되는 시료. 표준 시료 1은 검체에 병원체가 없을 때, 표준 시료 2는 검체에 병원체가 있을 때의 반응을 나타낸다.</li>\n  </ul>\n  <div class=\"point\">C, D의 색 변화를 A(음성), B(양성)와 비교하여 감염 여부를 판단한다. B와 같은 반응이면 감염, A와 같은 반응이면 감염되지 않은 것이다.</div>\n  <div class=\"warn\">신속항원검사 = 단백질, 유전자증폭검사 = 핵산. 서로 바꾸어 묻는다. 증폭하는 것은 단백질이 아니라 유전자(핵산)이다.</div>",
+   "blanks": [
+    "단백질",
+    "핵산",
+    "증폭"
+   ]
+  },
+  {
+   "title": "3. 감염병 추적과 관리",
+   "html": "<ul>\n    <li>감염병을 효과적으로 관리하려면 감염원 및 감염병 환자의 규모를 파악하고, 환자의 감염 경로와 <span class=\"blank\">동선</span>을 추적·관리해야 한다.</li>\n    <li>방역: 감염병이 발생하거나 유행하는 것을 미리 막는 일</li>\n  </ul>\n  <table>\n    <thead><tr><th>하는 일</th><th>활용하는 과학 기술</th></tr></thead>\n    <tbody>\n      <tr><td>감염병 추적</td><td>스마트 기기에 내장된 위성 위치 확인 시스템(GPS), 와이파이(WiFi), 블루투스, 센서 등으로 환자의 정보를 수집하고 공유한다. (예전: 조사관이 환자의 동선을 일일이 파악)</td></tr>\n      <tr><td>감염병의 특성 파악, 확산 예측</td><td><span class=\"blank\">빅데이터</span> 기술, 인공지능 기술</td></tr>\n      <tr><td>방역과 소독</td><td>방역 로봇과 같은 인공지능 로봇 → 환자와 접촉을 줄이고 의료 체계의 부담을 던다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L28_robot.jpg\" alt=\"\"><p class=\"cap\">방역 로봇</p></div>\n  <ul>\n    <li>감염병 관리의 전 과정: 진단 및 감염원 파악 → 환자의 발생 규모 파악 → 환자 격리 및 치료 → 방역 및 관리. 생명과학 기술, 빅데이터 기술, 인공지능 기술, 무선통신 기술이 쓰인다.</li>\n    <li>새로운 감염병 유행에 대비한 과학자들의 노력: 감시 체계 구축, 백신과 치료제 등 대응 수단 확보, 방역 시스템 개선</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 262\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL28_2\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"11\" markerheight=\"11\" orient=\"auto-start-reverse\"><path d=\"M1.5 1.6L8.8 5L1.5 8.4z\" class=\"f-ac\"></path></marker><lineargradient id=\"gL28_4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#eef0f4\"></stop></lineargradient><radialgradient id=\"gL28_5\" cx=\"0.38\" cy=\"0.32\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\"></stop></radialgradient></defs>\n<rect x=\"15\" y=\"14\" width=\"130\" height=\"136\" rx=\"14\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<path d=\"M16 100V28Q16 15 29 15H131Q144 15 144 28V100Z\" class=\"f-tint\"></path>\n<text x=\"80\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">진단 및</text>\n<text x=\"80\" y=\"137\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">감염원 파악</text>\n<path d=\"M150 82H168\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_2)\"></path>\n<rect x=\"175\" y=\"14\" width=\"130\" height=\"136\" rx=\"14\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<path d=\"M176 100V28Q176 15 189 15H291Q304 15 304 28V100Z\" class=\"f-tint\"></path>\n<text x=\"240\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">환자의</text>\n<text x=\"240\" y=\"137\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">발생 규모 파악</text>\n<path d=\"M310 82H328\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_2)\"></path>\n<rect x=\"335\" y=\"14\" width=\"130\" height=\"136\" rx=\"14\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<path d=\"M336 100V28Q336 15 349 15H451Q464 15 464 28V100Z\" class=\"f-tint\"></path>\n<text x=\"400\" y=\"120\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">환자 격리</text>\n<text x=\"400\" y=\"137\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">및 치료</text>\n<path d=\"M470 82H488\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL28_2)\"></path>\n<rect x=\"495\" y=\"14\" width=\"130\" height=\"136\" rx=\"14\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<path d=\"M496 100V28Q496 15 509 15H611Q624 15 624 28V100Z\" class=\"f-tint\"></path>\n<text x=\"560\" y=\"129\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">방역 및 관리</text>\n<g transform=\"translate(31 30)\"><rect x=\"0\" y=\"6\" width=\"34\" height=\"56\" rx=\"7\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><rect x=\"9\" y=\"15\" width=\"16\" height=\"22\" rx=\"3\" fill=\"#eef0f4\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></rect><path d=\"M12 22H22\" stroke=\"#d93a3a\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M12 30H22\" stroke=\"#d93a3a\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-opacity=\"0.45\"></path><circle cx=\"17\" cy=\"50\" r=\"5\" fill=\"#dbe6fb\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></circle></g>\n<path d=\"M112.0 56.0L118.0 56.0\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"119.5\" cy=\"56.0\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M108.2 65.2L112.4 69.4\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"113.5\" cy=\"70.5\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M99.0 69.0L99.0 75.0\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"99.0\" cy=\"76.5\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M89.8 65.2L85.6 69.4\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"84.5\" cy=\"70.5\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M86.0 56.0L80.0 56.0\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"78.5\" cy=\"56.0\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M89.8 46.8L85.6 42.6\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"84.5\" cy=\"41.5\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M99.0 43.0L99.0 37.0\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"99.0\" cy=\"35.5\" r=\"2.3\" fill=\"#12916a\"></circle>\n<path d=\"M108.2 46.8L112.4 42.6\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path>\n<circle cx=\"113.5\" cy=\"41.5\" r=\"2.3\" fill=\"#12916a\"></circle>\n<circle cx=\"99\" cy=\"56\" r=\"13.5\" fill=\"#d5efe6\" stroke=\"#12916a\" stroke-width=\"1.5\"></circle>\n<circle cx=\"95\" cy=\"53\" r=\"2.6\" fill=\"#12916a\" fill-opacity=\"0.5\"></circle><circle cx=\"104\" cy=\"60\" r=\"2\" fill=\"#12916a\" fill-opacity=\"0.5\"></circle>\n<circle cx=\"99\" cy=\"56\" r=\"27\" fill=\"#fff\" fill-opacity=\"0.25\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle>\n<path d=\"M118.5 75.5L130 87\" stroke=\"#1c1f26\" stroke-width=\"4\" stroke-linecap=\"round\"></path>\n<g transform=\"translate(197 28)\"><rect x=\"0\" y=\"0\" width=\"86\" height=\"54\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"4.5\" y=\"4.5\" width=\"77\" height=\"45\" rx=\"3\" fill=\"url(#gL28_5)\"></rect><rect x=\"12\" y=\"34\" width=\"9\" height=\"12\" rx=\"1.5\" fill=\"#a9c1f2\"></rect><rect x=\"25\" y=\"27\" width=\"9\" height=\"19\" rx=\"1.5\" fill=\"#a9c1f2\"></rect><rect x=\"38\" y=\"19\" width=\"9\" height=\"27\" rx=\"1.5\" fill=\"#2f5fd0\"></rect><rect x=\"51\" y=\"24\" width=\"9\" height=\"22\" rx=\"1.5\" fill=\"#a9c1f2\"></rect><rect x=\"64\" y=\"31\" width=\"9\" height=\"15\" rx=\"1.5\" fill=\"#a9c1f2\"></rect><path d=\"M16 28L29 21L42 12L55 17L68 25\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M36 54V62M50 54V62M28 63H58\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path></g>\n<g transform=\"translate(349 26)\"><path d=\"M84 4V58\" stroke=\"#6b7384\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><path d=\"M76 4H92\" stroke=\"#6b7384\" stroke-width=\"1.5\" stroke-linecap=\"round\"></path><rect x=\"71\" y=\"8\" width=\"11\" height=\"16\" rx=\"3\" fill=\"#dbe6fb\" stroke=\"#1c1f26\" stroke-width=\"1.1\"></rect><path d=\"M76.5 24Q76.5 36 62 40\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path><path d=\"M6 30V62M6 52H98V62\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><rect x=\"10\" y=\"38\" width=\"22\" height=\"10\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><circle cx=\"24\" cy=\"31\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><path d=\"M34 50V42Q34 34 44 34H86Q94 34 94 42V50Z\" fill=\"#a9c1f2\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><circle cx=\"26\" cy=\"9\" r=\"9\" fill=\"#fff\" stroke=\"#d93a3a\" stroke-width=\"1.4\"></circle><path d=\"M26 4V14M21 9H31\" stroke=\"#d93a3a\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path></g>\n<g transform=\"translate(519 24)\"><path d=\"M22 6V1\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path><circle cx=\"22\" cy=\"0\" r=\"2.2\" fill=\"#d93a3a\"></circle><rect x=\"8\" y=\"6\" width=\"28\" height=\"20\" rx=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"12\" y=\"11\" width=\"20\" height=\"9\" rx=\"4.5\" fill=\"#1c1f26\"></rect><circle cx=\"18\" cy=\"15.5\" r=\"2\" fill=\"#a9c1f2\"></circle><circle cx=\"26\" cy=\"15.5\" r=\"2\" fill=\"#a9c1f2\"></circle><path d=\"M6 60V40Q6 29 22 29Q38 29 38 40V60Z\" fill=\"url(#gL28_4)\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></path><rect x=\"15\" y=\"38\" width=\"14\" height=\"10\" rx=\"2.5\" class=\"f-mid\"></rect><circle cx=\"13\" cy=\"63\" r=\"5\" fill=\"#6b7384\"></circle><circle cx=\"31\" cy=\"63\" r=\"5\" fill=\"#6b7384\"></circle><path d=\"M38 40L52 32\" stroke=\"#1c1f26\" stroke-width=\"2.4\" stroke-linecap=\"round\"></path><path d=\"M50 27L56 36\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linecap=\"round\"></path><circle cx=\"62\" cy=\"26\" r=\"2\" fill=\"#2f5fd0\" fill-opacity=\"0.8\"></circle><circle cx=\"62\" cy=\"34\" r=\"2\" fill=\"#2f5fd0\" fill-opacity=\"0.8\"></circle><circle cx=\"70\" cy=\"20\" r=\"2.3\" fill=\"#2f5fd0\" fill-opacity=\"0.6\"></circle><circle cx=\"71\" cy=\"30\" r=\"2.3\" fill=\"#2f5fd0\" fill-opacity=\"0.6\"></circle><circle cx=\"70\" cy=\"40\" r=\"2.3\" fill=\"#2f5fd0\" fill-opacity=\"0.6\"></circle><circle cx=\"79\" cy=\"14\" r=\"2.6\" fill=\"#2f5fd0\" fill-opacity=\"0.4\"></circle><circle cx=\"80\" cy=\"26\" r=\"2.6\" fill=\"#2f5fd0\" fill-opacity=\"0.4\"></circle><circle cx=\"80\" cy=\"37\" r=\"2.6\" fill=\"#2f5fd0\" fill-opacity=\"0.4\"></circle><circle cx=\"79\" cy=\"48\" r=\"2.6\" fill=\"#2f5fd0\" fill-opacity=\"0.4\"></circle></g>\n<path d=\"M80 150V160Q80 166 86 166H554Q560 166 560 160V150M240 150V166M400 150V166\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<path d=\"M320 166V176\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n<rect x=\"15\" y=\"176\" width=\"610\" height=\"74\" rx=\"16\" class=\"f-tint\"></rect>\n<text x=\"320\" y=\"197\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">전 과정에 쓰이는 과학 기술</text>\n<rect x=\"27\" y=\"206\" width=\"139\" height=\"34\" rx=\"17\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1\"></rect>\n<circle cx=\"46\" cy=\"223\" r=\"12.5\" class=\"f-mid\"></circle>\n<text x=\"110\" y=\"227.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">생명과학 기술</text>\n<path d=\"M41 214C41 220 51 220 51 226C51 229 48 230.5 41 232M51 214C51 220 41 220 41 226C41 229 44 230.5 51 232\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path><path d=\"M42.4 216.5H49.6M42.4 229.3H49.6\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<rect x=\"176\" y=\"206\" width=\"139\" height=\"34\" rx=\"17\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1\"></rect>\n<circle cx=\"195\" cy=\"223\" r=\"12.5\" class=\"f-mid\"></circle>\n<text x=\"259\" y=\"227.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">빅데이터 기술</text>\n<path d=\"M188 217.24V228.76A7.0 2.24 0 0 0 202 228.76V217.24\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linejoin=\"round\"></path><path d=\"M188 223.0A7.0 2.24 0 0 0 202 223.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"0.96\"></path><ellipse cx=\"195.0\" cy=\"217.24\" rx=\"7.0\" ry=\"2.24\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></ellipse>\n<rect x=\"325\" y=\"206\" width=\"139\" height=\"34\" rx=\"17\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1\"></rect>\n<circle cx=\"344\" cy=\"223\" r=\"12.5\" class=\"f-mid\"></circle>\n<text x=\"408\" y=\"227.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">인공지능 기술</text>\n<rect x=\"338\" y=\"217\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M341 217V214M347 217V214M341 229V232M347 229V232M338 220H335M338 226H335M350 220H353M350 226H353\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path><rect x=\"341.5\" y=\"220.5\" width=\"5\" height=\"5\" rx=\"1\" fill=\"#1c1f26\"></rect>\n<rect x=\"474\" y=\"206\" width=\"139\" height=\"34\" rx=\"17\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1\"></rect>\n<circle cx=\"493\" cy=\"223\" r=\"12.5\" class=\"f-mid\"></circle>\n<text x=\"557\" y=\"227.3\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">무선통신 기술</text>\n<path d=\"M493 221L488.5 232M493 221L497.5 232M490.4 227.5H495.6\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path><circle cx=\"493\" cy=\"220\" r=\"1.8\" fill=\"#1c1f26\"></circle><path d=\"M488.5 215.5A6 6 0 0 0 488.5 224.5M497.5 215.5A6 6 0 0 1 497.5 224.5M485.5 213.5A9.5 9.5 0 0 0 485.5 226.5M500.5 213.5A9.5 9.5 0 0 1 500.5 226.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n</svg>\n    <p class=\"cap\">감염병 관리의 전 과정</p>\n  </div>\n  <div class=\"point\">과학은 진단·추적뿐 아니라 방역과 치료를 포함한 감염병 관리의 <b>전 과정</b>에서 이용된다. \"진단에만 이용된다\"는 틀린 선지이다.</div>",
+   "blanks": [
+    "동선",
+    "빅데이터"
+   ]
+  },
+  {
+   "title": "4. 미래 사회 문제 해결에서 과학의 필요성",
+   "html": "<table>\n    <thead><tr><th>미래 사회에 나타날 것으로 예측되는 문제</th><th>해결에 활용되는 과학 기술</th></tr></thead>\n    <tbody>\n      <tr><td>감염병 대유행, 기후 변화, 자연재해 및 재난, 에너지 및 자원 고갈, 물 부족, 식량 부족, 초연결 사회로 인한 사생활 침해 및 보안, 인공지능과 자동화 기술의 발달에 따른 일자리 변화</td><td>빅데이터 기술, 생체 인증 기술, 배터리 기술, 지속가능한 농업 기술, 인공지능 기술, 생명공학 기술, 나노 기술, 로봇 공학 기술, 우주 탐사 기술, 재생 에너지 기술</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>미래 사회의 복잡하고 다양한 문제는 과학 기술을 <span class=\"blank\">복합적</span>으로 활용하여 해결할 수 있다.</li>\n    <li>과학 기술은 인류가 안전하고 건강하며 풍요롭도록 <span class=\"blank\">삶의 질</span>을 개선하는 데 기여한다.</li>\n    <li>결론: 과학은 미래 사회의 문제를 해결하는 데 핵심적인 역할을 담당한다.</li>\n  </ul>\n  <div class=\"warn\">교과서 그림은 문제와 기술을 일대일로 짝 짓지 않는다. 한 문제에 여러 기술을 함께 쓴다는 것이 요점이다.</div>",
+   "blanks": [
+    "복합적",
+    "삶의 질"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "감염병은 병원체에 감염되어 발생하는 질병이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "병원체 감염은 호흡을 통한 흡입으로만 일어난다.",
+   "answer": "×",
+   "explain": "호흡을 통한 흡입, 오염된 물과 음식물의 섭취, 피부 접촉, 수혈 등 다양한 경로로 일어난다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "신속항원검사는 검체에 바이러스를 구성하는 단백질이 존재하는지를 확인하는 검사법이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "검체에 들어 있는 병원체의 양이 적어도 신속항원검사에서는 병원체가 항상 검출된다.",
+   "answer": "×",
+   "explain": "병원체의 양이 적으면 병원체가 검출되지 않을 수도 있다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "감염병 추적에는 스마트 기기에 내장된 위성 위치 확인 시스템(GPS), 블루투스, 센서 등이 활용된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "과학은 감염병 진단에만 이용되고, 방역과 치료에는 이용되지 않는다.",
+   "answer": "×",
+   "explain": "진단·추적뿐 아니라 방역과 치료를 포함한 감염병 관리의 전 과정에서 이용된다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "검체에 들어 있는 바이러스의 특정 유전자를 증폭한 다음 바이러스가 존재하는지를 확인하는 검사법은 (　　　)이다.",
+   "answer": "유전자증폭검사",
+   "explain": "",
+   "accept": [
+    [
+     "유전자증폭검사"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "바이오센서와 나노 기술이 결합한 것으로, 아주 적은 양의 병원체도 찾아낼 수 있는 것은 (　　　)이다.",
+   "answer": "나노바이오센서",
+   "explain": "",
+   "accept": [
+    [
+     "나노바이오센서"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "감염병이 발생하거나 유행하는 것을 미리 막는 일을 (　　　)(이)라고 한다.",
+   "answer": "방역",
+   "explain": "",
+   "accept": [
+    [
+     "방역"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "미래 사회의 문제를 해결하는 데 (　　　)은/는 핵심적인 역할을 담당할 것이다.",
+   "answer": "과학",
+   "explain": "",
+   "accept": [
+    [
+     "과학"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 바이러스에 감염되어 발생하는 감염병을 진단하는 두 가지 검사법 (가)와 (나)를 나타낸 것이다. (가)와 (나)는 각각 신속항원검사와 유전자증폭검사 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>검사법</th><th>방법</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>채취한 검체에 바이러스를 구성하는 단백질이 존재하는지를 확인한다.</td></tr>\n        <tr><td>(나)</td><td>채취한 검체에 들어 있는 바이러스의 특정 유전자를 증폭한 다음 검체에 바이러스가 존재하는지를 확인한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 신속항원검사이다.</p><p>ㄴ. (나)는 검체에 들어 있는 매우 적은 양의 핵산을 많은 양으로 복제하는 과정을 거친다.</p><p>ㄷ. 검체에 들어 있는 병원체의 양이 적을 때 (가)는 (나)보다 감염 여부를 정밀하게 분석한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 단백질의 존재를 확인하는 (가)는 신속항원검사, 유전자를 증폭하는 (나)는 유전자증폭검사이다.</p>\n    <p>ㄴ. (○) 유전자증폭검사는 매우 적은 양의 핵산을 단시간에 많은 양으로 복제한 다음 분석한다.</p>\n    <p>ㄷ. (×) 병원체의 양이 적으면 신속항원검사에서는 병원체가 검출되지 않을 수도 있다. 보다 정밀하게 분석하는 것은 (나)이다.</p>",
+   "why": "단백질과 핵산 중 무엇을 이용하는지를 검사법과 거꾸로 짝 짓는다.",
+   "concept": 1
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 단백질을 이용한 감염병 진단 기술을 체험하는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(가) 4 홈판의 홈 A~D에 포획 항체를 각각 두 방울씩 떨어뜨린 뒤 5분간 놓아둔다.</p>\n    <p>(나) A~D에 표와 같이 진단 시료를 각각 두 방울씩 떨어뜨린 뒤 5분간 놓아둔다.</p>\n    <p>(다) A~D에 검출 시약을 각각 두 방울씩 떨어뜨린 뒤 5분간 놓아둔다.</p>\n    <p>(라) A~D에 진단 반응 시약을 각각 두 방울씩 떨어뜨린 뒤 색 변화를 관찰한다.</p>\n    <p>[결과]</p>\n    <table>\n      <thead><tr><th>홈</th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead>\n      <tbody>\n        <tr><td>진단 시료</td><td>표준 시료 1<br>(음성 표준 시료)</td><td>표준 시료 2<br>(양성 표준 시료)</td><td>사람 1의 검체</td><td>사람 2의 검체</td></tr>\n        <tr><td>색 변화</td><td>없음</td><td>있음</td><td>있음</td><td>없음</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 포획 항체는 시료와 결합하여 복합체를 형성하도록 만든 항체이다.</p><p>ㄴ. 사람 2는 병원체에 감염된 것으로 진단한다.</p><p>ㄷ. A와 B는 C와 D의 감염 여부를 판별하는 기준으로 사용한다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 포획 항체는 시료와 결합하여 복합체를 형성하도록 만든 항체이다.</p>\n    <p>ㄴ. (×) D(사람 2의 검체)는 음성 표준 시료인 A와 같이 색 변화가 없다. 사람 2는 감염되지 않은 것으로 진단한다. 감염된 것으로 진단하는 사람은 C의 사람 1이다.</p>\n    <p>ㄷ. (○) 표준 시료는 기준이 되는 시료로, 판별을 위해 사용한다.</p>",
+   "why": "표준 시료 1이 음성, 표준 시료 2가 양성임을 확인하지 않고 C와 D의 결과만 본다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "다음은 감염병 추적과 관리에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 조사관이 감염병 환자의 동선을 일일이 파악한다.</p>\n    <p>(나) 스마트 기기에 내장된 위성 위치 확인 시스템(GPS), 와이파이(WiFi), 블루투스, 센서 등을 활용하여 환자의 정보를 수집하고 공유한다.</p>\n    <p>(다) 방역과 소독이 가능한 방역 로봇과 같은 인공지능 로봇을 개발한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 최근의 감염병 추적은 (가)가 아닌 (나)의 방식으로 이루어지고 있다.</p><p>ㄴ. 감염병의 특성을 파악하고 확산을 예측하는 데 빅데이터 기술과 인공지능 기술이 활용된다.</p><p>ㄷ. (다)는 감염병 환자와 접촉을 줄이고 의료 체계의 부담을 덜기 위한 것이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 최근에는 조사관이 동선을 일일이 파악하는 방식이 아닌, 스마트 기기를 활용해 정보를 수집하고 공유하는 방식으로 추적한다.</p>\n    <p>ㄴ. (○) 감염병의 특성 파악과 확산 예측에 빅데이터 기술과 인공지능 기술이 활용된다.</p>\n    <p>ㄷ. (○) 방역 로봇은 환자와 접촉을 줄이고 의료 체계의 부담을 덜기 위해 개발되고 있다.</p>",
+   "why": "모든 보기가 옳은 경우를 의심하여 옳은 보기 하나를 지운다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 감염병에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>○ 감염병은 바이러스, 세균, 곰팡이 등과 같은 병원체에 감염되어 발생하는 질병이다.</p>\n    <p>○ 방역은 감염병이 발생하거나 유행하는 것을 미리 막는 일이다.</p>\n    <p>○ 과학자들은 새로운 감염병의 유행에 대비하기 위해 감시 체계를 구축하고, 백신과 치료제 등의 대응 수단을 확보하며, 방역 시스템을 개선하고 있다.</p>\n    <table>\n      <thead><tr><th colspan=\"4\">과학 기술을 활용한 감염병 관리</th></tr></thead>\n      <tbody><tr><td>진단 및 감염원 파악</td><td>환자의 발생 규모 파악</td><td>환자 격리 및 치료</td><td>방역 및 관리</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 과학은 감염병 관리 과정 중 진단 및 감염원 파악에만 이용된다.</p><p>ㄴ. 백신과 치료제는 새로운 감염병의 유행에 대비한 대응 수단에 해당한다.</p><p>ㄷ. 방역은 병원체에 감염된 환자를 치료하는 일이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 과학은 방역과 치료를 포함한 감염병 관리의 전 과정에서 이용된다.</p>\n    <p>ㄴ. (○) 과학자들은 백신과 치료제 등의 대응 수단을 확보하고 있다.</p>\n    <p>ㄷ. (×) 방역은 감염병이 발생하거나 유행하는 것을 미리 막는 일이다.</p>",
+   "why": "방역을 치료와 같은 뜻으로 읽는다.",
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "표는 미래 사회에 나타날 것으로 예측되는 문제와, 이를 해결하는 데 활용되는 과학 기술을 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>미래 사회의 문제</th><th>과학 기술</th></tr></thead>\n      <tbody>\n        <tr><td>감염병 대유행, 기후 변화, 자연재해 및 재난, 에너지 및 자원 고갈, 물 부족, 식량 부족, 초연결 사회로 인한 사생활 침해 및 보안, 인공지능과 자동화 기술의 발달에 따른 일자리 변화 등</td><td>빅데이터 기술, 생체 인증 기술, 배터리 기술, 지속가능한 농업 기술, 인공지능 기술, 생명공학 기술, 나노 기술, 로봇 공학 기술, 우주 탐사 기술, 재생 에너지 기술</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 미래 사회의 복잡하고 다양한 문제는 과학 기술을 복합적으로 활용하여 해결할 수 있다.</p><p>ㄴ. 초연결 사회로 인한 사생활 침해 및 보안은 미래 사회의 문제로 예측되지 않는다.</p><p>ㄷ. 인공지능과 자동화 기술이 발달해도 일자리에는 변화가 없을 것으로 예측된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 미래 사회의 문제는 과학 기술을 복합적으로 활용하여 해결할 수 있다.</p>\n    <p>ㄴ. (×) 초연결 사회로 인한 사생활 침해 및 보안은 미래 사회에 나타날 것으로 예측되는 문제이다.</p>\n    <p>ㄷ. (×) 인공지능과 자동화 기술의 발달에 따른 일자리 변화가 예측된다.</p>",
+   "why": "과학 기술의 발달 자체가 만드는 문제(사생활 침해, 일자리 변화)를 미래 사회의 문제에서 뺀다.",
+   "concept": 3
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "다음은 감염병 X에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>○ X의 병원체는 환자가 기침할 때 공기 중으로 나오고, 주변 사람이 숨을 쉴 때 몸 안으로 들어간다.</p>\n    <p>○ 표는 발열 증상이 나타난 사람 (가)~(다)에게서 채취한 검체에 X의 병원체가 존재하는지를 실험실에서 확인한 결과이다.</p>\n    <table>\n      <thead><tr><th>사람</th><th>(가)</th><th>(나)</th><th>(다)</th></tr></thead>\n      <tbody><tr><td>X의 병원체</td><td>있음</td><td>없음</td><td>있음</td></tr></tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)~(다)는 모두 X에 감염된 것으로 진단한다.</p><p>ㄴ. X의 병원체는 호흡을 통한 흡입으로 감염된다.</p><p>ㄷ. 감염병 진단은 증상이 나타나는지만으로 감염 여부를 판별하는 것이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (나)의 검체에는 X의 병원체가 없다. X에 감염된 것으로 진단하는 사람은 (가)와 (다)이다.</p>\n    <p>ㄴ. (○) 환자가 기침할 때 나온 병원체가 숨을 쉴 때 몸 안으로 들어가므로 호흡을 통한 흡입으로 감염된다.</p>\n    <p>ㄷ. (×) 감염병 진단은 증상이 나타나는 사람에게서 검체를 채취한 다음 병원체의 존재를 확인하여 감염되었는지를 판별하는 것이다. (나)는 증상이 있지만 병원체가 없다.</p>",
+   "why": "세 사람 모두 발열 증상이 있다는 것만 보고 표의 (나)를 확인하지 않는다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 병원체의 양이 서로 다른 검체를 진단 기술 (가)와 (나)로 검사한 결과이다. (가)와 (나)는 각각 신속항원검사와 나노바이오센서를 이용한 진단 기술 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>병원체의 양(상댓값)</th><th>1</th><th>10</th><th>100</th><th>1000</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>×</td><td>×</td><td>○</td><td>○</td></tr>\n        <tr><td>(나)</td><td>○</td><td>○</td><td>○</td><td>○</td></tr>\n      </tbody>\n    </table>\n    <p>(○: 병원체가 검출됨, ×: 병원체가 검출되지 않음)</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 나노바이오센서를 이용한 진단 기술이다.</p><p>ㄴ. (나)에는 나노미터 크기의 물질을 다루는 기술이 쓰인다.</p><p>ㄷ. 병원체의 양이 10인 검체에서는 (나)로만 병원체가 검출된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) (가)는 병원체의 양이 1, 10일 때 병원체가 검출되지 않는다. 병원체의 양이 적으면 검출되지 않을 수도 있는 신속항원검사이다.</p>\n    <p>ㄴ. (○) (나)는 아주 적은 양의 병원체도 찾아내는 나노바이오센서를 이용한 진단 기술이다. 나노바이오센서는 바이오센서와 나노 기술(나노미터 크기의 물질을 다루는 기술)이 결합한 것이다.</p>\n    <p>ㄷ. (○) 병원체의 양이 10일 때 (가)는 ×, (나)는 ○이다.</p>",
+   "why": "표에서 ○가 많은 쪽을 널리 쓰이는 신속항원검사라고 짐작하여 (가)와 (나)를 거꾸로 짝 짓는다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "표는 감염병 환자 P와 사람 A~C의 스마트 기기에 기록된 시각별 위치를 나타낸 것이다. 같은 시각에 P와 같은 장소에 있었던 사람을 P와 접촉한 사람으로 본다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시각</th><th>P</th><th>A</th><th>B</th><th>C</th></tr></thead>\n      <tbody>\n        <tr><td>10시</td><td>도서관</td><td>도서관</td><td>식당</td><td>서점</td></tr>\n        <tr><td>12시</td><td>식당</td><td>서점</td><td>식당</td><td>도서관</td></tr>\n        <tr><td>14시</td><td>서점</td><td>도서관</td><td>도서관</td><td>식당</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. P와 접촉한 사람은 A와 B이다.</p><p>ㄴ. C는 P가 있었던 장소에 간 적이 없다.</p><p>ㄷ. 이 자료를 활용한 감염병 추적은 조사관이 환자의 동선을 일일이 파악하는 방식에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 10시에 P와 A가 도서관에, 12시에 P와 B가 식당에 함께 있었다. C는 세 시각 모두 P와 다른 장소에 있었다.</p>\n    <p>ㄴ. (×) C는 서점, 도서관, 식당에 모두 갔다. P와 같은 시각에 같은 장소에 있지 않았을 뿐이다.</p>\n    <p>ㄷ. (×) 스마트 기기에 기록된 위치를 활용하는 것은 스마트 기기에 내장된 위성 위치 확인 시스템(GPS) 등으로 정보를 수집하고 공유하는 방식이다.</p>",
+   "why": "같은 줄(같은 시각)끼리 비교하지 않고 장소 이름이 겹치는지만 본다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "다음은 어느 지역에서 감염병 X를 관리한 과정이고, 그림은 이 지역의 주별 신규 환자 수를 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 3주 차부터 스마트 기기에 내장된 위성 위치 확인 시스템(GPS) 등을 활용하여 환자의 동선을 추적하였다.</p>\n    <p>(나) 3주 차부터 방역 로봇으로 환자가 다녀간 곳을 소독하였다.</p>\n    <div class=\"fig svg\">\n<svg viewbox=\"0 0 286 192\" width=\"286\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"6\" y=\"16\" font-size=\"11\" text-anchor=\"start\" fill=\"#1c1f26\">신규 환자 수(명)</text>\n<path d=\"M46 126H270\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n<text x=\"40\" y=\"130\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">20</text>\n<path d=\"M46 102H270\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n<text x=\"40\" y=\"106\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">40</text>\n<path d=\"M46 78H270\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n<text x=\"40\" y=\"82\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">60</text>\n<path d=\"M46 54H270\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n<text x=\"40\" y=\"58\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">80</text>\n<path d=\"M46 30H270\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></path>\n<text x=\"40\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">100</text>\n<text x=\"40\" y=\"154\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">0</text>\n<path d=\"M46 24V150H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<path d=\"M66 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<text x=\"66\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text>\n<path d=\"M102 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<text x=\"102\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text>\n<path d=\"M138 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<text x=\"138\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text>\n<path d=\"M174 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<text x=\"174\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text>\n<path d=\"M210 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<text x=\"210\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text>\n<path d=\"M246 150V154\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<text x=\"246\" y=\"167\" font-size=\"11\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text>\n<text x=\"274\" y=\"185\" font-size=\"11\" text-anchor=\"end\" fill=\"#1c1f26\">시간(주 차)</text>\n<path d=\"M66 126L102 102L138 54L174 78L210 102L246 126\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<circle cx=\"66\" cy=\"126\" r=\"3.2\" fill=\"#2f5fd0\"></circle>\n<circle cx=\"102\" cy=\"102\" r=\"3.2\" fill=\"#2f5fd0\"></circle>\n<circle cx=\"138\" cy=\"54\" r=\"3.2\" fill=\"#2f5fd0\"></circle>\n<circle cx=\"174\" cy=\"78\" r=\"3.2\" fill=\"#2f5fd0\"></circle>\n<circle cx=\"210\" cy=\"102\" r=\"3.2\" fill=\"#2f5fd0\"></circle>\n<circle cx=\"246\" cy=\"126\" r=\"3.2\" fill=\"#2f5fd0\"></circle>\n</svg>\n</div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 신규 환자 수가 가장 많은 주의 신규 환자 수는 1주 차의 4배이다.</p><p>ㄴ. 1주 차부터 6주 차까지 신규 환자 수의 합은 260명이다.</p><p>ㄷ. (가)와 (나)는 과학이 감염병 진단뿐만 아니라 추적과 방역에도 이용됨을 보여 준다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 신규 환자 수는 3주 차에 80명으로 가장 많고, 1주 차는 20명이다. 80 ÷ 20 = 4배이다.</p>\n    <p>ㄴ. (○) 20 + 40 + 80 + 60 + 40 + 20 = 260명이다.</p>\n    <p>ㄷ. (○) (가)는 감염병 추적, (나)는 방역에 과학 기술을 활용한 것이다. 과학은 감염병 진단 및 추적뿐만 아니라 방역과 치료를 포함한 감염병 관리의 전 과정에서 이용된다.</p>",
+   "why": "그래프의 값을 주별 신규 환자 수가 아니라 그때까지의 전체 환자 수로 읽어 ㄴ을 20명이라고 본다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "표는 어느 모둠이 미래 사회의 문제 두 가지를 해결하는 데 활용되는 과학 기술을 조사하여 정리한 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>과학 기술</th><th>감염병 대유행</th><th>식량 부족</th></tr></thead>\n      <tbody>\n        <tr><td>빅데이터 기술</td><td>○</td><td>○</td></tr>\n        <tr><td>인공지능 기술</td><td>○</td><td>○</td></tr>\n        <tr><td>생명공학 기술</td><td>○</td><td>○</td></tr>\n        <tr><td>로봇 공학 기술</td><td>○</td><td>×</td></tr>\n        <tr><td>지속가능한 농업 기술</td><td>×</td><td>○</td></tr>\n      </tbody>\n    </table>\n    <p>(○: 활용됨, ×: 활용되지 않음)</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 두 문제를 해결하는 데 공통으로 활용되는 과학 기술은 3가지이다.</p><p>ㄴ. 두 문제 중 감염병 대유행을 해결하는 데에만 활용되는 과학 기술은 지속가능한 농업 기술이다.</p><p>ㄷ. 표는 미래 사회의 문제를 과학 기술을 복합적으로 활용하여 해결할 수 있음을 보여 준다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 두 칸이 모두 ○인 것은 빅데이터 기술, 인공지능 기술, 생명공학 기술의 3가지이다.</p>\n    <p>ㄴ. (×) 감염병 대유행에만 ○인 것은 로봇 공학 기술이다. 지속가능한 농업 기술은 식량 부족에만 ○이다.</p>\n    <p>ㄷ. (○) 두 문제 모두 4가지 과학 기술이 함께 활용된다. 미래 사회의 복잡하고 다양한 문제는 과학 기술을 복합적으로 활용하여 해결할 수 있다.</p>",
+   "why": "ㄴ에서 ○와 ×의 칸을 바꾸어 읽는다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "표는 감염병 A~C의 병원체와 병원체에 감염되는 주된 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>감염병</th><th>병원체</th><th>감염되는 주된 과정</th></tr></thead><tbody><tr><td>A</td><td>바이러스</td><td>환자가 기침할 때 나온 병원체를 들이마신다.</td></tr><tr><td>B</td><td>세균</td><td>병원체가 들어 있는 물을 마신다.</td></tr><tr><td>C</td><td>곰팡이</td><td>환자의 피부에 있던 병원체가 다른 사람의 피부에 닿는다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 검체에 들어 있는 핵산을 이용하여 진단할 수 있다.</p><p>ㄴ. B의 감염 경로는 오염된 물과 음식물의 섭취에 해당한다.</p><p>ㄷ. C는 병원체에 감염되어 발생하는 질병이 아니다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) A는 바이러스에 감염되어 발생한다. 바이러스에 감염되어 발생하는 감염병은 단백질이나 핵산을 이용하여 진단한다.</p><p>ㄴ. (○) B는 병원체가 들어 있는 물을 마셔서 감염된다.</p><p>ㄷ. (×) 곰팡이도 병원체이다. C는 피부 접촉으로 병원체에 감염되어 발생하는 감염병이다.</p>",
+   "why": "병원체를 바이러스와 세균으로만 생각한다. 무좀처럼 곰팡이에 감염되어 발생하는 질병도 감염병이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "다음은 어느 마을에서 감염병 X의 감염원을 조사한 자료이다.",
+   "body": "<div class=\"box\"><p>○ 우물 (가)의 물만 마신 주민은 200명, 우물 (나)의 물만 마신 주민은 500명이다.</p><p>○ 발열 증상이 나타난 주민에게서만 검체를 채취하고, 검체에서 X의 병원체가 확인된 사람을 X의 환자로 진단하였다.</p><p>○ 우물물을 검사한 결과 (가)의 물에서는 X의 병원체가 검출되었고, (나)의 물에서는 검출되지 않았다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 310 208\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><pattern id=\"h28_12\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"6\" height=\"6\" fill=\"#c9daff\"></rect><path d=\"M0 0V6\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path></pattern></defs><path d=\"M44 130H296\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"37\" y=\"134\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">10</text><path d=\"M44 110H296\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"37\" y=\"114\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><path d=\"M44 90H296\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"37\" y=\"94\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">30</text><path d=\"M44 70H296\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"37\" y=\"74\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">40</text><path d=\"M44 50H296\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"37\" y=\"54\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">50</text><path d=\"M44 30H296\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"37\" y=\"34\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">60</text><text x=\"37\" y=\"154\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><rect x=\"82\" y=\"30\" width=\"34\" height=\"120\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"116\" y=\"50\" width=\"34\" height=\"100\" fill=\"url(#h28_12)\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"202\" y=\"70\" width=\"34\" height=\"80\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"236\" y=\"130\" width=\"34\" height=\"20\" fill=\"url(#h28_12)\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><path d=\"M44 22V150H296\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">사람 수(명)</text><text x=\"116\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)의 물</text><text x=\"236\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)의 물</text><rect x=\"44\" y=\"184\" width=\"16\" height=\"13\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"66\" y=\"195\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">발열 증상이 나타남</text><rect x=\"190\" y=\"184\" width=\"16\" height=\"13\" fill=\"url(#h28_12)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"212\" y=\"195\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">병원체가 확인됨</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 물을 마신 주민 중 X의 환자로 진단된 사람의 비율은 (가)가 (나)의 5배이다.</p><p>ㄴ. 발열 증상이 나타났지만 X의 환자로 진단되지 않은 사람은 (가)가 (나)보다 많다.</p><p>ㄷ. 이 자료는 X의 병원체가 오염된 물의 섭취로 감염될 수 있다는 설명에 부합한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 50 ÷ 200 = 0.25, (나)는 10 ÷ 500 = 0.02이다. 비율은 (가)가 (나)의 12.5배이다.</p><p>ㄴ. (×) (가)는 60 − 50 = 10명, (나)는 40 − 10 = 30명이므로 (나)가 더 많다.</p><p>ㄷ. (○) X의 병원체가 검출된 (가)의 물을 마신 주민에서 환자의 비율이 더 크다.</p>",
+   "why": "환자 수 50명과 10명만 비교하여 비율도 5배라고 생각한다. 물을 마신 주민 수가 다르므로 환자 수를 각각의 주민 수로 나누어야 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": true,
+   "stem": "그림은 검체 A와 B에 들어 있는 바이러스 X의 특정 유전자를 증폭할 때 증폭 횟수에 따른 유전자의 수를 나타낸 것이다. 유전자의 수는 1회 증폭할 때마다 2배가 되고, 800개 이상이 되면 검체에 X가 존재하는 것으로 확인된다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 200\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M52 128H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"132.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">200</text><path d=\"M52 96H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"100.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">400</text><path d=\"M52 64H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"68.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">600</text><path d=\"M52 32H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"45\" y=\"36.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">800</text><path d=\"M96 32V160\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"96\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><path d=\"M140 32V160\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"140\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><path d=\"M184 32V160\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"184\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><path d=\"M228 32V160\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"228\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><path d=\"M272 32V160\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"272\" y=\"176\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text><text x=\"45\" y=\"172\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><path d=\"M52 24V160H290\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M52 144L96 128L140 96L184 32\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"52\" cy=\"144\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"96\" cy=\"128\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"140\" cy=\"96\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"184\" cy=\"32\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><path d=\"M184 128L228 96L272 32\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><circle cx=\"184\" cy=\"128\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"228\" cy=\"96\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"272\" cy=\"32\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"124\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"258\" y=\"84\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">유전자의 수(개)</text><text x=\"290\" y=\"194\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">증폭 횟수(회)</text></svg></div><p>(단, B는 3회 증폭한 때부터 나타내었다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X를 구성하는 단백질의 양을 늘려 확인하는 검사이다.</p><p>ㄴ. 증폭하기 전 유전자의 수는 A가 B의 4배이다.</p><p>ㄷ. X가 존재하는 것으로 확인되기까지 필요한 최소 증폭 횟수는 B가 A보다 2회 많다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 유전자를 증폭하므로 단백질이 아니라 핵산을 이용하는 유전자증폭검사이다.</p><p>ㄴ. (○) 증폭하기 전 A는 100개이다. B는 3회 증폭한 뒤 200개이므로 증폭하기 전에는 200 ÷ 8 = 25개이다. 따라서 4배이다.</p><p>ㄷ. (○) A는 3회(100 → 200 → 400 → 800), B는 5회(25 → 50 → 100 → 200 → 400 → 800) 증폭할 때 800개가 된다.</p>",
+   "why": "3회 증폭하면 유전자의 수가 3배나 6배가 된다고 생각한다. 1회마다 2배가 되므로 3회 증폭하면 2 × 2 × 2 = 8배가 된다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "다음은 포획 항체와 검출 시약을 이용한 감염병 진단 실험이다.",
+   "body": "<div class=\"box\"><p>[과정] 홈 A~D에 포획 항체, 진단 시료, 검출 시약, 진단 반응 시약을 차례로 넣고 색 변화를 관찰한다. 실험 Ⅰ과 Ⅱ에서 넣은 진단 시료는 다음과 같다.</p><table><thead><tr><th>홈</th><th>A</th><th>B</th><th>C</th><th>D</th></tr></thead><tbody><tr><td>실험 Ⅰ</td><td>음성 표준 시료</td><td>양성 표준 시료</td><td>사람 1의 검체</td><td>사람 2의 검체</td></tr><tr><td>실험 Ⅱ</td><td>음성 표준 시료</td><td>양성 표준 시료</td><td>사람 3의 검체</td><td>사람 4의 검체</td></tr></tbody></table><p>[결과]</p><div class=\"fig svg\"><svg viewBox=\"0 0 300 176\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><pattern id=\"h28_14\" width=\"6\" height=\"6\" patternUnits=\"userSpaceOnUse\" patternTransform=\"rotate(45)\"><rect width=\"6\" height=\"6\" fill=\"#c9daff\"></rect><path d=\"M0 0V6\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path></pattern></defs><text x=\"82\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"140\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"198\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"256\" y=\"14\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><rect x=\"52\" y=\"22\" width=\"234\" height=\"50\" rx=\"8\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"28\" y=\"52\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">Ⅰ</text><circle cx=\"82\" cy=\"47\" r=\"17\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"140\" cy=\"47\" r=\"17\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"198\" cy=\"47\" r=\"17\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"256\" cy=\"47\" r=\"17\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><rect x=\"52\" y=\"84\" width=\"234\" height=\"50\" rx=\"8\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"28\" y=\"114\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">Ⅱ</text><circle cx=\"82\" cy=\"109\" r=\"17\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"140\" cy=\"109\" r=\"17\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"198\" cy=\"109\" r=\"17\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"256\" cy=\"109\" r=\"17\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle><circle cx=\"76\" cy=\"158\" r=\"8\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><text x=\"90\" y=\"162\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">색 변화 없음</text><circle cx=\"190\" cy=\"158\" r=\"8\" fill=\"url(#h28_14)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><text x=\"204\" y=\"162\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">색 변화 있음</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. Ⅰ에서 사람 1은 병원체에 감염되지 않은 것으로 진단한다.</p><p>ㄴ. Ⅱ의 결과로부터 사람 3과 사람 4는 모두 병원체에 감염되었다고 판단할 수 있다.</p><p>ㄷ. 이 실험에서는 검체에 들어 있는 병원체의 핵산을 증폭한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) Ⅰ에서 C(사람 1)의 결과는 음성 표준 시료인 A와 같이 색 변화가 없다.</p><p>ㄴ. (×) Ⅱ에서는 병원체가 없을 때의 기준인 음성 표준 시료에서도 색이 변하였다. 음성과 양성의 기준이 구별되지 않으므로 이 결과로는 감염 여부를 판단할 수 없다.</p><p>ㄷ. (×) 항체를 이용하는 이 실험은 단백질을 이용한 진단 기술이다. 핵산을 증폭하는 것은 유전자증폭검사이다.</p>",
+   "why": "양성 표준 시료와 결과가 같은지만 확인한다. 음성 표준 시료에서 색 변화가 없는지도 함께 확인해야 검체의 결과를 판별할 수 있다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 어떤 사람이 바이러스 X에 감염된 뒤 하루 간격으로 채취한 검체에 들어 있는 X의 양을 나타낸 것이다. ㉠과 ㉡은 신속항원검사와 유전자증폭검사에서 X가 검출되는 최소량을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 186\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 24V152H274\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M40 89H268M40 145H268\" stroke=\"#6b7384\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\" fill=\"none\"></path><path d=\"M40 152L62 138L84 124L106 82L128 40L150 54L172 68L194 96L216 110L238 138L260 152\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"40\" cy=\"152\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"62\" cy=\"138\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"84\" cy=\"124\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"106\" cy=\"82\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"128\" cy=\"40\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"150\" cy=\"54\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"172\" cy=\"68\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"194\" cy=\"96\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"216\" cy=\"110\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"238\" cy=\"138\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"260\" cy=\"152\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"276\" y=\"93.0\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"276\" y=\"146.0\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><text x=\"40\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><text x=\"84\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><text x=\"128\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><text x=\"172\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text><text x=\"216\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">8</text><text x=\"260\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">10</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">X의 양(상댓값)</text><text x=\"290\" y=\"183\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">감염된 뒤 지난 시간(일)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 유전자증폭검사에서 X가 검출되는 최소량이다.</p><p>ㄴ. 감염된 지 2일이 지났을 때 채취한 검체에서는 유전자증폭검사로만 X가 검출된다.</p><p>ㄷ. 신속항원검사에서 X가 검출되지 않은 사람은 X에 감염되지 않은 것으로 최종 진단한다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (×) 검출되는 최소량이 많은 ㉠은 신속항원검사, 적은 ㉡은 유전자증폭검사의 것이다.</p><p>ㄴ. (○) 2일이 지났을 때 X의 양은 ㉡보다 많고 ㉠보다 적으므로 유전자증폭검사로만 검출된다.</p><p>ㄷ. (×) 검체에 들어 있는 X의 양이 적으면 감염되었더라도 신속항원검사에서 검출되지 않을 수 있다. 최종 진단은 일반적으로 유전자증폭검사로 한다.</p>",
+   "why": "검출되는 최소량이 많을수록 더 정밀한 검사라고 생각한다. 최소량이 적을수록 적은 양의 병원체도 찾아낼 수 있다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "표는 감염병 진단에 이용되는 기술 (가)~(다)를 나타낸 것이다. (가)~(다)는 나노바이오센서, 생물정보학, 신속항원검사를 순서 없이 나타낸 것이다. 이에 대한 설명으로 옳은 것은?",
+   "body": "<div class=\"box\"><table><thead><tr><th>기술</th><th>내용</th></tr></thead><tbody><tr><td>(가)</td><td>물질을 검출하여 신호로 바꿔주는 장치와 나노미터 크기의 물질을 다루는 기술이 결합한 것이다.</td></tr><tr><td>(나)</td><td>빅데이터 기술과 인공지능 기술 등을 토대로 한다.</td></tr><tr><td>(다)</td><td>검체에 바이러스를 구성하는 단백질이 존재하는지 확인한다.</td></tr></tbody></table></div>",
+   "choices": [
+    "(가)는 생물정보학이다.",
+    "(가)로는 아주 적은 양의 병원체를 찾아낼 수 없다.",
+    "(나)는 신종 감염병을 연구하고 진단하는 데 이용된다.",
+    "(다)에서는 바이러스의 특정 유전자를 증폭한다.",
+    "감염 여부의 최종 진단은 일반적으로 (다)로 한다."
+   ],
+   "answer": 3,
+   "solution": "<p>(가)는 나노바이오센서, (나)는 생물정보학, (다)는 신속항원검사이다.</p><p>③ 생물정보학은 신종 감염병을 연구하고 진단하는 데 이용된다.</p><p>① (가)는 바이오센서와 나노 기술이 결합한 나노바이오센서이다.</p><p>② 나노바이오센서는 아주 적은 양의 병원체도 찾아낼 수 있다.</p><p>④ 유전자를 증폭하는 것은 유전자증폭검사이다.</p><p>⑤ 최종 진단은 일반적으로 유전자증폭검사로 한다.</p>",
+   "why": "감염병 진단에는 생명과학 기술만 쓰인다고 생각한다. 생물정보학처럼 빅데이터 기술과 인공지능 기술을 토대로 하는 것도 이용된다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": true,
+   "stem": "다음은 감염병 X의 환자 P와 사람 A~E의 접촉을 조사한 자료이다.",
+   "body": "<div class=\"box\"><p>○ 그림은 스마트 기기의 블루투스로 수집한 정보를 이용하여 접촉한 두 사람을 선으로 잇고 접촉한 날을 나타낸 것이다.</p><div class=\"fig svg\"><svg viewBox=\"0 0 306 184\" width=\"306\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 80L130 28\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><text x=\"75.0\" y=\"46.0\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4일</text><path d=\"M40 80L130 132\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><text x=\"97.0\" y=\"98.0\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">7일</text><path d=\"M40 160L130 132\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><text x=\"91.0\" y=\"164.0\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">6일</text><path d=\"M130 132L222 100\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><text x=\"180.0\" y=\"136.0\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">9일</text><path d=\"M222 100L280 34\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></path><text x=\"235.0\" y=\"62.0\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">8일</text><circle cx=\"40\" cy=\"80\" r=\"15\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"40\" y=\"85\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><circle cx=\"130\" cy=\"28\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"130\" y=\"33\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"130\" cy=\"132\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"130\" y=\"137\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"40\" cy=\"160\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"40\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><circle cx=\"222\" cy=\"100\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"222\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><circle cx=\"280\" cy=\"34\" r=\"15\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></circle><text x=\"280\" y=\"39\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text></svg></div><p>○ P는 5일에 X에 감염되었다. X에 감염된 사람은 감염된 다음 날부터 접촉한 사람에게 X를 옮길 수 있다.</p><p>(단, A~E는 조사를 시작할 때 모두 X에 감염되지 않았고, 그림에 나타낸 접촉으로만 X에 감염될 수 있다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. C는 B와의 접촉으로 X에 감염되었을 수 있다.</p><p>ㄴ. A~E 중 X에 감염되었을 가능성이 있는 사람은 2명이다.</p><p>ㄷ. 이와 같이 수집한 정보는 환자의 감염 경로를 추적하는 데 활용된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (×) B는 7일에 P와 접촉하여 감염되었을 수 있다. C는 그보다 앞선 6일에 B와 접촉하였으므로 감염될 수 없다.</p><p>ㄴ. (○) A는 P가 감염되기 전인 4일에 접촉하였으므로 감염될 수 없다. B는 7일에, D는 9일에 감염되었을 수 있다. E는 D가 감염되었을 수 있는 9일보다 앞선 8일에 접촉하였으므로 감염될 수 없다. 따라서 B와 D 2명이다.</p><p>ㄷ. (○) 감염병을 추적할 때 스마트 기기에 내장된 블루투스 등으로 정보를 수집하고 공유한다.</p>",
+   "why": "P와 선으로 이어진 사람은 모두 감염되었을 수 있다고 생각한다. 접촉한 날이 상대방이 감염된 날보다 뒤인지 차례로 확인해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 어느 병원에서 소독과 방역을 하는 방역 로봇을 도입하기 전과 후의 하루 동안의 기록을 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>구분</th><th>도입 전</th><th>도입 후</th></tr></thead><tbody><tr><td>소독한 면적(m<sup>2</sup>)</td><td>2400</td><td>3600</td></tr><tr><td>소독을 담당한 직원 수(명)</td><td>12</td><td>4</td></tr><tr><td>직원이 감염병 환자와 접촉한 횟수(회)</td><td>90</td><td>30</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 하루 동안 소독한 면적은 도입 후가 도입 전의 1.5배이다.</p><p>ㄴ. 직원이 감염병 환자와 접촉한 횟수는 도입 후가 도입 전보다 60회 적다.</p><p>ㄷ. 방역 로봇의 활용은 과학 기술이 감염병의 진단 이외의 과정에도 이용됨을 보여 준다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 3600 ÷ 2400 = 1.5이다.</p><p>ㄴ. (○) 90 − 30 = 60회 줄었다. 방역 로봇을 활용하면 환자와 접촉을 줄일 수 있다.</p><p>ㄷ. (○) 방역 로봇은 감염병 관리의 과정 중 방역 및 관리에 활용된다. 과학은 진단뿐 아니라 감염병 관리의 전 과정에서 이용된다.</p>",
+   "why": "방역 로봇을 감염병을 진단하거나 치료하는 로봇으로 생각한다. 방역은 감염병이 발생하거나 유행하는 것을 미리 막는 일이다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "표는 어느 지역에서 한 해 동안 필요한 물의 양과 공급할 수 있는 물의 양을 예측하여 상댓값으로 나타낸 것이다. 과학 기술 A를 이용하면 필요한 물의 양이 15만큼 줄고, 과학 기술 B를 이용하면 공급할 수 있는 물의 양이 15만큼 늘어난다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>연도(년)</th><th>2030</th><th>2040</th><th>2050</th></tr></thead><tbody><tr><td>필요한 물의 양</td><td>90</td><td>100</td><td>120</td></tr><tr><td>공급할 수 있는 물의 양</td><td>100</td><td>100</td><td>95</td></tr></tbody></table><p>(단, 표는 A와 B를 모두 이용하지 않을 때의 값이다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A와 B를 모두 이용하지 않으면 세 해 모두 물이 부족할 것으로 예측된다.</p><p>ㄴ. A만 이용하면 2050년에 물이 부족하지 않을 것으로 예측된다.</p><p>ㄷ. A와 B를 함께 이용하면 2050년에 물이 부족하지 않을 것으로 예측된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 2030년에는 10만큼 남고, 2040년에는 두 양이 같다. 부족한 해는 2050년뿐이다.</p><p>ㄴ. (×) A만 이용하면 2050년에 필요한 양은 120 − 15 = 105로 공급할 수 있는 양 95보다 많다.</p><p>ㄷ. (○) A와 B를 함께 이용하면 필요한 양은 105, 공급할 수 있는 양은 95 + 15 = 110이다. 미래 사회의 문제는 과학 기술을 복합적으로 활용하여 해결할 수 있다.</p>",
+   "why": "한 가지 과학 기술이면 문제를 모두 해결할 수 있다고 생각한다. 2050년에 부족한 양은 25이므로 15만큼의 변화로는 채울 수 없다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "표는 어느 지역에서 인터넷에 연결된 기기 수와 개인 정보 유출 신고 건수를 나타낸 것이다. 이 지역에서는 2025년에 기기의 사용자를 확인하는 데 생체 인증 기술을 도입하였다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>연도(년)</th><th>2022</th><th>2024</th><th>2026</th></tr></thead><tbody><tr><td>기기 수(만 대)</td><td>100</td><td>200</td><td>400</td></tr><tr><td>신고 건수(건)</td><td>50</td><td>120</td><td>80</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 기기 수가 늘어날 때마다 신고 건수도 늘어났다.</p><p>ㄴ. 기기 1만 대당 신고 건수는 2026년이 가장 적다.</p><p>ㄷ. 이 자료는 초연결 사회로 인한 사생활 침해 및 보안 문제와 관련이 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) 2024년에서 2026년 사이에 기기 수는 늘어났지만 신고 건수는 120건에서 80건으로 줄었다.</p><p>ㄴ. (○) 1만 대당 신고 건수는 2022년 50 ÷ 100 = 0.5건, 2024년 120 ÷ 200 = 0.6건, 2026년 80 ÷ 400 = 0.2건이다.</p><p>ㄷ. (○) 많은 기기가 인터넷에 연결된 사회에서 개인 정보가 유출되는 것은 미래 사회에 나타날 것으로 예측되는 문제 중 초연결 사회로 인한 사생활 침해 및 보안과 관련이 있다.</p>",
+   "why": "신고 건수가 2022년에 가장 적으므로 1만 대당 신고 건수도 2022년에 가장 적다고 판단한다. 신고 건수를 기기 수로 나누어 비교해야 한다.",
+   "concept": 3,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시에 끝낸다. 감염병·진단 기술 20분, 추적·관리 10분, 과학의 필요성 5분, 문제 풀이 15분. 남는 차시는 L29와 묶는다.</li>\n    <li><b>설명 순서</b> 감염병과 병원체 → 진단(신속항원검사와 유전자증폭검사 비교) → 홈판 탐구에서 표준 시료의 역할 → 추적(GPS·블루투스) → 관리의 전 과정 → 미래 사회의 문제와 과학의 역할.</li>\n    <li><b>판서</b> 신속항원검사·유전자증폭검사 비교표, 홈판 A~D와 진단 시료 표, 감염병 관리 네 단계.</li>\n    <li><b>2015 개정과 달라진 점</b> 2022 개정에서 새로 생긴 단원이라 예전 필기가 없다. 핵산·단백질은 통합과학1에서 배운 내용을 진단 기술에 연결하는 수준으로만 다룬다. 유전자증폭검사의 원리(온도 변화 단계 등)는 교과서에 없으므로 설명하지 않는다.</li>\n    <li><b>수능 포인트</b> ① 신속항원검사는 단백질, 유전자증폭검사는 핵산을 이용한다. ② 병원체의 양이 적으면 신속항원검사에서 검출되지 않을 수 있고, 최종 진단은 일반적으로 유전자증폭검사로 한다. ③ 표준 시료 1은 음성, 표준 시료 2는 양성 기준이다. ④ 과학은 감염병 관리의 전 과정에서 이용된다. ⑤ 미래 사회의 문제는 과학 기술을 복합적으로 활용하여 해결한다.</li>\n    <li><b>확인 필요</b> 홈판 탐구의 결과(어느 홈이 어떤 색으로 변하는지)는 교과서 본문에 적혀 있지 않고, 사진에서 B 홈이 붉은색인 것만 보인다. 그래서 02번은 색 이름 대신 \"색 변화 있음/없음\"으로 만들었다. 미래 사회 문제와 과학 기술의 일대일 대응도 교과서 그림에 없어 넣지 않았다. 06번의 검사 결과 표, 07번의 병원체의 양에 따른 검출 여부, 08번의 시각별 위치, 09번의 주별 신규 환자 수(20, 40, 80, 60, 40, 20명), 10번의 문제별 과학 기술 표는 문제용으로 만든 것이다(교과서에 없다). 10번 표는 \"모둠이 조사한 결과\"로 두어 표만 읽고 풀게 하였다.</li>\n  </ul>"
+}

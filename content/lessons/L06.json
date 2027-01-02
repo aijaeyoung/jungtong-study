@@ -1,0 +1,526 @@
+{
+ "id": "L06",
+ "book": "통합과학1",
+ "unit": "Ⅱ. 물질과 규칙성",
+ "chapter": "1. 자연의 구성 원소",
+ "no": "06",
+ "title": "지구와 생명체를 구성하는 원소의 생성",
+ "pages": "비상 통합과학1 48~53쪽",
+ "code": "[10통과1-02-02]",
+ "goals": [
+  "우주 초기의 원소로부터 태양계의 재료이면서 생명체를 구성하는 원소가 생성되는 과정을 설명할 수 있다.",
+  "지구와 생명의 역사가 우주 역사의 일부분임을 해석할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 지구와 생명체를 구성하는 원소",
+   "html": "<ul>\n    <li>우주: 주요 원소는 수소와 헬륨이고, 우주를 구성하는 전체 원소의 약 <span class=\"blank\">98</span> %를 차지한다.</li>\n    <li>지구: 수소와 헬륨이 극히 적고, <span class=\"blank\">철</span>, 산소, 규소 등이 풍부하다.</li>\n    <li>생명체: 수소는 전체 구성 원소 질량의 약 10 %이고 헬륨은 거의 없다. <span class=\"blank\">산소</span>와 <span class=\"blank\">탄소</span>가 질량의 대부분을 차지한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>구성 원소의 질량비(%)</th><th>순서</th></tr></thead>\n    <tbody>\n      <tr><td>우주</td><td>수소 74, 헬륨 24, 기타 2</td><td>수소 &gt; 헬륨</td></tr>\n      <tr><td>지구</td><td>철 35, 산소 30, 규소 15, 마그네슘 13, 니켈 2.4, 기타 4.6</td><td>철 &gt; 산소 &gt; 규소</td></tr>\n      <tr><td>사람의 몸</td><td>산소 65, 탄소 18.5, 수소 9.5, 질소 3.3, 칼슘 1.5, 인 1.0, 기타 1.2</td><td>산소 &gt; 탄소 &gt; 수소</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>지구와 생명체를 구성하는 주요 원소는 우주를 구성하는 주요 원소와 많은 차이가 있다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 254\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialgradient id=\"gL06_1a\" cx=\"0.5\" cy=\"0.5\" r=\"0.6\"><stop offset=\"0\" stop-color=\"#fff7d6\"></stop><stop offset=\"0.3\" stop-color=\"#c9d8f7\"></stop><stop offset=\"1\" stop-color=\"#3b4a78\"></stop></radialgradient><radialgradient id=\"gL06_1b\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#8fb4f2\"></stop><stop offset=\"0.7\" stop-color=\"#2f5fd0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient></defs>\n<ellipse cx=\"50\" cy=\"37.0\" rx=\"19\" ry=\"9\" transform=\"rotate(-24 50 37.0)\" fill=\"url(#gL06_1a)\"></ellipse><path d=\"M33 43.0 C42 47.0 54 42.0 52 36.0 C50 32.0 44 34.0 46 38.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path><path d=\"M67 31.0 C58 27.0 46 32.0 48 38.0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path>\n<circle cx=\"30\" cy=\"25.0\" r=\"1.2\" fill=\"#6b7384\"></circle>\n<circle cx=\"68\" cy=\"47.0\" r=\"1.2\" fill=\"#6b7384\"></circle>\n<circle cx=\"62\" cy=\"21.0\" r=\"1.2\" fill=\"#6b7384\"></circle>\n<circle cx=\"38\" cy=\"52.0\" r=\"1.2\" fill=\"#6b7384\"></circle>\n<text x=\"140\" y=\"41.5\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">우주</text>\n<rect x=\"150\" y=\"18\" width=\"310.8\" height=\"38\" fill=\"#bcd0f7\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"305.4\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수소</text>\n<text x=\"305.4\" y=\"49\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">74</text>\n<rect x=\"460.8\" y=\"18\" width=\"100.8\" height=\"38\" fill=\"#e6edfc\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"511.2\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">헬륨</text>\n<text x=\"511.2\" y=\"49\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">24</text>\n<rect x=\"561.6\" y=\"18\" width=\"8.4\" height=\"38\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"150\" y=\"18\" width=\"420\" height=\"38\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></rect>\n<text x=\"570\" y=\"70\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#6b7384\">그 밖: 기타 2</text>\n<circle cx=\"50\" cy=\"107.0\" r=\"16\" fill=\"url(#gL06_1b)\" stroke=\"#1f3f95\" stroke-width=\"1\"></circle><path d=\"M41 99.0 C46 93.0 55 96.0 52 102.0 C50 106.0 46 104.0 45 110.0 C42 112.0 37 106.0 41 99.0 Z\" fill=\"#35a87f\"></path><path d=\"M53 112.0 C58 108.0 63 111.0 60 116.0 C57 120.0 52 118.0 53 112.0 Z\" fill=\"#35a87f\"></path>\n<text x=\"140\" y=\"111.5\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">지구</text>\n<rect x=\"150\" y=\"88\" width=\"147.0\" height=\"38\" fill=\"#f1b3ae\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"223.5\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">철</text>\n<text x=\"223.5\" y=\"119\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">35</text>\n<rect x=\"297.0\" y=\"88\" width=\"126.0\" height=\"38\" fill=\"#a5dcc8\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"360.0\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">산소</text>\n<text x=\"360.0\" y=\"119\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">30</text>\n<rect x=\"423.0\" y=\"88\" width=\"63.0\" height=\"38\" fill=\"#f6d27a\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"454.5\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">규소</text>\n<text x=\"454.5\" y=\"119\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">15</text>\n<rect x=\"486.0\" y=\"88\" width=\"54.6\" height=\"38\" fill=\"#f5c49b\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"513.3\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">마그네슘</text>\n<text x=\"513.3\" y=\"119\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">13</text>\n<rect x=\"540.6\" y=\"88\" width=\"10.1\" height=\"38\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"550.7\" y=\"88\" width=\"19.3\" height=\"38\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"150\" y=\"88\" width=\"420\" height=\"38\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></rect>\n<text x=\"570\" y=\"140\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#6b7384\">그 밖: 니켈 2.4, 기타 4.6</text>\n<circle cx=\"50\" cy=\"166.0\" r=\"6\" fill=\"#6b7384\"></circle><path d=\"M39 194.0 C39 180.0 43 174.0 50 174.0 C57 174.0 61 180.0 61 194.0 Z\" fill=\"#6b7384\"></path>\n<text x=\"140\" y=\"181.5\" font-size=\"13\" text-anchor=\"end\" font-weight=\"700\" fill=\"#1c1f26\">사람의 몸</text>\n<rect x=\"150\" y=\"158\" width=\"273.0\" height=\"38\" fill=\"#a5dcc8\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"286.5\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">산소</text>\n<text x=\"286.5\" y=\"189\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">65</text>\n<rect x=\"423.0\" y=\"158\" width=\"77.7\" height=\"38\" fill=\"#c3c8d3\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"461.9\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">탄소</text>\n<text x=\"461.9\" y=\"189\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">18.5</text>\n<rect x=\"500.7\" y=\"158\" width=\"39.9\" height=\"38\" fill=\"#bcd0f7\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<text x=\"520.6\" y=\"174\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">수소</text>\n<text x=\"520.6\" y=\"189\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">9.5</text>\n<rect x=\"540.6\" y=\"158\" width=\"13.9\" height=\"38\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"554.5\" y=\"158\" width=\"6.3\" height=\"38\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"560.8\" y=\"158\" width=\"4.2\" height=\"38\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"565.0\" y=\"158\" width=\"5.0\" height=\"38\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></rect>\n<rect x=\"150\" y=\"158\" width=\"420\" height=\"38\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linejoin=\"round\"></rect>\n<text x=\"570\" y=\"210\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#6b7384\">그 밖: 질소 3.3, 칼슘 1.5, 인 1.0, 기타 1.2</text>\n<line x1=\"150\" y1=\"228\" x2=\"570\" y2=\"228\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line>\n<line x1=\"150.0\" y1=\"228\" x2=\"150.0\" y2=\"233\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line><text x=\"150.0\" y=\"247\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text>\n<line x1=\"255.0\" y1=\"228\" x2=\"255.0\" y2=\"233\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line><text x=\"255.0\" y=\"247\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">25</text>\n<line x1=\"360.0\" y1=\"228\" x2=\"360.0\" y2=\"233\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line><text x=\"360.0\" y=\"247\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">50</text>\n<line x1=\"465.0\" y1=\"228\" x2=\"465.0\" y2=\"233\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line><text x=\"465.0\" y=\"247\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">75</text>\n<line x1=\"570.0\" y1=\"228\" x2=\"570.0\" y2=\"233\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-linecap=\"round\"></line><text x=\"570.0\" y=\"247\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">100</text>\n<text x=\"586\" y=\"247\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">질량비(%)</text>\n    </svg>\n    <p class=\"cap\">구성 원소의 질량비 비교</p>\n  </div>\n  <div class=\"point\">원그래프에서 \"가장 많은 것\"으로 대상을 가린다. 수소 → 우주, 철 → 지구, 산소 → 사람의 몸. 산소는 지구(30 %)와 사람(65 %)에 모두 있다.</div>\n  <div class=\"warn\">지구에서 가장 많은 원소는 산소가 아니라 철이다. 사람의 몸에는 수소가 있지만(9.5 %) 헬륨은 거의 없다.</div>",
+   "blanks": [
+    "98",
+    "철",
+    "산소",
+    "탄소"
+   ]
+  },
+  {
+   "title": "2. 별에서 만들어진 원소 — 철보다 가벼운 원소",
+   "html": "<ul>\n    <li>현재 지구에는 약 100종이 넘는 원소가 존재한다. 이 원소들은 별이 진화되는 과정에서 만들어졌다.</li>\n    <li>별의 중심부에서는 가장 먼저 <span class=\"blank\">수소</span> 핵융합 반응이 일어나 헬륨이 만들어진다.</li>\n    <li>중심부의 수소가 모두 헬륨으로 바뀌면 중심부는 <span class=\"blank\">중력</span>의 작용으로 수축한다 → 중심부의 온도가 급격히 높아진다 → 1억 K 이상이 되면 <span class=\"blank\">헬륨</span> 핵융합 반응이 시작된다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>핵융합 반응(일어나는 순서)</th><th>만들어지는 원소</th></tr></thead>\n    <tbody>\n      <tr><td>수소 핵융합 반응</td><td>헬륨</td></tr>\n      <tr><td>헬륨 핵융합 반응</td><td>탄소, 질소, 산소 등</td></tr>\n      <tr><td>탄소 핵융합 반응</td><td>산소, 네온, 마그네슘</td></tr>\n      <tr><td>산소 핵융합 반응</td><td>황, 규소</td></tr>\n      <tr><td>규소 핵융합 반응</td><td><span class=\"blank\">철</span></td></tr>\n    </tbody>\n  </table>\n  <table>\n    <thead><tr><th>별의 질량</th><th>일어나는 핵융합 반응</th><th>핵융합 반응이 끝난 별의 중심부(바깥 → 중심)</th></tr></thead>\n    <tbody>\n      <tr><td>태양 정도</td><td>헬륨 핵융합 반응까지만</td><td>수소 → 헬륨 → 탄소, 산소</td></tr>\n      <tr><td>태양의 <span class=\"blank\">10</span>배 이상</td><td>규소 핵융합 반응까지</td><td>수소 → 헬륨 → 탄소, 산소 → 산소, 네온, 마그네슘 → 황, 규소 → 철</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 650 250\" width=\"650\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><radialgradient id=\"gL06_2a\" cx=\"0.32\" cy=\"0.28\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffffff\" stop-opacity=\"0.6\"></stop><stop offset=\"0.5\" stop-color=\"#ffffff\" stop-opacity=\"0.12\"></stop><stop offset=\"1\" stop-color=\"#1c1f26\" stop-opacity=\"0.12\"></stop></radialgradient></defs>\n<circle cx=\"104\" cy=\"112\" r=\"84\" fill=\"#e6edfc\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n<circle cx=\"104\" cy=\"112\" r=\"58\" fill=\"#b4c9f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"104\" cy=\"112\" r=\"32\" fill=\"#f6d27a\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"104\" cy=\"112\" r=\"84\" fill=\"url(#gL06_2a)\"></circle>\n<line x1=\"162.9\" y1=\"72.3\" x2=\"216\" y2=\"72\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"162.9\" cy=\"72.3\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"222\" y=\"76\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">수소</text>\n<line x1=\"149.0\" y1=\"112.0\" x2=\"216\" y2=\"112\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"149.0\" cy=\"112.0\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"222\" y=\"116\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">헬륨</text>\n<line x1=\"112.6\" y1=\"122.3\" x2=\"216\" y2=\"152\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"112.6\" cy=\"122.3\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"222\" y=\"156\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">탄소, 산소</text>\n<text x=\"104\" y=\"236\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">질량이 태양 정도인 별</text>\n<circle cx=\"406\" cy=\"112\" r=\"98\" fill=\"#e6edfc\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n<circle cx=\"406\" cy=\"112\" r=\"84\" fill=\"#b4c9f4\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"406\" cy=\"112\" r=\"70\" fill=\"#f6d27a\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"406\" cy=\"112\" r=\"56\" fill=\"#f0a257\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"406\" cy=\"112\" r=\"42\" fill=\"#e0645a\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"406\" cy=\"112\" r=\"24\" fill=\"#737b8c\" stroke=\"#1c1f26\" stroke-width=\"0.9\"></circle>\n<circle cx=\"406\" cy=\"112\" r=\"98\" fill=\"url(#gL06_2a)\"></circle>\n<line x1=\"458.2\" y1=\"37.5\" x2=\"522\" y2=\"37\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"458.2\" cy=\"37.5\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"528\" y=\"41\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">수소</text>\n<line x1=\"466.7\" y1=\"64.6\" x2=\"522\" y2=\"67\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"466.7\" cy=\"64.6\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"528\" y=\"71\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">헬륨</text>\n<line x1=\"465.2\" y1=\"90.5\" x2=\"522\" y2=\"97\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"465.2\" cy=\"90.5\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"528\" y=\"101\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">탄소, 산소</text>\n<line x1=\"455.0\" y1=\"112.0\" x2=\"522\" y2=\"127\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"455.0\" cy=\"112.0\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"528\" y=\"131\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">산소, 네온, 마그네슘</text>\n<line x1=\"435.9\" y1=\"125.9\" x2=\"522\" y2=\"157\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"435.9\" cy=\"125.9\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"528\" y=\"161\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">황, 규소</text>\n<line x1=\"411.0\" y1=\"120.7\" x2=\"522\" y2=\"187\" stroke=\"#3a3f4b\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"411.0\" cy=\"120.7\" r=\"2\" fill=\"#1c1f26\" stroke=\"#fff\" stroke-width=\"0.7\"></circle>\n<text x=\"528\" y=\"191\" font-size=\"13\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">철</text>\n<text x=\"406\" y=\"236\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">질량이 태양의 10배 이상인 별</text>\n    </svg>\n    <p class=\"cap\">핵융합 반응이 끝난 별의 중심부</p>\n  </div>\n  <div class=\"point\">층이 많은 별이 질량이 큰 별이다. 중심으로 갈수록 무거운 원소가 있다. 중심에 철이 있으면 질량이 태양의 10배 이상인 별이다.</div>\n  <div class=\"warn\">태양 정도 질량의 별에서는 철이 만들어지지 않는다. 헬륨 핵융합 반응까지만 일어나 중심에 탄소, 산소가 남는다.</div>",
+   "blanks": [
+    "수소",
+    "중력",
+    "헬륨",
+    "철",
+    "10"
+   ]
+  },
+  {
+   "title": "3. 별에서 만들어진 원소 — 철보다 무거운 원소",
+   "html": "<ul>\n    <li>별의 중심부에 철이 만들어지면 철의 원자핵은 매우 <span class=\"blank\">안정</span>하기 때문에 더 이상 핵융합 반응이 일어나지 않는다.</li>\n    <li>핵융합 반응이 끝난 별은 중심부가 급격히 수축하고, 외곽 물질은 매우 밝은 빛을 내며 폭발한다 → <span class=\"blank\">초신성</span>.</li>\n    <li>초신성 폭발 과정에서 엄청난 에너지가 방출되고 핵융합 반응이 한꺼번에 일어나 철보다 무거운 <span class=\"blank\">금</span>, 납, 우라늄 등의 원소가 만들어진다.</li>\n    <li>초신성 폭발로 별에서 만들어진 탄소, 질소, 산소, 철과 철보다 무거운 원소가 함께 우주 공간으로 방출된다.</li>\n    <li>방출된 원소들은 초신성 잔해(예: 게 성운)를 형성하고, 이후 <b>새로운 별</b>을 만드는 데 다시 사용된다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L06_supernova.jpg\" alt=\"\"><figcaption>초신성(왼쪽 아래)</figcaption></figure>\n    <figure><img src=\"content/photos/L06_crab_nebula.jpg\" alt=\"\"><figcaption>초신성 잔해(게 성운)</figcaption></figure>\n  </div>\n  <table>\n    <thead><tr><th>원소</th><th>만들어진 곳</th></tr></thead>\n    <tbody>\n      <tr><td>수소, 헬륨</td><td>빅뱅 이후 우주 초기</td></tr>\n      <tr><td>헬륨 ~ 철(탄소, 질소, 산소, 규소 등)</td><td>별의 중심부(핵융합 반응)</td></tr>\n      <tr><td>철보다 무거운 원소(금, 납, 우라늄 등)</td><td>초신성 폭발</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">원소가 주어지면 철을 기준으로 가른다. 철까지 → 별의 중심부. 철보다 무거움 → 초신성 폭발.</div>\n  <div class=\"warn\">초신성 폭발은 원소를 \"만드는\" 일과 \"우주로 퍼뜨리는\" 일을 함께 한다. 게 성운은 별의 초기 단계가 아니라 초신성 잔해이다.</div>",
+   "blanks": [
+    "안정",
+    "초신성",
+    "금"
+   ]
+  },
+  {
+   "title": "4. 태양계와 지구의 형성",
+   "html": "<ul>\n    <li>태양계는 약 50억 년 전 <span class=\"blank\">초신성 폭발</span>로 만들어진 거대한 성운에서 탄생하였다.</li>\n    <li>태양계의 형성: 성운이 밀도가 큰 부분을 중심으로 수축하면서 회전 → 중심부에 원시 태양, 주변부에 <span class=\"blank\">원시 원반</span> 형성 → 원시 원반에서 성간 물질이 뭉쳐 <span class=\"blank\">미행성체</span> 형성 → 미행성체가 충돌하면서 원시 행성 형성.</li>\n    <li>성간 물질: 우주에 존재하는 가스나 먼지.</li>\n    <li>지구는 약 46억 년 전 원시 행성에서 시작되었다.</li>\n    <li>지구와 생명체의 탄생: 미행성체의 충돌이 빈번 → 충돌로 생긴 열 때문에 <span class=\"blank\">마그마 바다</span> → 핵과 맨틀로 나누어지고, 미행성체의 충돌이 줄어들면서 원시 지각 형성 → 원시 바다 형성 → 바다에서 생명체 탄생.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 660 356\" width=\"660\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL06_2\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerwidth=\"5.5\" markerheight=\"5.5\" orient=\"auto\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker><marker id=\"arL06_2b\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerwidth=\"5\" markerheight=\"5\" orient=\"auto\"><path d=\"M0.5 1 L9.5 5 L0.5 9 Z\" fill=\"#6b7384\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linejoin=\"round\"></path></marker><radialgradient id=\"gL06_3a\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#8ea7e6\" stop-opacity=\"0.95\"></stop><stop offset=\"0.45\" stop-color=\"#b9c9f2\" stop-opacity=\"0.8\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\" stop-opacity=\"0.0\"></stop></radialgradient><radialgradient id=\"gL06_3b\" cx=\"0.4\" cy=\"0.35\" r=\"0.75\"><stop offset=\"0\" stop-color=\"#fff6cf\"></stop><stop offset=\"0.5\" stop-color=\"#f6c94f\"></stop><stop offset=\"1\" stop-color=\"#e88a2a\"></stop></radialgradient><radialgradient id=\"gL06_3c\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#f6c94f\" stop-opacity=\"0.95\"></stop><stop offset=\"0.4\" stop-color=\"#f0a257\" stop-opacity=\"0.75\"></stop><stop offset=\"0.8\" stop-color=\"#c9b2c9\" stop-opacity=\"0.55\"></stop><stop offset=\"1\" stop-color=\"#b9c9f2\" stop-opacity=\"0.25\"></stop></radialgradient><radialgradient id=\"gL06_3d\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#e3e6ec\"></stop><stop offset=\"0.6\" stop-color=\"#a6adba\"></stop><stop offset=\"1\" stop-color=\"#6b7384\"></stop></radialgradient><radialgradient id=\"gL06_3e\" cx=\"0.4\" cy=\"0.35\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fde07a\"></stop><stop offset=\"0.45\" stop-color=\"#f08a2c\"></stop><stop offset=\"1\" stop-color=\"#c8361f\"></stop></radialgradient><radialgradient id=\"gL06_3f\" cx=\"0.4\" cy=\"0.35\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f7b05e\"></stop><stop offset=\"0.7\" stop-color=\"#e0701f\"></stop><stop offset=\"1\" stop-color=\"#c4551a\"></stop></radialgradient><radialgradient id=\"gL06_3g\" cx=\"0.4\" cy=\"0.35\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#fff3b8\"></stop><stop offset=\"1\" stop-color=\"#f2c14e\"></stop></radialgradient><radialgradient id=\"gL06_3h\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#8fb4f2\"></stop><stop offset=\"0.65\" stop-color=\"#2f5fd0\"></stop><stop offset=\"1\" stop-color=\"#1f3f95\"></stop></radialgradient></defs>\n<text x=\"18\" y=\"22\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" class=\"t-ac\">태양계의 형성</text>\n<rect x=\"14\" y=\"32\" width=\"632\" height=\"112\" rx=\"10\" class=\"f-tint\"></rect>\n<path d=\"M58 92 C46 70 72 52 94 60 C108 44 142 46 150 62 C174 60 186 84 172 98 C178 116 150 128 132 118 C116 130 86 128 80 114 C64 116 52 106 58 92 Z\" fill=\"#c3d2f5\" fill-opacity=\"0.6\" stroke=\"#8a9cc9\" stroke-width=\"1\" stroke-dasharray=\"4 3\" stroke-linejoin=\"round\"></path>\n<ellipse cx=\"116\" cy=\"88\" rx=\"40\" ry=\"27\" fill=\"url(#gL06_3a)\"></ellipse>\n<path d=\"M98 92 C100 76 126 74 132 86 C136 96 120 102 112 94\" fill=\"none\" stroke=\"#5f79c4\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<line x1=\"36.3\" y1=\"63.0\" x2=\"57.1\" y2=\"69.5\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<line x1=\"195.7\" y1=\"63.0\" x2=\"174.9\" y2=\"69.5\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<line x1=\"195.7\" y1=\"113.0\" x2=\"174.9\" y2=\"106.5\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<line x1=\"36.3\" y1=\"113.0\" x2=\"57.1\" y2=\"106.5\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<path d=\"M90 41 C106 35 128 35 144 42\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2b)\"></path>\n<ellipse cx=\"330\" cy=\"92\" rx=\"84\" ry=\"25\" fill=\"url(#gL06_3c)\" stroke=\"#b79aa6\" stroke-width=\"0.8\"></ellipse>\n<ellipse cx=\"330\" cy=\"92\" rx=\"62\" ry=\"18\" fill=\"none\" stroke=\"#fff\" stroke-width=\"0.9\" stroke-opacity=\"0.75\"></ellipse>\n<ellipse cx=\"330\" cy=\"92\" rx=\"40\" ry=\"11.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"0.9\" stroke-opacity=\"0.75\"></ellipse>\n<circle cx=\"330\" cy=\"88\" r=\"21\" fill=\"#f6c94f\" fill-opacity=\"0.3\"></circle><circle cx=\"330\" cy=\"88\" r=\"15\" fill=\"url(#gL06_3b)\" stroke=\"#e0701f\" stroke-width=\"1.2\"></circle>\n<line x1=\"336\" y1=\"76\" x2=\"356\" y2=\"50\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"336\" cy=\"76\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"360\" y=\"52\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">원시 태양</text>\n<line x1=\"388\" y1=\"102\" x2=\"400\" y2=\"124\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"388\" cy=\"102\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"396\" y=\"138\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">원시 원반</text>\n<ellipse cx=\"544\" cy=\"88\" rx=\"82\" ry=\"36\" fill=\"none\" stroke=\"#8a93a6\" stroke-width=\"0.9\"></ellipse>\n<ellipse cx=\"544\" cy=\"88\" rx=\"58\" ry=\"25\" fill=\"none\" stroke=\"#8a93a6\" stroke-width=\"0.9\"></ellipse>\n<ellipse cx=\"544\" cy=\"88\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#8a93a6\" stroke-width=\"0.9\"></ellipse>\n<circle cx=\"544\" cy=\"88\" r=\"17\" fill=\"#f6c94f\" fill-opacity=\"0.3\"></circle><circle cx=\"544\" cy=\"88\" r=\"12\" fill=\"url(#gL06_3b)\" stroke=\"#e0701f\" stroke-width=\"1.2\"></circle>\n<circle cx=\"571.9\" cy=\"96.0\" r=\"3.6\" fill=\"url(#gL06_3d)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n<circle cx=\"489.5\" cy=\"79.4\" r=\"5\" fill=\"url(#gL06_3h)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n<circle cx=\"606.8\" cy=\"64.9\" r=\"6.2\" fill=\"url(#gL06_3f)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n<circle cx=\"473.0\" cy=\"106.0\" r=\"4.4\" fill=\"url(#gL06_3d)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n<circle cx=\"554.1\" cy=\"112.6\" r=\"4\" fill=\"url(#gL06_3f)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n<line x1=\"211\" y1=\"88\" x2=\"233\" y2=\"88\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<line x1=\"425\" y1=\"88\" x2=\"447\" y2=\"88\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<text x=\"116\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">성운이 수축하면서 회전</text>\n<text x=\"330\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">원시 태양과 원시 원반</text>\n<text x=\"544\" y=\"162\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">태양과 원시 행성</text>\n<text x=\"18\" y=\"194\" font-size=\"13.5\" text-anchor=\"start\" font-weight=\"700\" class=\"t-ac\">지구의 형성</text>\n<rect x=\"14\" y=\"204\" width=\"632\" height=\"108\" rx=\"10\" class=\"f-tint\"></rect>\n<path d=\"M40.1 217.8 L61.1 231.0 L56.7 236.2 Z\" fill=\"#f0a257\" fill-opacity=\"0.75\"></path><circle cx=\"58.9\" cy=\"233.6\" r=\"4.2\" fill=\"url(#gL06_3d)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><path d=\"M141.2 220.7 L121.1 239.0 L117.2 233.4 Z\" fill=\"#f0a257\" fill-opacity=\"0.75\"></path><circle cx=\"119.1\" cy=\"236.2\" r=\"4.2\" fill=\"url(#gL06_3d)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><path d=\"M146.7 279.4 L122.5 274.2 L124.9 267.8 Z\" fill=\"#f0a257\" fill-opacity=\"0.75\"></path><circle cx=\"123.7\" cy=\"271.0\" r=\"4.2\" fill=\"url(#gL06_3d)\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><circle cx=\"88\" cy=\"258\" r=\"30\" fill=\"url(#gL06_3d)\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></circle><ellipse cx=\"78.0\" cy=\"250.0\" rx=\"5.0\" ry=\"4.0\" fill=\"#1c1f26\" fill-opacity=\"0.13\" stroke=\"#6b7384\" stroke-width=\"0.6\"></ellipse><ellipse cx=\"97.0\" cy=\"262.0\" rx=\"6.5\" ry=\"5.2\" fill=\"#1c1f26\" fill-opacity=\"0.13\" stroke=\"#6b7384\" stroke-width=\"0.6\"></ellipse><ellipse cx=\"82.0\" cy=\"271.0\" rx=\"3.5\" ry=\"2.8\" fill=\"#1c1f26\" fill-opacity=\"0.13\" stroke=\"#6b7384\" stroke-width=\"0.6\"></ellipse><ellipse cx=\"100.0\" cy=\"244.0\" rx=\"3.0\" ry=\"2.4\" fill=\"#1c1f26\" fill-opacity=\"0.13\" stroke=\"#6b7384\" stroke-width=\"0.6\"></ellipse>\n<circle cx=\"236\" cy=\"258\" r=\"34\" fill=\"url(#gL06_3e)\" stroke=\"#b52a2a\" stroke-width=\"1.3\"></circle><path d=\"M216.7 243.3 q2.5 -5.1 5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0\" fill=\"none\" stroke=\"#fde9a8\" stroke-width=\"1.7\" stroke-linecap=\"round\"></path><path d=\"M211.1 258.0 q2.5 -5.1 5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0\" fill=\"none\" stroke=\"#fde9a8\" stroke-width=\"1.7\" stroke-linecap=\"round\"></path><path d=\"M216.7 272.7 q2.5 -5.1 5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0 t5.0 0\" fill=\"none\" stroke=\"#fde9a8\" stroke-width=\"1.7\" stroke-linecap=\"round\"></path>\n<circle cx=\"386\" cy=\"258\" r=\"34\" fill=\"#7b6a5e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"386\" cy=\"258\" r=\"30.8\" fill=\"url(#gL06_3f)\"></circle><circle cx=\"386\" cy=\"258\" r=\"15.3\" fill=\"url(#gL06_3g)\" stroke=\"#b9791a\" stroke-width=\"0.9\"></circle>\n<line x1=\"390\" y1=\"254\" x2=\"434\" y2=\"230\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"390\" cy=\"254\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"438\" y=\"234\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">핵</text>\n<line x1=\"408\" y1=\"264\" x2=\"434\" y2=\"260\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"408\" cy=\"264\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"438\" y=\"264\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">맨틀</text>\n<line x1=\"411\" y1=\"279\" x2=\"434\" y2=\"290\" stroke=\"#6b7384\" stroke-width=\"0.9\" stroke-linecap=\"round\"></line><circle cx=\"411\" cy=\"279\" r=\"1.8\" fill=\"#6b7384\"></circle><text x=\"438\" y=\"294\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">원시 지각</text>\n<circle cx=\"574\" cy=\"258\" r=\"38\" fill=\"#a9c1f2\" fill-opacity=\"0.35\"></circle>\n<circle cx=\"574\" cy=\"258\" r=\"34\" fill=\"url(#gL06_3h)\" stroke=\"#1f3f95\" stroke-width=\"1.2\"></circle><path d=\"M551.3 244.4 C555.9 233.1 571.7 230.8 578.5 237.6 C583.1 242.1 576.3 246.7 571.7 248.9 C569.5 255.7 562.7 258.0 560.4 264.8 C555.9 267.1 549.1 255.7 551.3 244.4 Z\" fill=\"#35a87f\" stroke=\"#12916a\" stroke-width=\"0.7\"></path><path d=\"M578.5 262.5 C585.3 255.7 596.7 258.0 598.9 267.1 C598.9 276.1 589.9 282.9 583.1 280.7 C576.3 278.4 574.0 269.3 578.5 262.5 Z\" fill=\"#35a87f\" stroke=\"#12916a\" stroke-width=\"0.7\"></path><path d=\"M560.4 276.1 C564.9 272.7 571.7 273.9 571.7 278.4 C569.5 282.9 562.7 282.9 560.4 276.1 Z\" fill=\"#35a87f\" stroke=\"#12916a\" stroke-width=\"0.7\"></path><path d=\"M567.2 256.9 C574.0 253.5 583.1 254.6 587.6 251.2\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-opacity=\"0.85\"></path><path d=\"M549.1 264.8 C553.6 262.5 558.1 264.8 562.7 262.5\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-opacity=\"0.85\"></path><path d=\"M583.1 237.6 C587.6 237.6 592.1 241.0 594.4 243.3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-opacity=\"0.85\"></path>\n<line x1=\"153\" y1=\"258\" x2=\"173\" y2=\"258\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<line x1=\"300\" y1=\"258\" x2=\"320\" y2=\"258\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<line x1=\"501\" y1=\"258\" x2=\"521\" y2=\"258\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" marker-end=\"url(#arL06_2)\"></line>\n<text x=\"88\" y=\"330\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">미행성체의 충돌</text>\n<text x=\"236\" y=\"330\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">마그마 바다</text>\n<text x=\"402\" y=\"330\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">핵과 맨틀로 분리,</text>\n<text x=\"402\" y=\"346\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">원시 지각 형성</text>\n<text x=\"574\" y=\"330\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">원시 바다 형성,</text>\n<text x=\"574\" y=\"346\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">생명체 탄생</text>\n    </svg>\n    <p class=\"cap\">태양계와 지구의 형성</p>\n  </div>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L06_nebula.jpg\" alt=\"\"><figcaption>성운</figcaption></figure>\n    <figure><img src=\"content/photos/L06_disk.jpg\" alt=\"\"><figcaption>원시 원반</figcaption></figure>\n    <figure><img src=\"content/photos/L06_earth.jpg\" alt=\"\"><figcaption>액체 상태의 물이 있는 지구</figcaption></figure>\n  </div>\n  <ul>\n    <li>행성에서 생명체가 존재할 수 있는 가장 중요한 조건은 <span class=\"blank\">액체 상태의 물</span>이다. 지구는 금성이나 화성에 비해 태양으로부터 적당한 거리에 있어 액체 상태의 물이 존재할 수 있다.</li>\n  </ul>\n  <div class=\"point\">순서: 마그마 바다 → 원시 지각 → 원시 바다 → 생명체. 원시 지각은 미행성체의 충돌이 \"줄어들면서\" 만들어졌다.</div>",
+   "blanks": [
+    "초신성 폭발",
+    "원시 원반",
+    "미행성체",
+    "마그마 바다",
+    "액체 상태의 물"
+   ]
+  },
+  {
+   "title": "5. 우주 역사 속의 지구와 생명",
+   "html": "<ul>\n    <li>빅뱅 이후 우주 초기에 생성된 원소(수소, 헬륨)는 <b>별의 재료</b>가 되었다.</li>\n    <li>별이 만들어 낸 원소가 우주 공간으로 방출되어 <b>태양계의 재료</b>가 되었고, 지구에 존재하는 생명체를 구성하는 유기물을 만들었다.</li>\n    <li>지구와 생명의 역사는 약 <span class=\"blank\">138억</span> 년 전에 시작되어 끊임없이 변화해 온 <span class=\"blank\">우주</span> 역사의 한 부분이다.</li>\n  </ul>\n  <div class=\"formula\">빅뱅(수소, 헬륨) → 별의 탄생 → 별의 핵융합 반응(철까지) → 초신성 폭발(철보다 무거운 원소) → 성운 → 태양계 → 지구 → 생명체</div>\n  <div class=\"point\">지구에 수소와 헬륨이 아닌 철, 산소, 규소가 많다 → 태양계는 별의 핵융합 반응과 초신성 폭발을 거친 물질로 만들어졌다.</div>",
+   "blanks": [
+    "138억",
+    "우주"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "지구를 구성하는 원소 중 질량비가 가장 큰 것은 산소이다.",
+   "answer": "×",
+   "explain": "지구를 구성하는 원소 중 질량비가 가장 큰 것은 철(35 %)이다. 산소는 30 %이다.",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "별의 중심부에서 가장 먼저 일어나는 핵융합 반응은 수소 핵융합 반응이다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "태양 정도의 질량을 가진 별의 중심부에서는 규소 핵융합 반응까지 일어난다.",
+   "answer": "×",
+   "explain": "태양 정도의 질량을 가진 별은 헬륨 핵융합 반응까지만 일어난다. 규소 핵융합 반응까지 일어나는 것은 질량이 태양의 10배 이상인 별이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "철의 원자핵은 매우 안정하여 별의 중심부에서 철이 만들어지면 더 이상 핵융합 반응이 일어나지 않는다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "금, 납, 우라늄은 별의 중심부에서 일어나는 규소 핵융합 반응으로 만들어진다.",
+   "answer": "×",
+   "explain": "금, 납, 우라늄 등 철보다 무거운 원소는 초신성 폭발 과정에서 만들어진다. 규소 핵융합 반응으로는 철이 만들어진다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "초신성 폭발로 우주에 방출된 원소는 새로운 별을 만드는 데 다시 사용된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "사람의 몸을 구성하는 원소 중 질량비가 가장 큰 것은 (　　　)이다.",
+   "answer": "산소",
+   "explain": "",
+   "accept": [
+    [
+     "산소"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "별의 중심부 온도가 1억 K 이상이 되면 (　　　) 핵융합 반응이 시작된다.",
+   "answer": "헬륨",
+   "explain": "",
+   "accept": [
+    [
+     "헬륨"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "원시 원반에서 성간 물질이 뭉쳐 (　　　)이/가 되었고, 이것이 충돌하면서 원시 행성이 만들어졌다.",
+   "answer": "미행성체",
+   "explain": "",
+   "accept": [
+    [
+     "미행성체"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "지구에서 생명체의 탄생이 가능하였던 것은 (　　　) 상태의 물이 존재할 수 있었기 때문이다.",
+   "answer": "액체",
+   "explain": "",
+   "accept": [
+    [
+     "액체"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 우주, 지구, 사람의 몸을 구성하는 원소의 질량비(%)를 순서 없이 (가)~(다)로 나타낸 것이다. A와 B는 서로 다른 원소이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>구분</th><th>구성 원소의 질량비(%)</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>A 74, 헬륨 24, 기타 2</td></tr>\n        <tr><td>(나)</td><td>철 35, B 30, 규소 15, 마그네슘 13, 니켈 2.4, 기타 4.6</td></tr>\n        <tr><td>(다)</td><td>B 65, 탄소 18.5, A 9.5, 질소 3.3, 칼슘 1.5, 인 1.0, 기타 1.2</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (다)는 사람의 몸이다.</p><p>ㄴ. A는 수소, B는 산소이다.</p><p>ㄷ. B는 빅뱅 이후 우주 초기에 만들어졌다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>(가)는 헬륨이 24 %이므로 우주이고 A는 수소이다. (나)는 철이 가장 많으므로 지구이고 B는 산소이다. (다)는 산소(B)가 65 %, 탄소가 18.5 %이므로 사람의 몸이다.</p>\n    <p>ㄱ. (○) (다)는 사람의 몸이다.</p>\n    <p>ㄴ. (○) A는 수소, B는 산소이다.</p>\n    <p>ㄷ. (×) 우주 초기에 만들어진 원소는 수소와 헬륨이다. 산소는 별의 중심부에서 핵융합 반응으로 만들어졌다.</p>",
+   "why": "지구에서 가장 많은 원소를 산소로 기억하여 (나)와 (다)를 가리지 못한다.",
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 질량이 서로 다른 별 (가)와 (나)에서 핵융합 반응이 끝났을 때, 별의 중심부를 이루는 층의 원소를 바깥층부터 차례대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>별</th><th>바깥층 → 중심</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>수소 → 헬륨 → 탄소, 산소</td></tr>\n        <tr><td>(나)</td><td>수소 → 헬륨 → 탄소, 산소 → 산소, 네온, 마그네슘 → 황, 규소 → ㉠</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 별의 질량은 (가)가 (나)보다 크다.</p><p>ㄴ. ㉠은 철이다.</p><p>ㄷ. (가)의 중심부에서는 탄소 핵융합 반응이 일어났다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 헬륨 핵융합 반응까지만 일어난 별(태양 정도 질량)이고, (나)는 규소 핵융합 반응까지 일어난 별(태양 질량의 10배 이상)이다. 질량은 (나)가 더 크다.</p>\n    <p>ㄴ. (○) 황, 규소 층 안쪽의 중심에는 규소 핵융합 반응으로 만들어진 철이 있다.</p>\n    <p>ㄷ. (×) (가)는 헬륨 핵융합 반응까지만 일어나 중심에 탄소, 산소가 남았다. 탄소 핵융합 반응이 일어났다면 산소, 네온, 마그네슘 층이 있어야 한다.</p>",
+   "why": "중심에 탄소가 \"있다\"는 것을 탄소 핵융합 반응이 \"일어났다\"는 것으로 잘못 읽는다. 탄소는 헬륨 핵융합 반응의 생성물이다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "다음은 원소 X~Z에 대한 설명이다. X~Z는 각각 금, 철, 헬륨 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>원소</th><th>설명</th></tr></thead>\n      <tbody>\n        <tr><td>X</td><td>빅뱅 이후 우주 초기에 만들어졌으며, 별의 중심부에서 수소 핵융합 반응으로도 만들어진다.</td></tr>\n        <tr><td>Y</td><td>질량이 태양의 10배 이상인 별의 중심부에서 규소 핵융합 반응으로 만들어진다.</td></tr>\n        <tr><td>Z</td><td>초신성 폭발 과정에서 만들어진다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 헬륨이다.</p><p>ㄴ. 별의 중심부에 Y가 만들어지면 더 이상 핵융합 반응이 일어나지 않는다.</p><p>ㄷ. Z는 Y보다 무거운 원소이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>X는 헬륨, Y는 철, Z는 금이다.</p>\n    <p>ㄱ. (○) 우주 초기에 만들어지고 수소 핵융합 반응으로도 만들어지는 원소는 헬륨이다.</p>\n    <p>ㄴ. (○) 철의 원자핵은 매우 안정하기 때문에 별의 중심부에 철이 만들어지면 더 이상 핵융합 반응이 일어나지 않는다.</p>\n    <p>ㄷ. (○) 초신성 폭발 과정에서는 철보다 무거운 금, 납, 우라늄 등의 원소가 만들어진다.</p>",
+   "why": "헬륨이 우주 초기에만 만들어진다고 생각하여 X를 정하지 못한다. 헬륨은 별의 수소 핵융합 반응으로도 만들어진다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "그림은 원시 지구가 현재의 지구로 변하는 과정 A~D를 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 282 82\" width=\"282\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL06_3\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#1c1f26\"></path></marker></defs>\n<text x=\"31\" y=\"13\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n<rect x=\"4\" y=\"20\" width=\"54\" height=\"56\" rx=\"4\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect>\n<circle cx=\"31\" cy=\"51\" r=\"15\" fill=\"#eef0f4\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><line x1=\"9.2\" y1=\"32.7\" x2=\"2.3\" y2=\"26.9\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><circle cx=\"12.25\" cy=\"35.25\" r=\"3.2\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><line x1=\"51.9\" y1=\"31.8\" x2=\"58.6\" y2=\"25.7\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><circle cx=\"49\" cy=\"34.5\" r=\"3.2\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle><line x1=\"56.6\" y1=\"57.2\" x2=\"65.4\" y2=\"59.3\" stroke=\"#e0701f\" stroke-width=\"1.6\" stroke-linecap=\"round\"></line><circle cx=\"52.75\" cy=\"56.25\" r=\"3.2\" fill=\"#6b7384\" stroke=\"#1c1f26\" stroke-width=\"0.8\"></circle>\n<line x1=\"62\" y1=\"48\" x2=\"74\" y2=\"48\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_3)\"></line>\n<text x=\"104\" y=\"13\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n<rect x=\"77\" y=\"20\" width=\"54\" height=\"56\" rx=\"4\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect>\n<circle cx=\"104\" cy=\"48\" r=\"19\" fill=\"#e0701f\" stroke=\"#d93a3a\" stroke-width=\"1.6\"></circle><path d=\"M93.5 40.4 q2.6 -4 5.2 0 t5.2 0 t5.2 0 t5.2 0\" fill=\"none\" stroke=\"#f2c14e\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path><path d=\"M93.5 49.0 q2.6 -4 5.2 0 t5.2 0 t5.2 0 t5.2 0\" fill=\"none\" stroke=\"#f2c14e\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path><path d=\"M93.5 57.5 q2.6 -4 5.2 0 t5.2 0 t5.2 0 t5.2 0\" fill=\"none\" stroke=\"#f2c14e\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n<line x1=\"135\" y1=\"48\" x2=\"147\" y2=\"48\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_3)\"></line>\n<text x=\"177\" y=\"13\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text>\n<rect x=\"150\" y=\"20\" width=\"54\" height=\"56\" rx=\"4\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect>\n<circle cx=\"177\" cy=\"48\" r=\"19\" fill=\"#e0701f\" stroke=\"#6b7384\" stroke-width=\"3.2\"></circle><circle cx=\"177\" cy=\"48\" r=\"8.55\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle>\n<line x1=\"208\" y1=\"48\" x2=\"220\" y2=\"48\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_3)\"></line>\n<text x=\"250\" y=\"13\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text>\n<rect x=\"223\" y=\"20\" width=\"54\" height=\"56\" rx=\"4\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1\"></rect>\n<circle cx=\"250\" cy=\"48\" r=\"19\" fill=\"#2f5fd0\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><path d=\"M238.6 40.4 c3.8 -6.3 12.7 -5.1 11.4 1.3 c-1.3 5.1 -5.1 2.5 -6.3 7.6 c-2.5 2.5 -7.6 -2.5 -5.1 -8.9 Z\" fill=\"#12916a\" stroke=\"#1c1f26\" stroke-width=\"0.6\"></path><path d=\"M252.5 54.3 c5.1 -3.8 10.1 -1.3 8.9 3.8 c-1.3 5.1 -8.9 5.1 -8.9 -3.8 Z\" fill=\"#12916a\" stroke=\"#1c1f26\" stroke-width=\"0.6\"></path>\n    </svg>\n  </div>\n    <table>\n      <thead><tr><th>과정</th><th>내용</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>미행성체의 충돌이 빈번히 일어났다.</td></tr>\n        <tr><td>B</td><td>마그마 바다가 되었다.</td></tr>\n        <tr><td>C</td><td>핵과 맨틀로 나누어지고, 원시 지각이 만들어졌다.</td></tr>\n        <tr><td>D</td><td>원시 바다가 만들어졌다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. B의 마그마 바다는 미행성체 충돌로 생긴 열 때문에 만들어졌다.</p><p>ㄴ. C의 원시 지각은 미행성체의 충돌이 늘어나면서 만들어졌다.</p><p>ㄷ. 생명체는 D 이후 바다에서 탄생하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 원시 지구는 수많은 미행성체의 충돌로 생긴 열 때문에 마그마 바다 상태가 되었다.</p>\n    <p>ㄴ. (×) 원시 지각은 미행성체의 충돌이 줄어들면서 만들어졌다.</p>\n    <p>ㄷ. (○) 원시 바다가 만들어진 뒤 바다에서 생명체가 탄생하였다.</p>",
+   "why": "충돌이 많아야 지각이 생긴다고 생각한다. 충돌이 줄어 표면이 식어야 지각이 만들어진다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 우주의 역사에서 일어난 사건 (가)~(마)를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 초신성 폭발로 철보다 무거운 원소가 만들어져 우주 공간으로 방출되었다.</p>\n    <p>(나) 양성자와 중성자가 결합하여 헬륨 원자핵이 만들어졌다.</p>\n    <p>(다) 원시 지구에 원시 바다가 만들어졌다.</p>\n    <p>(라) 성운이 수축하면서 회전하여 원시 태양과 원시 원반이 만들어졌다.</p>\n    <p>(마) 별의 중심부에서 핵융합 반응으로 탄소와 산소가 만들어졌다.</p>\n  </div><p class=\"ask\">태양계와 지구가 만들어지기까지의 과정에 맞게 (가)~(마)를 시간 순서대로 옳게 나열한 것은?</p>",
+   "choices": [
+    "(나) → (마) → (가) → (라) → (다)",
+    "(나) → (가) → (마) → (라) → (다)",
+    "(나) → (마) → (라) → (가) → (다)",
+    "(마) → (나) → (가) → (라) → (다)",
+    "(마) → (가) → (나) → (다) → (라)"
+   ],
+   "answer": 1,
+   "solution": "<p>빅뱅 이후 우주 초기에 헬륨 원자핵이 만들어졌다(나). 우주 초기의 원소가 별의 재료가 되어 별의 중심부에서 핵융합 반응으로 탄소, 산소 등이 만들어졌다(마). 핵융합 반응이 끝난 별이 초신성 폭발을 일으켜 철보다 무거운 원소가 만들어지고 우주로 방출되었다(가). 초신성 폭발로 만들어진 성운이 수축하여 원시 태양과 원시 원반이 만들어졌다(라). 원시 행성에서 시작된 지구에 원시 바다가 만들어졌다(다).</p>",
+   "why": "초신성 폭발(가)을 별의 핵융합 반응(마)보다 앞에 두거나, 태양계 성운(라)을 초신성 폭발보다 앞에 둔다. 태양계는 초신성 폭발로 만들어진 성운에서 탄생하였다.",
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 어느 별의 중심부에서 일어나는 일을 시간 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시기</th><th>중심부에서 일어나는 일</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>( ㉠ ) 핵융합 반응이 일어나 헬륨이 만들어진다.</td></tr>\n        <tr><td>B</td><td>㉠이 모두 헬륨으로 바뀌어 중심부가 수축한다.</td></tr>\n        <tr><td>C</td><td>헬륨 핵융합 반응이 일어난다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 수소이다.</p><p>ㄴ. 중심부의 온도는 C가 시작될 때가 A일 때보다 높다.</p><p>ㄷ. 이 별의 질량이 태양 정도라면 C 이후 중심부에서 탄소 핵융합 반응이 일어난다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 별의 중심부에서는 가장 먼저 수소 핵융합 반응이 일어나 헬륨이 만들어진다.</p>\n    <p>ㄴ. (○) 중심부가 중력의 작용으로 수축하면 중심부의 온도가 급격히 높아지고, 1억 K 이상이 되면 헬륨 핵융합 반응이 시작된다.</p>\n    <p>ㄷ. (×) 태양 정도의 질량을 가진 별은 헬륨 핵융합 반응까지만 일어난다.</p>",
+   "why": "수축하면 식는다고 생각한다. 중심부가 수축하면 온도가 높아져 다음 핵융합 반응이 시작된다.",
+   "concept": 1
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "그림 (가)와 (나)는 질량이 태양의 10배 이상인 별에서 핵융합 반응이 끝난 뒤 일어나는 일을 순서대로 나타낸 것이다. 화살표는 물질이 움직이는 방향이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 280 136\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL06_5\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n<circle cx=\"68\" cy=\"58\" r=\"28\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle>\n<circle cx=\"68\" cy=\"58\" r=\"8\" fill=\"#6b7384\"></circle>\n<line x1=\"114.2\" y1=\"77.1\" x2=\"97.6\" y2=\"70.2\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"87.1\" y1=\"104.2\" x2=\"80.2\" y2=\"87.6\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"48.9\" y1=\"104.2\" x2=\"55.8\" y2=\"87.6\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"21.8\" y1=\"77.1\" x2=\"38.4\" y2=\"70.2\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"21.8\" y1=\"38.9\" x2=\"38.4\" y2=\"45.8\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"48.9\" y1=\"11.8\" x2=\"55.8\" y2=\"28.4\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"87.1\" y1=\"11.8\" x2=\"80.2\" y2=\"28.4\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"114.2\" y1=\"38.9\" x2=\"97.6\" y2=\"45.8\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"126\" y1=\"58\" x2=\"150\" y2=\"58\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<circle cx=\"212\" cy=\"58\" r=\"18\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"></circle>\n<circle cx=\"212\" cy=\"58\" r=\"6\" fill=\"#6b7384\"></circle>\n<line x1=\"234.2\" y1=\"67.2\" x2=\"258.2\" y2=\"77.1\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"221.2\" y1=\"80.2\" x2=\"231.1\" y2=\"104.2\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"202.8\" y1=\"80.2\" x2=\"192.9\" y2=\"104.2\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"189.8\" y1=\"67.2\" x2=\"165.8\" y2=\"77.1\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"189.8\" y1=\"48.8\" x2=\"165.8\" y2=\"38.9\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"202.8\" y1=\"35.8\" x2=\"192.9\" y2=\"11.8\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"221.2\" y1=\"35.8\" x2=\"231.1\" y2=\"11.8\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<line x1=\"234.2\" y1=\"48.8\" x2=\"258.2\" y2=\"38.9\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL06_5)\"></line>\n<text x=\"68\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text>\n<text x=\"212\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text>\n</svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)가 일어나기 직전까지 이 별의 중심부에서는 철의 핵융합 반응이 일어났다.</p><p>ㄴ. (나)에서 금, 납, 우라늄 등의 원소가 만들어진다.</p><p>ㄷ. (나)에서 우주 공간으로 방출되는 원소는 철보다 무거운 원소뿐이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>(가)는 핵융합 반응이 끝난 별의 중심부가 급격히 수축하는 모습, (나)는 외곽 물질이 폭발하는 초신성 폭발이다.</p>\n    <p>ㄱ. (×) 철의 원자핵은 매우 안정하기 때문에 중심부에 철이 만들어지면 더 이상 핵융합 반응이 일어나지 않는다. 철은 규소 핵융합 반응으로 만들어진다.</p>\n    <p>ㄴ. (○) 초신성 폭발 과정에서 핵융합 반응이 한꺼번에 일어나 철보다 무거운 금, 납, 우라늄 등의 원소가 만들어진다.</p>\n    <p>ㄷ. (×) 별에서 만들어진 탄소, 질소, 산소, 철과 철보다 무거운 원소가 함께 우주 공간으로 방출된다.</p>",
+   "why": "중심부에 철이 \"있다\"는 것을 철이 핵융합 반응을 \"한다\"는 것으로 읽는다. 초신성 폭발은 별이 만든 원소 전체를 우주로 내보낸다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "다음은 태양계가 만들어진 과정을 순서대로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 거대한 성운이 밀도가 큰 부분을 중심으로 수축하면서 회전하였다.</p>\n    <p>(나) 중심부에 원시 태양이, 주변부에 ( ㉠ )이/가 만들어졌다.</p>\n    <p>(다) ㉠에서 성간 물질이 뭉쳐 ( ㉡ )이/가 되었고, ㉡이 충돌하면서 원시 행성이 만들어졌다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 성운은 초신성 폭발로 만들어졌다.</p><p>ㄴ. ㉠은 원시 원반, ㉡은 미행성체이다.</p><p>ㄷ. 지구는 (다)의 원시 행성에서 시작되었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 태양계는 약 50억 년 전 초신성 폭발로 만들어진 거대한 성운에서 탄생하였다.</p>\n    <p>ㄴ. (○) 원시 태양 주변부에 원시 원반이 만들어졌고, 원시 원반에서 성간 물질이 뭉쳐 미행성체가 되었다.</p>\n    <p>ㄷ. (○) 현재의 지구는 약 46억 년 전 원시 행성에서 시작되었다.</p>",
+   "why": "미행성체와 원시 행성의 순서를 바꾼다. 성간 물질 → 미행성체 → 원시 행성 순서로 커진다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표 (가)는 지구를 구성하는 원소 중 질량비가 큰 4가지의 질량비를, (나)는 별의 중심부에서 일어나는 핵융합 반응과 이때 만들어지는 원소를 나타낸 것이다. X~Z는 서로 다른 원소이다.",
+   "body": "<div class=\"box\">\n    <p>(가)</p>\n    <table>\n      <thead><tr><th>원소</th><th>X</th><th>Y</th><th>Z</th><th>마그네슘</th></tr></thead>\n      <tbody><tr><td>질량비(%)</td><td>35</td><td>30</td><td>15</td><td>13</td></tr></tbody>\n    </table>\n    <p>(나)</p>\n    <table>\n      <thead><tr><th>핵융합 반응</th><th>만들어지는 원소</th></tr></thead>\n      <tbody>\n        <tr><td>탄소 핵융합 반응</td><td>Y, 네온, 마그네슘</td></tr>\n        <tr><td>Y 핵융합 반응</td><td>황, Z</td></tr>\n        <tr><td>Z 핵융합 반응</td><td>X</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 철, Z는 규소이다.</p><p>ㄴ. Y는 헬륨 핵융합 반응으로는 만들어지지 않는다.</p><p>ㄷ. X, Z, 마그네슘은 모두 태양 정도의 질량을 가진 별의 중심부에서는 만들어지지 않으며, (가)에서 이들의 질량비의 합은 63 %이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>탄소 핵융합 반응으로 산소, 네온, 마그네슘이 만들어지므로 Y는 산소이다. 산소 핵융합 반응으로 황, 규소가 만들어지므로 Z는 규소이다. 규소 핵융합 반응으로 철이 만들어지므로 X는 철이다. (가)의 질량비(철 35, 산소 30, 규소 15)와도 맞는다.</p>\n    <p>ㄱ. (○) X는 철, Z는 규소이다.</p>\n    <p>ㄴ. (×) 헬륨 핵융합 반응으로 탄소, 질소, 산소 등이 만들어진다. 산소(Y)는 헬륨 핵융합 반응과 탄소 핵융합 반응에서 모두 만들어진다.</p>\n    <p>ㄷ. (○) 태양 정도의 질량을 가진 별은 헬륨 핵융합 반응까지만 일어나므로 탄소 핵융합 반응 이후에 만들어지는 마그네슘, 규소, 철은 만들어지지 않는다. 질량비의 합은 35 + 15 + 13 = 63(%)이다.</p>",
+   "why": "(나)에 탄소 핵융합 반응부터 나와 있어 산소가 이 반응에서만 만들어진다고 생각한다. 산소는 그 앞의 헬륨 핵융합 반응에서도 만들어진다.",
+   "concept": 1
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "그림은 약 138억 년인 우주의 역사를 길이가 138 cm인 종이띠에 일정한 비율로 나타낸 것이다. 종이띠의 왼쪽 끝은 빅뱅이 일어난 때, 오른쪽 끝은 현재이다. A와 B는 각각 태양계가 탄생한 때와 지구가 원시 행성에서 시작된 때 중 하나이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 290 100\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\">\n<defs><marker id=\"arL06_6\" viewbox=\"0 0 10 10\" refx=\"8.5\" refy=\"5\" markerwidth=\"6.5\" markerheight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0 0.8 L10 5 L0 9.2 z\" fill=\"#1c1f26\"></path></marker></defs>\n<rect x=\"20\" y=\"38\" width=\"250\" height=\"18\" class=\"f-tint\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n<line x1=\"179.4\" y1=\"38\" x2=\"179.4\" y2=\"56\" stroke=\"#d93a3a\" stroke-width=\"2\"></line>\n<line x1=\"186.7\" y1=\"38\" x2=\"186.7\" y2=\"56\" stroke=\"#2f5fd0\" stroke-width=\"2\"></line>\n<line x1=\"179.4\" y1=\"36\" x2=\"168\" y2=\"24\" stroke=\"#9aa3b5\" stroke-width=\"1\"></line>\n<line x1=\"186.7\" y1=\"36\" x2=\"198\" y2=\"24\" stroke=\"#9aa3b5\" stroke-width=\"1\"></line>\n<text x=\"165\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text>\n<text x=\"201\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text>\n<text x=\"20\" y=\"72\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#1c1f26\">빅뱅</text>\n<text x=\"270\" y=\"72\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#1c1f26\">현재</text>\n<line x1=\"112\" y1=\"88\" x2=\"21\" y2=\"88\" stroke=\"#1c1f26\" stroke-width=\"1\" marker-end=\"url(#arL06_6)\"></line>\n<line x1=\"178\" y1=\"88\" x2=\"269\" y2=\"88\" stroke=\"#1c1f26\" stroke-width=\"1\" marker-end=\"url(#arL06_6)\"></line>\n<line x1=\"20\" y1=\"80\" x2=\"20\" y2=\"96\" stroke=\"#1c1f26\" stroke-width=\"1\"></line>\n<line x1=\"270\" y1=\"80\" x2=\"270\" y2=\"96\" stroke=\"#1c1f26\" stroke-width=\"1\"></line>\n<text x=\"145\" y=\"92\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">138 cm</text>\n</svg>\n  </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 태양계가 탄생한 때이다.</p><p>ㄴ. 종이띠의 왼쪽 끝에서 B까지의 길이는 46 cm이다.</p><p>ㄷ. 지구를 구성하는 철이 별의 중심부에서 만들어진 때는 A와 B 사이에 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>138억 년을 138 cm로 나타내었으므로 1 cm는 1억 년이다. 태양계는 약 50억 년 전, 지구는 약 46억 년 전에 시작되었으므로 오른쪽 끝(현재)에서 각각 50 cm, 46 cm 떨어진 곳에 있다.</p>\n    <p>ㄱ. (○) 더 오래전인 태양계의 탄생이 더 왼쪽에 있다. A는 태양계가 탄생한 때, B는 지구가 시작된 때이다.</p>\n    <p>ㄴ. (×) B는 오른쪽 끝에서 46 cm 떨어져 있다. 왼쪽 끝에서 B까지의 길이는 138 - 46 = 92(cm)이다.</p>\n    <p>ㄷ. (×) 태양계는 별의 핵융합 반응과 초신성 폭발로 만들어진 원소가 모인 성운에서 탄생하였다. 지구를 구성하는 철은 태양계가 탄생하기 전에 만들어졌으므로 A보다 왼쪽에 있다.</p>",
+   "why": "\"46억 년 전\"을 빅뱅에서부터 센 시간으로 읽는다. \"~년 전\"은 현재(오른쪽 끝)에서부터 센다.",
+   "concept": 3
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림 (가)와 (나)는 지구와 사람의 몸을 구성하는 원소의 질량비(%)를 순서 없이 나타낸 것이다. A~C는 서로 다른 원소이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 172\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M104 86L104.0 28.0A58 58 0 0 1 150.9 120.1Z\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"136.1\" y=\"67.7\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"136.1\" y=\"81.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">35</text><path d=\"M104 86L150.9 120.1A58 58 0 0 1 57.1 120.1Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"104.0\" y=\"120.0\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"104.0\" y=\"134.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">30</text><path d=\"M104 86L57.1 120.1A58 58 0 0 1 48.8 68.1Z\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"65.5\" y=\"90.1\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">규소</text><text x=\"65.5\" y=\"104.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">15</text><path d=\"M104 86L48.8 68.1A58 58 0 0 1 79.3 33.5Z\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M65.0 51.6L55.2 43.0\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"53.7\" y=\"33.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">마그네슘</text><text x=\"53.7\" y=\"47.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">13</text><path d=\"M104 86L79.3 33.5A58 58 0 0 1 104.0 28.0Z\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M92.7 35.3L89.8 22.6\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"89.4\" y=\"21.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">기타 7</text><path d=\"M258 86L258.0 28.0A58 58 0 1 1 211.1 120.1Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"284.7\" y=\"97.6\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"284.7\" y=\"111.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">65</text><path d=\"M258 86L211.1 120.1A58 58 0 0 1 208.1 56.5Z\" fill=\"#cfe9d4\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"220.0\" y=\"85.8\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"220.0\" y=\"99.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">18.5</text><path d=\"M258 86L208.1 56.5A58 58 0 0 1 233.3 33.5Z\" fill=\"#f2d5d0\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M223.0 47.5L214.3 37.9\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"212.9\" y=\"37.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">수소 9.5</text><path d=\"M258 86L233.3 33.5A58 58 0 0 1 258.0 28.0Z\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><path d=\"M246.7 35.3L243.8 22.6\" stroke=\"#1c1f26\" stroke-width=\"1\"></path><text x=\"243.4\" y=\"21.6\" font-size=\"12\" text-anchor=\"end\" fill=\"#1c1f26\">기타 7</text><text x=\"104\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"258\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 별의 중심부에서 규소 핵융합 반응으로 만들어진다.</p><p>ㄴ. B는 우주를 구성하는 원소의 대부분을 차지한다.</p><p>ㄷ. C는 질량이 태양 정도인 별의 중심부에서도 만들어진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>규소와 마그네슘이 있고 A가 가장 많은 (가)는 지구, B가 65 %인 (나)는 사람의 몸이다. A는 철, B는 산소, C는 탄소이다.</p><p>ㄱ. (○) A는 철이다. 철은 질량이 태양의 10배 이상인 별의 중심부에서 규소 핵융합 반응으로 만들어진다.</p><p>ㄴ. (×) B는 산소이다. 우주를 구성하는 원소의 대부분을 차지하는 것은 수소와 헬륨이다.</p><p>ㄷ. (○) C는 탄소이다. 질량이 태양 정도인 별에서도 헬륨 핵융합 반응이 일어나 탄소가 만들어진다.</p>",
+   "why": "지구와 사람의 몸에 많은 산소가 우주에서도 많다고 생각한다. 우주를 구성하는 원소의 약 98 %는 수소와 헬륨이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": true,
+   "stem": "표 (가)는 원소 A~C가 특징 ㉠~㉢에 해당하는지를, (나)는 ㉠~㉢을 순서 없이 나타낸 것이다. A~C는 산소, 철, 헬륨을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><p>(가)</p><table><thead><tr><th>원소</th><th>㉠</th><th>㉡</th><th>㉢</th></tr></thead><tbody><tr><td>A</td><td>○</td><td>○</td><td>×</td></tr><tr><td>B</td><td>○</td><td>×</td><td>×</td></tr><tr><td>C</td><td>×</td><td>×</td><td>○</td></tr></tbody></table><p>(○: 해당함, ×: 해당하지 않음)</p><p>(나) 특징 ㉠~㉢</p><p>• 우주를 구성하는 원소 중 질량비가 20 % 이상이다.</p><p>• 지구를 구성하는 원소 중 질량비가 30 % 이상이다.</p><p>• 사람의 몸을 구성하는 원소 중 질량비가 30 % 이상이다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 ‘지구를 구성하는 원소 중 질량비가 30 % 이상이다.’이다.</p><p>ㄴ. C는 별의 중심부에서 핵융합 반응으로도 만들어진다.</p><p>ㄷ. 질량이 태양 정도인 별의 중심부에서는 A와 B가 모두 만들어진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>산소는 지구에서 30 %, 사람의 몸에서 65 %이므로 2가지 특징에 해당하고, 철은 지구에서 35 %, 헬륨은 우주에서 24 %이므로 1가지 특징에만 해당한다. 따라서 A는 산소, A와 ㉠을 공유하는 B는 철, C는 헬륨이고, ㉡은 사람의 몸, ㉢은 우주에 대한 특징이다.</p><p>ㄱ. (○) 산소와 철 2가지가 해당하는 특징이 ㉠이므로 ㉠은 지구에 대한 특징이다.</p><p>ㄴ. (○) C는 헬륨이다. 헬륨은 우주 초기에 만들어졌고, 별의 중심부에서 수소 핵융합 반응으로도 만들어진다.</p><p>ㄷ. (×) 질량이 태양 정도인 별에서는 헬륨 핵융합 반응까지만 일어나므로 산소(A)는 만들어지지만 철(B)은 만들어지지 않는다.</p>",
+   "why": "헬륨은 우주 초기에만 만들어졌다고 생각한다. 별의 중심부에서는 지금도 수소 핵융합 반응으로 헬륨이 만들어진다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 핵융합 반응이 모두 끝난 어느 별의 중심부 구조를 나타낸 것이다. ㉠~㉢은 각각 그 층을 이루는 원소이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 280 188\" width=\"280\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"94\" cy=\"94\" r=\"84\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"94\" cy=\"94\" r=\"70\" fill=\"#e6ecf7\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"94\" cy=\"94\" r=\"56\" fill=\"#d3dff5\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"94\" cy=\"94\" r=\"42\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"94\" cy=\"94\" r=\"28\" fill=\"#f2d5d0\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"94\" cy=\"94\" r=\"14\" fill=\"#b9bfca\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"130.1\" cy=\"26.0\" r=\"2\" fill=\"#1c1f26\"></circle><path d=\"M130.1 26.0L206 18\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\"></path><text x=\"212\" y=\"22\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">수소</text><circle cx=\"139.3\" cy=\"50.2\" r=\"2\" fill=\"#1c1f26\"></circle><path d=\"M139.3 50.2L206 48\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\"></path><text x=\"212\" y=\"52\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">헬륨</text><circle cx=\"139.4\" cy=\"75.6\" r=\"2\" fill=\"#1c1f26\"></circle><path d=\"M139.4 75.6L206 78\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\"></path><text x=\"212\" y=\"82\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><circle cx=\"128.9\" cy=\"96.4\" r=\"2\" fill=\"#1c1f26\"></circle><path d=\"M128.9 96.4L206 108\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\"></path><text x=\"212\" y=\"112\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text><circle cx=\"111.4\" cy=\"105.7\" r=\"2\" fill=\"#1c1f26\"></circle><path d=\"M111.4 105.7L206 138\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\"></path><text x=\"212\" y=\"142\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">황, 규소</text><circle cx=\"98.0\" cy=\"100.0\" r=\"2\" fill=\"#1c1f26\"></circle><path d=\"M98.0 100.0L206 168\" stroke=\"#1c1f26\" stroke-width=\"1\" fill=\"none\"></path><text x=\"212\" y=\"172\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">㉢</text></svg></div><p>(단, 층의 두께는 실제 비율과 다르다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠에는 헬륨 핵융합 반응으로 만들어진 원소가 있다.</p><p>ㄴ. 질량이 태양 정도인 별의 중심부에서도 ㉡에 있는 마그네슘이 만들어진다.</p><p>ㄷ. ㉢이 만들어진 뒤 별의 중심부에서는 ㉢의 핵융합 반응이 이어진다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>층이 6개이고 황, 규소 층 안쪽에 ㉢이 있으므로 이 별은 질량이 태양의 10배 이상이다. ㉠은 탄소, 산소, ㉡은 산소, 네온, 마그네슘, ㉢은 철이다.</p><p>ㄱ. (○) ㉠은 헬륨 핵융합 반응으로 만들어진 탄소, 산소이다.</p><p>ㄴ. (×) ㉡은 탄소 핵융합 반응으로 만들어진 산소, 네온, 마그네슘이다. 질량이 태양 정도인 별에서는 헬륨 핵융합 반응까지만 일어나므로 마그네슘이 만들어지지 않는다.</p><p>ㄷ. (×) ㉢은 철이다. 철의 원자핵은 매우 안정하기 때문에 더 이상 핵융합 반응이 일어나지 않는다.</p>",
+   "why": "별의 중심부에 철이 만들어지면 철도 핵융합 반응을 한다고 생각한다. 철의 원자핵은 매우 안정하여 핵융합 반응이 철에서 끝난다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 핵융합 반응 ㉠~㉢에서 만들어지는 원소와, 별 P와 Q의 중심부에서 각 반응이 일어났는지를 나타낸 것이다. P와 Q는 핵융합 반응이 모두 끝난 별이며, 질량은 각각 태양 정도와 태양의 10배 이상 중 하나이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>반응</th><th>만들어지는 원소</th><th>P</th><th>Q</th></tr></thead><tbody><tr><td>㉠</td><td>황, 규소</td><td>×</td><td>○</td></tr><tr><td>㉡</td><td>헬륨</td><td>○</td><td>○</td></tr><tr><td>㉢</td><td>탄소, 질소, 산소 등</td><td>○</td><td>○</td></tr></tbody></table><p>(○: 일어남, ×: 일어나지 않음)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠~㉢ 중 별의 중심부에서 가장 먼저 일어나는 반응은 ㉡이다.</p><p>ㄴ. ㉢은 중심부의 온도가 1억 K 이상이 되었을 때 시작된다.</p><p>ㄷ. Q의 중심부에서는 철이 만들어졌다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>㉠은 산소 핵융합 반응, ㉡은 수소 핵융합 반응, ㉢은 헬륨 핵융합 반응이다. P는 질량이 태양 정도인 별, Q는 질량이 태양의 10배 이상인 별이다.</p><p>ㄱ. (○) 별의 중심부에서는 가장 먼저 수소 핵융합 반응(㉡)이 일어나 헬륨이 만들어진다.</p><p>ㄴ. (○) ㉢은 헬륨 핵융합 반응이다. 중심부가 수축하여 온도가 1억 K 이상이 되면 헬륨 핵융합 반응이 시작된다.</p><p>ㄷ. (○) 산소 핵융합 반응(㉠)이 일어난 Q는 질량이 태양의 10배 이상인 별이므로, 규소 핵융합 반응까지 일어나 철이 만들어졌다.</p>",
+   "why": "헬륨이 만들어지는 반응을 헬륨 핵융합 반응이라고 생각한다. 반응의 이름은 반응에 쓰이는 원소를 따르므로, 헬륨이 만들어지는 것은 수소 핵융합 반응이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "다음은 게 성운에 대한 설명이다.",
+   "body": "<div class=\"box\"><p>게 성운은 ㉠<u>어떤 별</u>이 폭발한 뒤 남은 초신성 잔해이다. 이 폭발 과정에서 ㉡<u>철보다 무거운 원소</u>가 만들어졌고, 이 원소는 폭발하기 전 별의 중심부에서 만들어진 ㉢<u>탄소, 산소, 철 등의 원소</u>와 함께 우주 공간으로 방출되었다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 질량이 태양 정도인 별이다.</p><p>ㄴ. 우라늄은 ㉡에 해당한다.</p><p>ㄷ. ㉢은 새로운 별을 만드는 데 다시 사용될 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (×) ㉠의 중심부에서는 철이 만들어졌다. 철은 질량이 태양의 10배 이상인 별의 중심부에서 만들어진다.</p><p>ㄴ. (○) 초신성 폭발 과정에서 금, 납, 우라늄 등 철보다 무거운 원소가 만들어진다.</p><p>ㄷ. (○) 초신성 폭발로 방출된 원소들은 초신성 잔해를 이루었다가 새로운 별을 만드는 데 다시 사용된다.</p>",
+   "why": "철과 철보다 무거운 원소가 모두 초신성 폭발에서 처음 만들어진다고 생각한다. 철까지는 폭발하기 전 별의 중심부에서 만들어진다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "그림은 질량이 태양의 10배 이상인 별이 만들어지고 폭발하면서 우주의 물질이 순환하는 과정 A~C를 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 178\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x06_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M110 42C98 24 120 10 132 18C142 2 170 6 172 20C192 16 202 38 186 46C178 60 154 58 146 52C132 60 112 56 110 42Z\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><text x=\"150\" y=\"37\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">성운</text><circle cx=\"64\" cy=\"132\" r=\"28\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"64\" y=\"137\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">별</text><path d=\"M238.0 98.0L244.2 113.0L258.0 104.5L254.2 120.2L270.3 121.5L258.0 132.0L270.3 142.5L254.2 143.8L258.0 159.5L244.2 151.0L238.0 166.0L231.8 151.0L218.0 159.5L221.8 143.8L205.7 142.5L218.0 132.0L205.7 121.5L221.8 120.2L218.0 104.5L231.8 113.0Z\" fill=\"#f2d5d0\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linejoin=\"round\"></path><text x=\"238\" y=\"137\" font-size=\"12\" text-anchor=\"middle\" fill=\"#1c1f26\">폭발</text><path d=\"M112 56L82 102\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_16)\"></path><path d=\"M98 132H198\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_16)\"></path><path d=\"M222 96L192 56\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_16)\"></path><text x=\"84\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><text x=\"148\" y=\"124\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"222\" y=\"76\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text></svg></div><p>A: 성운이 수축하여 별이 만들어진다.</p><p>B: 별의 중심부에서 핵융합 반응이 차례대로 일어나고, 핵융합 반응이 끝난 별이 초신성으로 폭발한다.</p><p>C: 폭발한 별의 물질이 우주 공간으로 방출된다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A가 일어나려면 성운에 철보다 무거운 원소가 있어야 한다.</p><p>ㄴ. B에서 별의 중심부에서 마지막으로 일어나는 핵융합 반응은 규소 핵융합 반응이다.</p><p>ㄷ. C에서 방출되는 물질에는 철보다 가벼운 원소가 없다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 빅뱅 이후 우주 초기에 생성된 수소와 헬륨이 별의 재료가 되었다. 철보다 무거운 원소가 없어도 별이 만들어질 수 있다.</p><p>ㄴ. (○) 질량이 태양의 10배 이상인 별의 중심부에서는 규소 핵융합 반응까지 일어나 철이 만들어진다.</p><p>ㄷ. (×) 별에서 만들어진 탄소, 질소, 산소 등의 원소가 철, 철보다 무거운 원소와 함께 방출된다.</p>",
+   "why": "초신성 폭발에서는 철보다 무거운 원소만 방출된다고 생각한다. 폭발하기 전 별의 중심부에서 만들어진 원소도 함께 방출된다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "그림 (가)~(다)는 태양계가 만들어지는 과정의 일부를 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 318 108\" width=\"318\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x06_17\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><g transform=\"translate(0 -20)\"><ellipse cx=\"53\" cy=\"60\" rx=\"44\" ry=\"15\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></ellipse><ellipse cx=\"53\" cy=\"60\" rx=\"29\" ry=\"9.5\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"></ellipse><circle cx=\"53\" cy=\"60\" r=\"7\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><circle cx=\"91.1\" cy=\"67.3\" r=\"4\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"14.9\" cy=\"67.3\" r=\"2.6\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"17.0\" cy=\"51.6\" r=\"2.6\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"68.0\" cy=\"46.2\" r=\"2.6\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"60.5\" cy=\"69.4\" r=\"2.6\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"25.7\" cy=\"56.7\" r=\"4\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><circle cx=\"78.1\" cy=\"55.1\" r=\"2.6\" fill=\"#8790a0\" stroke=\"#1c1f26\" stroke-width=\"1\"></circle><path d=\"M120 68C108 50 130 36 142 44C152 28 180 32 182 46C202 42 212 64 196 72C188 86 164 84 156 78C142 86 122 82 120 68Z\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></path><path d=\"M134 88C148 100 174 100 187 86\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_17)\"></path><ellipse cx=\"266\" cy=\"60\" rx=\"46\" ry=\"15\" fill=\"#dfe3ea\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></ellipse><circle cx=\"266\" cy=\"58\" r=\"13\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"53\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"160\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text><text x=\"266\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다)</text></g></svg></div><table><thead><tr><th>구분</th><th>내용</th></tr></thead><tbody><tr><td>(가)</td><td>미행성체들이 충돌하면서 원시 행성이 만들어졌다.</td></tr><tr><td>(나)</td><td>거대한 성운이 수축하면서 회전하였다.</td></tr><tr><td>(다)</td><td>중심부에 원시 태양이, 주변부에 원시 원반이 만들어졌다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 일어난 순서는 (나) → (다) → (가)이다.</p><p>ㄴ. (가)의 미행성체는 (다)의 원시 원반에서 성간 물질이 뭉쳐 만들어졌다.</p><p>ㄷ. (나)의 성운은 수소와 헬륨으로만 이루어져 있었다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 성운이 수축하면서 회전하여(나) 원시 태양과 원시 원반이 만들어지고(다), 미행성체가 충돌하면서 원시 행성이 만들어졌다(가).</p><p>ㄴ. (○) 원시 원반에서 가스나 먼지 같은 성간 물질이 뭉쳐 미행성체가 만들어졌다.</p><p>ㄷ. (×) 태양계는 초신성 폭발로 만들어진 성운에서 탄생하였으므로, 성운에는 별의 핵융합 반응과 초신성 폭발로 만들어진 원소도 있었다.</p>",
+   "why": "태양계를 만든 성운에도 우주 초기의 원소만 있었다고 생각한다. 지구에 철, 산소, 규소가 많은 것은 성운에 별에서 만들어진 원소가 있었기 때문이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 행성 A~C의 태양으로부터의 거리와 표면에 액체 상태의 물이 있는지를 나타낸 것이다. A~C는 금성, 지구, 화성을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>행성</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody><tr><td>태양으로부터의 거리(지구=1)</td><td>0.7</td><td>1.0</td><td>1.5</td></tr><tr><td>액체 상태의 물</td><td>없음</td><td>있음</td><td>없음</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 금성이다.</p><p>ㄴ. 태양에 가까운 행성일수록 액체 상태의 물이 존재하기에 유리하다.</p><p>ㄷ. B에서는 원시 지각이 만들어지기 전에 바다에서 생명체가 탄생하였다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>A는 금성, B는 지구, C는 화성이다.</p><p>ㄱ. (○) 지구(B)보다 태양에 가까운 A는 금성이고, 지구보다 먼 C는 화성이다.</p><p>ㄴ. (×) 태양에 더 가까운 A에는 액체 상태의 물이 없다. 액체 상태의 물은 태양으로부터 적당한 거리에 있는 지구에 존재한다.</p><p>ㄷ. (×) 지구에서는 원시 지각이 만들어진 뒤 원시 바다가 만들어졌고, 그 바다에서 생명체가 탄생하였다.</p>",
+   "why": "태양에 가까워 따뜻할수록 생명체가 살기에 좋다고 생각한다. 생명체가 존재하려면 액체 상태의 물이 있을 수 있는 적당한 거리에 있어야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "그림은 빅뱅 이후 생명체가 탄생하기까지의 과정을, 표는 원소 X~Z가 우주, 지구, 사람의 몸에서 차지하는 질량비를 나타낸 것이다. X~Z는 산소, 수소, 철을 순서 없이 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 122\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x06_19\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"6\" y=\"10\" width=\"88\" height=\"34\" rx=\"5\" fill=\"#f4f7fb\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"50.0\" y=\"31.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가) 우주 초기</text><rect x=\"114\" y=\"10\" width=\"88\" height=\"34\" rx=\"5\" fill=\"#f4e3bd\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"158.0\" y=\"31.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나) 별 중심부</text><rect x=\"222\" y=\"10\" width=\"88\" height=\"34\" rx=\"5\" fill=\"#f2d5d0\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"266.0\" y=\"31.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다) 초신성</text><rect x=\"222\" y=\"76\" width=\"88\" height=\"34\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"266.0\" y=\"97.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">성운</text><rect x=\"114\" y=\"76\" width=\"88\" height=\"34\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"158.0\" y=\"97.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">태양계, 지구</text><rect x=\"6\" y=\"76\" width=\"88\" height=\"34\" rx=\"5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><text x=\"50.0\" y=\"97.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">생명체</text><path d=\"M95 27H111\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_19)\"></path><path d=\"M203 27H219\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_19)\"></path><path d=\"M266 45V73\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_19)\"></path><path d=\"M221 93H205\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_19)\"></path><path d=\"M113 93H97\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x06_19)\"></path></svg></div><table><thead><tr><th>질량비(%)</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody><tr><td>우주</td><td>74</td><td>2 이하</td><td>2 이하</td></tr><tr><td>지구</td><td>극히 적음</td><td>30</td><td>35</td></tr><tr><td>사람의 몸</td><td>9.5</td><td>65</td><td>1.2 이하</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X는 (가)에서 만들어졌다.</p><p>ㄴ. Z는 (나)에서 만들어지고, Z보다 무거운 원소는 (다)에서 만들어진다.</p><p>ㄷ. 사람의 몸을 구성하는 Y는 태양계가 탄생하기 전에 만들어졌다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>우주에서 74 %인 X는 수소, 사람의 몸에서 65 %인 Y는 산소, 지구에서 35 %인 Z는 철이다.</p><p>ㄱ. (○) X는 수소이다. 수소는 빅뱅 이후 우주 초기에 만들어졌다.</p><p>ㄴ. (○) Z는 철이다. 철은 별의 중심부에서 규소 핵융합 반응으로 만들어지고, 철보다 무거운 원소는 초신성 폭발 과정에서 만들어진다.</p><p>ㄷ. (○) Y는 산소이다. 별의 중심부에서 만들어진 산소가 우주 공간으로 방출되어 성운을 이루었고, 이 성운에서 태양계가 탄생하였다.</p>",
+   "why": "사람의 몸을 구성하는 산소가 지구에서 생명체와 함께 만들어졌다고 생각한다. 생명체를 구성하는 산소는 태양계가 탄생하기 전 별에서 만들어졌다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "우주의 역사와 지구, 생명체에 대한 설명으로 옳은 것은?",
+   "body": "",
+   "choices": [
+    "우주의 역사는 약 46억 년 전 지구의 탄생과 함께 시작되었다.",
+    "별이 만들어 낸 원소는 지구에 존재하는 생명체를 구성하는 유기물의 재료가 되었다.",
+    "생명체를 구성하는 탄소는 빅뱅 이후 우주 초기에 수소와 함께 만들어졌다.",
+    "별에서 만들어진 원소는 별의 내부에 머물러 있어 태양계의 재료가 되지 못하였다.",
+    "지구의 구성 원소 중 질량비가 가장 큰 것은 우주에서와 같이 수소이다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 별이 만들어 낸 원소가 우주 공간으로 방출되어 태양계의 재료가 되었고, 지구에서 생명체를 구성하는 유기물을 이루었다.</p><p>① 우주의 역사는 약 138억 년 전에 시작되었고, 지구는 약 46억 년 전에 시작되었다.</p><p>③ 우주 초기에 생성된 원소는 수소와 헬륨이고, 탄소는 별의 중심부에서 만들어졌다.</p><p>④ 별에서 만들어진 원소는 우주 공간으로 방출되어 태양계의 재료가 되었다.</p><p>⑤ 지구에서 질량비가 가장 큰 원소는 철이다.</p>",
+   "why": "우주의 역사와 지구의 역사가 함께 시작되었다고 생각한다. 지구와 생명의 역사는 약 138억 년에 걸친 우주 역사의 한 부분이다.",
+   "concept": 4,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 구성 원소 비교(10분) → 별의 핵융합 반응과 질량에 따른 차이(25분) → 초신성과 철보다 무거운 원소(15분). 2차시: 태양계·지구의 형성(20분) → 우주 역사 한 줄 정리(10분) → 개념 확인·수능형 문제(20분).</li>\n    <li><b>설명 순서</b> 원그래프 3개 비교(우주·지구·사람) → \"수소, 헬륨이 아닌 원소는 어디서 왔나\" → 별의 중심부 핵융합 반응 5단계 → 질량에 따른 차이(양파 구조 2개) → 철에서 멈추는 까닭 → 초신성 → 성운 → 태양계 → 지구 → 생명체 → 전체 흐름 한 줄.</li>\n    <li><b>판서</b> ① 원소 질량비 표(우주·지구·사람). ② 핵융합 반응 순서와 생성 원소 표. ③ 별의 중심부 동심원 2개(3층, 6층). ④ 빅뱅 → 별 → 초신성 → 성운 → 태양계 → 지구 → 생명체 화살표 한 줄.</li>\n    <li><b>2015 개정과 달라진 점</b> 성운의 종류(방출·반사·암흑), 원시별·주계열성·적색 거성·행성상 성운·백색 왜성·초거성·중성자별·블랙홀 같은 단계 이름, 수소 핵융합 반응식과 온도(1000만 K), E=Δmc², 지구형·목성형 행성 비교, 각운동량 보존·원심력, 우리은하 구조, 생명 가능 지대라는 용어는 교과서에 없다. 교과서 표현은 \"별이 진화되는 과정\", \"태양 정도 질량 / 태양 질량의 10배 이상\" 두 가지 구분뿐이다. 온도 수치는 \"1억 K 이상(헬륨 핵융합 반응)\" 하나만 나온다. 수소 핵융합 반응의 과정은 통합과학2 \"Ⅱ. 환경과 에너지\"에서 배운다. 용어는 미행성이 아니라 \"미행성체\"이다. 지구의 형성에서 원시 대기, 핵(철·니켈)과 맨틀의 성분, 대륙 지각·해양 지각은 다루지 않는다.</li>\n    <li><b>수능 포인트</b> ① 원그래프로 우주·지구·사람 가리기(철 35 → 지구, 산소 65 → 사람). ② 별의 질량과 마지막 핵융합 반응(태양 정도: 헬륨 / 10배 이상: 규소 → 철). ③ 철이 기준: 철까지는 별의 중심부, 철보다 무거우면 초신성 폭발. ④ 지구의 형성 순서(마그마 바다 → 원시 지각 → 원시 바다 → 생명체). ⑤ 사건 시간 순서 나열(우주 초기 → 별 → 초신성 → 태양계 → 지구).</li>\n    <li><b>확인 필요</b> 교과서는 태양계의 탄생을 \"약 50억 년 전\", 지구의 시작을 \"약 46억 년 전\"으로 적는다(52쪽). 예전 필기와 숫자가 다르면 교과서 숫자를 따른다. 헬륨 핵융합 반응의 생성물을 교과서는 \"탄소, 질소, 산소 등\"으로 적으므로 그대로 옮겼다. 53쪽 탐구의 부록 카드(157쪽)는 확인하지 않았다. 수능형 09번 (가)는 교과서의 질량비에서 니켈과 기타를 뺀 것이다. 10번의 종이띠(138 cm, 1 cm = 1억 년)는 교과서의 약 138억 년, 약 50억 년 전, 약 46억 년 전으로 만든 문제용 자료이고, 그림의 A, B 위치는 왼쪽 끝에서 88 cm, 92 cm에 맞추어 그렸다.</li>\n  </ul>"
+}

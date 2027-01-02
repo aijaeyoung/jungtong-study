@@ -1,0 +1,538 @@
+{
+ "id": "L07",
+ "book": "통합과학1",
+ "unit": "Ⅱ. 물질과 규칙성",
+ "chapter": "2. 물질의 규칙성과 성질",
+ "no": "07",
+ "title": "원소의 주기성과 화학 결합",
+ "pages": "비상 통합과학1 58~67쪽",
+ "code": "[10통과1-02-03]",
+ "goals": [
+  "세상을 구성하는 원소들의 성질이 주기성을 나타내는 현상을 통해 자연의 규칙성을 도출할 수 있다.",
+  "지구와 생명체를 구성하는 주요 원소들이 결합을 형성하는 까닭을 해석할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 세상을 구성하는 원소와 주기율표",
+   "html": "<ul>\n    <li>지구의 대기: 질소, 산소. 지각: 산소, 규소. 생명체: 산소, 탄소, 수소, 질소 등.</li>\n    <li>원소는 성질에 따라 크게 <b>금속</b>과 <b>비금속</b>으로 분류한다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>금속 원소</th><th>비금속 원소</th></tr></thead>\n    <tbody>\n      <tr><td>전기, 열</td><td>전기가 잘 통하고, 열을 잘 전달한다.</td><td>전기가 잘 통하지 않고, 열을 잘 전달하지 않는다.</td></tr>\n      <tr><td>그 밖의 성질</td><td>힘을 가하면 부서지지 않고 모양만 변한다. 특유의 <span class=\"blank\">광택</span>이 있다.</td><td>—</td></tr>\n      <tr><td>실온에서의 상태</td><td>대부분 <span class=\"blank\">고체</span></td><td>대부분 기체 또는 고체</td></tr>\n      <tr><td>주기율표에서의 위치</td><td>대체로 왼쪽과 가운데</td><td>대체로 <span class=\"blank\">오른쪽</span></td></tr>\n      <tr><td>예(이용)</td><td>철(공구), 아연(배의 선체 보호), 금(회로 기판), 알루미늄(얇은 용기)</td><td>수소(자동차의 연료), 탄소(연필심), 질소(과자 봉지 충전재), 염소(살균 소독)</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li><b>주기율표</b>: 원소의 성질이 주기적으로 나타나도록 원소들을 배열한 표. 현재의 주기율표는 원자의 양성자수인 <span class=\"blank\">원자 번호</span>와 화학적 성질을 기준으로 원소를 배열한 것이다.</li>\n    <li><b>주기</b>: 주기율표의 가로줄. 1주기~7주기.</li>\n    <li><b>족</b>: 주기율표의 세로줄. 1족~<span class=\"blank\">18</span>족.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 242\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><defs><lineargradient id=\"gL07_1a\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#eaf0fc\"></stop><stop offset=\"1\" stop-color=\"#c6d6f6\"></stop></lineargradient><lineargradient id=\"gL07_1b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff5d9\"></stop><stop offset=\"1\" stop-color=\"#f7dc95\"></stop></lineargradient><lineargradient id=\"gL07_1c\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e2f4ec\"></stop><stop offset=\"1\" stop-color=\"#b2dfcb\"></stop></lineargradient></defs><text x=\"40\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">족</text><text x=\"107\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">1</text><text x=\"168\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">2</text><text x=\"247\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">13</text><text x=\"308\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">14</text><text x=\"369\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">15</text><text x=\"430\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">16</text><text x=\"491\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">17</text><text x=\"552\" y=\"23\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">18</text><text x=\"40\" y=\"63\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">1주기</text><text x=\"40\" y=\"111\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">2주기</text><text x=\"40\" y=\"159\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">3주기</text><text x=\"40\" y=\"207\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#6b7384\">4주기</text><rect x=\"78\" y=\"36\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"84\" y=\"49.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">1</text><text x=\"110\" y=\"61\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">H</text><text x=\"107\" y=\"75\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">수소</text><rect x=\"523\" y=\"36\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"529\" y=\"49.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">2</text><text x=\"555\" y=\"61\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">He</text><text x=\"552\" y=\"75\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">헬륨</text><rect x=\"78\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"84\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">3</text><text x=\"110\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Li</text><text x=\"107\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">리튬</text><rect x=\"139\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"145\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">4</text><text x=\"171\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Be</text><text x=\"168\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">베릴륨</text><rect x=\"218\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1c)\" stroke=\"#49a685\" stroke-width=\"1.1\"></rect><text x=\"224\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">5</text><text x=\"250\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"247\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">붕소</text><rect x=\"279\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"285\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">6</text><text x=\"311\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><text x=\"308\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">탄소</text><rect x=\"340\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"346\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">7</text><text x=\"372\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">N</text><text x=\"369\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">질소</text><rect x=\"401\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"407\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">8</text><text x=\"433\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">O</text><text x=\"430\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">산소</text><rect x=\"462\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"468\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">9</text><text x=\"494\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">F</text><text x=\"491\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">플루오린</text><rect x=\"523\" y=\"84\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"529\" y=\"97.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">10</text><text x=\"555\" y=\"109\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ne</text><text x=\"552\" y=\"123\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">네온</text><rect x=\"78\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"84\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">11</text><text x=\"110\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na</text><text x=\"107\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">나트륨</text><rect x=\"139\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"145\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">12</text><text x=\"171\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Mg</text><text x=\"168\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">마그네슘</text><rect x=\"218\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"224\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">13</text><text x=\"250\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Al</text><text x=\"247\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">알루미늄</text><rect x=\"279\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1c)\" stroke=\"#49a685\" stroke-width=\"1.1\"></rect><text x=\"285\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">14</text><text x=\"311\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Si</text><text x=\"308\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">규소</text><rect x=\"340\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"346\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">15</text><text x=\"372\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">P</text><text x=\"369\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">인</text><rect x=\"401\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"407\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">16</text><text x=\"433\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">S</text><text x=\"430\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">황</text><rect x=\"462\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"468\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">17</text><text x=\"494\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Cl</text><text x=\"491\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">염소</text><rect x=\"523\" y=\"132\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"529\" y=\"145.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">18</text><text x=\"555\" y=\"157\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ar</text><text x=\"552\" y=\"171\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">아르곤</text><rect x=\"78\" y=\"180\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"84\" y=\"193.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">19</text><text x=\"110\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">K</text><text x=\"107\" y=\"219\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">칼륨</text><rect x=\"139\" y=\"180\" width=\"58\" height=\"45\" rx=\"6\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"145\" y=\"193.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">20</text><text x=\"171\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Ca</text><text x=\"168\" y=\"219\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">칼슘</text><circle cx=\"207\" cy=\"202.5\" r=\"1.6\" fill=\"#6b7384\"></circle><circle cx=\"214\" cy=\"202.5\" r=\"1.6\" fill=\"#6b7384\"></circle><circle cx=\"221\" cy=\"202.5\" r=\"1.6\" fill=\"#6b7384\"></circle><rect x=\"228\" y=\"50.5\" width=\"24\" height=\"16\" rx=\"4\" fill=\"url(#gL07_1a)\" stroke=\"#6687cf\" stroke-width=\"1.1\"></rect><text x=\"259\" y=\"63\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">금속</text><rect x=\"328\" y=\"50.5\" width=\"24\" height=\"16\" rx=\"4\" fill=\"url(#gL07_1b)\" stroke=\"#cfa032\" stroke-width=\"1.1\"></rect><text x=\"359\" y=\"63\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">비금속</text><rect x=\"428\" y=\"50.5\" width=\"24\" height=\"16\" rx=\"4\" fill=\"url(#gL07_1c)\" stroke=\"#49a685\" stroke-width=\"1.1\"></rect><text x=\"459\" y=\"63\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">준금속</text><rect x=\"350\" y=\"180\" width=\"58\" height=\"45\" rx=\"6\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"></rect><text x=\"356\" y=\"193.5\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#4a5263\">11</text><text x=\"382\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">Na</text><text x=\"379\" y=\"219\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#3a4150\">나트륨</text><path d=\"M374 190 L422 188\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"374\" cy=\"190\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"426\" y=\"192\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#6b7384\">원자 번호</text><path d=\"M398 200 L422 204\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"398\" cy=\"200\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"426\" y=\"208\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#6b7384\">원소 기호</text><path d=\"M400 216 L422 220\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"400\" cy=\"216\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"426\" y=\"224\" font-size=\"11.5\" text-anchor=\"start\" fill=\"#6b7384\">원소 이름</text></svg>\n    <p class=\"cap\">주기율표의 일부(1~4주기)</p>\n  </div>\n  <div class=\"point\">수소는 1족이지만 비금속 원소이다. 금속과 비금속은 주기율표에서의 위치(왼쪽·가운데 / 오른쪽)로 가린다.</div>\n  <div class=\"warn\">가로줄이 주기, 세로줄이 족이다. 원자 번호는 양성자수와 같다.</div>",
+   "blanks": [
+    "광택",
+    "고체",
+    "오른쪽",
+    "원자 번호",
+    "18"
+   ]
+  },
+  {
+   "title": "2. 원소의 주기성 — 알칼리 금속과 할로젠",
+   "html": "<ul>\n    <li>주기율표에서 같은 족 원소들은 성질이 비슷하다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>구분</th><th>알칼리 금속</th><th>할로젠</th></tr></thead>\n    <tbody>\n      <tr><td>위치</td><td><span class=\"blank\">1</span>족 원소 중 수소를 제외한 원소</td><td><span class=\"blank\">17</span>족 원소</td></tr>\n      <tr><td>원소</td><td>리튬, 나트륨, 칼륨 등</td><td>플루오린, 염소, 브로민 등</td></tr>\n      <tr><td>비슷한 성질</td><td>실온에서 고체 상태이다. 칼로 쉽게 잘릴 정도로 무르다.</td><td>원소마다 특유의 색을 띤다.</td></tr>\n      <tr><td>반응성</td><td>반응성이 크다. 공기 중의 산소와 빠르게 반응하여 광택이 사라진다. 물과 활발하게 반응하여 <span class=\"blank\">수소</span> 기체가 발생한다.</td><td>대체로 반응성이 커서 다른 원소와 쉽게 반응한다. 수소와 반응하여 <span class=\"blank\">산</span>을 생성한다.</td></tr>\n      <tr><td>반응 예</td><td>알칼리 금속과 물이 반응한 수용액은 염기성 → 페놀프탈레인 용액을 넣은 물이 붉은색으로 변한다.</td><td>염소는 나트륨과 격렬하게 반응하여 염화 나트륨을 생성한다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L07_sodium.jpg\" alt=\"\"><figcaption>나트륨</figcaption></figure>\n    <figure><img src=\"content/photos/L07_potassium_water.jpg\" alt=\"\"><figcaption>칼륨과 물의 반응</figcaption></figure>\n  </div>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L07_chlorine.jpg\" alt=\"\"><figcaption>염소</figcaption></figure>\n    <figure><img src=\"content/photos/L07_bromine.jpg\" alt=\"\"><figcaption>브로민</figcaption></figure>\n  </div>\n  <ul>\n    <li>탐구(같은 족 원소의 유사성 실험 설계): 쌀알 크기로 자른 리튬, 나트륨, 칼륨을 각각 물에 넣고 변화를 관찰한다. 조작변인 — 금속의 종류. 통제변인 — 금속의 크기, 물의 양 등. 종속변인 — 기체 발생 여부.</li>\n  </ul>\n  <div class=\"point\">알칼리 금속 + 물 → 수소 기체 발생, 수용액은 염기성. \"산소 기체\", \"산성\"으로 바꾼 선지가 나온다.</div>\n  <div class=\"warn\">할로젠이 산을 만드는 상대는 수소이고, 알칼리 금속이 수소 기체를 만드는 상대는 물이다. 수소는 1족이지만 알칼리 금속이 아니다.</div>",
+   "blanks": [
+    "1",
+    "17",
+    "수소",
+    "산"
+   ]
+  },
+  {
+   "title": "3. 원자의 전자 배치",
+   "html": "<ul>\n    <li>원자는 원자핵과 전자로 이루어져 있고, 원자핵은 양성자와 중성자로 이루어져 있다. 한 원자에서 양성자의 수와 전자의 수가 같으므로 원자는 전기적으로 <span class=\"blank\">중성</span>이다.</li>\n    <li>보어의 원자 모형: 전자는 특정한 에너지를 갖는 궤도를 따라 운동한다. 이 궤도를 <span class=\"blank\">전자 껍질</span>이라고 한다.</li>\n    <li>전자는 원자핵에 가까운 전자 껍질부터 차례로 배치된다.</li>\n    <li>각 전자 껍질에 최대로 배치될 수 있는 전자의 수는 정해져 있다. 첫 번째 전자 껍질: 최대 <span class=\"blank\">2</span>개. 두 번째 전자 껍질: 최대 <span class=\"blank\">8</span>개.</li>\n  </ul>\n  <table>\n    <thead><tr><th>원소</th><th>수소</th><th>탄소</th><th>마그네슘</th></tr></thead>\n    <tbody>\n      <tr><td>원자 번호</td><td>1</td><td>6</td><td>12</td></tr>\n      <tr><td>양성자의 수</td><td>1</td><td>6</td><td>12</td></tr>\n      <tr><td>전자의 수</td><td>1</td><td>6</td><td>12</td></tr>\n      <tr><td>전자 배치(안쪽 전자 껍질부터)</td><td>1</td><td>2, 4</td><td>2, 8, 2</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 590 222\" width=\"590\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialgradient id=\"gL07_2n\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f59a90\"></stop><stop offset=\"1\" stop-color=\"#c72f2f\"></stop></radialgradient><radialgradient id=\"gL07_2e\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#9dbcf8\"></stop><stop offset=\"1\" stop-color=\"#2450c0\"></stop></radialgradient><radialgradient id=\"gL07_2o\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffc07a\"></stop><stop offset=\"1\" stop-color=\"#d9620f\"></stop></radialgradient><radialgradient id=\"gL07_2s\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3ebfa\"></stop></radialgradient></defs><circle cx=\"78\" cy=\"98\" r=\"27\" fill=\"url(#gL07_2s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"78\" cy=\"71\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"78\" cy=\"98\" r=\"13.5\" fill=\"url(#gL07_2n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"78\" y=\"102.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"228\" cy=\"98\" r=\"47\" fill=\"url(#gL07_2s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"228\" cy=\"98\" r=\"27\" fill=\"url(#gL07_2s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"228\" cy=\"71\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"228\" cy=\"125\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"228\" cy=\"51\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"275\" cy=\"98\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"228\" cy=\"145\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"181\" cy=\"98\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"228\" cy=\"98\" r=\"13.5\" fill=\"url(#gL07_2n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"228\" y=\"102.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">6+</text><circle cx=\"414\" cy=\"98\" r=\"67\" fill=\"url(#gL07_2s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"414\" cy=\"98\" r=\"47\" fill=\"url(#gL07_2s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"414\" cy=\"98\" r=\"27\" fill=\"url(#gL07_2s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"414\" cy=\"71\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"414\" cy=\"125\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"432\" cy=\"54.6\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"457.4\" cy=\"80\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"457.4\" cy=\"116\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"432\" cy=\"141.4\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"396\" cy=\"141.4\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"370.6\" cy=\"116\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"370.6\" cy=\"80\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"396\" cy=\"54.6\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"414\" cy=\"31\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"414\" cy=\"165\" r=\"3.8\" fill=\"url(#gL07_2e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"414\" cy=\"98\" r=\"13.5\" fill=\"url(#gL07_2n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"414\" y=\"102.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">12+</text><text x=\"78\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수소(H)</text><text x=\"78\" y=\"208\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">전자 1개</text><text x=\"228\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">탄소(C)</text><text x=\"228\" y=\"208\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">전자 6개(2, 4)</text><text x=\"414\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">마그네슘(Mg)</text><text x=\"414\" y=\"208\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">전자 12개(2, 8, 2)</text><path d=\"M466.8 56.8 L507 52\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"466.8\" cy=\"56.8\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"512\" y=\"56\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전자 껍질</text><path d=\"M423 90 L507 98\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"423\" cy=\"90\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"512\" y=\"102\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">원자핵</text><path d=\"M457.4 116 L507 144\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"457.4\" cy=\"116\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"512\" y=\"148\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">전자</text></svg>\n    <p class=\"cap\">보어의 원자 모형</p>\n  </div>\n  <div class=\"point\">원자 번호 = 양성자의 수 = (원자의) 전자의 수. 원자핵에 적힌 숫자(예: 12+)가 원자 번호이다.</div>",
+   "blanks": [
+    "중성",
+    "전자 껍질",
+    "2",
+    "8"
+   ]
+  },
+  {
+   "title": "4. 원소의 주기성이 나타나는 까닭",
+   "html": "<ul>\n    <li>같은 <b>주기</b> 원소: 전자가 들어 있는 <span class=\"blank\">전자 껍질</span>의 수가 같다. 2주기 원소(리튬, 질소, 플루오린 등)는 2개, 3주기 원소(나트륨, 인, 염소 등)는 3개.</li>\n    <li><b>원자가 전자</b>: 가장 바깥 전자 껍질에 들어 있으면서 화학 반응에 관여하는 전자.</li>\n    <li>같은 <b>족</b> 원소: <span class=\"blank\">원자가 전자</span>의 수가 같다 → 화학적 성질이 비슷하다.</li>\n    <li>전자 배치의 규칙성에 따라 원자가 전자의 수가 주기적으로 변한다 → 원소의 성질이 주기성을 나타낸다.</li>\n  </ul>\n  <table>\n    <thead><tr><th>족</th><th>1</th><th>2</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th></tr></thead>\n    <tbody>\n      <tr><td>2주기</td><td>리튬 (2, 1)</td><td>베릴륨 (2, 2)</td><td>붕소 (2, 3)</td><td>탄소 (2, 4)</td><td>질소 (2, 5)</td><td>산소 (2, 6)</td><td>플루오린 (2, 7)</td><td>네온 (2, 8)</td></tr>\n      <tr><td>3주기</td><td>나트륨 (2, 8, 1)</td><td>마그네슘 (2, 8, 2)</td><td>알루미늄 (2, 8, 3)</td><td>규소 (2, 8, 4)</td><td>인 (2, 8, 5)</td><td>황 (2, 8, 6)</td><td>염소 (2, 8, 7)</td><td>아르곤 (2, 8, 8)</td></tr>\n      <tr><td>원자가 전자의 수</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td><span class=\"blank\">7</span></td><td><span class=\"blank\">0</span></td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>18족 원소는 대부분 다른 원소와 반응을 하지 않기 때문에 원자가 전자의 수를 0으로 한다.</li>\n  </ul>\n  <div class=\"point\">전자 배치가 주어지면: 전자가 들어 있는 전자 껍질의 수 → 주기, 가장 바깥 전자 껍질의 전자 수 → 족(18족 제외하면 원자가 전자의 수).</div>\n  <div class=\"warn\">네온과 아르곤은 가장 바깥 전자 껍질에 전자가 8개 있지만 원자가 전자의 수는 0이다. 헬륨은 가장 바깥 전자 껍질의 전자가 2개이지만 18족이다.</div>",
+   "blanks": [
+    "전자 껍질",
+    "원자가 전자",
+    "7",
+    "0"
+   ]
+  },
+  {
+   "title": "5. 화학 결합이 형성되는 까닭",
+   "html": "<ul>\n    <li>18족 원소(헬륨, 네온, 아르곤 등)는 가장 바깥 전자 껍질에 전자가 <span class=\"blank\">2</span>개 또는 <span class=\"blank\">8</span>개 채워진 안정한 전자 배치를 이룬다.</li>\n    <li>18족 원소는 화학적으로 매우 안정하여 다른 원소와 거의 반응하지 않고 <span class=\"blank\">원자</span> 상태로 존재한다. 잘 반응하지 않아 <b>비활성 기체</b>라고도 불린다.</li>\n    <li>이용: 헬륨 — 비행선을 띄운다(수소보다 안정적이고 공기보다 밀도가 낮다). 아르곤 — 용접할 때 용접 부위가 산소와 반응하지 않도록 보호한다.</li>\n    <li>18족 이외의 원소들은 18족 원소처럼 안정해지려고 한다. 대부분의 원소는 화학 결합을 형성하며, 이때 <span class=\"blank\">18족</span> 원소와 같은 전자 배치를 이루어 안정해진다.</li>\n  </ul>\n  <div class=\"fig photos\">\n    <figure><img src=\"content/photos/L07_airship.jpg\" alt=\"\"><figcaption>헬륨을 넣은 비행선</figcaption></figure>\n    <figure><img src=\"content/photos/L07_welding.jpg\" alt=\"\"><figcaption>아르곤을 쓰는 용접</figcaption></figure>\n  </div>\n  <table>\n    <thead><tr><th>원자</th><th>수소</th><th>산소</th><th>나트륨</th><th>염소</th></tr></thead>\n    <tbody>\n      <tr><td>전자 배치</td><td>1</td><td>2, 6</td><td>2, 8, 1</td><td>2, 8, 7</td></tr>\n      <tr><td>18족 원소와 같은 전자 배치가 되려면</td><td>전자 1개가 더 필요(헬륨)</td><td>전자 2개가 더 필요(네온)</td><td>전자 1개를 잃음(네온)</td><td>전자 1개를 얻음(아르곤)</td></tr>\n    </tbody>\n  </table>\n  <div class=\"point\">화학 결합을 하는 까닭을 묻는 선지의 기준은 \"18족 원소와 같은 전자 배치를 이루어 안정해진다\"이다.</div>",
+   "blanks": [
+    "2",
+    "8",
+    "원자",
+    "18족"
+   ]
+  },
+  {
+   "title": "6. 이온 결합과 공유 결합",
+   "html": "<table>\n    <thead><tr><th>구분</th><th>이온 결합</th><th>공유 결합</th></tr></thead>\n    <tbody>\n      <tr><td>뜻</td><td>양이온과 음이온 사이의 <span class=\"blank\">정전기적 인력</span>으로 형성되는 화학 결합</td><td>2개 이상의 원자가 <span class=\"blank\">전자쌍</span>을 공유하여 형성되는 화학 결합</td></tr>\n      <tr><td>결합하는 원소</td><td>주로 전자를 잃기 쉬운 <span class=\"blank\">금속</span> 원소와 전자를 얻기 쉬운 비금속 원소 사이</td><td>주로 <span class=\"blank\">비금속</span> 원소들 사이</td></tr>\n      <tr><td>전자</td><td>전자가 이동한다.</td><td>전자쌍을 공유한다.</td></tr>\n      <tr><td>예</td><td>염화 나트륨</td><td>물</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>염화 나트륨: 나트륨 원자(Na)는 전자 1개를 잃어 나트륨 이온(Na<sup>+</sup>)이 되고, 염소 원자(Cl)는 그 전자 1개를 얻어 염화 이온(Cl<sup>−</sup>)이 된다. 반대의 전하를 띤 두 이온이 서로 끌어당겨 결합한다. Na<sup>+</sup>은 네온, Cl<sup>−</sup>은 아르곤과 같은 전자 배치를 이룬다.</li>\n    <li>물 분자: 수소 원자와 산소 원자가 서로 전자 1개씩을 내놓아 전자쌍을 이룬다. 산소 원자는 수소 원자 2개와 각각 전자쌍을 공유한다. 수소 원자는 헬륨, 산소 원자는 네온과 같은 전자 배치를 이룬다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 336\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialgradient id=\"gL07_3n\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#f59a90\"></stop><stop offset=\"1\" stop-color=\"#c72f2f\"></stop></radialgradient><radialgradient id=\"gL07_3e\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#9dbcf8\"></stop><stop offset=\"1\" stop-color=\"#2450c0\"></stop></radialgradient><radialgradient id=\"gL07_3o\" cx=\"0.35\" cy=\"0.3\" r=\"0.8\"><stop offset=\"0\" stop-color=\"#ffc07a\"></stop><stop offset=\"1\" stop-color=\"#d9620f\"></stop></radialgradient><radialgradient id=\"gL07_3s\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3ebfa\"></stop></radialgradient><marker id=\"mL07_3a\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M1 1.2 L9 5 L1 8.8 Z\" fill=\"#1c1f26\"></path></marker><marker id=\"mL07_3b\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"6\" markerheight=\"6\" orient=\"auto-start-reverse\"><path d=\"M1 1.2 L9 5 L1 8.8 Z\" fill=\"#d9620f\"></path></marker></defs><rect x=\"8\" y=\"8\" width=\"624\" height=\"170\" rx=\"12\" class=\"f-tint\"></rect><rect x=\"8\" y=\"186\" width=\"624\" height=\"142\" rx=\"12\" class=\"f-tint\"></rect><rect x=\"20\" y=\"18\" width=\"78\" height=\"22\" rx=\"11\" class=\"f-ac\"></rect><text x=\"59\" y=\"33.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">이온 결합</text><rect x=\"20\" y=\"196\" width=\"78\" height=\"22\" rx=\"11\" class=\"f-ac\"></rect><text x=\"59\" y=\"211.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">공유 결합</text><circle cx=\"98\" cy=\"100\" r=\"40\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"98\" cy=\"100\" r=\"28\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"98\" cy=\"100\" r=\"16\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"98\" cy=\"84\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"98\" cy=\"116\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"108.7\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"123.9\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"123.9\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"108.7\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"87.3\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"72.1\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"72.1\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"87.3\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"130.8\" cy=\"77.1\" r=\"3.8\" fill=\"url(#gL07_3o)\" stroke=\"#a84a08\" stroke-width=\"0.6\"></circle><circle cx=\"98\" cy=\"100\" r=\"10.5\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"98\" y=\"103.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">11+</text><circle cx=\"238\" cy=\"100\" r=\"40\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"238\" cy=\"100\" r=\"28\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"238\" cy=\"100\" r=\"16\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"238\" cy=\"84\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"238\" cy=\"116\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"248.7\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"263.9\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"263.9\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"248.7\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"227.3\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"212.1\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"212.1\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"227.3\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"231.1\" cy=\"60.6\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"260.9\" cy=\"67.2\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"277.4\" cy=\"93.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"270.8\" cy=\"122.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"244.9\" cy=\"139.4\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"215.1\" cy=\"132.8\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"198.6\" cy=\"106.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"205.2\" cy=\"77.1\" r=\"4\" fill=\"#fff\" stroke=\"#d9620f\" stroke-width=\"1\" stroke-dasharray=\"2 2\"></circle><circle cx=\"238\" cy=\"100\" r=\"10.5\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"238\" y=\"103.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">17+</text><path d=\"M133.8 72.1 Q168 34 200.2 71.1\" fill=\"none\" stroke=\"#d9620f\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\" marker-end=\"url(#mL07_3b)\"></path><text x=\"168\" y=\"40\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d9620f\">전자 1개가 이동</text><path d=\"M161 100 H175 M168 93 V107\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path><path d=\"M300 100 L346 100\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" fill=\"none\" marker-end=\"url(#mL07_3a)\"></path><circle cx=\"418\" cy=\"100\" r=\"28\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"418\" cy=\"100\" r=\"16\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"418\" cy=\"84\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"418\" cy=\"116\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"428.7\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"443.9\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"443.9\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"428.7\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"407.3\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"392.1\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"392.1\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"407.3\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"418\" cy=\"100\" r=\"10.5\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"418\" y=\"103.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">11+</text><path d=\"M387 63 H381 V137 H387\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path><path d=\"M449 63 H455 V137 H449\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path><text x=\"464\" y=\"71\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">+</text><circle cx=\"548\" cy=\"100\" r=\"40\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"548\" cy=\"100\" r=\"28\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"548\" cy=\"100\" r=\"16\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"548\" cy=\"84\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"548\" cy=\"116\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"558.7\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"573.9\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"573.9\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"558.7\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"537.3\" cy=\"125.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"522.1\" cy=\"110.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"522.1\" cy=\"89.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"537.3\" cy=\"74.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"541.1\" cy=\"60.6\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"570.9\" cy=\"67.2\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"587.4\" cy=\"93.1\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"580.8\" cy=\"122.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"554.9\" cy=\"139.4\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"525.1\" cy=\"132.8\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"508.6\" cy=\"106.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"515.2\" cy=\"77.1\" r=\"3.8\" fill=\"url(#gL07_3o)\" stroke=\"#a84a08\" stroke-width=\"0.6\"></circle><circle cx=\"548\" cy=\"100\" r=\"10.5\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"548\" y=\"103.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">17+</text><path d=\"M505 51 H499 V149 H505\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path><path d=\"M591 51 H597 V149 H591\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"></path><text x=\"606\" y=\"59\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">−</text><text x=\"98\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">나트륨 원자</text><text x=\"238\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">염소 원자</text><text x=\"418\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">나트륨 이온</text><text x=\"548\" y=\"167\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">염화 이온</text><circle cx=\"98\" cy=\"256\" r=\"22\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"120\" cy=\"256\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"98\" cy=\"256\" r=\"9\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"98\" y=\"259.6\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"346\" cy=\"256\" r=\"22\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"324\" cy=\"256\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"346\" cy=\"256\" r=\"9\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"346\" y=\"259.6\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"222\" cy=\"256\" r=\"36\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"222\" cy=\"256\" r=\"16\" fill=\"url(#gL07_3s)\" fill-opacity=\"1\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"222\" cy=\"240\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"222\" cy=\"272\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"200.3\" cy=\"227.2\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"207.9\" cy=\"222.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"236.1\" cy=\"222.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"243.7\" cy=\"227.2\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"188.2\" cy=\"268.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"255.8\" cy=\"268.3\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"222\" cy=\"256\" r=\"10.5\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"222\" y=\"259.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">8+</text><path d=\"M153 256 H167 M160 249 V263\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path><path d=\"M277 256 H291 M284 249 V263\" stroke=\"#1c1f26\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path><path d=\"M398 256 L444 256\" stroke=\"#1c1f26\" stroke-width=\"2.2\" stroke-linecap=\"round\" fill=\"none\" marker-end=\"url(#mL07_3a)\"></path><circle cx=\"508\" cy=\"240\" r=\"36\" fill=\"url(#gL07_3s)\" fill-opacity=\"0.75\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"477.8\" cy=\"276\" r=\"22\" fill=\"url(#gL07_3s)\" fill-opacity=\"0.75\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"538.2\" cy=\"276\" r=\"22\" fill=\"url(#gL07_3s)\" fill-opacity=\"0.75\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><circle cx=\"508\" cy=\"240\" r=\"16\" fill=\"url(#gL07_3s)\" stroke=\"#7d92c4\" stroke-width=\"1.1\"></circle><ellipse cx=\"488.4\" cy=\"263.4\" rx=\"5.4\" ry=\"11.5\" transform=\"rotate(130 488.4 263.4)\" fill=\"#f2c14e\" fill-opacity=\"0.55\" stroke=\"#d9620f\" stroke-width=\"1\"></ellipse><circle cx=\"484.4\" cy=\"260\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"492.4\" cy=\"266.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><ellipse cx=\"527.6\" cy=\"263.4\" rx=\"5.4\" ry=\"11.5\" transform=\"rotate(50 527.6 263.4)\" fill=\"#f2c14e\" fill-opacity=\"0.55\" stroke=\"#d9620f\" stroke-width=\"1\"></ellipse><circle cx=\"523.6\" cy=\"266.7\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"531.6\" cy=\"260\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"524\" cy=\"240\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"492\" cy=\"240\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"486.3\" cy=\"211.2\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"493.9\" cy=\"206.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"522.1\" cy=\"206.9\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"529.7\" cy=\"211.2\" r=\"3.5\" fill=\"url(#gL07_3e)\" stroke=\"#1b3a8f\" stroke-width=\"0.6\"></circle><circle cx=\"508\" cy=\"240\" r=\"10.5\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"508\" y=\"243.8\" font-size=\"10.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">8+</text><circle cx=\"475.8\" cy=\"278\" r=\"9\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"475.8\" y=\"281.6\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"540.2\" cy=\"278\" r=\"9\" fill=\"url(#gL07_3n)\" stroke=\"#a52525\" stroke-width=\"0.8\"></circle><text x=\"540.2\" y=\"281.6\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><path d=\"M534.6 257.4 L568 222\" stroke=\"#8a93a6\" stroke-width=\"0.9\" fill=\"none\"></path><circle cx=\"534.6\" cy=\"257.4\" r=\"1.8\" fill=\"#5b6475\"></circle><text x=\"572\" y=\"220\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">공유</text><text x=\"572\" y=\"235\" font-size=\"12\" text-anchor=\"start\" fill=\"#1c1f26\">전자쌍</text><text x=\"98\" y=\"316\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수소 원자</text><text x=\"222\" y=\"316\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">산소 원자</text><text x=\"346\" y=\"316\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">수소 원자</text><text x=\"508\" y=\"316\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">물 분자</text></svg>\n    <p class=\"cap\">이온 결합과 공유 결합 모형</p>\n  </div>\n  <div class=\"point\">금속 + 비금속 → 이온 결합(전자 이동). 비금속 + 비금속 → 공유 결합(전자쌍 공유). 결합 뒤 전자 배치는 모두 18족 원소와 같다.</div>\n  <div class=\"warn\">Na<sup>+</sup>의 전자 배치는 아르곤이 아니라 네온과 같다(전자를 잃어 전자 껍질이 하나 줄어든다). 물 분자에서 산소는 전자를 \"얻어 이온이 되는\" 것이 아니라 전자쌍을 \"공유\"한다.</div>",
+   "blanks": [
+    "정전기적 인력",
+    "전자쌍",
+    "금속",
+    "비금속"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "금속 원소는 대체로 주기율표의 왼쪽과 가운데에 위치한다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "주기율표의 1족 원소는 모두 알칼리 금속이다.",
+   "answer": "×",
+   "explain": "1족 원소 중 수소를 제외한 리튬, 나트륨, 칼륨 등을 알칼리 금속이라고 한다. 수소는 비금속 원소이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "알칼리 금속을 물에 넣으면 산소 기체가 발생한다.",
+   "answer": "×",
+   "explain": "알칼리 금속은 물과 활발하게 반응하여 수소 기체가 발생한다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "같은 주기에 속하는 원소들은 전자가 들어 있는 전자 껍질의 수가 같다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "18족 원소는 다른 원소와 쉽게 반응하여 화학 결합을 형성한다.",
+   "answer": "×",
+   "explain": "18족 원소는 화학적으로 매우 안정하여 다른 원소와 거의 반응하지 않고 원자 상태로 존재한다.",
+   "accept": [],
+   "concept": 4
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "공유 결합은 주로 비금속 원소들 사이에 형성된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 5
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "현재의 주기율표는 원자의 양성자수인 (　　　)와/과 화학적 성질을 기준으로 원소를 배열한 것이다.",
+   "answer": "원자 번호",
+   "explain": "",
+   "accept": [
+    [
+     "원자 번호"
+    ]
+   ],
+   "concept": 0
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "플루오린과 염소의 화학적 성질이 비슷한 까닭은 (　　　)의 수가 같기 때문이다.",
+   "answer": "원자가 전자",
+   "explain": "",
+   "accept": [
+    [
+     "원자가 전자"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "양이온과 음이온 사이의 정전기적 인력으로 형성되는 화학 결합은 (　　　)이다.",
+   "answer": "이온 결합",
+   "explain": "",
+   "accept": [
+    [
+     "이온 결합"
+    ]
+   ],
+   "concept": 5
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "염화 나트륨에서 나트륨 이온은 18족 원소인 (　　　)와/과 같은 전자 배치를 이룬다.",
+   "answer": "네온",
+   "explain": "",
+   "accept": [
+    [
+     "네온"
+    ]
+   ],
+   "concept": 5
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "표는 주기율표의 일부를 나타낸 것이다. A~F는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>주기 \\ 족</th><th>1</th><th>2</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th></tr></thead>\n      <tbody>\n        <tr><td>1</td><td>A</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>\n        <tr><td>2</td><td>B</td><td></td><td></td><td></td><td></td><td></td><td>C</td><td></td></tr>\n        <tr><td>3</td><td>D</td><td></td><td></td><td></td><td></td><td></td><td>E</td><td>F</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A, B, D는 모두 알칼리 금속이다.</p><p>ㄴ. C와 E는 원자가 전자의 수가 같다.</p><p>ㄷ. D와 E는 전자가 들어 있는 전자 껍질의 수가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 수소, B는 리튬, C는 플루오린, D는 나트륨, E는 염소, F는 아르곤이다.</p>\n    <p>ㄱ. (×) 알칼리 금속은 1족 원소 중 수소를 제외한 원소이다. A(수소)는 알칼리 금속이 아니다.</p>\n    <p>ㄴ. (○) C와 E는 같은 17족 원소이므로 원자가 전자의 수가 7개로 같다.</p>\n    <p>ㄷ. (○) D와 E는 같은 3주기 원소이므로 전자가 들어 있는 전자 껍질의 수가 3개로 같다.</p>",
+   "why": "1족 원소를 모두 알칼리 금속으로 생각한다. 1주기 1족의 수소는 비금속 원소이다.",
+   "concept": 3
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "다음은 알칼리 금속의 성질을 알아보는 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(가) 리튬, 나트륨, 칼륨을 각각 칼로 자른 뒤 단면을 관찰한다.</p>\n    <p>(나) 쌀알 크기로 자른 리튬, 나트륨, 칼륨을 페놀프탈레인 용액을 넣은 물이 담긴 비커에 각각 넣고 변화를 관찰한다.</p>\n    <p>[결과]</p>\n    <table>\n      <thead><tr><th>과정</th><th>리튬, 나트륨, 칼륨의 공통된 결과</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>칼로 쉽게 잘리고, 단면의 광택이 곧 사라진다.</td></tr>\n        <tr><td>(나)</td><td>기체가 발생하고, 수용액이 붉은색으로 변한다.</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 단면의 광택이 사라지는 것은 금속이 공기 중의 산소와 반응하기 때문이다.</p><p>ㄴ. (나)에서 발생한 기체는 산소이다.</p><p>ㄷ. (나)에서 반응 후 수용액은 산성을 띤다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 알칼리 금속은 반응성이 커서 공기 중의 산소와 빠르게 반응하여 광택이 사라진다.</p>\n    <p>ㄴ. (×) 알칼리 금속이 물과 반응하면 수소 기체가 발생한다.</p>\n    <p>ㄷ. (×) 알칼리 금속과 물이 반응하면 수용액은 염기성을 띤다. 그래서 페놀프탈레인 용액을 넣은 물이 붉은색으로 변한다.</p>",
+   "why": "(가)에서 산소와 반응한다는 내용을 (나)에 그대로 가져와 발생한 기체를 산소로 답한다.",
+   "concept": 1
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 원자 X~Z의 전자 배치를 나타낸 것이다. X~Z는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>원자</th><th>첫 번째 전자 껍질의 전자 수</th><th>두 번째 전자 껍질의 전자 수</th><th>세 번째 전자 껍질의 전자 수</th></tr></thead>\n      <tbody>\n        <tr><td>X</td><td>2</td><td>1</td><td>0</td></tr>\n        <tr><td>Y</td><td>2</td><td>8</td><td>1</td></tr>\n        <tr><td>Z</td><td>2</td><td>8</td><td>7</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X와 Y는 같은 족 원소이다.</p><p>ㄴ. Y와 Z는 같은 주기 원소이다.</p><p>ㄷ. Y와 Z가 결합할 때 Y는 전자를 잃고 Z는 전자를 얻는다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>X는 전자가 3개(2주기 1족), Y는 전자가 11개(3주기 1족), Z는 전자가 17개(3주기 17족)이다. X는 리튬, Y는 나트륨, Z는 염소이다.</p>\n    <p>ㄱ. (○) X와 Y는 원자가 전자가 1개로 같으므로 같은 1족 원소이다.</p>\n    <p>ㄴ. (○) Y와 Z는 전자가 들어 있는 전자 껍질이 3개로 같으므로 같은 3주기 원소이다.</p>\n    <p>ㄷ. (○) Y(나트륨)는 금속 원소, Z(염소)는 비금속 원소이다. Y는 전자 1개를 잃어 양이온이 되고, Z는 그 전자 1개를 얻어 음이온이 되어 이온 결합을 형성한다.</p>",
+   "why": "전자 껍질의 수(주기)와 가장 바깥 전자 껍질의 전자 수(족)를 서로 바꾸어 읽는다.",
+   "concept": 5
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "그림은 나트륨 원자와 염소 원자가 결합하여 염화 나트륨이 생성되는 과정을 모형으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 218\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL07_4\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M1 1.5L9 5L1 8.5z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"76\" cy=\"46\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"76\" cy=\"46\" r=\"24.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"76\" cy=\"46\" r=\"32.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"76\" cy=\"46\" r=\"11.5\" fill=\"#d93a3a\"></circle><text x=\"76\" y=\"49.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">11+</text><circle cx=\"76\" cy=\"29.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"76\" cy=\"62.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"76\" cy=\"21.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"93.3\" cy=\"28.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"100.5\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"93.3\" cy=\"63.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"76\" cy=\"70.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"58.7\" cy=\"63.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"51.5\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"58.7\" cy=\"28.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"99\" cy=\"23\" r=\"2.3\" fill=\"#2f5fd0\"></circle><path d=\"M140 46H150M145 41V51\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><circle cx=\"214\" cy=\"46\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"214\" cy=\"46\" r=\"24.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"214\" cy=\"46\" r=\"32.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"214\" cy=\"46\" r=\"11.5\" fill=\"#d93a3a\"></circle><text x=\"214\" y=\"49.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">17+</text><circle cx=\"214\" cy=\"29.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"214\" cy=\"62.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"214\" cy=\"21.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"231.3\" cy=\"28.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"238.5\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"231.3\" cy=\"63.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"214\" cy=\"70.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"196.7\" cy=\"63.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"189.5\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"196.7\" cy=\"28.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"214\" cy=\"13.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"237\" cy=\"23\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"246.5\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"237\" cy=\"69\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"214\" cy=\"78.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"191\" cy=\"69\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"181.5\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><path d=\"M102 21Q145 1 187 20\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\" marker-end=\"url(#arL07_4)\"></path><text x=\"76\" y=\"95\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">나트륨 원자</text><text x=\"214\" y=\"95\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">염소 원자</text><line x1=\"145\" y1=\"104\" x2=\"145\" y2=\"122\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL07_4)\"></line><circle cx=\"90\" cy=\"172\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"90\" cy=\"172\" r=\"24.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"90\" cy=\"172\" r=\"11.5\" fill=\"#d93a3a\"></circle><text x=\"90\" y=\"175.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">11+</text><circle cx=\"90\" cy=\"155.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"90\" cy=\"188.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"90\" cy=\"147.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"107.3\" cy=\"154.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"114.5\" cy=\"172\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"107.3\" cy=\"189.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"90\" cy=\"196.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"72.7\" cy=\"189.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"65.5\" cy=\"172\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"72.7\" cy=\"154.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><path d=\"M64 140H58V204H64M116 140H122V204H116\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"130\" y=\"145\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">+</text><circle cx=\"200\" cy=\"172\" r=\"16.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"200\" cy=\"172\" r=\"24.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"200\" cy=\"172\" r=\"32.5\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"200\" cy=\"172\" r=\"11.5\" fill=\"#d93a3a\"></circle><text x=\"200\" y=\"175.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">17+</text><circle cx=\"200\" cy=\"155.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"200\" cy=\"188.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"200\" cy=\"147.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"217.3\" cy=\"154.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"224.5\" cy=\"172\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"217.3\" cy=\"189.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"200\" cy=\"196.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"182.7\" cy=\"189.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"175.5\" cy=\"172\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"182.7\" cy=\"154.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"200\" cy=\"139.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"223\" cy=\"149\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"232.5\" cy=\"172\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"223\" cy=\"195\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"200\" cy=\"204.5\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"177\" cy=\"195\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"167.5\" cy=\"172\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"177\" cy=\"149\" r=\"2.3\" fill=\"#2f5fd0\"></circle><path d=\"M166 132H160V212H166M234 132H240V212H234\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"248\" y=\"137\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">−</text></svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것은?</p>",
+   "choices": [
+    "나트륨 원자는 전자 1개를 얻어 나트륨 이온이 된다.",
+    "나트륨 이온의 전자 배치는 네온과 같다.",
+    "염화 이온의 전자 배치는 네온과 같다.",
+    "나트륨 이온과 염화 이온은 전자쌍을 공유하여 결합한다.",
+    "이와 같은 결합은 주로 비금속 원소들 사이에 형성된다."
+   ],
+   "answer": 2,
+   "solution": "<p>① (×) 나트륨 원자는 전자 1개를 잃어 나트륨 이온(Na<sup>+</sup>)이 된다.</p>\n    <p>② (○) 나트륨 이온의 전자 배치는 2, 8로 네온과 같다.</p>\n    <p>③ (×) 염화 이온(Cl<sup>−</sup>)의 전자 배치는 2, 8, 8로 아르곤과 같다.</p>\n    <p>④ (×) 반대의 전하를 띤 두 이온이 정전기적 인력으로 서로 끌어당겨 결합한다(이온 결합).</p>\n    <p>⑤ (×) 이온 결합은 주로 금속 원소와 비금속 원소 사이에 형성된다.</p>",
+   "why": "나트륨이 3주기 원소라서 나트륨 이온도 3주기 18족인 아르곤과 같은 전자 배치라고 생각한다. 전자를 잃으면 가장 바깥 전자 껍질이 비므로 네온과 같아진다.",
+   "concept": 5
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "그림은 수소 원자 2개와 산소 원자 1개가 결합하여 물 분자가 생성되는 과정을 모형으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 214\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL07_5\" viewbox=\"0 0 10 10\" refx=\"8\" refy=\"5\" markerwidth=\"7\" markerheight=\"7\" orient=\"auto-start-reverse\"><path d=\"M1 1.5L9 5L1 8.5z\" fill=\"#1c1f26\"></path></marker></defs><circle cx=\"42\" cy=\"40\" r=\"17\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"42\" cy=\"40\" r=\"8\" fill=\"#d93a3a\"></circle><text x=\"42\" y=\"43.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"59\" cy=\"40\" r=\"2.3\" fill=\"#2f5fd0\"></circle><path d=\"M81 40H91M86 35V45\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><circle cx=\"145\" cy=\"40\" r=\"16\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"145\" cy=\"40\" r=\"28\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"145\" cy=\"40\" r=\"9\" fill=\"#d93a3a\"></circle><text x=\"145\" y=\"43.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">8+</text><circle cx=\"145\" cy=\"24\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"145\" cy=\"56\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"134.5\" cy=\"14\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"155.5\" cy=\"14\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"173\" cy=\"40\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"155.5\" cy=\"66\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"134.5\" cy=\"66\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"117\" cy=\"40\" r=\"2.3\" fill=\"#2f5fd0\"></circle><path d=\"M199 40H209M204 35V45\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path><circle cx=\"248\" cy=\"40\" r=\"17\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"248\" cy=\"40\" r=\"8\" fill=\"#d93a3a\"></circle><text x=\"248\" y=\"43.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"231\" cy=\"40\" r=\"2.3\" fill=\"#2f5fd0\"></circle><text x=\"42\" y=\"84\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수소 원자</text><text x=\"145\" y=\"84\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">산소 원자</text><text x=\"248\" y=\"84\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수소 원자</text><line x1=\"145\" y1=\"94\" x2=\"145\" y2=\"112\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" marker-end=\"url(#arL07_5)\"></line><circle cx=\"145\" cy=\"150\" r=\"16\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"145\" cy=\"150\" r=\"28\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"145\" cy=\"150\" r=\"9\" fill=\"#d93a3a\"></circle><text x=\"145\" y=\"153.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">8+</text><circle cx=\"145\" cy=\"134\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"145\" cy=\"166\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"122.1\" cy=\"133.9\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"128.9\" cy=\"127.1\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"161.1\" cy=\"127.1\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"167.9\" cy=\"133.9\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"116.7\" cy=\"173.8\" r=\"18\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"116.7\" cy=\"173.8\" r=\"8\" fill=\"#d93a3a\"></circle><text x=\"116.7\" y=\"177.7\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"130\" cy=\"168.6\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"124\" cy=\"161.6\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"173.3\" cy=\"173.8\" r=\"18\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"173.3\" cy=\"173.8\" r=\"8\" fill=\"#d93a3a\"></circle><text x=\"173.3\" y=\"177.7\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1+</text><circle cx=\"166\" cy=\"161.6\" r=\"2.6\" fill=\"#2f5fd0\"></circle><circle cx=\"160\" cy=\"168.6\" r=\"2.6\" fill=\"#2f5fd0\"></circle><text x=\"145\" y=\"208\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#1c1f26\">물 분자</text></svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 물 분자에서 산소 원자는 수소 원자 2개와 각각 전자쌍을 공유한다.</p><p>ㄴ. 물 분자에서 수소 원자는 헬륨과 같은 전자 배치를 이룬다.</p><p>ㄷ. 물 분자가 생성될 때 산소 원자는 수소 원자로부터 전자를 얻어 음이온이 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 산소 원자와 2개의 수소 원자는 각각 전자쌍을 공유한다.</p>\n    <p>ㄴ. (○) 물 분자에서 수소 원자는 전자쌍을 공유하여 첫 번째 전자 껍질에 전자 2개가 채워진 헬륨과 같은 전자 배치를 이룬다.</p>\n    <p>ㄷ. (×) 수소 원자와 산소 원자는 서로 전자 1개씩을 내놓아 전자쌍을 이루고 이를 공유한다. 전자를 주고받아 이온이 되는 것은 이온 결합이다.</p>",
+   "why": "이온 결합의 설명(전자를 얻어 음이온)을 공유 결합에 그대로 적용한다.",
+   "concept": 5
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "다음은 원소 X와 Y에 대한 자료이다. X와 Y는 각각 나트륨과 염소 중 하나이다.",
+   "body": "<div class=\"box\">\n    <p>○ X는 실온에서 고체 상태이고, 칼로 쉽게 잘린다.</p>\n    <p>○ Y는 특유의 색을 띠고, 수소와 반응하여 산을 생성한다.</p>\n    <p>○ X와 Y는 격렬하게 반응하여 화합물 Z를 생성한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. X와 Y는 주기율표에서 같은 족에 속한다.</p><p>ㄴ. Y의 원자가 전자의 수는 7이다.</p><p>ㄷ. Z는 양이온과 음이온 사이의 정전기적 인력으로 결합한 물질이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>X는 알칼리 금속인 나트륨, Y는 할로젠인 염소, Z는 염화 나트륨이다.</p>\n    <p>ㄱ. (×) X(나트륨)는 1족, Y(염소)는 17족 원소이다.</p>\n    <p>ㄴ. (○) Y는 17족 원소이므로 원자가 전자의 수가 7이다.</p>\n    <p>ㄷ. (○) 염화 나트륨은 나트륨 이온과 염화 이온 사이의 정전기적 인력으로 형성된 이온 결합 물질이다.</p>",
+   "why": "둘 다 반응성이 크다는 점만 보고 같은 족 원소라고 생각한다. 칼로 잘리는 고체는 알칼리 금속, 특유의 색을 띠고 수소와 반응하여 산을 생성하는 것은 할로젠이다.",
+   "concept": 5
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "다음은 학생 A가 설계한 실험이다.",
+   "body": "<div class=\"box\">\n    <p>[가설] 수소를 제외한 1족 원소는 물과 반응하여 기체가 발생한다.</p>\n    <p>[과정] 비커 Ⅰ~Ⅲ에 물을 넣고, 금속 조각을 하나씩 넣은 뒤 기체가 발생하는지 관찰한다.</p>\n    <table>\n      <thead><tr><th>비커</th><th>금속</th><th>금속의 크기</th><th>물의 양</th></tr></thead>\n      <tbody>\n        <tr><td>Ⅰ</td><td>리튬</td><td>쌀알 크기</td><td>100 mL</td></tr>\n        <tr><td>Ⅱ</td><td>나트륨</td><td>쌀알 크기</td><td>100 mL</td></tr>\n        <tr><td>Ⅲ</td><td>칼륨</td><td>콩알 크기</td><td>100 mL</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 이 실험의 조작변인은 물의 양이다.</p><p>ㄴ. Ⅲ에 넣는 금속의 크기를 쌀알 크기로 바꾸어야 한다.</p><p>ㄷ. 이 실험은 같은 주기에 속하는 원소들의 유사성을 알아보는 실험이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 비커마다 다르게 한 것은 금속의 종류이므로 조작변인은 금속의 종류이다. 물의 양은 100 mL로 같게 한 통제변인이다.</p>\n    <p>ㄴ. (○) 금속의 크기는 통제변인이므로 Ⅰ~Ⅲ에서 일정하게 유지해야 한다.</p>\n    <p>ㄷ. (×) 리튬, 나트륨, 칼륨은 같은 1족 원소이다. 같은 족에 속하는 원소들의 유사성을 알아보는 실험이다.</p>",
+   "why": "조작변인(다르게 하는 것)과 통제변인(같게 하는 것)을 바꾸어 생각한다. 리튬, 나트륨, 칼륨은 주기율표에서 세로로 놓인 원소이다.",
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "그림은 원자 (가)~(다)의 전자 배치를 모형으로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n      <svg viewbox=\"0 0 290 108\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"40\" cy=\"46\" r=\"18\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"40\" cy=\"46\" r=\"9\" fill=\"#d93a3a\"></circle><text x=\"40\" y=\"49.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">2+</text><circle cx=\"58\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"22\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"126\" cy=\"46\" r=\"17\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"126\" cy=\"46\" r=\"27\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"126\" cy=\"46\" r=\"9\" fill=\"#d93a3a\"></circle><text x=\"126\" y=\"49.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">9+</text><circle cx=\"143\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"109\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"126\" cy=\"19\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"147.1\" cy=\"29.2\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"152.3\" cy=\"52\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"137.7\" cy=\"70.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"114.3\" cy=\"70.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"99.7\" cy=\"52\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"104.9\" cy=\"29.2\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"234\" cy=\"46\" r=\"17\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"234\" cy=\"46\" r=\"26\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"234\" cy=\"46\" r=\"35\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"1\"></circle><circle cx=\"234\" cy=\"46\" r=\"11.5\" fill=\"#d93a3a\"></circle><text x=\"234\" y=\"49.9\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">18+</text><circle cx=\"251\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"217\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"234\" cy=\"20\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"252.4\" cy=\"27.6\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"260\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"252.4\" cy=\"64.4\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"234\" cy=\"72\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"215.6\" cy=\"64.4\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"208\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"215.6\" cy=\"27.6\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"234\" cy=\"11\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"258.7\" cy=\"21.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"269\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"258.7\" cy=\"70.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"234\" cy=\"81\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"209.3\" cy=\"70.7\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"199\" cy=\"46\" r=\"2.3\" fill=\"#2f5fd0\"></circle><circle cx=\"209.3\" cy=\"21.3\" r=\"2.3\" fill=\"#2f5fd0\"></circle><text x=\"40\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><text x=\"126\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text><text x=\"234\" y=\"101\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(다)</text></svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (다)는 원자가 전자의 수가 같다.</p><p>ㄴ. (나)와 (다)는 같은 주기 원소이다.</p><p>ㄷ. (나)는 전자 1개를 얻으면 (다)와 같은 전자 배치를 이룬다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>(가)는 전자 배치가 2인 헬륨, (나)는 2, 7인 플루오린, (다)는 2, 8, 8인 아르곤이다.</p>\n    <p>ㄱ. (○) (가)와 (다)는 18족 원소이다. 18족 원소는 원자가 전자의 수를 0으로 한다.</p>\n    <p>ㄴ. (×) 전자가 들어 있는 전자 껍질이 (나)는 2개, (다)는 3개이다. (나)는 2주기, (다)는 3주기 원소이다.</p>\n    <p>ㄷ. (×) (나)가 전자 1개를 얻으면 전자 배치가 2, 8이 되어 네온과 같아진다.</p>",
+   "why": "(가)는 가장 바깥 전자 껍질의 전자가 2개, (다)는 8개라서 원자가 전자의 수가 다르다고 생각한다. 18족 원소의 원자가 전자의 수는 0이다.",
+   "concept": 3
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 입자 (가)~(라)의 양성자의 수와 전자의 수를 나타낸 것이다. (가)~(라)는 각각 원자 또는 이온이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>입자</th><th>양성자의 수</th><th>전자의 수</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>11</td><td>10</td></tr>\n        <tr><td>(나)</td><td>17</td><td>18</td></tr>\n        <tr><td>(다)</td><td>10</td><td>10</td></tr>\n        <tr><td>(라)</td><td>8</td><td>8</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (다)는 전자 배치가 같다.</p><p>ㄴ. (나)는 원자가 전자 1개를 잃어 생성된 이온이다.</p><p>ㄷ. (라)는 수소 원자 2개와 각각 전자쌍을 공유하면 (다)와 같은 전자 배치를 이룬다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>양성자의 수가 원자 번호이다. (가)는 전자를 1개 잃은 나트륨 이온(Na<sup>+</sup>), (나)는 전자를 1개 얻은 염화 이온(Cl<sup>−</sup>), (다)는 네온 원자, (라)는 산소 원자이다.</p>\n    <p>ㄱ. (○) (가)와 (다)는 전자의 수가 10개로 같고, 전자 배치가 2, 8로 같다.</p>\n    <p>ㄴ. (×) (나)는 전자의 수가 양성자의 수보다 1개 많다. 염소 원자가 전자 1개를 얻어 생성된 음이온이다.</p>\n    <p>ㄷ. (○) 산소 원자(2, 6)는 수소 원자 2개와 각각 전자쌍을 공유하여 네온과 같은 전자 배치를 이룬다.</p>",
+   "why": "전자의 수가 양성자의 수보다 많으면 음이온(전자를 얻음), 적으면 양이온(전자를 잃음)인데 이를 반대로 판단한다.",
+   "concept": 5
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 원소 X~Z에 대한 자료이다. X~Z는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\">\n    <p>○ X~Z는 각각 2주기 원소와 3주기 원소 중 하나이다.</p>\n    <p>○ X와 Y는 원자가 전자의 수가 7로 같고, 전자가 들어 있는 전자 껍질의 수는 Y가 X보다 많다.</p>\n    <p>○ Z 원자는 전자 1개를 잃으면 네온과 같은 전자 배치를 이룬다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 원자 번호는 Y가 X보다 8만큼 크다.</p><p>ㄴ. Y와 Z는 전자가 들어 있는 전자 껍질의 수가 같다.</p><p>ㄷ. Y와 Z가 결합하여 생성된 화합물에서 Y의 이온과 Z의 이온은 전자 배치가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>원자가 전자의 수가 7인 2주기 원소는 플루오린(2, 7), 3주기 원소는 염소(2, 8, 7)이다. 전자 껍질의 수가 Y가 더 많으므로 X는 플루오린, Y는 염소이다. 전자 1개를 잃어 2, 8이 되는 Z는 나트륨(2, 8, 1)이다.</p>\n    <p>ㄱ. (○) 원자 번호는 X가 9, Y가 17이다. 17 − 9 = 8</p>\n    <p>ㄴ. (○) Y와 Z는 모두 3주기 원소이므로 전자가 들어 있는 전자 껍질이 3개로 같다.</p>\n    <p>ㄷ. (×) Z(나트륨) 원자는 전자 1개를 잃어 네온과 같은 전자 배치(2, 8)를 이루고, Y(염소) 원자는 그 전자 1개를 얻어 아르곤과 같은 전자 배치(2, 8, 8)를 이룬다. 두 이온의 전자 배치는 서로 다르다.</p>",
+   "why": "Z가 네온과 같은 전자 배치가 된다는 것만 보고 Z를 2주기 원소로 판단한다. 전자를 잃으면 전자 껍질이 하나 줄어들므로 Z는 3주기 원소이다.",
+   "concept": 5
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 나트륨, 수소, 알루미늄, 염소를 기준에 따라 분류하는 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 218\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x07_11\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"50\" y=\"4\" width=\"210\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"155.0\" y=\"22.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">나트륨, 수소, 알루미늄, 염소</text><path d=\"M155 32V50\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><rect x=\"95\" y=\"52\" width=\"120\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"155.0\" y=\"70.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">금속 원소인가?</text><path d=\"M95 66H77V104\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><path d=\"M215 66H233V104\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><text x=\"70\" y=\"88\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예</text><text x=\"240\" y=\"88\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">아니요</text><rect x=\"22\" y=\"106\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"77.0\" y=\"124.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1족 원소인가?</text><rect x=\"178\" y=\"106\" width=\"110\" height=\"28\" rx=\"6\" fill=\"#eef3fb\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"233.0\" y=\"124.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1족 원소인가?</text><path d=\"M42 134V180\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><path d=\"M112 134V180\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><path d=\"M198 134V180\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><path d=\"M268 134V180\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x07_11)\"></path><text x=\"48\" y=\"160\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예</text><text x=\"106\" y=\"160\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">아니요</text><text x=\"204\" y=\"160\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예</text><text x=\"262\" y=\"160\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">아니요</text><rect x=\"18\" y=\"182\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"42.0\" y=\"200.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><rect x=\"88\" y=\"182\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"112.0\" y=\"200.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(나)</text><rect x=\"174\" y=\"182\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"198.0\" y=\"200.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(다)</text><rect x=\"244\" y=\"182\" width=\"48\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.3\"></rect><text x=\"268.0\" y=\"200.5\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">(라)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 실온에서 고체 상태이다.</p><p>ㄴ. (나)는 힘을 가하면 부서지지 않고 모양만 변한다.</p><p>ㄷ. (다)와 (라)는 모두 열을 잘 전달한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>금속 원소는 나트륨(1족)과 알루미늄(13족), 비금속 원소는 수소(1족)와 염소(17족)이다. 따라서 (가)는 나트륨, (나)는 알루미늄, (다)는 수소, (라)는 염소이다.</p><p>ㄱ. (○) (가)는 나트륨이다. 나트륨은 알칼리 금속으로 실온에서 고체 상태이다.</p><p>ㄴ. (○) (나)는 금속 원소인 알루미늄이다. 금속은 힘을 가하면 부서지지 않고 모양만 변하므로 알루미늄으로 얇은 용기를 만들 수 있다.</p><p>ㄷ. (×) (다)와 (라)는 비금속 원소이므로 열을 잘 전달하지 않는다.</p>",
+   "why": "1족에 있는 수소를 금속 원소로 분류한다. 수소는 1족 원소이지만 비금속 원소이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "표는 주기율표의 2주기와 3주기에서 서로 이웃한 네 칸을 나타낸 것이다. A~D는 임의의 원소 기호이고, A와 D의 원자 번호를 더한 값은 25이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>주기</th><th></th><th></th></tr></thead><tbody><tr><td>2주기</td><td>A</td><td>B</td></tr><tr><td>3주기</td><td>C</td><td>D</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. B의 원자 번호는 9이다.</p><p>ㄴ. C와 D는 같은 족 원소이다.</p><p>ㄷ. A~D는 모두 비금속 원소이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>2주기 원소의 바로 아래에 있는 3주기 원소는 원자 번호가 8만큼 크다. A의 원자 번호를 n이라고 하면 C는 n + 8, D는 n + 9이다. n + (n + 9) = 25에서 n = 8이므로 A는 산소, B는 플루오린, C는 황, D는 염소이다.</p><p>ㄱ. (○) A의 원자 번호가 8이고, B는 A의 바로 오른쪽 칸에 있으므로 B의 원자 번호는 9이다.</p><p>ㄴ. (×) C와 D는 같은 가로줄에 있으므로 같은 3주기 원소이다. 같은 족 원소는 A와 C, B와 D이다.</p><p>ㄷ. (○) A~D는 각각 산소, 플루오린, 황, 염소로 모두 주기율표의 오른쪽에 있는 비금속 원소이다.</p>",
+   "why": "가로줄과 세로줄의 이름을 바꾸어 기억한다. 가로줄은 주기, 세로줄은 족이다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "다음은 나트륨과 염소가 각각 다른 물질과 반응하는 것에 대한 자료이다.",
+   "body": "<div class=\"box\"><p>(가) 나트륨을 물에 넣으면 활발하게 반응하여 기체 ㉠이 발생한다.</p><p>(나) 염소는 ㉠과 반응하여 산을 생성한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 비금속 원소로 이루어져 있다.</p><p>ㄴ. (가)에서 나트륨 대신 칼륨을 넣으면 반응 후 수용액은 산성을 띤다.</p><p>ㄷ. (나)에서 염소 대신 브로민을 반응시켜도 산이 생성되는 것은 염소와 브로민이 같은 주기 원소이기 때문이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>㉠은 수소이다.</p><p>ㄱ. (○) 알칼리 금속이 물과 반응하면 수소 기체가 발생한다. 수소는 비금속 원소이다.</p><p>ㄴ. (×) 칼륨은 나트륨과 같은 알칼리 금속이다. 알칼리 금속이 물과 반응한 수용액은 염기성을 띤다.</p><p>ㄷ. (×) 염소와 브로민은 모두 17족 원소인 할로젠이다. 두 원소의 성질이 비슷한 것은 같은 족 원소이기 때문이다.</p>",
+   "why": "알칼리 금속과 할로젠의 반응을 섞어서 기억한다. 물과 반응하여 수용액이 염기성을 띠는 것은 알칼리 금속, 수소와 반응하여 산을 생성하는 것은 할로젠이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "그림은 원자 (가)와 (나)의 전자 배치를 모형으로 나타낸 것이다. ㉠+와 ㉡+는 각각 원자핵의 전하이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 290 128\" width=\"290\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"75\" cy=\"56\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"75.0\" cy=\"36.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"75.0\" cy=\"76.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"75\" cy=\"56\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"75.0\" cy=\"24.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"102.7\" cy=\"40.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"102.7\" cy=\"72.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"75.0\" cy=\"88.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"47.3\" cy=\"72.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"47.3\" cy=\"40.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"75\" cy=\"56\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"75\" y=\"60.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠+</text><circle cx=\"205\" cy=\"56\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"205.0\" cy=\"36.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"205.0\" cy=\"76.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"205\" cy=\"56\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"205.0\" cy=\"24.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"227.6\" cy=\"33.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"237.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"227.6\" cy=\"78.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"205.0\" cy=\"88.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"182.4\" cy=\"78.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"173.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"182.4\" cy=\"33.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"205\" cy=\"56\" r=\"44\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"205.0\" cy=\"12.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"249.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"205.0\" cy=\"100.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"161.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"205\" cy=\"56\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"205\" y=\"60.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡+</text><text x=\"75\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"205\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 6이다.</p><p>ㄴ. (나)에서 양성자의 수는 14이다.</p><p>ㄷ. (가)의 두 번째 전자 껍질에는 전자가 최대로 배치되어 있다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>(가)는 전자 배치가 2, 6인 산소, (나)는 전자 배치가 2, 8, 4인 규소이다.</p><p>ㄱ. (×) (가)의 전자의 수는 2 + 6 = 8이다. 원자에서 양성자의 수와 전자의 수가 같으므로 ㉠은 8이다.</p><p>ㄴ. (○) (나)의 전자의 수는 2 + 8 + 4 = 14이므로 양성자의 수도 14이다.</p><p>ㄷ. (×) 두 번째 전자 껍질에는 전자가 최대 8개까지 배치될 수 있다. (가)의 두 번째 전자 껍질에는 전자가 6개 있다.</p>",
+   "why": "가장 바깥 전자 껍질의 전자만 세어 양성자의 수를 구한다. 모든 전자 껍질의 전자를 더해야 양성자의 수와 같아진다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 어떤 학생이 플루오린(F), 인(P), 마그네슘(Mg) 원자의 전자 배치를 모형으로 그린 것이다. 원자핵의 전하는 모두 옳게 나타내었다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 316 128\" width=\"316\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"50\" cy=\"56\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"50.0\" cy=\"36.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"50\" cy=\"56\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"50.0\" cy=\"24.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"72.6\" cy=\"33.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"82.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"72.6\" cy=\"78.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"50.0\" cy=\"88.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"27.4\" cy=\"78.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"18.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"27.4\" cy=\"33.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"50\" cy=\"56\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"50\" y=\"60.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">9+</text><circle cx=\"158\" cy=\"56\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"158.0\" cy=\"36.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"158.0\" cy=\"76.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"158\" cy=\"56\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"158.0\" cy=\"24.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"180.6\" cy=\"33.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"190.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"180.6\" cy=\"78.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"158.0\" cy=\"88.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"135.4\" cy=\"78.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"126.0\" cy=\"56.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"135.4\" cy=\"33.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"158\" cy=\"56\" r=\"44\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"158.0\" cy=\"12.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"199.8\" cy=\"42.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"183.9\" cy=\"91.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"132.1\" cy=\"91.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"116.2\" cy=\"42.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"158\" cy=\"56\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"158\" y=\"60.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">15+</text><circle cx=\"266\" cy=\"56\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"266.0\" cy=\"36.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"266.0\" cy=\"76.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"266\" cy=\"56\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"266.0\" cy=\"24.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"284.8\" cy=\"30.1\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"296.4\" cy=\"46.1\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"296.4\" cy=\"65.9\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"284.8\" cy=\"81.9\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"266.0\" cy=\"88.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"247.2\" cy=\"81.9\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"235.6\" cy=\"65.9\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"235.6\" cy=\"46.1\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"247.2\" cy=\"30.1\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"266\" cy=\"56\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"266\" y=\"60.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">12+</text><text x=\"50\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가) F</text><text x=\"158\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나) P</text><text x=\"266\" y=\"122\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(다) Mg</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에 그려진 전자의 수는 양성자의 수와 같다.</p><p>ㄴ. (나)는 전자 배치를 옳게 나타낸 모형이다.</p><p>ㄷ. (다)를 옳게 고치면 전자가 들어 있는 전자 껍질은 3개가 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) (가)에 그려진 전자의 수는 1 + 8 = 9로 양성자의 수와 같다. 다만 전자는 원자핵에 가까운 전자 껍질부터 배치되므로 2, 7로 고쳐야 한다.</p><p>ㄴ. (○) (나)는 첫 번째 전자 껍질에 2개, 두 번째 전자 껍질에 8개, 세 번째 전자 껍질에 5개의 전자를 배치하였으므로 옳다.</p><p>ㄷ. (○) 두 번째 전자 껍질에는 전자가 최대 8개까지 배치된다. 따라서 마그네슘의 전자 12개는 2, 8, 2로 배치되고, 전자가 들어 있는 전자 껍질은 3개이다.</p>",
+   "why": "전자의 총수만 맞으면 옳은 모형이라고 생각한다. 안쪽 전자 껍질부터 차례로 채웠는지, 전자 껍질마다 최대 전자 수를 넘지 않았는지도 확인해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": true,
+   "stem": "그림은 2, 3주기 원소 중 원자 번호가 연속인 원소 A~F의 원자가 전자의 수를 원자 번호 순으로 나타낸 것이다. A~F는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 300 196\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x07_16\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><path d=\"M50 20V152H288\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-start=\"url(#x07_16)\" marker-end=\"url(#x07_16)\"></path><path d=\"M50 135H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M50 118H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M50 101H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M50 84H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M50 67H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M50 50H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><path d=\"M50 33H270\" stroke=\"#c3c9d4\" stroke-width=\"1\" stroke-dasharray=\"3 3\"></path><text x=\"42\" y=\"156.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"42\" y=\"139.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">1</text><text x=\"42\" y=\"122.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">2</text><text x=\"42\" y=\"105.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">3</text><text x=\"42\" y=\"88.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">4</text><text x=\"42\" y=\"71.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">5</text><text x=\"42\" y=\"54.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">6</text><text x=\"42\" y=\"37.5\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">7</text><path d=\"M72 50L110 33L148 152L186 135L224 118L262 101\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"72\" cy=\"50\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"72\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><circle cx=\"110\" cy=\"33\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"110\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><circle cx=\"148\" cy=\"152\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"148\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><circle cx=\"186\" cy=\"135\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"186\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">D</text><circle cx=\"224\" cy=\"118\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"224\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">E</text><circle cx=\"262\" cy=\"101\" r=\"4\" fill=\"#1c1f26\"></circle><text x=\"262\" y=\"171\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">F</text><text x=\"4\" y=\"12\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">원자가 전자의 수</text><text x=\"288\" y=\"190\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">원자 번호</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 가장 바깥 전자 껍질에 들어 있는 전자의 수는 C가 B보다 적다.</p><p>ㄴ. D~F는 모두 금속 원소이다.</p><p>ㄷ. B와 D가 결합하여 생성된 화합물에서 B의 이온과 D의 이온은 모두 C와 같은 전자 배치를 이룬다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>원자가 전자의 수가 7에서 0으로 바뀐 다음 1이 되므로 C는 18족, D는 그다음 주기의 1족 원소이다. A~F가 2, 3주기 원소이므로 A는 산소, B는 플루오린, C는 네온, D는 나트륨, E는 마그네슘, F는 알루미늄이다.</p><p>ㄱ. (×) C(네온)의 전자 배치는 2, 8이고, B(플루오린)의 전자 배치는 2, 7이다. C는 원자가 전자의 수가 0이지만 가장 바깥 전자 껍질에 들어 있는 전자는 8개로 B보다 많다.</p><p>ㄴ. (○) D~F는 3주기 1족, 2족, 13족 원소인 나트륨, 마그네슘, 알루미늄으로 모두 금속 원소이다.</p><p>ㄷ. (○) D(2, 8, 1)는 전자 1개를 잃고, B(2, 7)는 그 전자 1개를 얻는다. 두 이온의 전자 배치는 모두 2, 8로 C와 같다.</p>",
+   "why": "원자가 전자의 수가 0이면 가장 바깥 전자 껍질에 전자가 없다고 생각한다. 18족 원소는 다른 원소와 거의 반응하지 않아 원자가 전자의 수를 0으로 할 뿐이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": false,
+   "stem": "표는 원자 A~C가 18족 원소와 같은 전자 배치를 이룰 때 전자의 변화와, 이때 전자 배치가 같아지는 18족 원소를 나타낸 것이다. A~C는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>원자</th><th>전자의 변화</th><th>전자 배치가 같아지는 18족 원소</th></tr></thead><tbody><tr><td>A</td><td>1개를 얻음</td><td>네온</td></tr><tr><td>B</td><td>2개를 잃음</td><td>네온</td></tr><tr><td>C</td><td>1개를 얻음</td><td>아르곤</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. A는 3주기 원소이다.</p><p>ㄴ. B의 원자 번호는 12이다.</p><p>ㄷ. 원자 B와 원자 C는 전자가 들어 있는 전자 껍질의 수가 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>A는 플루오린(2, 7), B는 마그네슘(2, 8, 2), C는 염소(2, 8, 7)이다.</p><p>ㄱ. (×) A는 전자 1개를 얻어 네온(2, 8)과 같아지므로 전자 배치가 2, 7인 2주기 원소이다.</p><p>ㄴ. (○) B는 전자 2개를 잃어 전자가 10개인 네온과 같아지므로 원자일 때 전자의 수는 12이다. 따라서 원자 번호는 12이다.</p><p>ㄷ. (○) B의 전자 배치는 2, 8, 2이고 C의 전자 배치는 2, 8, 7이다. 두 원자 모두 전자가 들어 있는 전자 껍질이 3개이다.</p>",
+   "why": "네온과 같은 전자 배치가 되는 원자는 모두 2주기 원소라고 생각한다. 전자를 잃어 네온과 같아지는 원자는 전자 껍질이 하나 더 있는 3주기 원소이다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": false,
+   "stem": "표는 18족 원소 (가)와 (나)의 이용에 대한 자료이다. (가)와 (나)는 각각 헬륨과 아르곤 중 하나이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>원소</th><th>이용</th></tr></thead><tbody><tr><td>(가)</td><td>공기보다 밀도가 낮아 비행선을 띄우는 데 이용한다.</td></tr><tr><td>(나)</td><td>용접할 때 용접 부위가 산소와 반응하지 않도록 보호하는 데 이용한다.</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)를 비행선에 이용하는 것은 (가)가 수소보다 반응을 잘하기 때문이다.</p><p>ㄴ. 가장 바깥 전자 껍질에 들어 있는 전자의 수는 (가)와 (나)가 같다.</p><p>ㄷ. (나)는 실온에서 원자 상태로 존재한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) (가)는 헬륨이다. 헬륨은 수소보다 안정하여 다른 원소와 거의 반응하지 않으므로 비행선에 이용한다.</p><p>ㄴ. (×) 가장 바깥 전자 껍질에 들어 있는 전자의 수는 헬륨이 2개, 아르곤이 8개이다.</p><p>ㄷ. (○) (나)는 아르곤이다. 18족 원소는 안정한 전자 배치를 이루고 있어 다른 원소와 거의 반응하지 않고 원자 상태로 존재한다.</p>",
+   "why": "18족 원소는 모두 가장 바깥 전자 껍질에 전자가 8개 있다고 생각한다. 헬륨은 첫 번째 전자 껍질에만 전자가 있으므로 2개이다.",
+   "concept": 4,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": true,
+   "stem": "그림은 화합물 (가)와 (나)의 화학 결합을 모형으로 나타낸 것이다. A~C는 임의의 원소 기호이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 134\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"44\" cy=\"52\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"44.0\" cy=\"32.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"44.0\" cy=\"72.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"44\" cy=\"52\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"44.0\" cy=\"20.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"66.6\" cy=\"29.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"76.0\" cy=\"52.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"66.6\" cy=\"74.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"44.0\" cy=\"84.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"21.4\" cy=\"74.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"12.0\" cy=\"52.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"21.4\" cy=\"29.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"44\" cy=\"52\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"44\" y=\"56.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">A</text><path d=\"M10 12H4V92H10M78 12H84V92H78\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"88\" y=\"20\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">2+</text><circle cx=\"146\" cy=\"52\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"146.0\" cy=\"32.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"146.0\" cy=\"72.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"146\" cy=\"52\" r=\"32\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"146.0\" cy=\"20.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"168.6\" cy=\"29.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"178.0\" cy=\"52.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"168.6\" cy=\"74.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"146.0\" cy=\"84.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"123.4\" cy=\"74.6\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"114.0\" cy=\"52.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"123.4\" cy=\"29.4\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"146\" cy=\"52\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"146\" y=\"56.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><path d=\"M112 12H106V92H112M180 12H186V92H180\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><text x=\"190\" y=\"20\" font-size=\"12.5\" text-anchor=\"start\" font-weight=\"700\" fill=\"#1c1f26\">2−</text><circle cx=\"260\" cy=\"42\" r=\"20\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"260.0\" cy=\"22.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"260.0\" cy=\"62.0\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"260\" cy=\"42\" r=\"34\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"247.3\" cy=\"10.5\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"254.1\" cy=\"8.5\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"265.9\" cy=\"8.5\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"272.7\" cy=\"10.5\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"296.0\" cy=\"67.2\" r=\"18\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"296.0\" cy=\"67.2\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"296.0\" y=\"71.7\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><circle cx=\"287.2\" cy=\"55.5\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"282.0\" cy=\"62.9\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"224.0\" cy=\"67.2\" r=\"18\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.1\"></circle><circle cx=\"224.0\" cy=\"67.2\" r=\"9\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"224.0\" y=\"71.7\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">C</text><circle cx=\"238.0\" cy=\"62.9\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"232.8\" cy=\"55.5\" r=\"3.1\" fill=\"#1c1f26\"></circle><circle cx=\"260\" cy=\"42\" r=\"12\" fill=\"#f2c14e\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle><text x=\"260\" y=\"46.5\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">B</text><text x=\"95\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(가)</text><text x=\"260\" y=\"126\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">(나)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 원자 번호는 A가 B보다 4만큼 크다.</p><p>ㄴ. (나)에서 B와 C는 모두 네온과 같은 전자 배치를 이룬다.</p><p>ㄷ. (가)가 생성될 때 A 원자 1개가 잃은 전자의 수와 (나)의 분자 1개에 있는 공유 전자쌍의 수는 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>A 이온과 B 이온의 전자 배치는 모두 2, 8이다. A는 마그네슘, B는 산소, C는 수소이고, (가)는 이온 결합, (나)는 공유 결합으로 생성된 화합물이다.</p><p>ㄱ. (○) A는 전자 2개를 잃어 전자가 10개가 되었으므로 원자 번호가 12이고, B는 전자 2개를 얻어 전자가 10개가 되었으므로 원자 번호가 8이다. 12 − 8 = 4</p><p>ㄴ. (×) (나)에서 B는 네온과 같은 전자 배치를 이루지만, C는 첫 번째 전자 껍질에 전자 2개가 채워져 헬륨과 같은 전자 배치를 이룬다.</p><p>ㄷ. (○) A 원자 1개가 잃은 전자는 2개이다. (나)에서 B는 C 2개와 각각 전자쌍 1개를 공유하므로 공유 전자쌍의 수는 2이다.</p>",
+   "why": "이온의 전자 배치가 같으면 원자 번호도 같다고 생각한다. 잃거나 얻은 전자의 수를 되돌려 원자의 전자 수를 구해야 한다.",
+   "concept": 5,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "원소와 주기율표에 대한 설명으로 옳지 <b>않은</b> 것은?",
+   "body": "",
+   "choices": [
+    "현재의 주기율표는 원자 번호와 화학적 성질을 기준으로 원소를 배열한 것이다.",
+    "비금속 원소는 모두 실온에서 기체 상태로 존재한다.",
+    "금속 원소는 주기율표에서 대체로 왼쪽과 가운데에 위치한다.",
+    "산소는 지구의 대기와 지각을 이루는 원소이다.",
+    "금은 전기가 잘 통하여 회로 기판에 이용된다."
+   ],
+   "answer": 2,
+   "solution": "<p>② 비금속 원소는 실온에서 대부분 기체 또는 고체 상태로 존재한다. 연필심에 이용되는 탄소는 실온에서 고체 상태인 비금속 원소이다.</p><p>①, ③ 주기율표는 원자 번호와 화학적 성질을 기준으로 배열한 표이며, 금속 원소는 대체로 왼쪽과 가운데에, 비금속 원소는 대체로 오른쪽에 위치한다.</p><p>④ 지구의 대기는 주로 질소와 산소로, 지각은 주로 산소와 규소로 이루어져 있다.</p><p>⑤ 금은 금속 원소이므로 전기가 잘 통한다.</p>",
+   "why": "산소, 질소, 수소만 떠올려 비금속 원소는 모두 기체라고 생각한다. 탄소처럼 실온에서 고체 상태인 비금속 원소도 있다.",
+   "concept": 0,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시: 금속·비금속과 주기율표(15분) → 알칼리 금속·할로젠(15분) → 전자 배치와 주기·족(20분). 2차시: 18족 원소와 화학 결합의 까닭(10분) → 이온 결합·공유 결합(20분) → 개념 확인·수능형 문제(20분).</li>\n    <li><b>설명 순서</b> 금속·비금속 분류 → 주기율표(주기, 족, 원자 번호) → 같은 족의 비슷한 성질(알칼리 금속, 할로젠) → \"왜 비슷한가\" → 보어 모형과 전자 껍질 → 2·3주기 전자 배치 표 → 원자가 전자 → 18족의 안정한 전자 배치 → \"나머지 원소는 18족처럼 되려고 결합한다\" → 염화 나트륨(전자 이동) → 물(전자쌍 공유).</li>\n    <li><b>판서</b> ① 1~3주기와 K, Ca를 넣은 주기율표(금속·비금속 색 구분). ② 2·3주기 전자 배치 표와 원자가 전자의 수. ③ 염화 나트륨의 이온 결합 모형. ④ 물 분자의 공유 결합 모형. ⑤ 이온 결합·공유 결합 비교표.</li>\n    <li><b>2015 개정과 달라진 점</b> 주기율표의 역사(되베라이너·뉴랜즈·멘델레예프·모즐리), 원소와 원자의 구분, 홑원소 물질·화합물 분류, 양성자·전자의 질량과 전하량 계산은 교과서에 없다. \"옥텟 규칙\"이라는 용어가 없고 \"18족 원소와 같은 전자 배치를 이루어 안정해진다\"로 설명한다. \"비활성 기체\"는 그림 설명에 한 번 나온다. 금속 결합, 에너지 준위 그래프, 공유 전자쌍 수와 단일·이중·삼중 결합, H<sub>2</sub>·O<sub>2</sub>·N<sub>2</sub>의 결합 모형, 분자 간 힘은 없다. 공유 결합의 예는 물 분자 하나, 이온 결합의 예는 염화 나트륨 하나이다. 알칼리 금속·할로젠의 반응식, 원자 번호에 따른 반응성 크기 비교, 밀도, 할로젠의 상태와 색 표도 없다(그림에 염소·브로민·아이오딘의 색 사진만 있다). 교과서 표기는 \"할로젠\", \"플루오린\", \"아이오딘\", \"염화 나트륨\"(띄어 씀)이다. 이온 결합 물질과 공유 결합 물질의 성질(전기 전도성)은 다음 소단원(68쪽 이후)에서 다룬다.</li>\n    <li><b>수능 포인트</b> ① 주기율표 일부에서 주기 = 전자 껍질의 수, 족 = 원자가 전자의 수 판단. ② 수소는 1족이지만 알칼리 금속이 아니고 비금속. ③ 알칼리 금속 + 물 → 수소 기체, 염기성(페놀프탈레인 붉은색). ④ 18족의 원자가 전자의 수는 0. ⑤ Na<sup>+</sup>은 네온, Cl<sup>−</sup>은 아르곤과 같은 전자 배치 / 물 분자에서 H는 헬륨, O는 네온과 같은 전자 배치.</li>\n    <li><b>확인 필요</b> 교과서는 전자 껍질의 최대 전자 수를 첫 번째(2개), 두 번째(8개)만 본문에 적는다. 세 번째 전자 껍질의 전자 수는 65쪽 그림(나트륨 1개 ~ 아르곤 8개)에서 읽은 것이다. 칼륨·칼슘의 전자 배치는 교과서에 없어 넣지 않았다. 준금속은 주기율표 범례에만 있고 본문 설명이 없어 그림 자리에만 표시하였다. 성취기준 [10통과1-02-04](결합의 차이와 화합물의 성질 비교)는 68쪽 이후 소단원의 내용이라 이 소단원 코드에서 뺐다. 수능형 07번의 물의 양(100 mL)은 문제용으로 만든 수치이다(교과서 탐구에는 물의 양이 적혀 있지 않다). 08번의 플루오린이 전자 1개를 얻어 네온과 같은 전자 배치가 된다는 내용은 교과서에 직접 나오지 않고, 염소의 예(66~67쪽)와 같은 방법으로 판단하게 한 것이다.</li>\n  </ul>"
+}

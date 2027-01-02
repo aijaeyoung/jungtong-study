@@ -1,0 +1,512 @@
+{
+ "id": "L29",
+ "book": "통합과학2",
+ "unit": "Ⅲ. 과학과 미래 사회",
+ "chapter": "1. 과학 기술의 활용",
+ "no": "13",
+ "title": "과학 기술 사회에서 빅데이터 활용",
+ "pages": "비상 통합과학2 120~123쪽",
+ "code": "[10통과2-03-02]",
+ "goals": [
+  "일상생활에서 실시간으로 생활 데이터 측정이 가능함을 설명할 수 있다.",
+  "빅데이터를 사용하고 있는 사례를 조사하여 빅데이터 활용의 장점과 문제점을 추론할 수 있다."
+ ],
+ "concepts": [
+  {
+   "title": "1. 실시간 생활 데이터 측정",
+   "html": "<ul>\n    <li>현대 사회는 과학 기술의 발달로 다양한 데이터를 <span class=\"blank\">실시간</span>으로 측정할 수 있게 되었다. 예) 스마트 기기에서 현재까지 걸은 걸음 수 확인</li>\n  </ul>\n  <table>\n    <thead><tr><th>측정하는 데이터</th><th>측정 도구</th><th>달라진 점</th></tr></thead>\n    <tbody>\n      <tr><td>미세 먼지 농도</td><td>디지털 탐구 도구</td><td>공기의 질을 쉽게 파악하고 대처할 수 있다.</td></tr>\n      <tr><td>심박수, 수면 패턴</td><td>스마트워치</td><td>자신의 <span class=\"blank\">건강 상태</span>를 간단하게 확인할 수 있다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L29_smartwatch.jpg\" alt=\"\"><p class=\"cap\">스마트워치</p></div>\n  <ul>\n    <li>[탐구] 학교 내 장소마다 미세 먼지 농도가 다른지 알아본다. 장소를 정하고(모둠별로 중복되지 않게) 미세 먼지 농도를 5분 간격으로 총 5회 측정한 뒤, <span class=\"blank\">평균값</span>을 온라인 협업 플랫폼에 올려 모둠별로 비교한다.</li>\n    <li>실시간으로 측정할 수 있는 데이터의 종류와 양이 늘어나면서 삶은 지금보다 건강하고 편리해진다.</li>\n  </ul>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 640 218\" width=\"640\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL29_1\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"11\" markerheight=\"11\" orient=\"auto-start-reverse\"><path d=\"M1.5 1.6L8.8 5L1.5 8.4z\" class=\"f-ac\"></path></marker><lineargradient id=\"gL29_1\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#e3e6ec\"></stop></lineargradient><lineargradient id=\"gL29_2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2b3040\"></stop><stop offset=\"1\" stop-color=\"#1c1f26\"></stop></lineargradient></defs>\n<rect x=\"14\" y=\"14\" width=\"282\" height=\"190\" rx=\"16\" class=\"f-tint\"></rect>\n<text x=\"155\" y=\"40\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">미세 먼지 농도 측정 (장소별)</text>\n<g transform=\"translate(26 62)\"><ellipse cx=\"27\" cy=\"92\" rx=\"26\" ry=\"3.5\" fill=\"#1c1f26\" fill-opacity=\"0.1\"></ellipse><rect x=\"0\" y=\"0\" width=\"54\" height=\"90\" rx=\"10\" fill=\"url(#gL29_1)\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect><rect x=\"7\" y=\"9\" width=\"40\" height=\"30\" rx=\"4\" fill=\"url(#gL29_2)\"></rect><path d=\"M12 29L18 24L24 27L31 18L37 22L42 16\" fill=\"none\" stroke=\"#d5efe6\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"42\" cy=\"16\" r=\"2\" fill=\"#f2c14e\"></circle><path d=\"M12 50H42\" stroke=\"#9aa3b5\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M12 58H42\" stroke=\"#9aa3b5\" stroke-width=\"2\" stroke-linecap=\"round\"></path><path d=\"M12 66H42\" stroke=\"#9aa3b5\" stroke-width=\"2\" stroke-linecap=\"round\"></path><circle cx=\"27\" cy=\"79\" r=\"4\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"1.2\"></circle></g>\n<circle cx=\"92\" cy=\"76\" r=\"2.2\" fill=\"#9aa3b5\"></circle>\n<circle cx=\"98\" cy=\"90\" r=\"1.6\" fill=\"#9aa3b5\"></circle>\n<circle cx=\"90\" cy=\"104\" r=\"1.8\" fill=\"#9aa3b5\"></circle>\n<circle cx=\"99\" cy=\"118\" r=\"2.2\" fill=\"#9aa3b5\"></circle>\n<circle cx=\"93\" cy=\"134\" r=\"1.5\" fill=\"#9aa3b5\"></circle>\n<path d=\"M118 110H278\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path>\n<circle cx=\"118\" cy=\"110\" r=\"10\" class=\"f-ac\" stroke=\"#fff\" stroke-width=\"2\"></circle>\n<text x=\"118\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">1회</text>\n<path d=\"M131 124Q138 131 145 124\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<text x=\"138\" y=\"145\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">5분</text>\n<circle cx=\"158\" cy=\"110\" r=\"10\" class=\"f-ac\" stroke=\"#fff\" stroke-width=\"2\"></circle>\n<text x=\"158\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">2회</text>\n<path d=\"M171 124Q178 131 185 124\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<text x=\"178\" y=\"145\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">5분</text>\n<circle cx=\"198\" cy=\"110\" r=\"10\" class=\"f-ac\" stroke=\"#fff\" stroke-width=\"2\"></circle>\n<text x=\"198\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">3회</text>\n<path d=\"M211 124Q218 131 225 124\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<text x=\"218\" y=\"145\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">5분</text>\n<circle cx=\"238\" cy=\"110\" r=\"10\" class=\"f-ac\" stroke=\"#fff\" stroke-width=\"2\"></circle>\n<text x=\"238\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">4회</text>\n<path d=\"M251 124Q258 131 265 124\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1\" stroke-linecap=\"round\"></path>\n<text x=\"258\" y=\"145\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#6b7384\">5분</text>\n<circle cx=\"278\" cy=\"110\" r=\"10\" class=\"f-ac\" stroke=\"#fff\" stroke-width=\"2\"></circle>\n<text x=\"278\" y=\"86\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">5회</text>\n<rect x=\"126\" y=\"160\" width=\"144\" height=\"26\" rx=\"13\" fill=\"#fff\"></rect>\n<circle cx=\"142\" cy=\"173\" r=\"7\" fill=\"#fff\" stroke=\"#6b7384\" stroke-width=\"1.2\"></circle><path d=\"M142 168.9V173H145.4\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"205\" y=\"177.3\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" class=\"t-ac\">5분 간격으로 총 5회</text>\n<path d=\"M301 109H311\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL29_1)\"></path>\n<rect x=\"316\" y=\"14\" width=\"92\" height=\"190\" rx=\"14\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<circle cx=\"362\" cy=\"88\" r=\"36\" class=\"f-tint\"></circle>\n<path d=\"M410 109H420\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL29_1)\"></path>\n<rect x=\"425\" y=\"14\" width=\"92\" height=\"190\" rx=\"14\" fill=\"#fff\" stroke=\"#c5cbd8\" stroke-width=\"1.2\"></rect>\n<circle cx=\"471\" cy=\"88\" r=\"36\" class=\"f-tint\"></circle>\n<path d=\"M519 109H529\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL29_1)\"></path>\n<rect x=\"534\" y=\"14\" width=\"92\" height=\"190\" rx=\"14\" class=\"f-ac\"></rect>\n<circle cx=\"580\" cy=\"88\" r=\"36\" fill=\"#fff\" fill-opacity=\"0.92\"></circle>\n<rect x=\"338\" y=\"86\" width=\"7\" height=\"20\" rx=\"1.5\" fill=\"#a9c1f2\"></rect>\n<rect x=\"348\" y=\"76\" width=\"7\" height=\"30\" rx=\"1.5\" fill=\"#a9c1f2\"></rect>\n<rect x=\"358\" y=\"90\" width=\"7\" height=\"16\" rx=\"1.5\" fill=\"#a9c1f2\"></rect>\n<rect x=\"368\" y=\"72\" width=\"7\" height=\"34\" rx=\"1.5\" fill=\"#a9c1f2\"></rect>\n<rect x=\"378\" y=\"82\" width=\"7\" height=\"24\" rx=\"1.5\" fill=\"#a9c1f2\"></rect>\n<path d=\"M334 106H390\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n<path d=\"M334 81H390\" stroke=\"#d93a3a\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"></path>\n<text x=\"362\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">평균값</text>\n<g transform=\"translate(452 53) scale(0.34)\"><path d=\"M30 62C12 62 3 50 8 38C10 28 20 22 30 24C32 10 46 2 60 6C70 8 77 15 80 22C94 18 108 26 108 40C118 45 116 62 98 62Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"3.82\" stroke-linejoin=\"round\"></path></g>\n<path d=\"M471 90V79M466.5 83.5L471 78.5L475.5 83.5\" fill=\"none\" stroke=\"#d93a3a\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<rect x=\"453\" y=\"93\" width=\"36\" height=\"22\" rx=\"3.5\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></rect>\n<rect x=\"459\" y=\"105\" width=\"5\" height=\"6\" rx=\"1\" fill=\"#a9c1f2\"></rect><rect x=\"467\" y=\"101\" width=\"5\" height=\"10\" rx=\"1\" fill=\"#2f5fd0\"></rect><rect x=\"475\" y=\"103\" width=\"5\" height=\"8\" rx=\"1\" fill=\"#a9c1f2\"></rect>\n<path d=\"M446 118.5H496\" stroke=\"#1c1f26\" stroke-width=\"2.6\" stroke-linecap=\"round\"></path>\n<text x=\"471\" y=\"152\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">온라인 협업</text>\n<text x=\"471\" y=\"169\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">플랫폼에 올리기</text>\n<rect x=\"558\" y=\"82\" width=\"12\" height=\"22\" rx=\"2\" fill=\"#a9c1f2\"></rect>\n<circle cx=\"564\" cy=\"75\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<rect x=\"574\" y=\"70\" width=\"12\" height=\"34\" rx=\"2\" fill=\"#2f5fd0\"></rect>\n<circle cx=\"580\" cy=\"63\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<rect x=\"590\" y=\"77\" width=\"12\" height=\"27\" rx=\"2\" fill=\"#a9c1f2\"></rect>\n<circle cx=\"596\" cy=\"70\" r=\"4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></circle>\n<path d=\"M552 104H608\" stroke=\"#1c1f26\" stroke-width=\"1.3\" stroke-linecap=\"round\"></path>\n<text x=\"580\" y=\"152\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">모둠별로</text>\n<text x=\"580\" y=\"169\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">비교</text>\n</svg>\n    <p class=\"cap\">미세 먼지 농도 측정 탐구</p>\n  </div>",
+   "blanks": [
+    "실시간",
+    "건강 상태",
+    "평균값"
+   ]
+  },
+  {
+   "title": "2. 빅데이터",
+   "html": "<ul>\n    <li><b>빅데이터</b>: 기존의 데이터 관리 및 처리 도구로는 다루기 어려운 <span class=\"blank\">방대한 양</span>의 데이터</li>\n    <li>형성: 다양하고 많은 양의 데이터가 <span class=\"blank\">디지털</span> 형태로 전환되어 실시간으로 빠르게 수집되면서 형성된다.</li>\n    <li>빅데이터를 효과적으로 저장 및 처리하는 기술도 함께 발전하고 있다.</li>\n  </ul>\n  <div class=\"fig photo\"><img src=\"content/photos/L29_datacenter.jpg\" alt=\"\"><p class=\"cap\">빅데이터의 저장 및 처리</p></div>\n  <div class=\"fig svg\">\n    <svg viewbox=\"0 0 620 200\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arL29_2\" viewbox=\"0 0 10 10\" refx=\"7.5\" refy=\"5\" markerunits=\"userSpaceOnUse\" markerwidth=\"11\" markerheight=\"11\" orient=\"auto-start-reverse\"><path d=\"M1.5 1.6L8.8 5L1.5 8.4z\" class=\"f-ac\"></path></marker><lineargradient id=\"gL29_3\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#dbe6fb\"></stop><stop offset=\"1\" stop-color=\"#a9c1f2\"></stop></lineargradient><lineargradient id=\"gL29_4\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"></stop><stop offset=\"1\" stop-color=\"#dbe6fb\"></stop></lineargradient><lineargradient id=\"gL29_5\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2b3040\"></stop><stop offset=\"1\" stop-color=\"#1c1f26\"></stop></lineargradient></defs>\n<circle cx=\"84\" cy=\"78\" r=\"62\" class=\"f-tint\"></circle>\n<path d=\"M152 78H165\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL29_2)\"></path>\n<circle cx=\"235\" cy=\"78\" r=\"62\" class=\"f-tint\"></circle>\n<path d=\"M303 78H316\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL29_2)\"></path>\n<circle cx=\"386\" cy=\"78\" r=\"62\" class=\"f-tint\"></circle>\n<path d=\"M454 78H467\" fill=\"none\" class=\"s-ac\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#arL29_2)\"></path>\n<circle cx=\"537\" cy=\"78\" r=\"62\" class=\"f-tint\"></circle>\n<g transform=\"translate(40 30) rotate(-8 14 14)\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M7 9H21M7 14H21M7 19H16\" stroke=\"#6b7384\" stroke-width=\"1.6\" stroke-linecap=\"round\"></path></g>\n<g transform=\"translate(78 24) rotate(6 14 14)\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#dbe6fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><circle cx=\"19.5\" cy=\"9.5\" r=\"2.6\" fill=\"#f2c14e\"></circle><path d=\"M4 22L11 13L16 18L19 15L24 22Z\" fill=\"#2f5fd0\" stroke-linejoin=\"round\"></path></g>\n<g transform=\"translate(106 52) rotate(10 14 14)\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#fbeec8\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M11 20V8L20 6V18\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"9\" cy=\"20\" r=\"2.6\" fill=\"#1c1f26\"></circle><circle cx=\"18\" cy=\"18\" r=\"2.6\" fill=\"#1c1f26\"></circle></g>\n<g transform=\"translate(32 68) rotate(7 14 14)\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#d5efe6\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M4 15H9L12 8L16 21L19 15H24\" fill=\"none\" stroke=\"#12916a\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></g>\n<g transform=\"translate(68 62) rotate(-6 14 14)\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M14 23C9 17 7.5 14 7.5 11.5A6.5 6.5 0 0 1 20.5 11.5C20.5 14 19 17 14 23Z\" fill=\"#d93a3a\"></path><circle cx=\"14\" cy=\"11.5\" r=\"2.4\" fill=\"#fff\"></circle></g>\n<g transform=\"translate(90 94) rotate(-9 14 14)\"><rect width=\"28\" height=\"28\" rx=\"6\" fill=\"#dbe6fb\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></rect><path d=\"M6 7H22Q23 7 23 8V17Q23 18 22 18H13L8.5 22V18H6Q5 18 5 17V8Q5 7 6 7Z\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.1\" stroke-linejoin=\"round\"></path><path d=\"M9 11H19M9 14.5H16\" stroke=\"#6b7384\" stroke-width=\"1.2\" stroke-linecap=\"round\"></path></g>\n<path d=\"M187 78C192 54 198 54 203 78S214 102 219 78\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path>\n<path d=\"M223 78H231M228 74L232 78L228 82\" fill=\"none\" stroke=\"#6b7384\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<rect x=\"237\" y=\"48\" width=\"48\" height=\"60\" rx=\"8\" fill=\"url(#gL29_5)\"></rect>\n<text x=\"261\" y=\"68\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d5efe6\">0 1 1 0</text>\n<text x=\"261\" y=\"84\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1 0 0 1</text>\n<text x=\"261\" y=\"100\" font-size=\"11.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#d5efe6\">0 1 0 1</text>\n<path d=\"M336 60H352\" stroke=\"#2f5fd0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-opacity=\"0.75\"></path>\n<circle cx=\"358\" cy=\"60\" r=\"2.4\" fill=\"#2f5fd0\"></circle>\n<path d=\"M336 78H360\" stroke=\"#2f5fd0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-opacity=\"0.75\"></path>\n<circle cx=\"366\" cy=\"78\" r=\"2.4\" fill=\"#2f5fd0\"></circle>\n<path d=\"M336 96H352\" stroke=\"#2f5fd0\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-opacity=\"0.75\"></path>\n<circle cx=\"358\" cy=\"96\" r=\"2.4\" fill=\"#2f5fd0\"></circle>\n<rect x=\"394\" y=\"42\" width=\"8\" height=\"8\" rx=\"2\" fill=\"#6b7384\"></rect><path d=\"M417 55L422 50\" stroke=\"#6b7384\" stroke-width=\"3\" stroke-linecap=\"round\"></path>\n<circle cx=\"398\" cy=\"80\" r=\"30\" fill=\"url(#gL29_4)\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></circle>\n<circle cx=\"398\" cy=\"80\" r=\"23.5\" fill=\"#fff\" stroke=\"#9aa3b5\" stroke-width=\"0.9\"></circle>\n<path d=\"M417.5 80.0L420.0 80.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M414.9 89.8L417.1 91.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M407.8 96.9L409.0 99.1\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M398.0 99.5L398.0 102.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M388.2 96.9L387.0 99.1\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M381.1 89.8L378.9 91.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M378.5 80.0L376.0 80.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M381.1 70.2L378.9 69.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M388.2 63.1L387.0 60.9\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M398.0 60.5L398.0 58.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M407.8 63.1L409.0 60.9\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M414.9 70.2L417.1 69.0\" stroke=\"#6b7384\" stroke-width=\"1.1\" stroke-linecap=\"round\"></path>\n<path d=\"M398 80L409 68\" stroke=\"#d93a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"></path><circle cx=\"398\" cy=\"80\" r=\"2.8\" fill=\"#1c1f26\"></circle>\n<ellipse cx=\"537\" cy=\"122\" rx=\"38\" ry=\"5\" fill=\"#1c1f26\" fill-opacity=\"0.1\"></ellipse>\n<path d=\"M503 44.88V111.12A34.0 10.88 0 0 0 571 111.12V44.88\" fill=\"url(#gL29_3)\" stroke=\"#1c1f26\" stroke-width=\"1.5\" stroke-linejoin=\"round\"></path><path d=\"M503 67.0A34.0 10.88 0 0 0 571 67.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.20\"></path><path d=\"M503 89.0A34.0 10.88 0 0 0 571 89.0\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.20\"></path><ellipse cx=\"537.0\" cy=\"44.88\" rx=\"34.0\" ry=\"10.88\" fill=\"#f3f7fe\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></ellipse>\n<circle cx=\"515\" cy=\"66.0\" r=\"2.4\" fill=\"#1f3f95\"></circle><path d=\"M523 67.5H543\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path>\n<circle cx=\"515\" cy=\"88.5\" r=\"2.4\" fill=\"#1f3f95\"></circle><path d=\"M523 90.0H543\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path>\n<circle cx=\"515\" cy=\"111.0\" r=\"2.4\" fill=\"#1f3f95\"></circle><path d=\"M523 112.5H543\" stroke=\"#fff\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-opacity=\"0.9\"></path>\n<text x=\"84\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">다양하고 많은</text>\n<text x=\"84\" y=\"181\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">양의 데이터</text>\n<text x=\"235\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">디지털 형태로</text>\n<text x=\"235\" y=\"181\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">전환</text>\n<text x=\"386\" y=\"164\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">실시간으로</text>\n<text x=\"386\" y=\"181\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">빠르게 수집</text>\n<rect x=\"467\" y=\"148\" width=\"140\" height=\"42\" rx=\"12\" class=\"f-ac\"></rect>\n<text x=\"537\" y=\"165\" font-size=\"13.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">빅데이터</text>\n<text x=\"537\" y=\"182\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">(방대한 양의 데이터)</text>\n</svg>\n    <p class=\"cap\">빅데이터의 형성</p>\n  </div>",
+   "blanks": [
+    "방대한 양",
+    "디지털"
+   ]
+  },
+  {
+   "title": "3. 빅데이터의 활용 사례",
+   "html": "<table>\n    <thead><tr><th>분야</th><th>분석하는 빅데이터</th><th>가능해진 일</th></tr></thead>\n    <tbody>\n      <tr><td>과학 실험</td><td>여러 연구자에 의해 수집된 빅데이터</td><td>개별 연구자만으로는 기존에 수행하기 어려웠던 과학 실험을 수행한다.</td></tr>\n      <tr><td>기상 관측</td><td>기상 위성과 기상 관측소에서 수집한 빅데이터</td><td>기상 현상의 <span class=\"blank\">패턴</span>을 찾아 기상 현상 예측의 정확도가 증가한다.</td></tr>\n      <tr><td>유전체 분석</td><td>유전체와 관련된 빅데이터</td><td>개인에게 발생 가능한 <span class=\"blank\">질병</span>을 예측하고, 유전적 특성에 맞는 적절한 치료를 받는다.</td></tr>\n      <tr><td>신약 개발</td><td>기존 의약품 및 질병과 관련된 빅데이터</td><td>특정 질병을 치료할 수 있는 <span class=\"blank\">신약 후보 물질</span>과 합성하는 방법을 찾는다.</td></tr>\n    </tbody>\n  </table>\n  <div class=\"fig photo\"><img src=\"content/photos/L29_satellite.jpg\" alt=\"\"><p class=\"cap\">기상 위성 관측 영상</p></div>\n  <ul>\n    <li>유전체: 한 개체의 모든 유전정보</li>\n    <li>기상청 날씨마루: 기상 현상과 관련된 빅데이터를 분석하여 농산물 생산성 예측 서비스를 제공한다.</li>\n    <li>일상생활: 맛집 정보를 제공하는 앱의 별점과 평가, 여행 계획을 세울 때 쓰는 앱 추천과 예상 날씨</li>\n  </ul>\n  <div class=\"point\">분야와 \"분석하는 빅데이터 → 가능해진 일\"을 짝 지어 묻는다. 기상 관측은 예측의 정확도 <b>증가</b>이다.</div>",
+   "blanks": [
+    "패턴",
+    "질병",
+    "신약 후보 물질"
+   ]
+  },
+  {
+   "title": "4. 빅데이터 활용의 장점과 문제점",
+   "html": "<table>\n    <thead><tr><th>장점</th><th>문제점</th></tr></thead>\n    <tbody>\n      <tr><td>현상에 대한 더 빠른 <span class=\"blank\">이해</span>와 정확한 <span class=\"blank\">예측</span>이 가능하다.<br>일상생활에서도 폭넓게 활용하여 삶이 풍요로워진다.</td><td><span class=\"blank\">사생활 침해</span> 가능성<br>충분히 검증되지 못한 데이터의 활용 가능성<br>지나친 데이터 의존</td></tr>\n    </tbody>\n  </table>\n  <ul>\n    <li>빅데이터를 활용할 때에는 장점뿐만 아니라 문제점도 인식하고, 문제를 최소화하기 위해 노력해야 한다.</li>\n  </ul>\n  <div class=\"warn\">사생활 침해 가능성은 빅데이터를 <b>형성하는 과정</b>에서 제기되는 문제점이다. 빅데이터라고 해서 모두 검증된 데이터인 것은 아니다.</div>",
+   "blanks": [
+    "이해",
+    "예측",
+    "사생활 침해"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "n": 1,
+   "type": "ox",
+   "html": "현대 사회는 과학 기술의 발달로 다양한 데이터를 실시간으로 측정할 수 있게 되었다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "type": "ox",
+   "html": "스마트워치로 심박수, 수면 패턴과 같은 데이터를 측정하여 자신의 건강 상태를 확인할 수 있다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 0
+  },
+  {
+   "n": 3,
+   "type": "ox",
+   "html": "빅데이터는 기존의 데이터 관리 및 처리 도구로 쉽게 다룰 수 있는 데이터이다.",
+   "answer": "×",
+   "explain": "기존의 데이터 관리 및 처리 도구로는 다루기 어려운 방대한 양의 데이터이다.",
+   "accept": [],
+   "concept": 1
+  },
+  {
+   "n": 4,
+   "type": "ox",
+   "html": "기상 위성과 기상 관측소에서 수집한 빅데이터를 분석하면서 기상 현상 예측의 정확도가 감소하였다.",
+   "answer": "×",
+   "explain": "기상 현상의 패턴을 찾아 기상 현상 예측의 정확도가 증가하였다.",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 5,
+   "type": "ox",
+   "html": "기존 의약품 및 질병과 관련된 빅데이터를 분석하여 신약 후보 물질과 합성하는 방법을 찾을 수 있다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "type": "ox",
+   "html": "빅데이터를 형성하는 과정에서 사생활 침해 가능성이 문제점으로 제기된다.",
+   "answer": "○",
+   "explain": "",
+   "accept": [],
+   "concept": 3
+  },
+  {
+   "n": 7,
+   "type": "short",
+   "html": "기존의 데이터 관리 및 처리 도구로는 다루기 어려운 방대한 양의 데이터를 (　　　)(이)라고 한다.",
+   "answer": "빅데이터",
+   "explain": "",
+   "accept": [
+    [
+     "빅데이터"
+    ]
+   ],
+   "concept": 1
+  },
+  {
+   "n": 8,
+   "type": "short",
+   "html": "한 개체의 모든 유전정보를 (　　　)(이)라고 한다.",
+   "answer": "유전체",
+   "explain": "",
+   "accept": [
+    [
+     "유전체"
+    ]
+   ],
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "type": "short",
+   "html": "빅데이터를 분석하면서 현상에 대한 더 빠른 이해와 정확한 (　　　)이/가 가능해졌다.",
+   "answer": "예측",
+   "explain": "",
+   "accept": [
+    [
+     "예측"
+    ]
+   ],
+   "concept": 3
+  },
+  {
+   "n": 10,
+   "type": "short",
+   "html": "빅데이터 활용의 문제점 세 가지는 사생활 침해 가능성, 충분히 검증되지 못한 데이터의 활용 가능성, 지나친 (　　　)이다.",
+   "answer": "데이터 의존",
+   "explain": "",
+   "accept": [
+    [
+     "데이터 의존"
+    ]
+   ],
+   "concept": 3
+  }
+ ],
+ "questions": [
+  {
+   "n": 1,
+   "hard": false,
+   "stem": "다음은 디지털 탐구 도구를 활용하여 학교 내 장소별 미세 먼지 농도를 측정한 탐구이다.",
+   "body": "<div class=\"box\">\n    <p>[과정]</p>\n    <p>(가) 모둠별로 서로 다른 장소를 선정한다.</p>\n    <p>(나) 선정한 장소에서 미세 먼지 농도를 5분 간격으로 총 5회 측정한다.</p>\n    <p>(다) 측정한 미세 먼지 농도의 평균값을 온라인 협업 플랫폼에 올린다.</p>\n    <p>[결과] (농도는 상댓값)</p>\n    <table>\n      <thead><tr><th>장소</th><th>1회</th><th>2회</th><th>3회</th><th>4회</th><th>5회</th></tr></thead>\n      <tbody>\n        <tr><td>교실</td><td>8</td><td>9</td><td>10</td><td>9</td><td>9</td></tr>\n        <tr><td>운동장</td><td>14</td><td>16</td><td>15</td><td>17</td><td>13</td></tr>\n        <tr><td>과학실</td><td>6</td><td>7</td><td>6</td><td>8</td><td>8</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 미세 먼지 농도의 평균값은 운동장이 가장 크다.</p><p>ㄴ. 한 장소에서 1회째 측정한 때부터 5회째 측정한 때까지의 시간은 25분이다.</p><p>ㄷ. 이와 같이 실시간으로 측정한 데이터로 공기의 질을 파악하고 대처할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 평균값은 교실 (8+9+10+9+9)÷5 = 9, 운동장 (14+16+15+17+13)÷5 = 15, 과학실 (6+7+6+8+8)÷5 = 7이다.</p>\n    <p>ㄴ. (×) 1회째부터 5회째까지 측정 사이의 간격은 4번이다. 5분 × 4 = 20분이 걸린다.</p>\n    <p>ㄷ. (○) 미세 먼지 농도와 같은 데이터를 실시간으로 측정하면서 공기의 질을 쉽게 파악하고 대처할 수 있게 되었다.</p>",
+   "why": "측정 횟수(5회)와 측정 사이 간격의 수(4번)를 같다고 본다.",
+   "concept": 0
+  },
+  {
+   "n": 2,
+   "hard": false,
+   "stem": "표는 맛집 정보를 제공하는 앱에서 확인한 동네 음식점 세 곳의 정보이다. 평가 항목은 한 사람이 3개까지 복수 선택할 수 있다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>음식점</th><th>별점(5점 만점)</th><th>참여 인원(명)</th><th>\"음식이 맛있어요.\" 선택 수</th></tr></thead>\n      <tbody>\n        <tr><td>맛있다 칼국수</td><td>4.8</td><td>80</td><td>64</td></tr>\n        <tr><td>할머니 칼국수</td><td>4.6</td><td>5000</td><td>3648</td></tr>\n        <tr><td>손 칼국수</td><td>4.2</td><td>1300</td><td>973</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 별점이 가장 높은 음식점은 참여 인원이 가장 적다.</p><p>ㄴ. \"음식이 맛있어요.\" 선택 수는 할머니 칼국수가 가장 많다.</p><p>ㄷ. 참여 인원에 대한 \"음식이 맛있어요.\" 선택 수의 비율은 할머니 칼국수가 가장 크다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 별점이 4.8로 가장 높은 맛있다 칼국수의 참여 인원은 80명으로 가장 적다.</p>\n    <p>ㄴ. (○) 3648 &gt; 973 &gt; 64이다.</p>\n    <p>ㄷ. (×) 맛있다 칼국수 64÷80 = 0.80, 할머니 칼국수 3648÷5000 ≒ 0.73, 손 칼국수 973÷1300 ≒ 0.75이다. 비율은 맛있다 칼국수가 가장 크다.</p>",
+   "why": "선택 수가 가장 많으면 비율도 가장 크다고 본다.",
+   "concept": 2
+  },
+  {
+   "n": 3,
+   "hard": false,
+   "stem": "표는 빅데이터를 활용하는 분야 (가)~(다)를 나타낸 것이다. (가)~(다)는 각각 과학 실험, 기상 관측, 신약 개발 중 하나이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>분야</th><th>분석하는 빅데이터</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>기존 의약품 및 질병과 관련된 빅데이터</td></tr>\n        <tr><td>(나)</td><td>기상 위성과 기상 관측소에서 수집한 빅데이터</td></tr>\n        <tr><td>(다)</td><td>여러 연구자에 의해 수집된 빅데이터</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)는 과학 실험이다.</p><p>ㄴ. (나)에서는 빅데이터를 분석하여 기상 현상의 패턴을 찾는다.</p><p>ㄷ. (다)에서는 개별 연구자 한 사람이 수집한 데이터만을 기반으로 한다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (×) 기존 의약품 및 질병과 관련된 빅데이터를 분석하는 (가)는 신약 개발이다. 과학 실험은 (다)이다.</p>\n    <p>ㄴ. (○) (나)는 기상 관측이다. 빅데이터를 분석하여 기상 현상의 패턴을 찾아 예측의 정확도가 증가하였다.</p>\n    <p>ㄷ. (×) (다)는 여러 연구자에 의해 수집된 빅데이터를 기반으로 한다. 그래서 개별 연구자만으로는 수행하기 어려웠던 과학 실험을 수행할 수 있다.</p>",
+   "why": "의약품이라는 낱말을 보고 실험 분야로 짝 짓는다.",
+   "concept": 2
+  },
+  {
+   "n": 4,
+   "hard": false,
+   "stem": "다음은 빅데이터 활용에 대한 학생 A~C의 대화이다.",
+   "body": "<div class=\"box\">\n    <p>학생 A: 여러 분야에서 형성된 빅데이터를 분석하면서 현상에 대한 더 빠른 이해와 정확한 예측이 가능해졌어.</p>\n    <p>학생 B: 빅데이터를 형성하는 과정에서 사생활 침해 가능성이 제기되고 있어.</p>\n    <p>학생 C: 빅데이터에는 충분히 검증된 데이터만 포함되므로 데이터에 의존할수록 좋아.</p>\n  </div><p class=\"ask\">제시한 내용이 옳은 학생만을 있는 대로 고른 것은?</p>",
+   "choices": [
+    "A",
+    "A, B",
+    "A, C",
+    "B, C",
+    "A, B, C"
+   ],
+   "answer": 2,
+   "solution": "<p>A. (○) 빅데이터 활용의 장점이다.</p>\n    <p>B. (○) 빅데이터를 형성하는 과정에서 사생활 침해 가능성이 제기된다.</p>\n    <p>C. (×) 충분히 검증되지 못한 데이터의 활용 가능성과 지나친 데이터 의존은 빅데이터 활용의 문제점이다.</p>",
+   "why": "빅데이터는 양이 많으므로 모두 믿을 수 있는 데이터라고 본다.",
+   "concept": 3
+  },
+  {
+   "n": 5,
+   "hard": false,
+   "stem": "다음은 빅데이터에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 현대 사회에서는 다양하고 많은 양의 데이터가 디지털 형태로 전환되어 실시간으로 빠르게 수집되면서 빅데이터가 형성되고 있다.</p>\n    <p>(나) 기상청 날씨마루에서는 기상 현상과 관련된 빅데이터를 분석하여 농산물 생산성 예측 서비스를 제공한다.</p>\n    <p>(다) 유전체와 관련된 빅데이터를 분석하여 개인에게 발생 가능한 질병을 예측한다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 빅데이터는 기존의 데이터 관리 및 처리 도구로는 다루기 어려운 방대한 양의 데이터이다.</p><p>ㄴ. (나)는 빅데이터를 분석하여 예측에 활용한 사례이다.</p><p>ㄷ. (다)를 활용하면 유전적 특성에 맞는 적절한 치료를 받을 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) 빅데이터의 뜻이다.</p>\n    <p>ㄴ. (○) 기상 현상과 관련된 빅데이터를 분석하여 농산물 생산성을 예측한다.</p>\n    <p>ㄷ. (○) 유전체 분석으로 개인에게 발생 가능한 질병을 예측하고, 유전적 특성에 맞는 적절한 치료를 받을 수 있다.</p>",
+   "why": "(나)를 기상 관측 사례로만 보고 예측에 활용한 사례임을 놓친다.",
+   "concept": 2
+  },
+  {
+   "n": 6,
+   "hard": false,
+   "stem": "표는 학생 A가 스마트워치로 어느 날 측정한 걸음 수와 평균 심박수를 시간대별로 나타낸 것이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시간대</th><th>걸음 수(걸음)</th><th>평균 심박수(회/분)</th></tr></thead>\n      <tbody>\n        <tr><td>06~09시</td><td>1200</td><td>72</td></tr>\n        <tr><td>09~12시</td><td>800</td><td>70</td></tr>\n        <tr><td>12~15시</td><td>2600</td><td>85</td></tr>\n        <tr><td>15~18시</td><td>3400</td><td>96</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 06시부터 18시까지 걸은 걸음 수는 7000걸음이다.</p><p>ㄴ. 걸음 수가 많은 시간대일수록 평균 심박수가 크다.</p><p>ㄷ. 스마트워치로 심박수와 같은 데이터를 측정하여 자신의 건강 상태를 간단하게 확인할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (×) 1200 + 800 + 2600 + 3400 = 8000걸음이다.</p>\n    <p>ㄴ. (○) 걸음 수가 800 &lt; 1200 &lt; 2600 &lt; 3400인 순서로 평균 심박수도 70 &lt; 72 &lt; 85 &lt; 96이다.</p>\n    <p>ㄷ. (○) 스마트워치를 사용하여 심박수, 수면 패턴과 같은 데이터를 측정하면서 자신의 건강 상태를 간단하게 확인할 수 있게 되었다.</p>",
+   "why": "시간대 순서대로만 보고 09~12시에 심박수가 줄었으므로 ㄴ이 틀렸다고 본다. 걸음 수 순서로 다시 늘어놓아야 한다.",
+   "concept": 0
+  },
+  {
+   "n": 7,
+   "hard": false,
+   "stem": "표는 유전체와 관련된 빅데이터를 분석하여 사람 A와 B에게 질병 X와 Y가 발생할 가능성을 예측한 결과이다. 값은 전체 사람의 평균을 1로 한 상댓값이다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>사람</th><th>질병 X</th><th>질병 Y</th></tr></thead>\n      <tbody>\n        <tr><td>A</td><td>2.4</td><td>0.6</td></tr>\n        <tr><td>B</td><td>0.8</td><td>1.5</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 질병 X가 발생할 가능성은 A가 B보다 큰 것으로 예측되었다.</p><p>ㄴ. 이 결과는 B에게 질병 Y가 반드시 발생한다는 것을 뜻한다.</p><p>ㄷ. 이 분석에 쓰인 유전체는 한 개체의 모든 유전정보이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 질병 X의 값은 A가 2.4, B가 0.8이다.</p>\n    <p>ㄴ. (×) 유전체 분석은 개인에게 발생 가능한 질병을 예측하는 것이다. 값이 평균보다 크다고 해서 질병이 반드시 발생하는 것은 아니다.</p>\n    <p>ㄷ. (○) 유전체의 뜻이다.</p>",
+   "why": "예측한 가능성이 크다는 것과 실제로 발생한다는 것을 같다고 본다.",
+   "concept": 2
+  },
+  {
+   "n": 8,
+   "hard": false,
+   "stem": "그림은 지역 (가)와 (나)의 농산물 A 생산량을 연도별로 나타낸 것이다. 2019년부터 2023년까지는 실제 생산량이고, 점선으로 이은 2024년의 값은 기상 현상과 관련된 빅데이터를 분석하여 예측한 생산량이다.",
+   "body": "<div class=\"box\">\n    <div class=\"fig svg\">\n    <svg viewbox=\"0 0 286 194\" width=\"286\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M40 145H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 132H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 119H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 106H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 93H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 80H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 67H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 54H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 41H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 28H262\" fill=\"none\" stroke=\"#9aa3b5\" stroke-width=\"0.6\"></path><path d=\"M40 24V158H266\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path>\n<text x=\"34\" y=\"162\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">0</text><text x=\"34\" y=\"136\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">2</text><text x=\"34\" y=\"110\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">4</text><text x=\"34\" y=\"84\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">6</text><text x=\"34\" y=\"58\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">8</text><text x=\"34\" y=\"32\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">10</text><path d=\"M62 158V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"62\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1c1f26\">2019</text><path d=\"M98 158V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"98\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1c1f26\">2020</text><path d=\"M134 158V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"134\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1c1f26\">2021</text><path d=\"M170 158V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"170\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1c1f26\">2022</text><path d=\"M206 158V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"206\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1c1f26\">2023</text><path d=\"M242 158V162\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.2\"></path><text x=\"242\" y=\"176\" text-anchor=\"middle\" font-size=\"11\" fill=\"#1c1f26\">2024</text>\n<text x=\"4\" y=\"13\" font-size=\"11\" fill=\"#1c1f26\">생산량(상댓값)</text><text x=\"266\" y=\"191\" text-anchor=\"end\" font-size=\"11\" fill=\"#1c1f26\">연도(년)</text>\n<path d=\"M62 80L98 67L134 54L170 80L206 67\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M206 67L242 54\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"></path>\n<path d=\"M62 93L98 93L134 80L170 67L206 80\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M206 80L242 93\" fill=\"none\" stroke=\"#2f5fd0\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" stroke-linecap=\"round\"></path>\n<circle cx=\"62\" cy=\"80\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"59\" y=\"90\" width=\"6\" height=\"6\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.5\"></rect><circle cx=\"98\" cy=\"67\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"95\" y=\"90\" width=\"6\" height=\"6\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.5\"></rect><circle cx=\"134\" cy=\"54\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"131\" y=\"77\" width=\"6\" height=\"6\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.5\"></rect><circle cx=\"170\" cy=\"80\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"167\" y=\"64\" width=\"6\" height=\"6\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.5\"></rect><circle cx=\"206\" cy=\"67\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"203\" y=\"77\" width=\"6\" height=\"6\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.5\"></rect><circle cx=\"242\" cy=\"54\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"239\" y=\"90\" width=\"6\" height=\"6\" fill=\"#fff\" stroke=\"#2f5fd0\" stroke-width=\"1.5\"></rect>\n<text x=\"250\" y=\"58\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1c1f26\">(가)</text><text x=\"250\" y=\"97\" font-size=\"11.5\" font-weight=\"700\" fill=\"#2f5fd0\">(나)</text>\n    </svg>\n    </div>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 2019년부터 2023년까지 (가)의 생산량은 해마다 증가하였다.</p><p>ㄴ. 2024년에 (가)의 생산량은 2023년보다 증가할 것으로 예측되었다.</p><p>ㄷ. 2019년부터 2023년까지 생산량은 해마다 (가)가 (나)보다 많다.</p></div>",
+   "choices": [
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (×) (가)의 생산량은 6 → 7 → 8 → 6 → 7로, 2022년에 감소하였다.</p>\n    <p>ㄴ. (○) (가)의 생산량은 2023년에 7이고, 2024년의 예측한 값은 8이다.</p>\n    <p>ㄷ. (×) 2022년에는 (가)가 6, (나)가 7로 (나)가 더 많다.</p>",
+   "why": "두 선이 엇갈리는 2022년을 확인하지 않고 처음과 끝의 값만 비교한다.",
+   "concept": 2
+  },
+  {
+   "n": 9,
+   "hard": true,
+   "stem": "표는 어느 지역에서 시기 (가)와 (나)에 다음 날 비가 오는지를 예측한 결과이다. (나)는 (가)보다 기상 위성과 기상 관측소에서 수집하여 분석한 데이터의 양이 많다.",
+   "body": "<div class=\"box\">\n    <table>\n      <thead><tr><th>시기</th><th>예측한 횟수(회)</th><th>예측이 맞은 횟수(회)</th></tr></thead>\n      <tbody>\n        <tr><td>(가)</td><td>200</td><td>150</td></tr>\n        <tr><td>(나)</td><td>250</td><td>210</td></tr>\n      </tbody>\n    </table>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 예측한 횟수에 대한 예측이 맞은 횟수의 비율은 (나)가 (가)보다 크다.</p><p>ㄴ. 예측이 틀린 횟수는 (나)가 (가)보다 많다.</p><p>ㄷ. 이 결과는 빅데이터를 분석하면서 기상 현상 예측의 정확도가 증가하였다는 설명에 부합한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) (가)는 150 ÷ 200 = 0.75, (나)는 210 ÷ 250 = 0.84이다.</p>\n    <p>ㄴ. (×) 틀린 횟수는 (가)가 200 − 150 = 50회, (나)가 250 − 210 = 40회이다. (가)가 더 많다.</p>\n    <p>ㄷ. (○) 분석한 데이터의 양이 많은 (나)에서 맞은 비율이 더 크다. 기상 위성과 기상 관측소에서 수집한 빅데이터를 분석하여 기상 현상의 패턴을 찾으면서 예측의 정확도가 증가하였다.</p>",
+   "why": "예측한 횟수가 많은 (나)가 틀린 횟수도 많다고 보고 빼기를 하지 않는다.",
+   "concept": 2
+  },
+  {
+   "n": 10,
+   "hard": true,
+   "stem": "다음은 어느 도시의 미세 먼지 정보 서비스에 대한 자료이다.",
+   "body": "<div class=\"box\">\n    <p>(가) 도시 곳곳에 설치한 측정 도구 300대가 각각 1분마다 미세 먼지 농도를 측정하여 디지털 형태로 전송한다.</p>\n    <p>(나) 수집한 데이터를 분석하여 다음 날의 미세 먼지 농도를 예측하고 시민에게 알린다.</p>\n    <p>(다) 일부 측정 도구가 고장으로 실제와 다른 값을 전송하였으나, 이를 확인하지 않고 분석에 사용하였다.</p>\n  </div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서 하루 동안 수집되는 측정값은 432000개이다.</p><p>ㄴ. (다)는 충분히 검증되지 못한 데이터를 활용한 사례이다.</p><p>ㄷ. (나)의 예측은 빅데이터를 분석한 결과이므로 실제 농도와 항상 일치한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (○) 측정 도구 한 대가 하루 동안 측정하는 횟수는 60회/시간 × 24시간 = 1440회이다. 300대 × 1440회 = 432000개이다.</p>\n    <p>ㄴ. (○) 고장 난 측정 도구의 값을 확인하지 않고 사용하였으므로 충분히 검증되지 못한 데이터의 활용에 해당한다.</p>\n    <p>ㄷ. (×) 빅데이터를 분석하면 더 정확한 예측이 가능해지지만, 예측이 실제와 항상 일치하는 것은 아니다. (다)처럼 검증되지 못한 데이터가 섞일 수도 있다. 지나친 데이터 의존은 빅데이터 활용의 문제점이다.</p>",
+   "why": "하루를 24시간으로만 계산하여 300 × 24로 구하거나, 빅데이터로 예측한 결과는 틀리지 않는다고 본다.",
+   "concept": 0
+  },
+  {
+   "n": 11,
+   "hard": false,
+   "stem": "그림은 학생 A가 잠을 잔 23시부터 다음 날 7시까지 스마트워치로 측정한 수면 패턴을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 306 186\" width=\"306\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M78 46H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"71\" y=\"50\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">깨어 있음</text><path d=\"M78 86H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"71\" y=\"90\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">얕은 수면</text><path d=\"M78 126H286\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"71\" y=\"130\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">깊은 수면</text><path d=\"M78 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"78\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">23</text><path d=\"M103 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"103\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><path d=\"M128 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"128\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1</text><path d=\"M153 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"153\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2</text><path d=\"M178 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"178\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3</text><path d=\"M203 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"203\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4</text><path d=\"M228 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"228\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">5</text><path d=\"M253 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"253\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">6</text><path d=\"M278 24V150\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"278\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">7</text><path d=\"M78 24V150H286\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M78 86L103 86L103 126L153 126L153 86L203 86L203 126L228 126L228 46L253 46L253 86L278 86\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"3\" stroke-linejoin=\"round\"></path><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">수면 상태</text><text x=\"290\" y=\"183\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시각(시)</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 깊은 수면 상태였던 시간은 모두 3시간이다.</p><p>ㄴ. 얕은 수면 상태였던 시간은 깊은 수면 상태였던 시간보다 길다.</p><p>ㄷ. 이와 같은 수면 패턴을 얻으려면 A가 잠에서 깰 때마다 시각을 직접 기록해야 한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 깊은 수면 상태는 0시~2시의 2시간과 4시~5시의 1시간으로 모두 3시간이다.</p><p>ㄴ. (○) 얕은 수면 상태는 23시~0시, 2시~4시, 6시~7시로 모두 4시간이다.</p><p>ㄷ. (×) 스마트워치는 수면 패턴과 같은 데이터를 실시간으로 측정한다. 사용자가 직접 기록하지 않아도 자신의 건강 상태를 간단하게 확인할 수 있다.</p>",
+   "why": "가장 길게 이어진 한 구간의 길이만 비교한다. 깊은 수면과 얕은 수면은 여러 번 나타나므로 구간의 길이를 모두 더해야 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 12,
+   "hard": false,
+   "stem": "그림은 어느 교실의 미세 먼지 농도를 두 가지 방법 (가)와 (나)로 2시간 동안 측정한 결과를 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 210\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M44 126H284\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"34\" y=\"130.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><path d=\"M44 102H284\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"34\" y=\"106.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">40</text><path d=\"M44 78H284\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"34\" y=\"82.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">60</text><path d=\"M44 54H284\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"34\" y=\"58.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">80</text><path d=\"M44 30H284\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"34\" y=\"34.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">100</text><text x=\"34\" y=\"154\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"44.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">0</text><text x=\"83.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">20</text><text x=\"122.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">40</text><text x=\"161.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">60</text><text x=\"200.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">80</text><text x=\"239.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">100</text><text x=\"278.0\" y=\"166\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">120</text><path d=\"M44 24V150H284\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M44 126L63.5 126L83 126L102.5 78L122 54L141.5 78L161 102L180.5 126L200 126L219.5 126L239 126L258.5 126L278 126\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"44\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"63.5\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"83\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"102.5\" cy=\"78\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"122\" cy=\"54\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"141.5\" cy=\"78\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"161\" cy=\"102\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"180.5\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"200\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"219.5\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"239\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"258.5\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><circle cx=\"278\" cy=\"126\" r=\"3.2\" fill=\"#1c1f26\"></circle><rect x=\"37.5\" y=\"119.5\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><rect x=\"154.5\" y=\"95.5\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><rect x=\"271.5\" y=\"119.5\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">농도(상댓값)</text><text x=\"284\" y=\"183\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">시간(분)</text><rect x=\"32\" y=\"190\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\"></rect><text x=\"52\" y=\"201\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">(가) 60분 간격</text><circle cx=\"178\" cy=\"197\" r=\"3.4\" fill=\"#1c1f26\"></circle><text x=\"188\" y=\"201\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">(나) 10분 간격</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)의 측정값만으로는 농도가 80까지 높아졌던 것을 알 수 없다.</p><p>ㄴ. 2시간 동안 얻은 측정값의 수는 (나)가 (가)의 6배이다.</p><p>ㄷ. 농도가 50 이상으로 측정되면 창문을 닫기로 할 때, (나)로 측정하면 측정을 시작한 지 30분이 지났을 때 창문을 닫게 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) (가)로 얻은 측정값은 0분, 60분, 120분일 때의 20, 40, 20뿐이다. 40분일 때의 80은 (나)에서만 측정되었다.</p><p>ㄴ. (×) 0분일 때도 측정하므로 (가)의 측정값은 3개, (나)의 측정값은 13개이다. 6배인 18개가 아니다.</p><p>ㄷ. (○) (나)의 측정값은 20분일 때까지 20이고 30분일 때 처음으로 50 이상인 60이 된다. 짧은 간격으로 실시간 측정하면 공기의 질을 쉽게 파악하고 대처할 수 있다.</p>",
+   "why": "60분이 10분의 6배이므로 측정값의 수도 6배라고 생각한다. 측정을 시작한 0분일 때의 값을 포함하여 직접 세어야 한다.",
+   "concept": 0,
+   "extra": true
+  },
+  {
+   "n": 13,
+   "hard": false,
+   "stem": "그림은 빅데이터가 형성되는 과정을 나타낸 것이다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 320 104\" width=\"320\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"x29_13\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#1c1f26\"></path></marker></defs><rect x=\"2\" y=\"24\" width=\"66\" height=\"56\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"35.0\" y=\"47\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">많은 양의</text><text x=\"35.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">데이터</text><path d=\"M69 52H83\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x29_13)\"></path><rect x=\"86\" y=\"24\" width=\"76\" height=\"56\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"124.0\" y=\"47\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">디지털</text><text x=\"124.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">형태로 전환</text><path d=\"M163 52H177\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x29_13)\"></path><rect x=\"180\" y=\"24\" width=\"66\" height=\"56\" rx=\"6\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"213.0\" y=\"47\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">실시간으로</text><text x=\"213.0\" y=\"65\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">수집</text><path d=\"M247 52H261\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#x29_13)\"></path><rect x=\"264\" y=\"24\" width=\"54\" height=\"56\" rx=\"6\" fill=\"#c9daff\" stroke=\"#1c1f26\" stroke-width=\"1.5\"></rect><text x=\"291.0\" y=\"56.5\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">빅데이터</text><text x=\"124\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉠</text><text x=\"213\" y=\"98\" font-size=\"12.5\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1c1f26\">㉡</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 종이에 적힌 날씨 기록의 글자와 숫자를 컴퓨터 파일로 바꾸는 것은 ㉠의 예이다.</p><p>ㄴ. 도서관에서 1년 동안의 대출 기록을 연말에 한꺼번에 모으는 것은 ㉡의 예이다.</p><p>ㄷ. 빅데이터는 기존의 데이터 관리 및 처리 도구로 쉽게 다룰 수 있는 데이터이다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 종이에 적힌 글자와 숫자를 컴퓨터에서 다룰 수 있는 파일로 바꾸는 것은 데이터를 디지털 형태로 전환하는 것이다.</p><p>ㄴ. (×) ㉡은 데이터가 생기는 대로 빠르게 수집하는 것이다. 1년 동안의 기록을 연말에 한꺼번에 모으는 것은 실시간으로 수집하는 것이 아니다.</p><p>ㄷ. (×) 빅데이터는 기존의 데이터 관리 및 처리 도구로는 다루기 어려운 방대한 양의 데이터이다.</p>",
+   "why": "데이터를 많이 모으기만 하면 실시간 수집이라고 생각한다. 실시간 수집은 데이터가 생기는 대로 바로 모으는 것이다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 14,
+   "hard": false,
+   "stem": "표는 어느 누리집에서 하루 동안 수집되는 데이터의 양을 상댓값으로 나타낸 것이다. 하루에 처리할 수 있는 데이터의 양은 기존 도구가 10, 새로운 도구가 150이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>연도(년)</th><th>2020</th><th>2022</th><th>2024</th><th>2026</th></tr></thead><tbody><tr><td>데이터의 양</td><td>2</td><td>8</td><td>32</td><td>128</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 2022년에 하루 동안 수집된 데이터는 기존 도구로 하루에 모두 처리할 수 없다.</p><p>ㄴ. 2024년에 하루 동안 수집된 데이터는 기존 도구로는 하루에 모두 처리할 수 없지만 새로운 도구로는 모두 처리할 수 있다.</p><p>ㄷ. 데이터의 양이 2년마다 같은 배수로 계속 늘어나면 2028년에 하루 동안 수집된 데이터도 새로운 도구로 하루에 모두 처리할 수 있다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 2022년의 데이터의 양 8은 기존 도구가 하루에 처리할 수 있는 양 10보다 적으므로 모두 처리할 수 있다.</p><p>ㄴ. (○) 2024년의 데이터의 양 32는 10보다 많고 150보다 적다. 이와 같이 데이터의 양이 늘어나면서 빅데이터를 효과적으로 저장 및 처리하는 기술도 함께 발전하고 있다.</p><p>ㄷ. (×) 데이터의 양은 2년마다 4배가 된다. 2028년에는 128 × 4 = 512가 되어 150보다 많다.</p>",
+   "why": "2026년의 데이터를 새로운 도구로 모두 처리할 수 있으므로 2028년에도 그럴 것이라고 생각한다. 데이터의 양은 2년마다 4배가 되므로 2028년의 값을 구해 비교해야 한다.",
+   "concept": 1,
+   "extra": true
+  },
+  {
+   "n": 15,
+   "hard": false,
+   "stem": "그림은 어느 지역에서 시기 (가)와 (나)에 며칠 뒤의 날씨를 예측했을 때 예측의 정확도를 나타낸 것이다. (나)는 (가)보다 기상 위성과 기상 관측소에서 수집하여 분석한 데이터의 양이 많다.",
+   "body": "<div class=\"box\"><div class=\"fig svg\"><svg viewBox=\"0 0 310 190\" width=\"310\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 128H280\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"43\" y=\"132.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">20</text><path d=\"M50 104H280\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"43\" y=\"108.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">40</text><path d=\"M50 80H280\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"43\" y=\"84.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">60</text><path d=\"M50 56H280\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"43\" y=\"60.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">80</text><path d=\"M50 32H280\" stroke=\"#b9c0cc\" stroke-width=\"1\" fill=\"none\"></path><text x=\"43\" y=\"36.0\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">100</text><text x=\"43\" y=\"156\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">0</text><text x=\"64\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">1일 뒤</text><text x=\"112\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">2일 뒤</text><text x=\"160\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">3일 뒤</text><text x=\"208\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">4일 뒤</text><text x=\"256\" y=\"168\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#1c1f26\">5일 뒤</text><path d=\"M50 24V152H284\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><path d=\"M64 56L112 68L160 80L208 92L256 104\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-dasharray=\"5 3\"></path><circle cx=\"64\" cy=\"56\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"112\" cy=\"68\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"160\" cy=\"80\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"208\" cy=\"92\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"256\" cy=\"104\" r=\"3.4\" fill=\"#fff\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><path d=\"M64 44L112 50L160 56L208 68L256 80\" fill=\"none\" stroke=\"#1c1f26\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"64\" cy=\"44\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"112\" cy=\"50\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"160\" cy=\"56\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"208\" cy=\"68\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><circle cx=\"256\" cy=\"80\" r=\"3.4\" fill=\"#1c1f26\" stroke=\"#1c1f26\" stroke-width=\"1.4\"></circle><text x=\"264\" y=\"100.0\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">(가)</text><text x=\"264\" y=\"76.0\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">(나)</text><text x=\"4\" y=\"13\" font-size=\"12.5\" text-anchor=\"start\" fill=\"#1c1f26\">예측의 정확도(%)</text><text x=\"284\" y=\"186\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#1c1f26\">예측한 날</text></svg></div></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)와 (나)의 정확도의 차는 1일 뒤를 예측할 때가 5일 뒤를 예측할 때보다 크다.</p><p>ㄴ. (나)에서는 먼 날을 예측해도 정확도가 낮아지지 않는다.</p><p>ㄷ. 5일 뒤를 예측한 (나)의 정확도는 3일 뒤를 예측한 (가)의 정확도와 같다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 2,
+   "solution": "<p>ㄱ. (×) 정확도의 차는 1일 뒤가 90 − 80 = 10, 5일 뒤가 60 − 40 = 20으로 5일 뒤가 더 크다.</p><p>ㄴ. (×) (나)의 정확도도 1일 뒤 90 %에서 5일 뒤 60 %로 낮아진다.</p><p>ㄷ. (○) 5일 뒤를 예측한 (나)와 3일 뒤를 예측한 (가)의 정확도는 모두 60 %이다.</p>",
+   "why": "분석한 데이터가 많으면 먼 날도 똑같이 정확하게 예측한다고 생각한다. 정확도가 증가한 것이지 예측이 항상 맞는 것은 아니다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 16,
+   "hard": false,
+   "stem": "다음은 신약 개발에 빅데이터를 활용한 사례이다.",
+   "body": "<div class=\"box\"><p>○ 기존 의약품 및 질병과 관련된 빅데이터를 분석하여 질병 X에 대한 물질 a~e의 효과와 부작용을 예측하고, 합성하는 방법을 찾았다.</p><table><thead><tr><th>물질</th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th></tr></thead><tbody><tr><td>효과(상댓값)</td><td>85</td><td>90</td><td>75</td><td>60</td><td>72</td></tr><tr><td>부작용(상댓값)</td><td>10</td><td>35</td><td>15</td><td>5</td><td>18</td></tr><tr><td>합성하는 방법</td><td>찾음</td><td>찾음</td><td>못 찾음</td><td>찾음</td><td>찾음</td></tr></tbody></table><p>○ 효과가 70 이상이고 부작용이 20 이하이며 합성하는 방법을 찾은 물질만 신약 후보 물질로 선정한다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 신약 후보 물질로 선정되는 물질은 2가지이다.</p><p>ㄴ. 효과가 가장 클 것으로 예측된 물질은 신약 후보 물질로 선정된다.</p><p>ㄷ. 부작용의 기준만 40 이하로 바꾸면 신약 후보 물질로 선정되는 물질은 3가지가 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 3,
+   "solution": "<p>ㄱ. (○) 세 기준을 모두 만족하는 물질은 a와 e이다. b는 부작용, c는 합성하는 방법, d는 효과의 기준을 만족하지 않는다.</p><p>ㄴ. (×) 효과가 가장 클 것으로 예측된 물질은 b이다. b는 부작용이 35로 20보다 크므로 선정되지 않는다.</p><p>ㄷ. (○) 부작용의 기준을 40 이하로 바꾸면 b도 기준을 만족하므로 a, b, e 3가지가 된다.</p>",
+   "why": "효과가 큰 물질이면 신약 후보 물질이 된다고 생각한다. 제시된 세 기준을 모두 만족하는지 물질마다 확인해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 17,
+   "hard": true,
+   "stem": "표는 유전체와 관련된 빅데이터를 분석하여 질병 X의 환자 300명을 유전적 특성에 따라 두 유형으로 나누고, 유형별로 치료제 P와 Q의 효과가 나타날 환자의 비율을 예측한 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>유형</th><th>환자 수(명)</th><th>P의 효과가 나타날 비율(%)</th><th>Q의 효과가 나타날 비율(%)</th></tr></thead><tbody><tr><td>Ⅰ</td><td>100</td><td>80</td><td>30</td></tr><tr><td>Ⅱ</td><td>200</td><td>20</td><td>70</td></tr></tbody></table><p>(단, 환자 한 사람에게는 P와 Q 중 하나만 투여한다.)</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. 300명 모두에게 P를 투여하면 효과가 나타날 환자는 120명으로 예측된다.</p><p>ㄴ. 효과가 나타날 환자가 가장 많을 것으로 예측되는 방법은 Ⅰ의 환자에게 P를, Ⅱ의 환자에게 Q를 투여하는 것이다.</p><p>ㄷ. 유전체와 관련된 빅데이터를 분석하면 환자가 유전적 특성에 맞는 치료를 받는 데 도움이 된다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 5,
+   "solution": "<p>ㄱ. (○) Ⅰ에서 100 × 0.8 = 80명, Ⅱ에서 200 × 0.2 = 40명이므로 모두 120명이다.</p><p>ㄴ. (○) Ⅰ에서는 P(80명)가 Q(30명)보다, Ⅱ에서는 Q(140명)가 P(40명)보다 효과가 나타날 환자가 많다. 유형에 맞게 투여하면 80 + 140 = 220명이다.</p><p>ㄷ. (○) 같은 질병이라도 유전적 특성에 따라 효과가 나타날 비율이 다르다. 유전체 분석으로 유전적 특성에 맞는 적절한 치료를 받을 수 있다.</p>",
+   "why": "두 유형의 비율을 평균하여 300명의 50 %인 150명으로 계산한다. 유형별 환자 수가 다르므로 유형마다 환자 수에 비율을 곱한 뒤 더해야 한다.",
+   "concept": 2,
+   "extra": true
+  },
+  {
+   "n": 18,
+   "hard": true,
+   "stem": "표는 맛집 정보를 제공하는 앱에서 음식점 A와 B에 매겨진 별점을, 실제로 방문한 사람인지 확인된 경우와 확인되지 않은 경우로 나누어 나타낸 것이다.",
+   "body": "<div class=\"box\"><table><thead><tr><th>음식점</th><th>방문이 확인된 사람의 별점</th><th>방문이 확인되지 않은 사람의 별점</th><th>전체 평균</th></tr></thead><tbody><tr><td>A</td><td>50개, 평균 ( ㉠ )점</td><td>50개, 평균 5.0점</td><td>4.4점</td></tr><tr><td>B</td><td>100개, 평균 4.1점</td><td>없음</td><td>4.1점</td></tr></tbody></table></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. ㉠은 3.8이다.</p><p>ㄴ. 방문이 확인된 사람의 별점 평균은 A가 B보다 높다.</p><p>ㄷ. A의 전체 평균만 보고 음식점을 고르는 것은 충분히 검증되지 못한 데이터를 활용하는 것에 해당한다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "solution": "<p>ㄱ. (○) 별점 100개의 합은 4.4 × 100 = 440점, 방문이 확인되지 않은 사람의 별점의 합은 5.0 × 50 = 250점이다. (440 − 250) ÷ 50 = 3.8점이다.</p><p>ㄴ. (×) A는 3.8점, B는 4.1점으로 B가 더 높다. 전체 평균과 순서가 반대이다.</p><p>ㄷ. (○) A의 전체 평균에는 실제로 방문하였는지 확인되지 않은 사람의 별점이 절반 들어 있다. 충분히 검증되지 못한 데이터의 활용 가능성은 빅데이터 활용의 문제점이다.</p>",
+   "why": "전체 평균이 높은 A가 방문이 확인된 사람의 별점 평균도 높다고 판단한다. 확인되지 않은 별점을 빼고 다시 계산해야 한다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 19,
+   "hard": false,
+   "stem": "다음은 데이터를 활용하는 과정에서 나타난 사례 (가)~(다)이다.",
+   "body": "<div class=\"box\"><p>(가) 어떤 앱이 이용자에게 알리지 않고 이용자가 다닌 장소를 계속 수집하였다.</p><p>(나) 어느 모둠은 누가 작성하였는지 알 수 없는 측정값 10만 개를 내려받아 확인하지 않고 분석에 사용하였다.</p><p>(다) 운전자가 길 안내 앱의 안내만 믿고 ‘공사 중’ 표지판을 살피지 않아 막힌 길로 들어섰다.</p></div><p class=\"ask\">이에 대한 설명으로 옳은 것만을 &lt;보기&gt;에서 있는 대로 고른 것은?</p><div class=\"bogi\"><p>ㄱ. (가)에서는 사생활 침해 문제가 발생할 수 있다.</p><p>ㄴ. (나)의 측정값은 양이 많으므로 검증된 데이터로 볼 수 있다.</p><p>ㄷ. (다)는 데이터에 의존할수록 현상을 정확하게 파악할 수 있음을 보여 준다.</p></div>",
+   "choices": [
+    "ㄱ",
+    "ㄷ",
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 1,
+   "solution": "<p>ㄱ. (○) 이용자가 모르는 사이에 다닌 장소가 수집되고 있으므로 사생활 침해 문제가 발생할 수 있다.</p><p>ㄴ. (×) 데이터의 양이 많다고 해서 검증된 데이터인 것은 아니다. (나)는 충분히 검증되지 못한 데이터를 활용한 사례이다.</p><p>ㄷ. (×) (다)는 앱의 안내에만 의존하여 실제 도로 상황을 파악하지 못한 사례로, 지나친 데이터 의존의 문제점을 보여 준다.</p>",
+   "why": "데이터의 양이 많을수록 믿을 수 있다고 생각한다. 데이터의 양과 데이터가 검증되었는지는 서로 다른 문제이다.",
+   "concept": 3,
+   "extra": true
+  },
+  {
+   "n": 20,
+   "hard": false,
+   "stem": "다음은 빅데이터를 활용한 과학 연구에 대한 자료이다. 이에 대한 설명으로 옳은 것은?",
+   "body": "<div class=\"box\"><p>○ 이 연구를 하려면 별을 촬영한 사진 100만 장을 분석해야 한다.</p><p>○ 연구자 한 사람은 하루에 사진을 500장씩 촬영한다.</p><p>○ 여러 나라의 연구자 40명이 촬영한 사진을 실시간으로 공유하여 함께 모은다.</p><p>(단, 연구자들이 촬영한 사진은 서로 겹치지 않는다.)</p></div>",
+   "choices": [
+    "연구자 한 사람이 사진 100만 장을 모으는 데 200일이 걸린다.",
+    "연구자 40명이 하루에 모으는 사진은 2000장이다.",
+    "함께 촬영하는 연구자 수가 2배가 되면 사진 100만 장을 모으는 데 걸리는 기간도 2배가 된다.",
+    "이 연구에서는 연구자 한 사람이 수집한 데이터만을 분석한다.",
+    "연구자 40명이 함께 사진 100만 장을 모으는 데 걸리는 기간은 연구자 한 사람이 모을 때보다 1950일 짧다."
+   ],
+   "answer": 5,
+   "solution": "<p>⑤ 연구자 한 사람은 1000000 ÷ 500 = 2000일, 40명은 하루에 500 × 40 = 20000장을 모으므로 1000000 ÷ 20000 = 50일이 걸린다. 2000 − 50 = 1950일 짧다.</p><p>① 2000일이 걸린다.</p><p>② 하루에 20000장을 모은다.</p><p>③ 연구자 수가 2배가 되면 걸리는 기간은 절반이 된다.</p><p>④ 여러 연구자가 수집한 빅데이터를 분석한다. 이를 통해 개별 연구자만으로는 수행하기 어려웠던 과학 실험을 수행할 수 있다.</p>",
+   "why": "100만을 500으로 나눌 때 0의 개수를 잘못 세어 200일로 구한다. 하루 500장씩 200일이면 10만 장이다.",
+   "concept": 2,
+   "extra": true
+  }
+ ],
+ "memo": "<ul>\n    <li><b>시간 배분</b> 1차시에 끝낸다. 실시간 생활 데이터 측정 10분, 빅데이터의 뜻과 활용 사례 15분, 장점과 문제점 10분, 문제 풀이 15분. L28과 묶어 50분 2차시로 운영한다.</li>\n    <li><b>설명 순서</b> 걸음 수·미세 먼지 농도·심박수 측정 → 데이터가 쌓여 빅데이터 형성 → 활용 사례 4개(과학 실험, 기상 관측, 유전체 분석, 신약 개발) → 장점과 문제점.</li>\n    <li><b>판서</b> 활용 사례 표(분야 / 분석하는 빅데이터 / 가능해진 일), 장점·문제점 2칸 표.</li>\n    <li><b>2015 개정과 달라진 점</b> 2022 개정에서 새로 생긴 단원이라 예전 필기가 없다. 유전체는 \"한 개체의 모든 유전정보\"라는 뜻풀이까지만 다룬다. 빅데이터의 세부 특징(양·속도·다양성 같은 분류)은 교과서에 없으므로 설명하지 않는다.</li>\n    <li><b>수능 포인트</b> ① 빅데이터는 기존 도구로는 다루기 어려운 방대한 양의 데이터이다. ② 분야와 분석하는 빅데이터를 짝 짓는다. ③ 장점은 빠른 이해와 정확한 예측, 문제점은 사생활 침해 가능성·검증되지 못한 데이터의 활용 가능성·지나친 데이터 의존이다. ④ 표의 수치를 읽고 평균·비율을 계산하는 자료 해석이 나올 수 있다.</li>\n    <li><b>확인 필요</b> 01번의 미세 먼지 농도 값은 문제용으로 만든 값이다(교과서에는 측정 방법만 있고 측정값은 없다). 단위를 쓰지 않고 상댓값으로 두었다. 02번의 별점·참여 인원·선택 수는 교과서 120쪽 그림의 값이다. 06번의 걸음 수·평균 심박수, 07번의 질병 발생 가능성(상댓값), 08번의 생산량(상댓값), 09번의 예측한 횟수·맞은 횟수, 10번의 측정 도구 수·측정 간격은 문제용으로 만든 값이다(교과서에 없다).</li>\n  </ul>"
+}
